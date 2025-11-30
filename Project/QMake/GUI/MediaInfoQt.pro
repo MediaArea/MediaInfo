@@ -172,6 +172,10 @@ win32 {
                 error("libzen not found on system")
             }
 
+            exists(../../../../brotli/Project/MSVC2022/Arm/Release/brotliuwp/brotliuwp.lib) {
+                LIBS += ../../../../brotli/Project/MSVC2022/Arm/Release/brotliuwp/brotliuwp.lib
+            }
+
             exists(../../../../zlib/contrib/vstudio/vc17/Arm/Release/zlibuwp.lib) {
                 INCLUDEPATH += ../../../../zlib
                 LIBS += ../../../../zlib/contrib/vstudio/Arm/x86/Release/zlibuwp.lib
@@ -195,6 +199,10 @@ win32 {
                 error("libzen not found on system")
             }
 
+            exists(../../../../brotli/Project/MSVC2022/Release/brotliuwp/brotliuwp.lib) {
+                LIBS += ../../../../brotli/Project/MSVC2022/Release/brotliuwp/brotliuwp.lib
+            }
+
             exists(../../../../zlib/contrib/vstudio/vc17/Release/zlibuwp/zlibuwp.lib) {
                 INCLUDEPATH += ../../../../zlib
                 LIBS += ../../../../zlib/contrib/vstudio/vc17/Release/zlibuwp/zlibuwp.lib
@@ -216,6 +224,10 @@ win32 {
                 LIBS += ../../../../ZenLib/Project/MSVC2022/x64/Release/ZenLib_UWP.lib
             } else {
                 error("libzen not found on system")
+            }
+
+            exists(../../../../brotli/Project/MSVC2022/x64/Release/brotliuwp/brotliuwp.lib) {
+                LIBS += ../../../../brotli/Project/MSVC2022/x64/Release/brotliuwp/brotliuwp.lib
             }
 
             exists(../../../../zlib/contrib/vstudio/vc17/x64/Release/zlibuwp/zlibuwp.lib) {
@@ -256,6 +268,19 @@ win32 {
                     LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/Win32/Release/ZenLib.lib
                 } else {
                     error("ZenLib not found on system")
+                }
+            }
+
+            exists(../../../../brotli/Project/$$MSVCVER/Win32/Release/brotlidec.lib) {
+                INCLUDEPATH += ../../../../brotli/c/include
+                LIBS += $$PWD/../../../../brotli/Project/$$MSVCVER/Win32/Release/brotlicommon.lib
+                LIBS += $$PWD/../../../../brotli/Project/$$MSVCVER/Win32/Release/brotlidec.lib
+            } else {
+                exists(../../../../MediaInfoLib/Project/$$MSVCVER/Win32/Release/brotlidec.lib) {
+                    !build_pass:message("using brotlidec.lib from MediaInfoLib build")
+                    INCLUDEPATH += ../../../../brotli/c/include
+                    LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/Win32/Release/brotlicommon.lib
+                    LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/Win32/Release/brotlidec.lib
                 }
             }
 
@@ -305,6 +330,19 @@ win32 {
                 }
             }
 
+            exists(../../../../brotli/Project/$$MSVCVER/x64/Release/brotlidec.lib) {
+                INCLUDEPATH += ../../../../brotli/c/include
+                LIBS += $$PWD/../../../../brotli/Project/$$MSVCVER/x64/Release/brotlicommon.lib
+                LIBS += $$PWD/../../../../brotli/Project/$$MSVCVER/x64/Release/brotlidec.lib
+            } else {
+                exists(../../../../MediaInfoLib/Project/$$MSVCVER/x64/Release/brotlidec.lib) {
+                    !build_pass:message("using brotlidec.lib from MediaInfoLib build")
+                    INCLUDEPATH += ../../../../brotli/c/include
+                    LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/x64/Release/brotlicommon.lib
+                    LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/x64/Release/brotlidec.lib
+                }
+            }
+
             exists(../../../../zlib/contrib/vstudio/$$MSVCVERN/x64/ZlibStatReleaseWithoutAsm/zlibstat.lib) {
                 INCLUDEPATH += ../../../../zlib
                 LIBS += $$PWD/../../../../zlib/contrib/vstudio/$$MSVCVERN/x64/ZlibStatReleaseWithoutAsm/zlibstat.lib
@@ -351,6 +389,19 @@ win32 {
                     LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/ARM64/Release/ZenLib.lib
                 } else {
                     error("ZenLib not found on system")
+                }
+            }
+
+            exists(../../../../brotli/Project/$$MSVCVER/ARM64/Release/brotlidec.lib) {
+                INCLUDEPATH += ../../../../brotli/c/include
+                LIBS += $$PWD/../../../../brotli/Project/$$MSVCVER/ARM64/Release/brotlicommon.lib
+                LIBS += $$PWD/../../../../brotli/Project/$$MSVCVER/ARM64/Release/brotlidec.lib
+            } else {
+                exists(../../../../MediaInfoLib/Project/$$MSVCVER/ARM64/Release/brotlidec.lib) {
+                    !build_pass:message("using brotlidec.lib from MediaInfoLib build")
+                    INCLUDEPATH += ../../../../brotli/c/include
+                    LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/ARM64/Release/brotlicommon.lib
+                    LIBS += $$PWD/../../../../MediaInfoLib/Project/$$MSVCVER/ARM64/Release/brotlidec.lib
                 }
             }
 
