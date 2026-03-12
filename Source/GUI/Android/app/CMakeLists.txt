@@ -8,6 +8,10 @@ project(MediaInfo)
 # Build MediaInfoLib
 set(BUILD_SHARED_LIBS ON CACHE BOOL "Force shared library build" FORCE)
 set(LARGE_FILES OFF CACHE BOOL "Enable large files support" FORCE)
+# Brotli (Brotli-compressed boxes): bundled copy when the brotli folder is next to MediaInfoLib
+if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../brotli/CMakeLists.txt)
+    set(BUILD_BROTLI ON CACHE BOOL "Build bundled Brotli" FORCE)
+endif()
 set(BUILD_ZENLIB ON CACHE BOOL "Build bundled ZenLib" FORCE)
 
 add_subdirectory(../../../../../MediaInfoLib/Project/CMake ${CMAKE_CURRENT_BINARY_DIR}/MediaInfoLib)
