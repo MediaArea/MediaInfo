@@ -6,7 +6,6 @@
   Config_Text_PluralRule.few;
   Config_Text_PluralRule.many;
   Config_Text_PluralLegacy;one=1,other=2
-  Config_Text_PluralLegacyDecimals;1
   Author_Email;BouRock@live.com
   Author_Name;Burak Yavuz (BouRock), umablognot
   Author_OldNames;İlk çevirmen ve ikinci çevirmen
@@ -19,29 +18,37 @@
  audio stream1; ses akışı
  audio stream2; ses akışı
  audio stream3; ses akışı
+ audio stream4;
  bit1; bit
  bit2; bit
  bit3; bit
+ bit4;
  Bps; B/s
  bps; b/s
  Byte1; Bayt
  Byte2; Bayt
  Byte3; Bayt
+ Byte4;
  channel1; kanal
  channel2; kanal
  channel3; kanal
+ channel4;
  chapter1; bölüm
  chapter2; bölüm
  chapter3; bölüm
+ chapter4;
  chapters stream1; bölüm akışı
  chapters stream2; bölüm akışı
  chapters stream3; bölüm akışı
+ chapters stream4;
  character1; karakter
  character2; karakterler
  character3; karakterler
+ character4;
  day1; gün
  day2; günler
  day3; günler
+ day4;
  dB0;0 dB
  dB1; dB
  dB2; dB
@@ -49,12 +56,15 @@
  file1; dosya
  file2; dosyalar
  file3; dosyalar
+ file4;
  fps1; FPS
  fps2; FPS
  fps3; FPS
+ fps4;
  frame1; kare
  frame2; kareler
  frame3; kareler
+ frame4;
  GB; GB
  Gb; Gb
  GBps; GB/s
@@ -64,20 +74,25 @@
  GibiByte1; GibiBayt
  GibiByte2; GibiBaytlar
  GibiByte3; GibiBaytlar
+ GibiByte4;
  GiBps; GiB/s
  GigaBit1; GigaBit
  GigaBit2; GigaBitler
  GigaBit3; GigaBitler
+ GigaBit4;
  GigaByte1; GigaBayt
  GigaByte2; GigaBaytlar
  GigaByte3; GigaBaytlar
+ GigaByte4;
  hour1; saat
  hour2; saatler
  hour3; saatler
+ hour4;
  Hz; Hz
  image stream1; resim akışı
  image stream2; resim akışı
  image stream3; resim akışı
+ image stream4;
  KB; kB
  Kb; kb
  KBps; kB/s
@@ -87,16 +102,20 @@
  KibiBit1; KibiBit
  KibiBit2; KibiBitlar
  KibiBit3; KibiBitlar
+ KibiBit4;
  KibiByte1; KibiBayt
  KibiByte2; KibiBaytlar
  KibiByte3; KibiBaytlar
+ KibiByte4;
  KiBps; KiB/s
  KiloBit1; KiloBit
  KiloBit2; KiloBit
  KiloBit3; KiloBit
+ KiloBit4;
  KiloByte1; KiloBayt
  KiloByte2; KiloBaytlar
  KiloByte3; KiloBaytlar
+ KiloByte4;
  MB; MB
  Mb; Mb
  MBps; MB/s
@@ -104,15 +123,19 @@
  MebiBit1; MebiBit
  MebiBit2; MebiBitlar
  MebiBit3; MebiBitlar
+ MebiBit4;
  MebiByte1; MebiBayt
  MebiByte2; MebiBaytlar
  MebiByte3; MebiBaytlar
+ MebiByte4;
  MegaBit1; MegaBit
  MegaBit2; MegaBitler
  MegaBit3; MegaBitler
+ MegaBit4;
  MegaByte1; MegaBayt
  MegaByte2; MegaBaytlar
  MegaByte3; MegaBaytlar
+ MegaByte4;
  MHz; MHz
  MiB; MiB
  Mib; Mib
@@ -120,43 +143,56 @@
  millisecond1; milisaniye
  millisecond2; milisaniyeler
  millisecond3; milisaniyeler
+ millisecond4;
  minute1; dakika
  minute2; dakikalar
  minute3; dakikalar
+ minute4;
  month1; ay
  month2; aylar
  month3; aylar
+ month4;
  object1; nesne
  object2; nesneler
  object3; nesneler
+ object4;
  pixel1; piksel
  pixel2; pikseller
  pixel3; pikseller
+ pixel4;
  second1; saniye
  second2; saniyeler
  second3; saniyeler
+ second4;
  slice per frame1; kare başına dilim
  slice per frame2; kare başına dilimler
  slice per frame3; kare başına dilimler
+ slice per frame4;
  text stream1; yazı akışı
  text stream2; yazı akışı
  text stream3; yazı akışı
+ text stream4;
  video frames1; görüntü karesi
  video frames2; görüntü karesi
  video frames3; görüntü karesi
+ video frames4;
  video stream1; görüntü akışı
  video stream2; görüntü akışı
  video stream3; görüntü akışı
+ video stream4;
  warppoint0;sapma noktası yok
  warppoint1; sapma noktası
  warppoint2; sapma noktası
  warppoint3; sapma noktası
+ warppoint4;
  week1; hafta
  week2; haftalar
  week3; haftalar
+ week4;
  year1; yıl
  year2; yıllar
  year3; yıllar
+ year4;
 , ;, 
 : ;: 
 3D;3D
