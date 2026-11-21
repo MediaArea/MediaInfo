@@ -64,7 +64,7 @@ jobs:
           ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
           echo "BUILD_START=$(date +%s)" >> "${GITHUB_ENV}"
       - name: Setup Java
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: 'jetbrains'
           java-version: ${{ env.JAVA_VER }}
