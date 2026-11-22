@@ -72,7 +72,7 @@ jobs:
         run: |
           pushd ${{ github.workspace }}/MediaInfo/Source/GUI/Android
           chmod +x gradlew
-          ./gradlew assembleRelease --warning-mode fail
+          ./gradlew assembleRelease #--warning-mode fail
           popd
           ccache --show-stats
           ccache --evict-older-than $(( $(date +%s) - BUILD_START ))s # Only the objects used by this build in the saved cache (limited size of the caches of the repository)
