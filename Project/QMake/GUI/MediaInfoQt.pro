@@ -21,6 +21,8 @@ win32|macx {
 
     # Installation prefix
     isEmpty(PREFIX): PREFIX = /usr
+    # qmake splits "PREFIX=/opt/my app" into several values, join them back
+    PREFIX = $$join(PREFIX, " ")
 
     target.path = $$PREFIX/bin
     INSTALLS += target
