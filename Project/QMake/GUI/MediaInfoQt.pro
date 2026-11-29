@@ -56,16 +56,21 @@ win32|macx {
     INSTALLS += kde6servicemenu
 
     # Icons
+    ICONSRC = $$_PRO_FILE_PWD_/../../../Source/Resource/Image
+
     icon_png.path = $$PREFIX/share/icons/hicolor/256x256/apps
-    icon_png.files = ../../../Source/Resource/Image/MediaInfo.png
+    icon_png.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$icon_png.path || $(MKDIR) $(INSTALL_ROOT)$$icon_png.path && $(INSTALL_FILE) $$ICONSRC/MediaInfo.png $(INSTALL_ROOT)$$icon_png.path/mediainfo.png
+    icon_png.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$icon_png.path/mediainfo.png
     INSTALLS += icon_png
 
     icon_svg.path = $$PREFIX/share/icons/hicolor/scalable/apps
-    icon_svg.files = ../../../Source/Resource/Image/MediaInfo.svg
+    icon_svg.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$icon_svg.path || $(MKDIR) $(INSTALL_ROOT)$$icon_svg.path && $(INSTALL_FILE) $$ICONSRC/MediaInfo.svg $(INSTALL_ROOT)$$icon_svg.path/mediainfo.svg
+    icon_svg.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$icon_svg.path/mediainfo.svg
     INSTALLS += icon_svg
 
     icon_xpm.path = $$PREFIX/share/pixmaps
-    icon_xpm.files = ../../../Source/Resource/Image/MediaInfo.xpm
+    icon_xpm.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$icon_xpm.path || $(MKDIR) $(INSTALL_ROOT)$$icon_xpm.path && $(INSTALL_FILE) $$ICONSRC/MediaInfo.xpm $(INSTALL_ROOT)$$icon_xpm.path/mediainfo.xpm
+    icon_xpm.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$icon_xpm.path/mediainfo.xpm
     INSTALLS += icon_xpm
 }
 
