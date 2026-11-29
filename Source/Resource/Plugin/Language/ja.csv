@@ -1295,7 +1295,7 @@ Separator_Columns;列の区切り
 Separator_Lines;行の区切り
 SeriesTitle;シリーズ名
 ServiceChannel;チャンネル番号
-ServiceKind;補助サービス種別
+ServiceKind;サービス種別
 ServiceName;サービス名
 ServiceProvider;サービスプロバイダー
 Services;サービス
