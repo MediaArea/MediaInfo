@@ -18,8 +18,62 @@ win32|macx {
     TARGET = "MediaInfo"
 } else {
     TARGET = "mediainfo-gui"
-    target.path=/usr/bin
-    INSTALLS+=target
+
+    # Installation prefix
+    isEmpty(PREFIX): PREFIX = /usr
+    # qmake splits "PREFIX=/opt/my app" into several values, join them back
+    PREFIX = $$join(PREFIX, " ")
+
+    target.path = $$PREFIX/bin
+    INSTALLS += target
+
+    # Desktop integration
+    desktop.path = $$PREFIX/share/applications
+    desktop.files = ../../GNU/GUI/mediainfo-gui.desktop
+    INSTALLS += desktop
+
+    metainfo.path = $$PREFIX/share/metainfo
+    metainfo.files = ../../GNU/GUI/mediainfo-gui.metainfo.xml
+    INSTALLS += metainfo
+
+    # KDE service menus
+    kde3servicemenu.path = $$PREFIX/share/apps/konqueror/servicemenus
+    kde3servicemenu.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$kde3servicemenu.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$kde3servicemenu.path) && $(INSTALL_FILE) $$shell_quote($$_PRO_FILE_PWD_/../../GNU/GUI/mediainfo-gui.kde3.desktop) $(INSTALL_ROOT)$$shell_quote($$kde3servicemenu.path/mediainfo-gui.desktop)
+    kde3servicemenu.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$kde3servicemenu.path/mediainfo-gui.desktop)
+    INSTALLS += kde3servicemenu
+
+    kde4servicemenu.path = $$PREFIX/share/kde4/services/ServiceMenus
+    kde4servicemenu.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$kde4servicemenu.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$kde4servicemenu.path) && $(INSTALL_FILE) $$shell_quote($$_PRO_FILE_PWD_/../../GNU/GUI/mediainfo-gui.kde4.desktop) $(INSTALL_ROOT)$$shell_quote($$kde4servicemenu.path/mediainfo-gui.desktop)
+    kde4servicemenu.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$kde4servicemenu.path/mediainfo-gui.desktop)
+    INSTALLS += kde4servicemenu
+
+    kde5servicemenu.path = $$PREFIX/share/kservices5/ServiceMenus
+    kde5servicemenu.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$kde5servicemenu.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$kde5servicemenu.path) && $(INSTALL_FILE) $$shell_quote($$_PRO_FILE_PWD_/../../GNU/GUI/mediainfo-gui.kde4.desktop) $(INSTALL_ROOT)$$shell_quote($$kde5servicemenu.path/mediainfo-gui.desktop)
+    kde5servicemenu.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$kde5servicemenu.path/mediainfo-gui.desktop)
+    INSTALLS += kde5servicemenu
+
+    kde6servicemenu.path = $$PREFIX/share/kio/servicemenus
+    kde6servicemenu.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$kde6servicemenu.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$kde6servicemenu.path) && $(INSTALL_FILE) $$shell_quote($$_PRO_FILE_PWD_/../../GNU/GUI/mediainfo-gui.kde6.desktop) $(INSTALL_ROOT)$$shell_quote($$kde6servicemenu.path/mediainfo-gui.desktop)
+    kde6servicemenu.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$kde6servicemenu.path/mediainfo-gui.desktop)
+    INSTALLS += kde6servicemenu
+
+    # Icons
+    ICONSRC = $$_PRO_FILE_PWD_/../../../Source/Resource/Image
+
+    icon_png.path = $$PREFIX/share/icons/hicolor/256x256/apps
+    icon_png.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$icon_png.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$icon_png.path) && $(INSTALL_FILE) $$shell_quote($$ICONSRC/MediaInfo.png) $(INSTALL_ROOT)$$shell_quote($$icon_png.path/mediainfo.png)
+    icon_png.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$icon_png.path/mediainfo.png)
+    INSTALLS += icon_png
+
+    icon_svg.path = $$PREFIX/share/icons/hicolor/scalable/apps
+    icon_svg.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$icon_svg.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$icon_svg.path) && $(INSTALL_FILE) $$shell_quote($$ICONSRC/MediaInfo.svg) $(INSTALL_ROOT)$$shell_quote($$icon_svg.path/mediainfo.svg)
+    icon_svg.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$icon_svg.path/mediainfo.svg)
+    INSTALLS += icon_svg
+
+    icon_xpm.path = $$PREFIX/share/pixmaps
+    icon_xpm.commands = $(CHK_DIR_EXISTS) $(INSTALL_ROOT)$$shell_quote($$icon_xpm.path) || $(MKDIR) $(INSTALL_ROOT)$$shell_quote($$icon_xpm.path) && $(INSTALL_FILE) $$shell_quote($$ICONSRC/MediaInfo.xpm) $(INSTALL_ROOT)$$shell_quote($$icon_xpm.path/mediainfo.xpm)
+    icon_xpm.uninstall = $(DEL_FILE) $(INSTALL_ROOT)$$shell_quote($$icon_xpm.path/mediainfo.xpm)
+    INSTALLS += icon_xpm
 }
 
 win32 {
