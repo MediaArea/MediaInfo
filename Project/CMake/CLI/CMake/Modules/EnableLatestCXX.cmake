@@ -6,6 +6,15 @@ if(NOT "${CMAKE_VERSION}" VERSION_LESS "3.8")
         CXX_EXTENSIONS OFF
     )
 
+    # No scan for C++ modules (done by CMake 3.28+ from C++20), the sources don't use them and with GCC it makes the
+    # compilations not cacheable by ccache; C++17 at most with older CMake
+    if(NOT "${CMAKE_VERSION}" VERSION_LESS "3.28")
+        set_target_properties(${target} PROPERTIES CXX_SCAN_FOR_MODULES OFF)
+        set(_known_standards 26 23 20 17 14 11)
+    else()
+        set(_known_standards 17 14 11)
+    endif()
+
     # User override
     if(DEFINED CMAKE_CXX_STANDARD)
         target_compile_features(${target} PRIVATE cxx_std_${CMAKE_CXX_STANDARD})
@@ -13,7 +22,6 @@ if(NOT "${CMAKE_VERSION}" VERSION_LESS "3.8")
     endif()
 
     # Select highest available from list of supported
-    set(_known_standards 26 23 20 17 14 11)
     foreach(std ${_known_standards})
         list(FIND CMAKE_CXX_COMPILE_FEATURES "cxx_std_${std}" _index)
         if(NOT _index EQUAL -1)
