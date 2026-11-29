@@ -342,10 +342,12 @@ jobs:
     runs-on: ${{ matrix.runner }}
     env:
       CXXFLAGS: ${{ matrix.CXXFLAGS }}
-      # compiler cache, without the precompiled headers (MSVC ones not supported by ccache, they are in the MSBuild and MediaInfoLib jobs)
+      # compiler cache, with the precompiled headers except on Windows (MSVC ones not supported by ccache, they are in the MSBuild and
+      # MediaInfoLib jobs)
       CMAKE_C_COMPILER_LAUNCHER: ccache
       CMAKE_CXX_COMPILER_LAUNCHER: ccache
-      CMAKE_PCH: -D CMAKE_DISABLE_PRECOMPILE_HEADERS=ON
+      CCACHE_SLOPPINESS: pch_defines,time_macros,include_file_mtime,include_file_ctime
+      CMAKE_PCH: ${{ startsWith(matrix.runner, 'windows') && '-D CMAKE_DISABLE_PRECOMPILE_HEADERS=ON' || '' }}
     steps:
       - name: Checkout zlib
         if: ${{ matrix.type == 'Windows (DLL) (x64)' }}
