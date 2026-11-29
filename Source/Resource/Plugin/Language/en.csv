@@ -53,7 +53,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GiBps; GiB/s
@@ -91,7 +91,7 @@
  KiloByte3; KiloBytes
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -252,7 +252,7 @@ bsid;Bitstream ID (bsid)
 BufferSize;Buffer size
 Cancel;Cancel
 CaptionServiceName;Caption service name
-CatalogNumber;Catalog number 
+CatalogNumber;Catalog number
 Channel(s);Channel(s)
 Channel(s)_Original;Original channel(s)
 ChannelCoded;Channel coded
@@ -848,7 +848,7 @@ Language_cmn;Mandarin
 Language_co;Corsican
 Language_cr;Cree
 Language_cs;Czech
-Language_cu;Slave
+Language_cu;Church Slavic
 Language_cv;Chuvash
 Language_cy;Welsh
 Language_da;Danish
@@ -1193,7 +1193,7 @@ PartTotal;Part Total
 Performer;Performer
 Period;Period
 Phase90FilterInfo;Phase 90 filter info
-Phase90FilterInfo2ch;Phase 90 Filer Info 2-ch
+Phase90FilterInfo2ch;Phase 90 Filter Info 2-ch
 Phone;Phone
 PictureRatio;Picture Ratio
 PixelAspectRatio;Pixel aspect ratio
@@ -1408,7 +1408,7 @@ TimeCode;Time code
 TimeCode_FirstFrame;Time code of first frame
 TimeCode_LastFrame;Time code of last frame
 TimeCode_MaxFrameNumber;Maximum frame number in time codes
-TimeCode_MaxFrameNumber_Theory;Theoritical maximum frame number in time codes
+TimeCode_MaxFrameNumber_Theory;Theoretical maximum frame number in time codes
 TimeCode_Settings;Time code settings
 TimeCode_Source;Time code source
 TimeCode_Stripped;Time code, stripped
@@ -1416,7 +1416,7 @@ TimeStamp;Time stamp
 TimeZone;Timezone
 Title;Title
 Title_More;Title, more info
-Top4ToTop2;Four fronts to two fronts
+Top4ToTop2;Four tops to two tops
 TopBackToFront;Top backs to front
 TopBackToSide;Top backs to side
 TopFrontToBack;Top fronts to back
