@@ -42,6 +42,11 @@ jobs:
     runs-on: ${{ matrix.os }}
     env:
       CXXFLAGS: -Werror
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 300M
+      CCACHE_COMPRESS: 1
+      CC: ccache cc
+      CXX: ccache c++
     steps:
       - name: Checkout
         uses: actions/checkout@v6
@@ -53,10 +58,10 @@ jobs:
         run: |
           if [ "$RUNNER_OS" == "Linux" ]; then
             sudo apt-get update -y
-            sudo apt-get install -y zlib1g-dev ${{ matrix.gui && 'libwxgtk3.2-dev' || '' }}
+            sudo apt-get install -y ccache zlib1g-dev ${{ matrix.gui && 'libwxgtk3.2-dev' || '' }}
           fi
           if [ "$RUNNER_OS" == "macOS" ]; then
-            brew install libtool automake ${{ matrix.gui && 'wxwidgets' || '' }}
+            brew install ccache libtool automake ${{ matrix.gui && 'wxwidgets' || '' }}
           fi
       - name: Clone ZenLib and MediaInfoLib
         run: |
@@ -71,6 +76,12 @@ jobs:
             ZenLib/Project/GNU/Library
             MediaInfoLib/Project/GNU/Library
           key: libs-${{ matrix.os }}-${{ matrix.unicode }}-${{ env.LIBS_COMMITS }}
+      - name: Compiler cache
+        uses: actions/cache@v6
+        with:
+          path: .ccache
+          key: ccache-${{ matrix.os }}-${{ matrix.unicode }}-${{ github.sha }}
+          restore-keys: ccache-${{ matrix.os }}-${{ matrix.unicode }}-
       - name: ZenLib and MediaInfoLib
         if: steps.libs.outputs.cache-hit != 'true'
         run: |
@@ -114,6 +125,8 @@ jobs:
         run: |
           cd MediaInfo/Project/GNU/GUI
           make -j4
+      - name: Compiler cache statistics
+        run: ccache --show-stats
 
   # File names with Alpine (musl) and FreeBSD, with and without Unicode
   Alpine:
@@ -126,9 +139,13 @@ jobs:
     container: alpine:latest
     env:
       CXXFLAGS: -O0
+      CCACHE_MAXSIZE: 300M
+      CCACHE_COMPRESS: 1
+      CC: ccache cc
+      CXX: ccache c++
     steps:
       - name: OS packets
-        run: apk add --no-cache autoconf automake bash build-base git libtool pkgconf python3 tar zlib-dev zstd # tar and zstd for the cache
+        run: apk add --no-cache autoconf automake bash build-base ccache git libtool pkgconf python3 tar zlib-dev zstd # tar and zstd for the cache
       - name: Checkout
         uses: actions/checkout@v6
         with:
@@ -138,6 +155,7 @@ jobs:
           sh MediaInfo/.github/clone_branch.sh ZenLib ZenLib
           sh MediaInfo/.github/clone_branch.sh MediaInfoLib MediaInfoLib
           echo "LIBS_COMMITS=$(git -C ZenLib rev-parse --short HEAD)-$(git -C MediaInfoLib rev-parse --short HEAD)" >> "${GITHUB_ENV}"
+          echo "CCACHE_DIR=${PWD}/.ccache" >> "${GITHUB_ENV}" # In the directory of the cache action, the path of the runner is not the one of the container
       - name: Libraries cache
         id: libs
         uses: actions/cache@v6
@@ -146,6 +164,12 @@ jobs:
             ZenLib/Project/GNU/Library
             MediaInfoLib/Project/GNU/Library
           key: libs-alpine-${{ matrix.unicode }}-${{ env.LIBS_COMMITS }}
+      - name: Compiler cache
+        uses: actions/cache@v6
+        with:
+          path: .ccache
+          key: ccache-alpine-${{ matrix.unicode }}-${{ github.sha }}
+          restore-keys: ccache-alpine-${{ matrix.unicode }}-
       - name: ZenLib and MediaInfoLib
         if: steps.libs.outputs.cache-hit != 'true'
         run: |
@@ -159,6 +183,7 @@ jobs:
           ./configure --enable-silent-rules --enable-staticlibs
           make -j4
           make check
+          ccache --show-stats
 
   FreeBSD:
     strategy:
@@ -185,6 +210,12 @@ jobs:
             ZenLib/Project/GNU/Library
             MediaInfoLib/Project/GNU/Library
           key: libs-freebsd-${{ matrix.unicode }}-${{ env.LIBS_COMMITS }}
+      - name: Compiler cache
+        uses: actions/cache@v6
+        with:
+          path: .ccache
+          key: ccache-freebsd-${{ matrix.unicode }}-${{ github.sha }}
+          restore-keys: ccache-freebsd-${{ matrix.unicode }}-
       - name: Check
         uses: vmactions/freebsd-vm@v1
         env:
@@ -192,9 +223,11 @@ jobs:
         with:
           envs: LIBS_BUILD
           usesh: true
-          prepare: pkg install -y autoconf automake bash git gmake libtool pkgconf python3
+          prepare: pkg install -y autoconf automake bash ccache git gmake libtool pkgconf python3
           run: |
             set -e
+            # compiler cache in the directory synchronized with the runner
+            export CCACHE_DIR="${PWD}/.ccache" CCACHE_MAXSIZE=300M CCACHE_COMPRESS=1 CC="ccache cc" CXX="ccache c++"
             if [ -n "${LIBS_BUILD}" ] ; then
               for Directory in ZenLib/Project/GNU/Library MediaInfoLib/Project/GNU/Library ; do
                 ( cd "${Directory}" && autoreconf -if && ./configure --enable-silent-rules --enable-static --disable-shared --enable-unicode=${{ matrix.unicode }} CXXFLAGS=-O0 && gmake -j4 )
@@ -205,6 +238,7 @@ jobs:
             ./configure --enable-silent-rules --enable-staticlibs CXXFLAGS=-O0
             gmake -j4
             gmake check
+            ccache --show-stats
 
   Windows:
     strategy:
@@ -214,6 +248,7 @@ jobs:
             runner: windows-latest
             Format_Profile: Executable / Intel i386
             vcvarsall: x86
+            ccache: true
           - architecture: x64
             runner: windows-latest
             Format_Profile: Executable / AMD x86-64
@@ -222,11 +257,13 @@ jobs:
             runner: windows-11-vs2026-arm
             Format_Profile: Executable / ARM64
             vcvarsall: arm64
+            ccache: true
           - architecture: x64
             name: ', without Unicode'
             runner: windows-latest
             Format_Profile: Executable / AMD x86-64
             vcvarsall: x64
+            ccache: true
             msbuild: -p:CharacterSet=MultiByte -p:SolutionDir=../ Project/MSVC2026/CLI/MediaInfo-CLI.vcxproj
       fail-fast: false
     name: Windows (${{ matrix.architecture }}${{ matrix.name }})
@@ -254,9 +291,45 @@ jobs:
         uses: microsoft/setup-msbuild@v3
         with:
           msbuild-architecture: ${{ runner.arch == 'ARM64' && 'arm64' || 'x64' }}
+      - name: MSVC environment
+        if: ${{ matrix.ccache }}
+        uses: ./MediaInfo/.github/actions/setup-msvc
+        with:
+          arch: ${{ matrix.vcvarsall }}
+      - name: Compiler cache
+        if: ${{ matrix.ccache }}
+        uses: hendrikmuhs/ccache-action@v1.2.24
+        with:
+          key: msbuild-${{ matrix.architecture }}-${{ matrix.msbuild && 'without-unicode' || 'unicode' }}
+          max-size: 300M
+      - name: Compiler cache for MSBuild
+        if: ${{ matrix.ccache }}
+        shell: bash
+        run: |
+          # ccache with the name of the compiler (it runs the one of the MSVC environment), one compilation per call, without the precompiled
+          # headers and with the debug information in the objects (both not supported by ccache, the precompiled headers are in the x64 job)
+          mkdir -p "${RUNNER_TEMP}/ccache"
+          cp "$(which ccache)" "${RUNNER_TEMP}/ccache/cl.exe"
+          cat > "${RUNNER_TEMP}/ccache/ccache.props" << 'EOF'
+          <Project>
+            <ItemDefinitionGroup>
+              <ClCompile>
+                <PrecompiledHeader>NotUsing</PrecompiledHeader>
+                <DebugInformationFormat Condition="'%(ClCompile.DebugInformationFormat)' != 'None'">OldStyle</DebugInformationFormat>
+              </ClCompile>
+            </ItemDefinitionGroup>
+          </Project>
+          EOF
+          Directory=$(cygpath -m "${RUNNER_TEMP}/ccache")
+          echo "CCACHE_DEPEND=1" >> "${GITHUB_ENV}" # Without a run of the preprocessor (warnings about the bytes of the sources which are not UTF-8)
+          echo "MSBUILD_CCACHE=-p:CLToolPath=${Directory} -p:CLToolExe=cl.exe -p:UseMultiToolTask=true -p:TrackFileAccess=false -p:ForceImportAfterCppTargets=${Directory}/ccache.props" >> "${GITHUB_ENV}"
       - name: Build
         working-directory: MediaInfo
-        run: MSBuild.exe -restore -p:RestorePackagesConfig=true -p:Configuration=Release -p:Platform=${{ matrix.architecture }} ${{ matrix.msbuild || 'Project/MSVC2026/MediaInfo-NoGUI.slnf' }} -verbosity:quiet -warnaserror -m
+        run: MSBuild.exe -restore -p:RestorePackagesConfig=true -p:Configuration=Release -p:Platform=${{ matrix.architecture }} ${{ matrix.msbuild || 'Project/MSVC2026/MediaInfo-NoGUI.slnf' }} -verbosity:quiet -warnaserror -m ${MSBUILD_CCACHE}
+      - name: Compiler cache statistics
+        if: ${{ matrix.ccache }}
+        shell: bash
+        run: ccache --show-stats
       - name: Test CLI
         shell: pwsh
         run : |
