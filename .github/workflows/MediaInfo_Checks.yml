@@ -82,6 +82,8 @@ jobs:
           path: .ccache
           key: ccache-${{ matrix.os }}-${{ matrix.unicode }}-${{ github.sha }}
           restore-keys: ccache-${{ matrix.os }}-${{ matrix.unicode }}-
+      - name: Compiler cache statistics reset
+        run: ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
       - name: ZenLib and MediaInfoLib
         if: steps.libs.outputs.cache-hit != 'true'
         run: |
@@ -170,6 +172,8 @@ jobs:
           path: .ccache
           key: ccache-alpine-${{ matrix.unicode }}-${{ github.sha }}
           restore-keys: ccache-alpine-${{ matrix.unicode }}-
+      - name: Compiler cache statistics reset
+        run: ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
       - name: ZenLib and MediaInfoLib
         if: steps.libs.outputs.cache-hit != 'true'
         run: |
@@ -228,6 +232,7 @@ jobs:
             set -e
             # compiler cache in the directory synchronized with the runner
             export CCACHE_DIR="${PWD}/.ccache" CCACHE_MAXSIZE=300M CCACHE_COMPRESS=1 CC="ccache cc" CXX="ccache c++"
+            ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
             if [ -n "${LIBS_BUILD}" ] ; then
               for Directory in ZenLib/Project/GNU/Library MediaInfoLib/Project/GNU/Library ; do
                 ( cd "${Directory}" && autoreconf -if && ./configure --enable-silent-rules --enable-static --disable-shared --enable-unicode=${{ matrix.unicode }} CXXFLAGS=-O0 && gmake -j4 )

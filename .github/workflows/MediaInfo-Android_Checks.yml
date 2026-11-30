@@ -55,6 +55,7 @@ jobs:
         run: |
           sudo apt-get update -y
           sudo apt-get install -y ccache
+          ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
       - name: Setup Java
         uses: actions/setup-java@v5
         with:
