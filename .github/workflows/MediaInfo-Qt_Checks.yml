@@ -66,11 +66,40 @@ jobs:
         uses: microsoft/setup-msbuild@v3
         with:
           msbuild-architecture: ${{ runner.arch == 'ARM64' && 'arm64' || 'x64' }}
-      - name: Build dependencies
-        run: |
-          msbuild -t:MediaInfoLib -p:Configuration=Release -p:Platform=${{ matrix.architecture }} -clp:ForceConsoleColor ${{ github.workspace }}\MediaInfoLib\Project\${{ matrix.msvc }}\MediaInfoLib.${{ matrix.msvc == 'MSVC2022' && 'sln' || 'slnx' }}
-      - name: Setup MSVC Environment
+      - name: MSVC environment
         uses: ./MediaInfo/.github/actions/setup-msvc
+        with:
+          arch: ${{ runner.arch == 'ARM64' && 'arm64' || 'x64' }}
+      - name: Compiler cache
+        uses: hendrikmuhs/ccache-action@v1.2.24
+        with:
+          key: qt-msbuild-${{ matrix.architecture }}
+          max-size: 300M
+      - name: Compiler cache for MSBuild
+        shell: bash
+        run: |
+          # ccache with the name of the compiler (it runs the one of the MSVC environment), one compilation per call, without the precompiled
+          # headers and with the debug information in the objects (both not supported by ccache, the precompiled headers are in the x64 job)
+          mkdir -p "${RUNNER_TEMP}/ccache"
+          cp "$(which ccache)" "${RUNNER_TEMP}/ccache/cl.exe"
+          cat > "${RUNNER_TEMP}/ccache/ccache.props" << 'EOF'
+          <Project>
+            <ItemDefinitionGroup>
+              <ClCompile>
+                <PrecompiledHeader>NotUsing</PrecompiledHeader>
+                <DebugInformationFormat Condition="'%(ClCompile.DebugInformationFormat)' != 'None'">OldStyle</DebugInformationFormat>
+              </ClCompile>
+            </ItemDefinitionGroup>
+          </Project>
+          EOF
+          Directory=$(cygpath -m "${RUNNER_TEMP}/ccache")
+          echo "CCACHE_DEPEND=1" >> "${GITHUB_ENV}" # Without a run of the preprocessor (warnings about the bytes of the sources which are not UTF-8)
+          echo "MSBUILD_CCACHE=-p:CLToolPath=${Directory} -p:CLToolExe=cl.exe -p:UseMultiToolTask=true -p:TrackFileAccess=false -p:ForceImportAfterCppTargets=${Directory}/ccache.props" >> "${GITHUB_ENV}"
+      - name: Build dependencies
+        shell: bash
+        run: |
+          MSBuild.exe -t:MediaInfoLib -p:Configuration=Release -p:Platform=${{ matrix.architecture }} -clp:ForceConsoleColor ${MSBUILD_CCACHE} MediaInfoLib/Project/${{ matrix.msvc }}/MediaInfoLib.${{ matrix.msvc == 'MSVC2022' && 'sln' || 'slnx' }}
+          ccache --show-stats
       - name: Build
         shell: cmd
         run: |
@@ -91,19 +120,30 @@ jobs:
       fail-fast: false
     name: Ubuntu (${{ matrix.architecture }})
     runs-on: ${{ matrix.runner }}
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 300M
+      CCACHE_COMPRESS: 1
     steps:
       - name: Checkout MediaInfo
         uses: actions/checkout@v6
         with:
           path: MediaInfo
+      - name: Compiler cache
+        uses: actions/cache@v6
+        with:
+          path: .ccache
+          key: ccache-qt-${{ matrix.runner }}-${{ github.sha }}
+          restore-keys: ccache-qt-${{ matrix.runner }}-
       - name: Install dependencies
         run: |
           sudo apt-get update -y
-          sudo apt-get install -y zlib1g-dev libgl1-mesa-dev libzen-dev libmediainfo-dev qtchooser qt${{ env.QT_SELECT }}-base-dev qt${{ env.QT_SELECT }}-svg-dev qt${{ env.QT_SELECT }}-tools-dev-tools qt${{ env.QT_SELECT }}-webengine-dev
+          sudo apt-get install -y ccache zlib1g-dev libgl1-mesa-dev libzen-dev libmediainfo-dev qtchooser qt${{ env.QT_SELECT }}-base-dev qt${{ env.QT_SELECT }}-svg-dev qt${{ env.QT_SELECT }}-tools-dev-tools qt${{ env.QT_SELECT }}-webengine-dev
           qtchooser -install ${{ env.QT_SELECT }} $(which qmake${{ env.QT_SELECT }})
       - name: Build
         env:
           TERM: linux
         run: |
-          qmake ${{ github.workspace }}/MediaInfo/Project/QMake/GUI/MediaInfoQt.pro -spec linux-g++ CONFIG+=qtquickcompiler && make qmake_all
+          qmake ${{ github.workspace }}/MediaInfo/Project/QMake/GUI/MediaInfoQt.pro -spec linux-g++ CONFIG+=qtquickcompiler "QMAKE_CC=ccache gcc" "QMAKE_CXX=ccache g++" && make qmake_all
           make -j4
+          ccache --show-stats

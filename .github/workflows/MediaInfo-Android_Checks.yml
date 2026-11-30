@@ -18,6 +18,13 @@ jobs:
 
   Ubuntu:
     runs-on: ubuntu-latest
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/.ccache
+      CCACHE_MAXSIZE: 300M
+      CCACHE_COMPRESS: 1
+      CMAKE_C_COMPILER_LAUNCHER: ccache
+      CMAKE_CXX_COMPILER_LAUNCHER: ccache
+      CCACHE_SLOPPINESS: pch_defines,time_macros,include_file_mtime,include_file_ctime # Precompiled headers
     steps:
       - name: Checkout zlib
         uses: actions/checkout@v6
@@ -38,6 +45,16 @@ jobs:
         uses: actions/checkout@v6
         with:
           path: MediaInfo
+      - name: Compiler cache
+        uses: actions/cache@v6
+        with:
+          path: .ccache
+          key: ccache-android-${{ github.sha }}
+          restore-keys: ccache-android-
+      - name: ccache
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ccache
       - name: Setup Java
         uses: actions/setup-java@v5
         with:
@@ -49,3 +66,4 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleRelease --warning-mode fail
           popd
+          ccache --show-stats
