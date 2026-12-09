@@ -1301,6 +1301,7 @@ ReportFontSize;Skriftstørrelse for rapporterne:
 ReportFontSize_ExtraLarge;Ekstra stor
 ReportFontSize_ExtraSmall;Ekstra lille
 ReportFontSize_Large;Stor
+ReportFontSize_Normal;Normal
 ReportFontSize_Small;Lille
 ReportFontSize_VeryLarge;Meget stor
 ReportFont_VerySmall;Meget lille
