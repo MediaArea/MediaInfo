@@ -186,6 +186,12 @@ int Preferences::Config_Load()
         Retour=2;
     }
 
+    //Greek language file was renamed from "gr" to "el" (ISO 639-1 code)
+    if (Config(__T("Language"))==__T("gr"))
+        Config(__T("Language"))=__T("el");
+    if (File::Exists(BaseFolder+__T("Language\\gr.csv")))
+        File::Delete(BaseFolder+__T("Language\\gr.csv"));
+
     RefreshFilesList(Prefs_Language);
     Load(Prefs_Language, Config(FolderNames[Prefs_Language]));
 	{

@@ -22,7 +22,7 @@ output_file = 'Language_parsed.csv'
 
 # enter your language codes here
 # it should be one in
-# ar;be;bg;ca;cs;da;de;es;eu;fa;fr;gl;gr;hu;it;ja;ko;lt;nl;
+# ar;be;bg;ca;cs;da;de;el;es;eu;fa;fr;gl;hu;it;ja;ko;lt;nl;
 # pl;pt;pt-BR;ro;ru;sk;sq;sv;th;tr;uk;zh-CN;zh-HK;zh-TW;hr;hy;ka
 # the first one is target language
 # the others are reference languages (if any)

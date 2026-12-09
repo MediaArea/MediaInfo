@@ -20,13 +20,13 @@
         <file>Plugin/Language/cs.csv</file>
         <file>Plugin/Language/da.csv</file>
         <file>Plugin/Language/de.csv</file>
+        <file>Plugin/Language/el.csv</file>
         <file>Plugin/Language/en.csv</file>
         <file>Plugin/Language/es.csv</file>
         <file>Plugin/Language/eu.csv</file>
         <file>Plugin/Language/fa.csv</file>
         <file>Plugin/Language/fr.csv</file>
         <file>Plugin/Language/gl.csv</file>
-        <file>Plugin/Language/gr.csv</file>
         <file>Plugin/Language/hr.csv</file>
         <file>Plugin/Language/hu.csv</file>
         <file>Plugin/Language/hy.csv</file>
@@ -58,13 +58,13 @@
         <file>Translations/cs.qm</file>
         <file>Translations/da.qm</file>
         <file>Translations/de.qm</file>
+        <file>Translations/el.qm</file>
         <file>Translations/en.qm</file>
         <file>Translations/es.qm</file>
         <file>Translations/eu.qm</file>
         <file>Translations/fa.qm</file>
         <file>Translations/fr.qm</file>
         <file>Translations/gl.qm</file>
-        <file>Translations/gr.qm</file>
         <file>Translations/hr.qm</file>
         <file>Translations/hu.qm</file>
         <file>Translations/hy.qm</file>

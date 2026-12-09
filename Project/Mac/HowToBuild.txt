@@ -29,7 +29,6 @@ When language files change (for Mac App Store)
 ----------------------------------------------
 "./update_xibs.sh all."
 Locale issues:
-- Greek language locale on mac is called 'el'
 - Chinese are zh-Hans and zh-Hant
 - mac has pt and pt-PT locales by default
 

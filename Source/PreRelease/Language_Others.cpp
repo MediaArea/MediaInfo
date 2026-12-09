@@ -51,13 +51,13 @@ Ztring Language_Others_Run ()
     Run_File(Dest, L"cs");
     Run_File(Dest, L"da");
     Run_File(Dest, L"de");
+    Run_File(Dest, L"el");
     Run_File(Dest, L"en");
     Run_File(Dest, L"es");
     Run_File(Dest, L"eu");
     Run_File(Dest, L"fa");
     Run_File(Dest, L"fr");
     Run_File(Dest, L"gl");
-    Run_File(Dest, L"gr");
     Run_File(Dest, L"hr");
     Run_File(Dest, L"hu");
     Run_File(Dest, L"hy");

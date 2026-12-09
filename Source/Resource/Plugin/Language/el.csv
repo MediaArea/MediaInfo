@@ -1,4 +1,4 @@
-  Language_ISO639;gr
+  Language_ISO639;el
   Config_Text_PluralRules;1
   Config_Text_PluralRule.zero;
   Config_Text_PluralRule.one;f == 0 && i == 1

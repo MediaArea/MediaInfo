@@ -191,6 +191,7 @@ Section "SectionPrincipale" SEC01
   SetOutPath "$INSTDIR\Plugin\Custom"
   File "..\Resource\Plugin\Custom\*.csv"
   SetOutPath "$INSTDIR\Plugin\Language"
+  Delete "$INSTDIR\Plugin\Language\gr.csv" ; Renamed to el.csv
   File "..\Resource\Plugin\Language\*.csv"
   SetOutPath "$INSTDIR\Plugin\Sheet"
   File "..\Resource\Plugin\Sheet\*.csv"
