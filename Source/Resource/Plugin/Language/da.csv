@@ -41,15 +41,15 @@
  chapters stream2; kapitelstrømme
  chapters stream3; kapitelstrømme
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; tegn
+ character2; tegn
+ character3; tegn
  character4;
  day1; dag
  day2; dage
  day3; dage
  day4;
- dB0;
+ dB0;0 dB
  dB1; dB
  dB2; dB
  dB3; dB
@@ -152,9 +152,9 @@
  month2; måneder
  month3; måneder
  month4;
- object1;
- object2;
- object3;
+ object1; objekt
+ object2; objekter
+ object3; objekter
  object4;
  pixel1; billedpunkt
  pixel2; billedpunkter
@@ -164,9 +164,9 @@
  second2; sekunder
  second3; sekunder
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; slice pr. billede
+ slice per frame2; slices pr. billede
+ slice per frame3; slices pr. billede
  slice per frame4;
  text stream1; tekststrøm
  text stream2; tekststrømme
@@ -196,34 +196,34 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;3D-type
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;EIA-608-konverteringstilstand
 7.1.2ch;
 7.1ch;
 About;Om
 About_Hint;Hvordan du kontakter mig og finder seneste version
-AC3_Metadata;
+AC3_Metadata;AC-3-metadata
 Accompaniment;Akkompagnement
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
+acmod;AC-3-tilstand (acmod)
+Active_DisplayAspectRatio;Aktivt størrelsesforhold
+Active_Height;Aktiv højde
+Active_Width;Aktiv bredde
 ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+ActiveFormatDescription_MuxingMode;Active Format Description, muxing-modus
 Actor;Skuespiller
 Actor_Character;Rolle
-Add creation date to text output;
-Add version to text output;
+Add creation date to text output;Tilføj oprettelsesdato til tekstoutput
+Add version to text output;Tilføj version til tekstoutput
 Added_Date;Tilføjet den
 Address;Adresse
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Ad-ID-identifikator
+ADM: Show ChannelFormats;ADM: Vis ChannelFormats
+ADM: Show TrackUIDs;ADM: Vis TrackUIDs
+AdmProfile;ADM-profil
+Advanced mode -->;Avanceret tilstand -->
 Advanced mode;Avanceret tilstand
 Advanced;Avanceret
 Album;Album
@@ -233,9 +233,9 @@ Alignment;Justering
 Alignment_Aligned;Justeret på interleaves
 Alignment_Split;Delt på interleaves
 All;Alle
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
+AllFields;Alle felter
+AlternateGroup;Alternativ gruppe
+AnalyzeServicesMenu;Analysér med MediaInfo
 App_About;Om MediaInfo
 App_Hide;Skjul MediaInfo
 App_Quit;Slut MediaInfo
@@ -244,45 +244,45 @@ Arranger;Arrangør
 ArtDirector;Art Director
 AspectRatio;Størrelsesforhold
 AssistantDirector;Assisterende regissør
-AssociatedVideo_FrameRate;
+AssociatedVideo_FrameRate;Billedfrekvens for tilknyttet video
 At least one file;(Du skal åbne mindst en fil)
 at;ved
-Attachments;
+Attachments;Vedhæftede filer
 Audio stream(s);Lydstrømme
 Audio;Lyd
-Audio_Channels_Total;
+Audio_Channels_Total;Lydkanaler i alt
 Audio_Codec_List;Lyd-codecs
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;Lydformater
+Audio_Format_WithHint_List;Lydformater (med tip)
+Audio_Language_List;Lydsprog
 Audio_No;Ingen lyd
 Audio1;Første lydstrøm
 Audio2;Anden lydstrøm
-Audio3;
-AudioComments;
+Audio3;Tredje lydstrøm
+AudioComments;Lydkommentarer
 AudioCount;Antal lydstrømme
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;Synstolkning
+AudioDescriptionPresent;Synstolkning til stede
+AudioDescriptionType;Synstolkningstype
+AudioLoudnessStandard;Loudness-standard for lyd
+AudioRenderingIndication;Indikation af lydgengivelse
+AudioSceneInfoID;Lydscene-info-ID
+AudioTrackLayout;Lydsporlayout
 Author;Forfatter
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
+Back4ToBack2;Fire bagkanaler til to bagkanaler
+Balance_FrontBackListener;Balance for/bag, lytter
+Balance_FrontBackOverheadFloor;Balance for/bag, overhead/gulv
 BarCode;Stregkode
 Basic;Grundlæggende
 Basic_Note;Bemærk : for mere information om denne fil, skal du vælge en anden visning (Ark, Træstruktur..)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
+BedChannelConfiguration;Bed-kanalkonfiguration
+BedChannelCount;Antal bed-kanaler
+BinauralRenderMode;Binaural gengivelsestilstand
 BitDepth;Bitdybde
-BitDepth_Detected;
-BitDepth_Stored;
+BitDepth_Detected;Registreret bitdybde
+BitDepth_Stored;Lagret bitdybde
 BitRate;Bitrate
-BitRate_Encoded;
+BitRate_Encoded;Kodet bitrate
 BitRate_Maximum;Maksimum bitrate
 BitRate_Minimum;Minimum bitrate
 BitRate_Mode;Bitratemodus
@@ -290,32 +290,32 @@ BitRate_Mode_CBR;Konstant
 BitRate_Mode_VBR;Variabel
 BitRate_Nominal;Nominel bitrate
 Bits-(Pixel*Frame);Bits/(Billedpunkter*Billed)
-BitstreamLevel;
+BitstreamLevel;Bitstrømsniveau
 Bring All to Front;Anbring alle forrest
-bsid;
+bsid;Bitstrøm-ID (bsid)
 BufferSize;Buffer-størrelse
 Cancel;Annuller
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;Navn på underteksttjeneste
+CatalogNumber;Katalognummer
 Channel(s);Kanaler
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;Oprindelige kanaler
+ChannelCoded;Kanalkodet
+ChannelConfiguration;Kanalkonfiguration
+ChannelFormat;Kanalformat
+ChannelLayout;Kanallayout
+ChannelLayout_Original;Oprindeligt kanallayout
+ChannelMode;Kanaltilstand
 ChannelPositions;Kanalpositioner
-ChannelPositions_Original;
+ChannelPositions_Original;Oprindelige kanalpositioner
 Chapter(s);Kapitler
 Chapters stream(s);Kapitelstrømme
 Chapters;Kapitler
 Chapters_Codec_List;Kapitel-codecs
 Chapters_No;Ingen kapitler
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;Start
+Chapters_Pos_End;Slut
 ChaptersCount;Antal kapitelstrømme
-CharacterSet;
+CharacterSet;Tegnsæt
 CheckNewVersion;Tjek for ny version
 Choose custom sheet;Vælg tilpasset ark
 Choose custom text;Vælg den ønskede tilpassede tekst
@@ -327,17 +327,17 @@ Choose language;Vælg det foretrukne sprog
 Choreographer;Koreograf
 Chroma;Chroma
 ChromaSubsampling;Chroma subsampling
-Classifier;
-ClearList;
+Classifier;Indholdsklassifikation
+ClearList;Ryd liste
 Close all before open;Luk alle før åbning
 Close;Luk
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
+CloseAll;Luk alle filer
+ClosedCaptionsLanguage;Sprog for lukkede undertekster
+ClosedCaptionsPresent;Lukkede undertekster til stede
+ClosedCaptionsType;Type af lukkede undertekster
+CloseFile;Luk fil
 CloseWindow;Lukk vinduet
-cmixlev;
+cmixlev;Center-mixniveau (cmixlev)
 Codec;Codec
 Codec_Description;Codec-beskrivelse
 Codec_Info;Codec-detaljer
@@ -356,52 +356,52 @@ Codec_Settings_PacketBitStream;Codec-indstillinger, Packet bitstrøm
 Codec_Settings_QPel;Codec-indstillinger, QPel
 Codec_Settings_Sign;Codec-indstillinger, Sign
 Codec_Url;Weblink til codec
-CodecConfigurationBox;
+CodecConfigurationBox;Codec-konfigurationsboks
 CodecID;Codec-ID
 CodecID_Description;Beskrivelse af codec
-CoDirector;
+CoDirector;Medinstruktør
 Collection;Samling
 Colorimetry;Kolorimetri
 ColorSpace;Farverum
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
-colour_primaries;
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+ColorTheme;Tema
+ColorTheme_Dark;Mørkt
+ColorTheme_Light;Lyst
+ColorTheme_System;Brug systemindstilling
+colour_description_present;Farvebeskrivelse til stede
+colour_description_present_Source;Farvebeskrivelse til stede (kilde)
+colour_primaries;Farveprimærer
+colour_primaries_Source;Farveprimærer (kilde)
+colour_range;Farveområde
+colour_range_Source;Farveområde (kilde)
 Comment;Kommentar
 CommissionedBy;Bestilt af
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+Compare;Sammenlign
+CompareView;Sammenligningsvisning (Premium-funktion)
+Compilation;Opsamling
+ComplementaryObject;Komplementært objekt
 CompleteName;Fulde navn
-CompletionDate;
-ComplexityIndex;
+CompletionDate;Færdiggørelsesdato
+ComplexityIndex;Kompleksitetsindeks
 Composer;Komponist
 Compression_Mode;Komprimeringstilstand
-Compression_Mode_Lossless;Lossless
-Compression_Mode_Lossy;Lossy
+Compression_Mode_Lossless;Tabsfri
+Compression_Mode_Lossy;Med tab
 Compression_Ratio;Komprimeringsforhold
-comprprof;
+comprprof;RF-profil (compr)
 Conductor;Dirigent
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+ConformanceCheck;Overensstemmelseskontrol
+ConformanceErrors;Overensstemmelsesfejl
+ConformanceInfos;Overensstemmelsesoplysninger
+ConformanceWarnings;Overensstemmelsesadvarsler
+ContactEmail;Kontakt-e-mail
+ContactTelephoneNumber;Kontakttelefonnummer
 Container and general information;Container og generel information
-Content;
+Content;Indhold
 ContentType;Indholdstype
 CoProducer;Coproducer
 Copy;Kopier
 Copyright;Copyright
-CopyrightYear;
+CopyrightYear;Copyright-år
 CostumeDesigner;Kostumedesigner
 Count;Antal
 Country;Land
@@ -410,21 +410,21 @@ Cover_Datas;Cover-data
 Cover_Description;Cover-beskrivelse
 Cover_Mime;Cover MIME
 Cover_Type;Cover-type
-CoverData;
-CreatedOn;
+CoverData;Medtag coverbilleder i HTML, XML og JSON
+CreatedOn;Oprettet den
 Cropped;Beskæringsdeminsioner
 Custom;Tilpas
-CustomDownmixTargets;
+CustomDownmixTargets;Tilpassede downmix-mål
 Customize;Tilpas
-DarkMode;
+DarkMode;Mørk tilstand
 Date;Dato
 Debug;Fejlsøg
 Decimal point;Decimaltegn
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
+Default translation;Standardoversættelse
+Default;Standard
+Default_Setting;Systemstandard
+DefaultTargetDeviceConfig;Standard-målenhedskonfiguration
+DefaultView;Standardvisning:
 Delay;Forsinkelse
 Delay_Source;Forsinkelse, original
 Delay_Source_Container;Container
@@ -432,95 +432,95 @@ Delay_Source_Stream;Rå strøm
 Delete;Slet
 Description;Beskrivelse
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
+dialnorm;Dialognormalisering
+dialnorm_Average;Dialognormalisering, gennemsnit
+dialnorm_Count;Antal dialognormaliseringer
+dialnorm_Maximum;Dialognormalisering, maksimum
+dialnorm_Minimum;Dialognormalisering, minimum
+DialogueCorrected;Dialog korrigeret
+DialogueEnhancement;Dialogforbedring
+DialogueNormalization;Dialognormalisering
 Digitized_Date;Digitaliseret den
 Dimensions;Dimentioner
 Director;Instruktør
 DirectorOfPhotography;Cheffotograf
-Disabled;
+Disabled;Deaktiveret
 DisplayAspectRatio;Størrelsesforhold
-DisplayAspectRatio_CleanAperture;
+DisplayAspectRatio_CleanAperture;Clean aperture-størrelsesforhold
 DisplayAspectRatio_Original;Oprindeligt størrelsesforhold
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayCaptions;Håndtering af 608/708-strømme:
+DisplayCaptions_Command;Når indhold eller en kommando registreres
+DisplayCaptions_Content;Når indhold registreres
+DisplayCaptions_Stream;Også når der ikke registreres indhold eller kommandoer
 DistributedBy;Distribueret af
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;Distributør
+Documents;Dokumenter
+Dolby_Atmos_Metadata;Dolby Atmos-metadata
 DolbyAtmos;
 Donate;Donér
 DotsPerInch;Punkter pr inch
-DownloadFile;
-DownloadFileError;
+DownloadFile;Downloader fil(er) %INDEX% af %COUNT% ...
+DownloadFileError;Kan ikke downloade %FILE%
 Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+Downmix_5.1.x;5.1- og 5.1.x-downmix
+Downmix_5to2;5.1 til 2.0-downmix
+DrcSets_Count;Antal DRC-sæt
+DrcSets_Effects;DRC-effekttype(r)
 Duration;Varighed
 Duration_End;Sluttid
-Duration_End_Command;
-Duration_Source;
+Duration_End_Command;Sluttid (kommandoer)
+Duration_Source;Kilde til varighed
 Duration_Start;Starttid
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_Start_Command;Starttid (kommandoer)
+Duration_Start2End;Varighed af det synlige indhold
+DynamicObject;Dynamisk objekt
+DynamicRangeControl;Styring af dynamikområde
+dynrngprof;Line-profil (dynrng)
+Eac3DrcProfile;E-AC-3 DRC-profil
 Edit;Rediger
 EditedBy;Redigeret af
-EditorialClassification;
-ElementaryStream;
-ElementCount;
+EditorialClassification;Redaktionel klassifikation
+ElementaryStream;Elementær strøm
+ElementCount;Antal elementer
 EMail;E-mail
-Enable FFmpeg plugin;
+Enable FFmpeg plugin;Aktivér FFmpeg-plugin
 Encoded_Application;Skrivende program
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;Skrivende program, navn
+Encoded_Application_Version;Skrivende program, version
 Encoded_Date;Kodet den
-Encoded_Hardware;
+Encoded_Hardware;Skrivende hardware
 Encoded_Library;Skrivende bibliotek
-Encoded_Library_Name;
+Encoded_Library_Name;Skrivende bibliotek, navn
 Encoded_Library_Settings;Kodningsindstillinger
-Encoded_Library_Version;
+Encoded_Library_Version;Skrivende bibliotek, version
 Encoded_Original;Original
 EncodedBy;Kodet af
 EPG_Positions;EPG-positioner (internt)
-EpisodeTitleNumber;
-Error;
+EpisodeTitleNumber;Episodetitelnummer
+Error;Fejl
 Error_File;Fejl under læsning af fil
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
+Error_File_Write;Fejl under skrivning af fil
+Error_Open;Kan ikke åbne fil(er)
+Error_Save;Kan ikke gemme fil
+Events_MinDuration;Minimum varighed pr. hændelse
+Events_PaintOn;Antal PaintOn-hændelser
+Events_PopOn;Antal PopOn-hændelser
+Events_RollUp;Antal RollUp-hændelser
+Events_Total;Antal hændelser
 ExecutiveProducer;Udøvende producent
 Exit;Afslut
 Exit_Hint;Afslut programmet
 Export;Eksporter
 Export_Hint;Eksporter i et tilpasset format
 Extensions;Filendelser der normalt anvendes
-External_Media_NotMounted;
+External_Media_NotMounted;Eksternt medie er ikke tilgængeligt
 Family;Familie
 Fax;Fax
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;Avanceret tilstand
+Feature_FilesCompare;Sammenligning af filer
+Feature_More;Mere på vej
+Feature_SelectView;Vælg standardvisning
+Field;Felt
 File size;Filstørrelse
 File;Fil
 File_Append;Tilføj til eksisterende fil (Advarsel: vær opmærksom på at have sammeparametre)
@@ -531,35 +531,35 @@ File_Modified_Date;Senest modificeret
 File_Modified_Date_Local;Senest modificeret (lokalt)
 FileExtension;Filendelse
 FileName;Filnavn
-FileNameExtension;
+FileNameExtension;Filnavn med filendelse
 FileSize;Filstørrelse
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
+Fill with a Dummy movie;Udfyld med en fiktiv film
+Fill with a realistic movie;Udfyld med en realistisk film
+FirstDisplay_Delay_Frames;Antal billeder før første hændelse
+FirstDisplay_Type;Type af første hændelse
+FirstFrameOfAction;Første billede af handlingen
+FlatPanelTv;Fladskærms-tv
+FlowID;Flow-ID
 Folder (R);Mappe (R)
 Folder (R)_Hint;Vælg en mappe at undersøge (med alle mapper rekursivt)
 Folder (Recursively);Mappe (Rekursivt)
 Folder;Mappe
 Folder_Hint;Vælg en mappe at undersøge
 FolderName;Mappenavn
-Forced;
+Forced;Tvungen
 Format;Format
-Format_AdditionalFeatures;
+Format_AdditionalFeatures;Yderligere funktioner
 Format_Commercial;Kommercielt navn
-Format_Commercial_IfAny;
-Format_Compression;
+Format_Commercial_IfAny;Kommercielt navn
+Format_Compression;Komprimering
 Format_Description;Formatbeskrivelse
 Format_Info;Formatdetaljer
-Format_Level;
+Format_Level;Formatniveau
 Format_Profile;Formatprofil
 Format_Settings;Formatindstillinger
 Format_Settings_BVOP;Formatindstillinger, BVOP
 Format_Settings_CABAC;Formatindstillinger, CABC
-Format_Settings_Emphasis;
+Format_Settings_Emphasis;Emfase
 Format_Settings_Endianness;Formatindstillinger, Endianness
 Format_Settings_Firm;Formatindstillinger, Firm
 Format_Settings_Floor;Formatindstillinger, Floor
@@ -572,42 +572,42 @@ Format_Settings_Matrix;Formatindstillinger, Matrix
 Format_Settings_Matrix_Custom;Tilpas
 Format_Settings_Matrix_Default;Standard
 Format_Settings_Mode;Tilstand
-Format_Settings_ModeExtension;
+Format_Settings_ModeExtension;Tilstandsudvidelse
 Format_Settings_PacketBitStream;Formatindstillinger
-Format_Settings_PictureStructure;
+Format_Settings_PictureStructure;Formatindstillinger, billedstruktur
 Format_Settings_PS;Formatindstillinger, PS
 Format_Settings_Pulldown;Formatindstillinger, Pulldown
 Format_Settings_QPel;Formatindstillinger, Qpel
 Format_Settings_RefFrames;Formatindstillinger, RefFrames
 Format_Settings_SBR;Formatindstillinger, SBR
 Format_Settings_Sign;Formatindstillinger, Sign
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
+Format_Settings_SliceCount;Formatindstillinger, antal slices
+Format_Settings_Wrapping;Formatindstillinger, wrapping-tilstand
+Format_Tier;Format-tier
 Format_Url;Weblink til format
 Format_Version;Formatversion
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
+FormatDefinition;Formatdefinition
+FpaManufacturer;FPA-producent
+FpaPass;FPA bestået
+FpaVersion;FPA-version
 FrameCount;Antal billeder
-FrameCount_Source;
+FrameCount_Source;Kildens antal billeder
 FrameRate;Billedfrekvens
-FrameRate_Den;
+FrameRate_Den;Billedfrekvens, nævner
 FrameRate_Maximum;Maksimum billedfrekvens
 FrameRate_Minimum;Minimum billedfrekvens
 FrameRate_Mode;Billedratemodus
 FrameRate_Mode_CFR;Konstant
 FrameRate_Mode_VFR;Variabel
 FrameRate_Nominal;Nominel billedfrekvens
-FrameRate_Num;
+FrameRate_Num;Billedfrekvens, tæller
 FrameRate_Original;Original billedrate
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Real;Reel billedfrekvens
+FullParsing;Fuld analyse
+FullParsingTips;Mere komplet output (langsommere)
+Gallery;Galleri
 General;Generelt
-GeneralCompliance;
+GeneralCompliance;Generel overensstemmelse
 Genre;Genre
 Genre_000;Blues
 Genre_001;Klassisk rock
@@ -629,7 +629,7 @@ Genre_016;Reggae
 Genre_017;Rock
 Genre_018;Techno
 Genre_019;Industrial
-Genre_020;Alternative
+Genre_020;Alternativ
 Genre_021;Ska
 Genre_022;Dødsmetal
 Genre_023;Pranks
@@ -645,7 +645,7 @@ Genre_032;Klassisk
 Genre_033;Instrumental
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
+Genre_036;Spil
 Genre_037;Lydklip
 Genre_038;Gospel
 Genre_039;Noise
@@ -654,7 +654,7 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
+Genre_045;Meditativ
 Genre_046;Instrumental pop
 Genre_047;Instrumental rock
 Genre_048;Etnisk
@@ -666,15 +666,15 @@ Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
-Genre_058;Cult
+Genre_057;Komedie
+Genre_058;Kult
 Genre_059;Gangsta
 Genre_060;Top 40
 Genre_061;Kristent rock
 Genre_062;Pop/Funk
 Genre_063;Jungle
-Genre_064;Native American
-Genre_065;Cabaret
+Genre_064;Indiansk
+Genre_065;Kabaret
 Genre_066;New Wave
 Genre_067;Psykedelisk
 Genre_068;Rave
@@ -691,13 +691,13 @@ Genre_078;Rock & Roll
 Genre_079;Hård rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;National folkemusik
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebob
 Genre_086;Latin
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Keltisk
 Genre_089;Bluegrass
 Genre_090;Avantgarde
 Genre_091;Gotisk rock
@@ -726,7 +726,7 @@ Genre_113;Tango
 Genre_114;Samba
 Genre_115;Folklore
 Genre_116;Ballade
-Genre_117;Power Ballad
+Genre_117;Powerballade
 Genre_118;Rytmisk soul
 Genre_119;Freestyle
 Genre_120;Duet
@@ -757,9 +757,9 @@ Genre_144;Trash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;
+Genre_148;Abstrakt
 Genre_149;
-Genre_150;
+Genre_150;Barok
 Genre_151;
 Genre_152;
 Genre_153;
@@ -767,11 +767,11 @@ Genre_154;
 Genre_155;
 Genre_156;
 Genre_157;
-Genre_158;
+Genre_158;Eklektisk
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;Eksperimenterende
 Genre_163;
 Genre_164;
 Genre_165;
@@ -790,10 +790,10 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;Verdensmusik
+Genre_182;Neoklassisk
+Genre_183;Lydbog
+Genre_184;Hørespil
 Genre_185;
 Genre_186;
 Genre_187;
@@ -801,44 +801,47 @@ Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
+Geolocation_Permission_Title;Adgang til placeringsdata
+Geolocation_Permission_Summary;Tilladelse til billeder og videoer er nødvendig for at læse placeringsmetadata fra mediefiler.
+Geolocation_Permission_Help;Følg disse trin på næste skærm for at aktivere læsning af placeringsmetadata:\n\n1. Åbn Tilladelser\n2. Vælg Billeder og videoer\n3. Vælg Tillad.
 Go to WebSite;Gå til websted
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed;GOP, åben/lukket
+Gop_OpenClosed_Closed;Lukket
+Gop_OpenClosed_FirstFrame;GOP, åben/lukket for første billede
+Gop_OpenClosed_Open;Åben
+Graph;Graf
+Group;Gruppe
+Grouping;Gruppering
+GroupPreset;Gruppe-preset
 h; t
-HDR_Format;
+HDR_Format;HDR-format
 Header file;Opret en header-fil
 Height;Højde
-Height_CleanAperture;
+Height_CleanAperture;Clean aperture-højde
 Height_Original;Oprindelig højde
 Help;Hjælp
 HideOthers;Skjul andre
 Hint;Tip
-HomeTheaterAvr;
+HomeTheaterAvr;Hjemmebiograf-AVR
 How many audio streams?;Hvor mange lydstrømme?
 How many chapters streams?;Hvor mange kapitelstrømme?
 How many text streams?;Hvor mange tekststrømme?
 How many video streams?;Hvor mange videostrømme?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;Start på ident-ur
+IFrameInterval;I-frame-interval
 Image stream(s);Billedstrømme
 Image;Billede
 Image_Codec_List;Billed-codecs
 ImageCount;Antal billedstrømme
-ImmersiveStereo;
+ImmersiveStereo;Immersiv stereo
 Info;Info
 Instruments;Instrumenter
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
+IntegratedLoudness;Integreret loudness
+IntegratedLoudness_Level;Integreret loudness (niveau-gated)
+IntegratedLoudness_Speech;Integreret loudness (tale-gated)
+InteractivityEnabled;Interaktivitet aktiveret
 Interlaced_BFF;Bundfelt først
 Interlaced_Interlaced;Sammenflettet
 Interlaced_PPF;Progressiv
@@ -853,181 +856,181 @@ InternetMediaType;Internet mediatype
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;Kan streames
 Keywords;Nøgleord
 Known codecs;Kendte codecs
 Known formats;Kendte formater
 Known parameters;Kendte parametre
 Label;Pladeselskab
 Language;Sprog
-Language_aa;
-Language_ab;
-Language_ae;
+Language_aa;Afar
+Language_ab;Abkhasisk
+Language_ae;Avestansk
 Language_af;Afrikaans
-Language_ak;
-Language_am;
-Language_an;
+Language_ak;Akan
+Language_am;Amharisk
+Language_an;Aragonesisk
 Language_ar;Arabisk
-Language_as;
-Language_av;
-Language_ay;
+Language_as;Assamesisk
+Language_av;Avarisk
+Language_ay;Aymara
 Language_az;Aserbajdjansk
-Language_ba;
+Language_ba;Bashkirisk
 Language_be;Hviderussisk
 Language_bg;Bulgarsk
-Language_bh;
-Language_bi;
-Language_bm;
+Language_bh;Bihari
+Language_bi;Bislama
+Language_bm;Bambara
 Language_bn;Bengalsk
 Language_bo;Tibetansk
 Language_br;Bretonsk
 Language_bs;Bosnisk
 Language_ca;Katalansk
 Language_ce;Tjetjensk
-Language_ch;
-Language_cmn;
+Language_ch;Chamorro
+Language_cmn;Mandarin
 Language_co;Korsikansk
-Language_cr;
+Language_cr;Cree
 Language_cs;Tjekkisk
-Language_cu;
-Language_cv;
+Language_cu;Kirkeslavisk
+Language_cv;Tjuvasjisk
 Language_cy;Walisisk
 Language_da;Dansk
 Language_de;Tysk
-Language_dv;
-Language_dz;
-Language_ee;
+Language_dv;Divehi
+Language_dz;Dzongkha
+Language_ee;Ewe
 Language_el;Græsk
 Language_en;Engelsk
 Language_en-gb;Engelsk (Storbritanien)
 Language_en-us;Engelsk (US)
 Language_eo;Esperanto
 Language_es;Spansk
-Language_es-419;
+Language_es-419;Spansk (Latinamerika)
 Language_et;Estisk
 Language_eu;Basisk
 Language_fa;Persisk
-Language_ff;
+Language_ff;Fulah
 Language_fi;Finsk
-Language_fil;
+Language_fil;Filippinsk
 Language_fj;Fijiansk
 Language_fo;Færøsk
 Language_fr;Fransk
 Language_fy;Frisisk
 Language_ga;Irsk
 Language_gd;Gælisk
-Language_gl;
-Language_gn;
-Language_gu;
-Language_gv;
-Language_ha;
+Language_gl;Galicisk
+Language_gn;Guarani
+Language_gu;Gujarati
+Language_gv;Manx
+Language_ha;Hausa
 Language_he;Hebræisk
 Language_hi;Hindi
-Language_ho;
+Language_ho;Hirimotu
 Language_hr;Kroatisk
 Language_ht;Haitisk
 Language_hu;Ungarsk
 Language_hy;Armensk
-Language_hy-az;
-Language_hz;
-Language_ia;
+Language_hy-az;Armensk (Aserbajdsjan)
+Language_hz;Herero
+Language_ia;Interlingua (International Auxiliary Language Association)
 Language_id;Indonesisk
-Language_ie;
-Language_ig;
-Language_ii;
-Language_ik;
+Language_ie;Interlingue
+Language_ig;Igbo
+Language_ii;Sichuan yi
+Language_ik;Inupiaq
 Language_Info;Sproginfo
-Language_io;
+Language_io;Ido
 Language_is;Islandsk
 Language_it;Italiensk
-Language_iu;
+Language_iu;Inuktitut
 Language_ja;Japansk
 Language_jv;Javanesisk
 Language_ka;Georgisk
 Language_kg;Kongolesisk
-Language_ki;
-Language_kj;
+Language_ki;Kikuyu
+Language_kj;Kuanyama
 Language_kk;Kasakisk
 Language_kl;Grøndlandsk
 Language_km;Cambodisk
 Language_kn;Canadisk
 Language_ko;Koreansk
-Language_kr;
-Language_ks;
+Language_kr;Kanuri
+Language_ks;Kashmiri
 Language_ku;Kurdisk
-Language_kv;
+Language_kv;Komi
 Language_kw;Kornisk
 Language_ky;Kirgisisk
 Language_la;Latin
 Language_lb;Luxembourgsk
-Language_lg;
-Language_li;
-Language_ln;
+Language_lg;Ganda
+Language_li;Limburgsk
+Language_ln;Lingala
 Language_lo;Laotisk
 Language_lt;Lithauisk
-Language_lu;
+Language_lu;Luba-Katanga
 Language_lv;Lettisk
-Language_mg;
+Language_mg;Malagassisk
 Language_mh;Marshallesisk
 Language_mi;Maori
-Language_mis;
+Language_mis;Ukodede sprog
 Language_mk;Makedonsk
-Language_ml;
+Language_ml;Malayalam
 Language_mn;Mongolsk
-Language_mn-cn;
+Language_mn-cn;Mongolsk (Kina)
 Language_mo;Moldavisk
 Language_More;Sprog, mere info
-Language_mr;
+Language_mr;Marathisk
 Language_ms;Malajisk
-Language_ms-bn;
+Language_ms-bn;Malajisk (Brunei)
 Language_mt;Maltesisk
-Language_mul;
+Language_mul;Flere sprog
 Language_my;Burmesisk
 Language_na;Naurisk
 Language_nb;Norsk Bokmål
-Language_nd;
+Language_nd;Nordndebele
 Language_ne;Nepalesisk
-Language_ng;
+Language_ng;Ndonga
 Language_nl;Hollandsk
-Language_nl-be;
+Language_nl-be;Flamsk
 Language_nn;Norsk Nynorsk
 Language_no;Norsk
-Language_nr;
-Language_nv;
-Language_ny;
-Language_oc;
-Language_oj;
-Language_om;
-Language_or;
+Language_nr;Sydndebele
+Language_nv;Navajo
+Language_ny;Nyanja
+Language_oc;Occitansk
+Language_oj;Ojibwa
+Language_om;Oromo
+Language_or;Oriya
 Language_os;Ossetisk
 Language_pa;Punjabi
-Language_pi;
+Language_pi;Pali
 Language_pl;Polsk
-Language_ps;
+Language_ps;Pashto
 Language_pt;Portugisisk
 Language_pt-br;Portugisisk (Brasilien)
-Language_qu;
-Language_rm;
-Language_rn;
+Language_qu;Quechua
+Language_rm;Rætoromansk
+Language_rn;Rundi
 Language_ro;Rumænsk
 Language_ru;Russisk
-Language_rw;
+Language_rw;Kinyarwanda
 Language_sa;Sanskrit
 Language_sc;Sardinsk
-Language_sd;
+Language_sd;Sindhi
 Language_se;Nordsamisk
-Language_sg;
+Language_sg;Sango
 Language_si;Singalesisk
 Language_sk;Slovakisk
 Language_sl;Slovensk
-Language_sm;
-Language_smi;
-Language_sn;
+Language_sm;Samoansk
+Language_smi;Samisk
+Language_sn;Shona
 Language_so;Somailsk
 Language_sq;Albansk
 Language_sr;Serbisk
 Language_ss;Swazi
-Language_st;
+Language_st;Sydsotho
 Language_su;Sudanesisk
 Language_sv;Svensk
 Language_sw;Swahili
@@ -1035,114 +1038,114 @@ Language_ta;Tamilsk
 Language_te;Telugu
 Language_tg;Tajikisk
 Language_th;Thailandsk
-Language_ti;
+Language_ti;Tigrinya
 Language_tk;Turkmensk
-Language_tl;
-Language_tn;
-Language_to;Tonga
+Language_tl;Tagalog
+Language_tn;Tswana
+Language_to;Tongansk
 Language_tr;Tyrkisk
-Language_ts;
+Language_ts;Tsonga
 Language_tt;Tatarisk
 Language_tw;Twi
 Language_ty;Tahitisk
-Language_ug;
+Language_ug;Uygurisk
 Language_uk;Ukrainsk
-Language_und;
+Language_und;Ubestemt
 Language_ur;Urdu
 Language_uz;Usbekisk
-Language_ve;
+Language_ve;Venda
 Language_vi;Vietnamesisk
 Language_vo;Volapyk
 Language_wa;Vallonsk
-Language_wo;
-Language_xh;
+Language_wo;Wolof
+Language_xh;Xhosa
 Language_yi;Jiddisch
-Language_yo;
-Language_yue;
-Language_za;
+Language_yo;Yoruba
+Language_yue;Kantonesisk
+Language_za;Zhuang
 Language_zh;Kinesisk
-Language_zh-cmn;
-Language_zh-CN;
+Language_zh-cmn;Mandarin
+Language_zh-CN;Kinesisk (Kina)
 Language_zh-cn;Kinesisk (Kina)
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
+Language_zh-Hans;Kinesisk (forenklet)
+Language_zh-Hant;Kinesisk (traditionelt)
+Language_zh-TW;Kinesisk (Taiwan)
 Language_zh-tw;Kinesisk (Taiwan)
-Language_zh-yue;
+Language_zh-yue;Kantonesisk
 Language_zu;Zulu
-Language_zxx;
-LanguageChanges;
-Languages;
+Language_zxx;Intet sprogligt indhold eller ikke relevant
+LanguageChanges;Ændringer træder i kraft, når programmet genstartes
+Languages;Sprog
 LawRating;Aldersgrænse
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
+LegacyStreamDisplay;Vis oplysninger om bagudkompatibilitet for HD/HE-lydstrømme og 3D/HDR-videostrømme
+LfeAttenuationKnown;LFE-dæmpning kendt
+LfeMixGain;LFE-mixforstærkning
+lfeon;LFE aktiv
 Library;Muxing-bibliotek
-Lifetime_Subscribe_Button;
+Lifetime_Subscribe_Button;Livstidsabonnement for %PRICE%
 Lightness;Lysstyrke
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+Lines_Count;Antal linjer
+Lines_MaxCountPerEvent;Maksimum antal linjer pr. hændelse
+LineUpStart;Start på line-up
+LinkedTo_Bed_Pos;Bed nr.
+LinkedTo_ChannelFormat_Pos;Kanalformat nr.
+LinkedTo_ComplementaryObject_Pos;Komplementært objekt nr.
+LinkedTo_Content_Pos;Indhold nr.
+LinkedTo_Group_Pos;Gruppe nr.
+LinkedTo_Object_Pos;Objekt nr.
+LinkedTo_PackFormat_Pos;Pack-format nr.
+LinkedTo_SignalGroup_Pos;Signalgruppe nr.
+LinkedTo_StreamFormat_Pos;Strømformat nr.
+LinkedTo_Substream_Pos;Understrøm nr.
+LinkedTo_TrackFormat_Pos;Sporformat nr.
+LinkedTo_TrackUID_Pos;Spor-UID nr.
 List;Liste
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
+LongTermLoudness;Langtids-loudness
+LoRoCenterMixGain;LoRo center-mixforstærkning
+LoRoSurroundMixGain;LoRo surround-mixforstærkning
+Loudness_Anchor;Anker-loudness
+Loudness_Anchor_Album;Anker-loudness (album)
+Loudness_Count;Antal loudness-oplysninger
+Loudness_Count_Album;Antal loudness-oplysninger (album)
+Loudness_MaximumMomentary;Maksimum momentan loudness
+Loudness_MaximumMomentary_Album;Maksimum momentan loudness (album)
+Loudness_MaximumOfRange;Områdets maksimum
+Loudness_MaximumOfRange_Album;Områdets maksimum (album)
+Loudness_MaximumShortTerm;Maksimum korttids-loudness
+Loudness_MaximumShortTerm_Album;Maksimum korttids-loudness (album)
+Loudness_ProductionMixingLevel;Mixniveau ved produktion
+Loudness_ProductionMixingLevel_Album;Mixniveau ved produktion (album)
+Loudness_Program;Programloudness
+Loudness_Program_Album;Programloudness (album)
+Loudness_Range;Loudness-område
+Loudness_Range_Album;Loudness-område (album)
+Loudness_RoomType;Rumtype ved produktion
+Loudness_RoomType_Album;Rumtype ved produktion (album)
+LtRtCenterMixGain;LtRt center-mixforstærkning
+LtRtSurroundMixGain;LtRt surround-mixforstærkning
 Lyricist;Tekstforfatter
 Lyrics;Sangtekster
-MacCreatedBy;
+MacCreatedBy;GUI lavet af Max Pozdeev
 Mastered_Date;Masteret den
 MasteredBy;Masteret af
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
+MasteringDisplay_ColorPrimaries;Mastering-skærmens farveprimærer
+MasteringDisplay_Luminance;Mastering-skærmens luminans
+Matrix_Channel(s);Matrixkodning, kanaler
+Matrix_ChannelPositions;Matrixkodning, kanalpositioner
 matrix_coefficients;Matrix-coefficienter
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+matrix_coefficients_Source;Matrix-coefficienter (kilde)
+Matrix_Format;Matrixkodning, format
+MaxCLL;Maksimalt lysniveau i indholdet
+MaxFALL;Maksimalt gennemsnitligt lysniveau pr. billede
+MaxGain;Maks. forstærkning
+MaximumMomentaryLoudness;Maksimum momentan loudness
+MaxTruePeak;Maks. true peak
 MD5;
-MD5_Unencoded;
+MD5_Unencoded;MD5 for det ukodede indhold
 MediaInfo_About;Leverer meget detaljeret information\r\nom en multimediefil:\r\nMatroska, Ogg (inklusive OGM)\r\nMPEG1 (inklusive VCD)\r\nMPEG2 (inklusive DVD og SVCD)\r\nMPEG4 (inklusive Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (inklusive WMV, WMA)\r\Microsoft RIFF (inklusive AVI, WAV)\r\nRene lydformater (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
+MediaInfo_About_About;MediaInfo v%MI_VERSION% med MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;MediaInfos websted
 Menu stream(s);Menustrømme
 Menu;Menu
 Menu_Codec_List;Menu-codecs
@@ -1150,19 +1153,19 @@ Menu_Hint;Flere muligheder
 Menu_No;Ingen menu
 MenuCount;Antal menustrømme
 MenuID;Menu-ID
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
+Metadata_Format;Metadataformat
+Metadata_Format_Type;Type af metadata-frame
+Metadata_MuxingMode;Metadata, muxing-modus
 Minimize;Minimer
-MixType;
+MixType;Mixtype
 mn; min
 Mood;Stemning
 More;Mere
 Movie;Filmnavn
 ms; ms
 MSDI;MSID
-MultipleStream;
-MultiView_Count;
+MultipleStream;Flere strømme
+MultiView_Count;Antal synsvinkler
 MusicBy;Musik af
 MuxingMode;Muxing-modus
 MuxingMode_MoreInfo;Muxing-modus, mere info
@@ -1177,44 +1180,44 @@ NewVersion_Question_Content;En ny version (v%Version%) er tilgængelig, vil du d
 NewVersion_Question_Title;En ny version er udkommet!
 No;Nej
 Not yet;Ikke endnu
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
+NumberOfChannelFormats;Antal kanalformater
+NumberOfContents;Antal indholdselementer
+NumberOfDynamicObjects;Antal dynamiske objekter
+NumberOfElementaryStreams;Antal elementære strømme
+NumberOfObjects;Antal objekter
+NumberOfPackFormats;Antal pack-formater
+NumberOfPresentations;Antal præsentationer
+NumberOfProgrammes;Antal programmer
+NumberOfStreamFormats;Antal strømformater
+NumberOfSubstreams;Antal understrømme
+NumberOfTrackFormats;Antal sporformater
+NumberOfTrackUIDs;Antal spor-UID'er
 NumColors;Antal farver
-Object;
-ObjectCount;
+Object;Objekt
+ObjectCount;Antal objekter
 OK;OK
 One output file per input file;En output-fil per input-fil
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;Kun felter med forskelle
+OnlyIdentical;Kun identiske felter
 Open;Åbn
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;Sprog for åbne undertekster
+OpenCaptionsPresent;Åbne undertekster til stede
+OpenCaptionsType;Type af åbne undertekster
+OpenFile;Åbner fil(er) %INDEX% af %COUNT% ...
+OpenFileError;Kan ikke åbne %FILE%
+OpenRecent;Åbn seneste
 Options;Indstillinger
 Options_Hint;Præferencer
 Original;Original
 OriginalNetworkName;Oprindeligt netværksnavn
 OriginalSourceForm;Oprindelig kildeform
 OriginalSourceMedium;Oprindeligt kildemedie
-OriginalSourceMedium_ID;
-Originator;
+OriginalSourceMedium_ID;ID i det oprindelige kildemedie
+Originator;Ophavsmand
 Other;Andet
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;Anden identifikator
+OtherIdentifierType;Type af anden identifikator
+OtherViews;Andre visninger
 Output format;Output-format
 Output;Output
 OverallBitRate;Samlet bitrate
@@ -1222,113 +1225,120 @@ OverallBitRate_Maximum;Maksimum samlet bitrate
 OverallBitRate_Minimum;Minimum samlet bitrate
 OverallBitRate_Mode;Samlet bitratemodus
 OverallBitRate_Nominal;Nominel samlet bitrate
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Precision_Max;Maksimum præcision for samlet bitrate
+OverallBitRate_Precision_Min;Minimum præcision for samlet bitrate
+PackageName;Pakkenavn
+PackFormat;Pack-format
 Part;Del
 Part_Count;I alt
-PartialParsing;
-PartNumber;
-PartTotal;
+PartialParsing;Delvis analyse
+PartNumber;Delnummer
+PartTotal;Antal dele i alt
 Performer;Kunstner
 Period;Tidsalder
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;Fase 90-filterinfo
+Phase90FilterInfo2ch;Fase 90-filterinfo, 2 kanaler
 Phone;Telefon
-PictureRatio;
+PictureRatio;Billedformat
 PixelAspectRatio;Pixelforhold
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;Clean aperture-pixelforhold
 PixelAspectRatio_Original;Pixelforhold
 PlayCounter;Tæller
 Played_Count;Afspillet antal gange
 Played_First_Date;Først afspillet
 Played_Last_Date;Senest afspillet
 PlayTime;Spilletid
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;Podcastkategori
+PortableHeadphones;Bærbare hovedtelefoner
+PortableSpeakers;Bærbare højttalere
 Position;Position
-Position_Cartesian;
-Position_Polar;
+Position_Cartesian;Position (kartesisk)
+Position_Polar;Position (polær)
 Position_Total;Totalt
 Preferences;Præferencer
-PreferredDownmix;
+PreferredDownmix;Foretrukket downmix
 Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+Premium_Feature;Premium-funktion i MediaInfo
+Premium_Summary;Funktioner for Premium-abonnenter
+PreselectionLabel;Preselection-etiket
+Presentation;Præsentation
+PresentationConfig;Præsentationskonfiguration
+PresentationConfig_ContentClassifier;Præsentationskonfiguration fra indholdsklassifikationer
+PresentationID;Præsentations-ID
+PresentationLevel;Præsentationsniveau
+PreviousDownmixType5ch;Tidligere downmixtype, 5 kanaler
+PreviousMixType2ch;Tidligere mixtype, 2 kanaler
+PrimaryAudioLanguage;Primært lydsprog
 Producer;Producer
 ProductionDesigner;Scenograf
-ProductionNumber;
+ProductionNumber;Produktionsnummer
 ProductionStudio;Produktionsstudie
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;Produktplacering
+Program name;Programnavn
+Programme;Program
+ProgrammeHasText;Programmet har tekst
+ProgrammeTextLanguage;Sprog for programtekst
+ProgrammeTitle;Programtitel
 Publisher;Forlag
 Purchased_Date;Købt den
-PurchaseInformation;
+PurchaseInformation;Oplysninger om køb i appen
 Quote character;Anførselstegn
 RadioStation;Radiostation
 Rating;Bedømmelse
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;Loudness korrigeret i realtid
 Recorded_Date;Optaget den
 Recorded_Location;Optaget sted
-Reel;
+Reel;Spole
 Released_Date;Udgivet den
 RemixedBy;Remixet af
-RenderMode;
-Renew;
+RenderMode;Gengivelsestilstand
+Renew;Forny
 ReplayGain_Gain;Reply gain
 ReplayGain_Peak;Reply gain peak
-Report;
-ReportBy;
+Report;Rapport
+ReportBy;Rapporteret af
+ReportFontSize;Skriftstørrelse for rapporterne:
+ReportFontSize_ExtraLarge;Ekstra stor
+ReportFontSize_ExtraSmall;Ekstra lille
+ReportFontSize_Large;Stor
+ReportFontSize_Small;Lille
+ReportFontSize_VeryLarge;Meget stor
+ReportFont_VerySmall;Meget lille
 Resolution;Opløsning
-RestoreLifetimeSubscription;
-Retry;
+RestoreLifetimeSubscription;Gendan livstidsabonnement
+Retry;Prøv igen
 s;sek.
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
+Sampled_Height;Samplet højde
+Sampled_Width;Samplet bredde
+SamplePeakLevel;Sample peak-niveau
+SamplePeakLevel_Album;Sample peak-niveau (album)
+SamplesPerFrame;Samplinger pr. frame
 SamplingCount;Antal samplinger
-SamplingCount_Source;
+SamplingCount_Source;Kildens antal samplinger
 SamplingRate;Samplingsrate
 Save;Gem
 ScanOrder;Skanorden
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
+ScanOrder_Original;Oprindelig skanorden
+ScanOrder_Stored;Lagret skanorden
+ScanOrder_StoredDisplayedInverted;Skanorden, lagret/vist rækkefølge omvendt
+ScanOrder_StoreMethod;Skanorden, lagringsmetode
 ScanType;Skantype
-ScanType_Original;
-ScanType_StoreMethod;
+ScanType_Original;Oprindelig skantype
+ScanType_StoreMethod;Skantype, lagringsmetode
 ScreenplayBy;Manuskript af
-ScreenToCenter;
-ScreenToFront;
+ScreenToCenter;Skærm til center
+ScreenToFront;Skærm til front
 Season;Sæson
-SecondaryAudioLanguage;
+SecondaryAudioLanguage;Sekundært lydsprog
 see below;se nedenunder
-Select your directory;
+Select your directory;Vælg din mappe
 SelectAll;Vælg alt
 Send HeaderFile;Send venligst header-filen her: http://sourceforge.net/projects/mediainfo/ (Bug section)
 Separator_Columns;Kolonneseparator
 Separator_Lines;Linjeseparator
-SeriesTitle;
+SeriesTitle;Serietitel
 ServiceChannel;Servicekanalnummer
-ServiceKind;
+ServiceKind;Serviceart
 ServiceName;Servicenavn
 ServiceProvider;Serviceudbyder
 Services;Tjenester
@@ -1340,204 +1350,204 @@ Sharpness;Skarphed
 Sheet (Complete);Ark (komplet)
 Sheet;Ark
 Shell extension, folder;Også for mapper
-Shell extension, separate instance;
+Shell extension, separate instance;Åbn hvert element i en separat instans
 Shell extension;Shell-udvidelse ( højreklik viser MediaInfo i stifinder)
 Shell InfoTip;Shell-infotip (bevæg musen over filen i stifinder og info vises)
-ShimName;
-ShimVersion;
+ShimName;Shim-navn
+ShimVersion;Shim-version
 Show menu;Vis menu
 Show toolbar;Vis værktøjslinje
-Show;
+Show;Vis:
 ShowAll;Vis alle
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+ShowMore;Vis mere i outputtet, herunder forskellige formater for tid eller varighed
+SignalGroup;Signalgruppe
+SigningPresent;Tegnsprogstolkning til stede
+SignLanguage;Tegnsprog
 Sort;Sorteret efter
-SoundCategory;
+SoundCategory;Lydkategori
 SoundEngineer;Lydtekniker
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+Source;Kilde
+Source_Duration;Kildens varighed
+Source_FrameCount;Kildens antal billeder
+Source_SamplingCount;Kildens antal samplinger
+Source_StreamSize;Kildens strømstørrelse
+Source_StreamSize_Encoded;Kildens kodede strømstørrelse
+SpokenSubtitles;Oplæste undertekster
 Standard;Standard
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;Lagret højde
+StoreMethod_InterleavedFields;Interleavede felter
+StoreMethod_SeparatedFields;Adskilte felter
+StoreMethod_SeparatedFields_1;Adskilte felter (1 felt pr. blok)
+StoreMethod_SeparatedFields_2;Adskilte felter (2 felter pr. blok)
 Stream;Strøm
 Stream_MoreInfo;Mere information om strømmen
 StreamCount;Antal sådanne strømme
-StreamFormat;
+StreamFormat;Strømformat
 StreamID;Strøm-ID
-streamIdentifier;
+streamIdentifier;Strømidentifikator
 StreamKind;Strømart
 StreamKindID;Strømidentifikator
 StreamKindPos;Strømidentifikator
-StreamOrder;
-Streams;
+StreamOrder;Strømrækkefølge
+Streams;Strømme
 StreamSize;Strømstørrelse
-StreamSize_Demuxed;
-StreamSize_Encoded;
+StreamSize_Demuxed;Strømstørrelse efter demuxing
+StreamSize_Encoded;Kodet strømstørrelse
 StreamSize_Proportion;Denne strøms størrelsesforhold
 Subject;Emne
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
+Subscribe;Abonner
+Subscribe_Button;Abonner (%PRICE% for et år)
+Subscribe_Failed;Køb annulleret eller mislykket
+Subscribe_Manage;Administrer abonnement
+Subscribe_Premium;Abonner på Premium-funktioner
+Subscribe_Renew;Forny abonnement?
+Subscribe_Renew_Price;Forny abonnement (%PRICE% for et år)
+Subscribe_Unaviable;Kan ikke hente abonnementsoplysninger.
+Subscribe_Waiting;Køb afventer godkendelse fra forælder
+Subscription_Active;Abonnement aktivt indtil %DATE%
+Subscription_Android;Gratis prøveperiode på 3 dage.
+Subscription_Ended;Dit abonnement er netop udløbet.
+Subscription_Expired;Abonnement udløbet siden %DATE%
+Subscription_Lifetime;Livstidsabonnement registreret
+Subscription_Thanks;Abonnement registreret. Tak for din støtte!
+Substream;Understrøm
 SubTrack;Underspor
-SubtstreamIdChannel;
+SubtstreamIdChannel;Understrømmens start-ID og kanalindeks
 Summary;Sammendrag
 Supported formats;Understøttede formater
 Supported?;Understøttet?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
+SupportUs;Støt os. Få det mørke tema og flere kommende funktioner.
+SupportUs2;Støt os ved at abonnere, og få eksklusive funktioner.
+surmixlev;Surround-mixniveau (surmixlev)
+SurroundAttenuationKnown;Surround-dæmpning kendt
+SwitchGroup;Skiftegruppe
 Synopsis;Synopsis
 SystemId;Id
 Tagged_Application;Tagging-applikation
 Tagged_Date;Tagged den
-TargetDeviceConfig;
+TargetDeviceConfig;Målenhedskonfiguration
 Technician;Tekniker
 TermsOfUse;Anvendelsesbetingelser
-TertiaryAudioLanguage;
-TestContinuousFileNames;
+TertiaryAudioLanguage;Tertiært lydsprog
+TestContinuousFileNames;Registrer fortløbende filnavne
 Text - Custom;Tekst - tilpas
 Text (HTML);Tekst (HTML)
 Text stream(s);Tekststrømme
 Text streams;Tekststrømme
 Text;Tekst
 Text_Codec_List;Tekst-codecs
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;Tekstformater
+Text_Format_WithHint_List;Tekstformater (med tip)
+Text_Language_List;Tekstsprog
 Text_No;Ingen tekst
 Text1;Første tekststrøm
 Text2;Anden tekststrøm
 Text3;Tredie tekststrøm
 TextCount;Antal tekststrømme
-TextlessElementsExist;
+TextlessElementsExist;Tekstløse elementer findes
 ThanksTo;Tak til
 Thousands separator;Tusindseparator
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
+TimeCode;Tidskode
+TimeCode_FirstFrame;Tidskode for første billede
+TimeCode_LastFrame;Tidskode for sidste billede
+TimeCode_MaxFrameNumber;Maksimum billednummer i tidskoder
+TimeCode_MaxFrameNumber_Theory;Teoretisk maksimum billednummer i tidskoder
+TimeCode_Settings;Tidskodeindstillinger
+TimeCode_Source;Tidskodekilde
+TimeCode_Stripped;Tidskode, strippet
+TimeStamp;Tidsstempel
 TimeZone;Tidszone
 Title;Titel
 Title_More;Titel, mere info
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;Fire topkanaler til to topkanaler
+TopBackToFront;Bageste topkanaler til front
+TopBackToSide;Bageste topkanaler til side
+TopFrontToBack;Forreste topkanaler til bag
+TopFrontToFront;Forreste topkanaler til front
+TopFrontToSide;Forreste topkanaler til side
 Total;Totalt
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TotalNumberOfParts;Samlet antal dele
+TotalProgrammeDuration;Samlet programvarighed
+TraceLevel0;Sporingsniveau - 0
+TraceLevel5;Sporingsniveau - 5
+TraceLevel9;Sporingsniveau - 9
+TraceLevel10;Sporingsniveau - 10
 Track;Spornavn
 Track_Count;Spornummer
-TrackFormat;
-TrackIndex;
-TrackUID;
+TrackFormat;Sporformat
+TrackIndex;Sporindeks
+TrackUID;Spor-UID
 transfer_characteristics;Overførselskarakteristika
-transfer_characteristics_Source;
-Translate_Reports;
+transfer_characteristics_Source;Overførselskarakteristika (kilde)
+Translate_Reports;Oversæt rapporter
 Translator;Oversætter
 Transport;
 Tree & Text;Træstruktur & tekst
 Tree;Træstruktur
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
+Trim_Center;Center-trim
+Trim_Height;Højde-trim
+Trim_Surround;Surround-trim
+TrimMode;Trim-tilstand
+TrimMode0i;Trim-tilstand for 2.0
+TrimMode1i;Trim-tilstand for 5.1
+TrimMode2i;Trim-tilstand for 7.1
+TrimMode3i;Trim-tilstand for 2.1.2
+TrimMode4i;Trim-tilstand for 5.1.2
+TrimMode5i;Trim-tilstand for 7.1.2
+TrimMode6i;Trim-tilstand for 2.1.4
+TrimMode7i;Trim-tilstand for 5.1.4
+TrimMode8i;Trim-tilstand for 7.1.4
+TruePeakLevel;True peak-niveau
+TruePeakLevel_Album;True peak-niveau (album)
 Type;
-Type_Composer;
-Type_Conductor;
+Type_Composer;Komponist
+Type_Conductor;Dirigent
 Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
+Type_Cover_Back;Cover (bagside)
+Type_Cover_Media;Cover (medie)
+Type_DuringPerformance;Under optræden
+Type_DuringRecording;Under optagelse
+Type_FileIcon;Filikon
+Type_FileIcon_32x32;Filikon (32x32)
 Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
+Type_LeafletPage;Hæfteside
+Type_Lyricist;Tekstforfatter
+Type_Performer;Kunstner
+Type_Performer_Lead;Kunstner (hovednavn)
+Type_PerformerLogo;Kunstnerlogo
+Type_Picture;Billede
+Type_PublisherLogo;Forlagslogo
+Type_RecordingLocation;Optagelsessted
+Type_ScreenCapture;Skærmbillede
+Type_Thumbnail;Miniature
+TypeDefinition;Typedefinition
 UniqueID;Unik ID
 UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID_Registry;Universal Ad-ID-register
+UniversalAdID_Value;Universal Ad-ID-værdi
 Unknown;Ukendt
 Url;Url
-Value;
+Value;Værdi
 Video stream(s);Videostrømme
 Video;Video
-Video_Codec_List;Codecs Video
+Video_Codec_List;Video-codecs
 Video_Delay;Videoforsinkelse
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Format_List;Videoformater
+Video_Format_WithHint_List;Videoformater (med tip)
+Video_Language_List;Videosprog
 Video_No;Ingen video
 Video0_Delay;Video0forsinkelse
 Video1;Første videostrøm
-Video2;
-Video3;
-VideoComments;
+Video2;Anden videostrøm
+Video3;Tredje videostrøm
+VideoComments;Videokommentarer
 VideoCount;Antal videostrømme
 View;Vis
 View_Hint;Ændr måde til visning af information
-Views;
+Views;Visninger
 Warning : more streams in the files;Advarsel: Der er flere strømme i filerne
 Web;Web
-WebSite;
+WebSite;Websted
 WebSite_Audio;Gå til denne lyd-codecs websted
 WebSite_Audio_More;Gå til webstedet (%Url%) for at finde denne lyd-codec
 WebSite_General;Gå til en afspillers webstedet  til denne fil
@@ -1548,7 +1558,7 @@ WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Gå til dette codecs websted
 WebSite_Video_More;Gå til webstedet (%Url%) for at finde dette video-codec
 Width;Bredde
-Width_CleanAperture;
+Width_CleanAperture;Clean aperture-bredde
 Width_Original;Oprindelig bredde
 Window;Vindue
 WriteMe;Skriv e-mail til programmøren
@@ -1558,7 +1568,7 @@ Written_Location;Sted
 WrittenBy;Skrevet af
 Yes;Ja
 Your system;Dit system
-Your translation;
+Your translation;Din oversættelse
 Zoom;Zoom
 ZZ_Automatic_Percent;56
 ZZ_AutomaticLanguage_Percent;66

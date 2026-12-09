@@ -41,18 +41,18 @@
  chapters stream2; ροές κεφαλαίων
  chapters stream3; ροές κεφαλαίων
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; χαρακτήρας
+ character2; χαρακτήρες
+ character3; χαρακτήρες
  character4;
  day1; μέρα
  day2; μέρες
  day3; μέρες
  day4;
- dB0;
- dB1;
- dB2;
- dB3;
+ dB0;0 dB
+ dB1; dB
+ dB2; dB
+ dB3; dB
  file1; αρχείο
  file2; αρχεία
  file3; αρχεία
@@ -61,9 +61,9 @@
  fps2; FPS
  fps3; FPS
  fps4;
- frame1;
- frame2;
- frame3;
+ frame1; πλαίσιο
+ frame2; πλαίσια
+ frame3; πλαίσια
  frame4;
  GB; GB
  Gb; Gb
@@ -140,9 +140,9 @@
  MiB; MiB
  Mib; Mib
  MiBps; MiB/s
- millisecond1; millisecond
- millisecond2; milliseconds
- millisecond3; milliseconds
+ millisecond1; χιλιοστό του δευτερολέπτου
+ millisecond2; χιλιοστά του δευτερολέπτου
+ millisecond3; χιλιοστά του δευτερολέπτου
  millisecond4;
  minute1; λεπτό
  minute2; λεπτά
@@ -152,9 +152,9 @@
  month2; μήνες
  month3; μήνες
  month4;
- object1;
- object2;
- object3;
+ object1; αντικείμενο
+ object2; αντικείμενα
+ object3; αντικείμενα
  object4;
  pixel1; εικονοστοιχείο
  pixel2; εικονοστοιχεία
@@ -164,26 +164,26 @@
  second2; δευτερόλεπτα
  second3; δευτερόλεπτα
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; slice ανά πλαίσιο
+ slice per frame2; slices ανά πλαίσιο
+ slice per frame3; slices ανά πλαίσιο
  slice per frame4;
  text stream1; ροή κειμένου
  text stream2; ροές κειμένου
  text stream3; ροές κειμένου
  text stream4;
- video frames1;
- video frames2;
- video frames3;
+ video frames1; πλαίσιο video
+ video frames2; πλαίσια video
+ video frames3; πλαίσια video
  video frames4;
  video stream1; ροή video
  video stream2; ροές video
  video stream3; ροές video
  video stream4;
- warppoint0;
- warppoint1;
- warppoint2;
- warppoint3;
+ warppoint0;Χωρίς σημεία στρέβλωσης
+ warppoint1; σημείο στρέβλωσης
+ warppoint2; σημεία στρέβλωσης
+ warppoint3; σημεία στρέβλωσης
  warppoint4;
  week1; εβδομάδα
  week2; εβδομάδες
@@ -196,126 +196,126 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;Τύπος 3D
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;Λειτουργία μετατροπής EIA-608
 7.1.2ch;
 7.1ch;
 About;Πληροφορίες
 About_Hint;Πως θα επικοινωνήσετε μαζί μου και θα βρείτε νεότερη έκδoση
-AC3_Metadata;
+AC3_Metadata;Μεταδεδομένα AC-3
 Accompaniment;Συνοδεία
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
-ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
-Actor;Actor
-Actor_Character;Character played
-Add creation date to text output;
-Add version to text output;
-Added_Date;
+acmod;Λειτουργία AC-3 (acmod)
+Active_DisplayAspectRatio;Ενεργός λόγος εικόνας
+Active_Height;Ενεργό ύψος
+Active_Width;Ενεργό πλάτος
+ActiveFormatDescription;Περιγραφή ενεργής μορφοποίησης
+ActiveFormatDescription_MuxingMode;Περιγραφή ενεργής μορφοποίησης, λειτουργία πολύπλεξης
+Actor;Ηθοποιός
+Actor_Character;Ρόλος
+Add creation date to text output;Προσθήκη ημερομηνίας δημιουργίας στην έξοδο κειμένου
+Add version to text output;Προσθήκη έκδοσης στην έξοδο κειμένου
+Added_Date;Ημερομηνία προσθήκης
 Address;Διεύθυνση
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Αναγνωριστικό Ad-ID
+ADM: Show ChannelFormats;ADM: Εμφάνιση ChannelFormats
+ADM: Show TrackUIDs;ADM: Εμφάνιση TrackUIDs
+AdmProfile;Προφίλ ADM
+Advanced mode -->;Κατάσταση λειτουργίας για προχωρημένους -->
 Advanced mode;Κατάσταση λειτουργίας για προχωρημένους
 Advanced;Για προχωρημένους
-Album;Album
-Album_ReplayGain_Gain;
-Album_ReplayGain_Peak;
-Alignment;
-Alignment_Aligned;
-Alignment_Split;
+Album;Άλμπουμ
+Album_ReplayGain_Gain;Replay gain άλμπουμ
+Album_ReplayGain_Peak;Κορυφή replay gain άλμπουμ
+Alignment;Στοίχιση
+Alignment_Aligned;Στοιχισμένη στα τμήματα διεμπλοκής
+Alignment_Split;Διαμοιρασμένη σε τμήματα διεμπλοκής
 All;Όλα
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
+AllFields;Όλα τα πεδία
+AlternateGroup;Εναλλακτική ομάδα
+AnalyzeServicesMenu;Ανάλυση με το MediaInfo
 App_About;Πληροφορίες για το MediaInfo
 App_Hide;Απόκρυψη MediaInfo
 App_Quit;Τερματισμός MediaInfo
-Archival_Location;Archival location
-Arranger;Arranger
-ArtDirector;ArtDirector
+Archival_Location;Τοποθεσία αρχειοθέτησης
+Arranger;Ενορχηστρωτής
+ArtDirector;Καλλιτεχνικός διευθυντής
 AspectRatio;Λόγος εικόνας
-AssistantDirector;AssistantDirector
-AssociatedVideo_FrameRate;
+AssistantDirector;Βοηθός σκηνοθέτη
+AssociatedVideo_FrameRate;Ρυθμός ανανέωσης πλαισίου του συσχετισμένου video
 At least one file;(Πρέπει να ανοίξετε τουλάχιστον ένα αρχείο)
 at;at
-Attachments;
+Attachments;Συνημμένα
 Audio stream(s);Ροές ήχου
 Audio;Ήχος
-Audio_Channels_Total;
+Audio_Channels_Total;Σύνολο καναλιών ήχου
 Audio_Codec_List;Κωδικοποιητές ήχου
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;Μορφοποιήσεις ήχου
+Audio_Format_WithHint_List;Μορφοποιήσεις ήχου (με υποδείξεις)
+Audio_Language_List;Γλώσσες ήχου
 Audio_No;Χωρίς ήχο
 Audio1;Πρώτη ροή ήχου
 Audio2;Δεύτερη ροή ήχου
-Audio3;
-AudioComments;
+Audio3;Τρίτη ροή ήχου
+AudioComments;Σχόλια ήχου
 AudioCount;Αριθμός των ροών ήχου
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
-Author;Author
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
-BarCode;BarCode
+AudioDescription;Ακουστική περιγραφή
+AudioDescriptionPresent;Ύπαρξη ακουστικής περιγραφής
+AudioDescriptionType;Τύπος ακουστικής περιγραφής
+AudioLoudnessStandard;Πρότυπο ακουστότητας ήχου
+AudioRenderingIndication;Ένδειξη απόδοσης ήχου
+AudioSceneInfoID;Αναγνωριστικό πληροφοριών ηχητικής σκηνής
+AudioTrackLayout;Διάταξη κομματιών ήχου
+Author;Συγγραφέας
+Back4ToBack2;Τέσσερα πίσω σε δύο πίσω
+Balance_FrontBackListener;Ισορροπία εμπρός/πίσω ακροατή
+Balance_FrontBackOverheadFloor;Ισορροπία εμπρός/πίσω οροφής/δαπέδου
+BarCode;Γραμμωτός κώδικας
 Basic;Βασική
 Basic_Note;Σημείωση : για περισσότερες πληροφορίες σχετικά με το αρχείο, επιλέξτε διαφορετική προβολή (Φύλλο, Δένδρο...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;Διαμόρφωση καναλιών bed
+BedChannelCount;Αριθμός καναλιών bed
+BinauralRenderMode;Λειτουργία αμφιωτικής απόδοσης
+BitDepth;Βάθος bit
+BitDepth_Detected;Ανιχνευμένο βάθος bit
+BitDepth_Stored;Αποθηκευμένο βάθος bit
 BitRate;Ρυθμός μετάδοσης δεδομένων
-BitRate_Encoded;
-BitRate_Maximum;
-BitRate_Minimum;
-BitRate_Mode;Bit rate mode
-BitRate_Mode_CBR;
-BitRate_Mode_VBR;
-BitRate_Nominal;
+BitRate_Encoded;Κωδικοποιημένος ρυθμός μετάδοσης δεδομένων
+BitRate_Maximum;Μέγιστος ρυθμός μετάδοσης δεδομένων
+BitRate_Minimum;Ελάχιστος ρυθμός μετάδοσης δεδομένων
+BitRate_Mode;Λειτουργία ρυθμού μετάδοσης δεδομένων
+BitRate_Mode_CBR;Σταθερός
+BitRate_Mode_VBR;Μεταβλητός
+BitRate_Nominal;Ονομαστικός ρυθμός μετάδοσης δεδομένων
 Bits-(Pixel*Frame);Bits/(Εικονοστοιχείο*Πλαίσιο)
-BitstreamLevel;
+BitstreamLevel;Επίπεδο bitstream
 Bring All to Front;Μεταφορά όλων σε πρώτο πλάνο
-bsid;
-BufferSize;
+bsid;Αναγνωριστικό bitstream (bsid)
+BufferSize;Μέγεθος ενδιάμεσης μνήμης
 Cancel;Άκυρο
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;Όνομα υπηρεσίας υποτίτλων
+CatalogNumber;Αριθμός καταλόγου
 Channel(s);Κανάλι(α)
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;Αρχικό(ά) κανάλι(α)
+ChannelCoded;Κωδικοποιημένο κανάλι
+ChannelConfiguration;Διαμόρφωση καναλιών
+ChannelFormat;Μορφοποίηση καναλιού
+ChannelLayout;Διάταξη καναλιών
+ChannelLayout_Original;Αρχική διάταξη καναλιών
+ChannelMode;Λειτουργία καναλιών
 ChannelPositions;Θέσεις καναλιών
-ChannelPositions_Original;
+ChannelPositions_Original;Αρχικές θέσεις καναλιών
 Chapter(s);Κεφάλαιο(α)
 Chapters stream(s);Ροές κεφαλαίων
 Chapters;Κεφάλαια
 Chapters_Codec_List;Συμπιεστές κεφαλαίων
 Chapters_No;Χωρίς κεφάλαια
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;Αρχή
+Chapters_Pos_End;Τέλος
 ChaptersCount;Αριθμός των κεφαλαίων
-CharacterSet;
+CharacterSet;Σύνολο χαρακτήρων
 CheckNewVersion; Έλεγχoς για ενημερωμένες εκδώσεις
 Choose custom sheet;Επιλέξτε το επιθυμητό προσαρμοσμένο φύλλο
 Choose custom text;Επιλέξτε το επιθυμητό προσαρμοσμένο κείμενο
@@ -326,289 +326,289 @@ Choose filename;Επιλέξτε το επιθυμητό όνομα αρχείο
 Choose language;Επιλέξτε την επιθυμητή γλώσσα
 Choreographer;Χορογράφος
 Chroma;Χρώμα
-ChromaSubsampling;
-Classifier;
-ClearList;
+ChromaSubsampling;Υποδειγματοληψία χρώματος
+Classifier;Ταξινομητής περιεχομένου
+ClearList;Εκκαθάριση λίστας
 Close all before open;Κλείστε όλα τα ανοιχτά αρχεία πριν το άνοιγμα νέων
 Close;Κλείσιμο
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
+CloseAll;Κλείσιμο όλων των αρχείων
+ClosedCaptionsLanguage;Γλώσσα κλειστών υποτίτλων
+ClosedCaptionsPresent;Ύπαρξη κλειστών υποτίτλων
+ClosedCaptionsType;Τύπος κλειστών υποτίτλων
+CloseFile;Κλείσιμο αρχείου
 CloseWindow;Κλείσιμο παραθύρου
-cmixlev;
+cmixlev;Στάθμη μίξης κεντρικού καναλιού (cmixlev)
 Codec;Συμπιεστής
-Codec_Description;
+Codec_Description;Περιγραφή συμπιεστή
 Codec_Info;Λεπτομέρειες του συμπιεστή
 Codec_Profile;Προφίλ συμπιεστή
 Codec_Settings;Ρυθμίσεις συμπιεστή
-Codec_Settings_BVOP;
-Codec_Settings_CABAC;
-Codec_Settings_Endianness;
-Codec_Settings_Firm;
-Codec_Settings_Floor;
-Codec_Settings_GMC;
-Codec_Settings_ITU;
-Codec_Settings_Law;
-Codec_Settings_Matrix;
-Codec_Settings_PacketBitStream;
-Codec_Settings_QPel;
-Codec_Settings_Sign;
+Codec_Settings_BVOP;Ρυθμίσεις συμπιεστή, BVOP
+Codec_Settings_CABAC;Ρυθμίσεις συμπιεστή, CABAC
+Codec_Settings_Endianness;Ρυθμίσεις συμπιεστή, Σειρά byte
+Codec_Settings_Firm;Ρυθμίσεις συμπιεστή, Firm
+Codec_Settings_Floor;Ρυθμίσεις συμπιεστή, Floor
+Codec_Settings_GMC;Ρυθμίσεις συμπιεστή, GMC
+Codec_Settings_ITU;Ρυθμίσεις συμπιεστή, ITU
+Codec_Settings_Law;Ρυθμίσεις συμπιεστή, Law
+Codec_Settings_Matrix;Ρυθμίσεις συμπιεστή, Πίνακας
+Codec_Settings_PacketBitStream;Ρυθμίσεις συμπιεστή, Packet bitstream
+Codec_Settings_QPel;Ρυθμίσεις συμπιεστή, QPel
+Codec_Settings_Sign;Ρυθμίσεις συμπιεστή, Πρόσημο
 Codec_Url;Σύνδεσμος συμπιεστή (url)
-CodecConfigurationBox;
-CodecID;
-CodecID_Description;
-CoDirector;
+CodecConfigurationBox;Box διαμόρφωσης συμπιεστή
+CodecID;Αναγνωριστικό συμπιεστή
+CodecID_Description;Περιγραφή του συμπιεστή
+CoDirector;Συσκηνοθέτης
 Collection;Συλλογή
-Colorimetry;
-ColorSpace;
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
-colour_primaries;
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+Colorimetry;Χρωματομετρία
+ColorSpace;Χρωματικός χώρος
+ColorTheme;Θέμα
+ColorTheme_Dark;Σκούρο
+ColorTheme_Light;Φωτεινό
+ColorTheme_System;Χρήση ρύθμισης συστήματος
+colour_description_present;Ύπαρξη περιγραφής χρώματος
+colour_description_present_Source;Ύπαρξη περιγραφής χρώματος (πηγή)
+colour_primaries;Πρωτεύοντα χρώματα
+colour_primaries_Source;Πρωτεύοντα χρώματα (πηγή)
+colour_range;Εύρος χρώματος
+colour_range_Source;Εύρος χρώματος (πηγή)
 Comment;Σχόλιο
-CommissionedBy;Commissioned by
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+CommissionedBy;Ανάθεση από
+Compare;Σύγκριση
+CompareView;Προβολή σύγκρισης (δυνατότητα Premium)
+Compilation;Συλλογή (compilation)
+ComplementaryObject;Συμπληρωματικό αντικείμενο
 CompleteName;Πλήρες όνομα
-CompletionDate;
-ComplexityIndex;
-Composer;Composer
-Compression_Mode;
-Compression_Mode_Lossless;
-Compression_Mode_Lossy;
-Compression_Ratio;
-comprprof;
-Conductor;Conductor
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+CompletionDate;Ημερομηνία ολοκλήρωσης
+ComplexityIndex;Δείκτης πολυπλοκότητας
+Composer;Συνθέτης
+Compression_Mode;Λειτουργία συμπίεσης
+Compression_Mode_Lossless;Χωρίς απώλειες
+Compression_Mode_Lossy;Με απώλειες
+Compression_Ratio;Λόγος συμπίεσης
+comprprof;Προφίλ RF (compr)
+Conductor;Μαέστρος
+ConformanceCheck;Έλεγχος συμμόρφωσης
+ConformanceErrors;Σφάλματα συμμόρφωσης
+ConformanceInfos;Πληροφορίες συμμόρφωσης
+ConformanceWarnings;Προειδοποιήσεις συμμόρφωσης
+ContactEmail;Email επικοινωνίας
+ContactTelephoneNumber;Τηλέφωνο επικοινωνίας
 Container and general information;Container και γενικές πληροφορίες
-Content;
+Content;Περιεχόμενο
 ContentType;Είδος περιεχόμενου
 CoProducer;Συμπαραγωγός
 Copy;Αντιγραφή
 Copyright;Πνευματικά Δικαιώματα
-CopyrightYear;
-CostumeDesigner;Costume designer
+CopyrightYear;Έτος πνευματικών δικαιωμάτων
+CostumeDesigner;Ενδυματολόγος
 Count;Αριθμός
 Country;Χώρα
-Cover;Cover
-Cover_Datas;Cover datas
-Cover_Description;
-Cover_Mime;
-Cover_Type;
-CoverData;
-CreatedOn;
-Cropped;
+Cover;Εξώφυλλο
+Cover_Datas;Δεδομένα εξωφύλλου
+Cover_Description;Περιγραφή εξωφύλλου
+Cover_Mime;MIME εξωφύλλου
+Cover_Type;Τύπος εξωφύλλου
+CoverData;Συμπερίληψη εικόνων εξωφύλλου σε HTML, XML και JSON
+CreatedOn;Δημιουργήθηκε στις
+Cropped;Διαστάσεις περικοπής
 Custom;Προσαρμοσμένη
-CustomDownmixTargets;
+CustomDownmixTargets;Προσαρμοσμένοι στόχοι downmix
 Customize;Προσαρμόστε
-DarkMode;
+DarkMode;Σκούρα λειτουργία
 Date;Ημερομηνία
 Debug;Αποσφαλμάτωση
-Decimal point;Decimal point
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
+Decimal point;Υποδιαστολή
+Default translation;Προεπιλεγμένη μετάφραση
+Default;Προεπιλογή
+Default_Setting;Προεπιλογή συστήματος
+DefaultTargetDeviceConfig;Προεπιλεγμένη διαμόρφωση συσκευής προορισμού
+DefaultView;Προεπιλεγμένη προβολή:
 Delay;Καθυστέρηση
-Delay_Source;
-Delay_Source_Container;
-Delay_Source_Stream;
+Delay_Source;Καθυστέρηση, προέλευση
+Delay_Source_Container;Container
+Delay_Source_Stream;Ακατέργαστη ροή
 Delete;Διαγραφή
 Description;Περιγραφή
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
+dialnorm;Κανονικοποίηση διαλόγων
+dialnorm_Average;Κανονικοποίηση διαλόγων, μέση τιμή
+dialnorm_Count;Αριθμός τιμών κανονικοποίησης διαλόγων
+dialnorm_Maximum;Κανονικοποίηση διαλόγων, μέγιστη τιμή
+dialnorm_Minimum;Κανονικοποίηση διαλόγων, ελάχιστη τιμή
+DialogueCorrected;Διόρθωση βάσει διαλόγων
+DialogueEnhancement;Ενίσχυση διαλόγων
+DialogueNormalization;Κανονικοποίηση διαλόγων
 Digitized_Date;Ημερομηνία Ψηφιοποίησης
-Dimensions;
-Director;Director
-DirectorOfPhotography;Director of photography
-Disabled;
+Dimensions;Διαστάσεις
+Director;Σκηνοθέτης
+DirectorOfPhotography;Διευθυντής φωτογραφίας
+Disabled;Απενεργοποιημένο
 DisplayAspectRatio;Λόγος εικόνας
-DisplayAspectRatio_CleanAperture;
-DisplayAspectRatio_Original;
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
-DistributedBy;Distributed by
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+DisplayAspectRatio_CleanAperture;Λόγος εικόνας καθαρού ανοίγματος
+DisplayAspectRatio_Original;Αρχικός λόγος εικόνας
+DisplayCaptions;Χειρισμός ροών 608/708:
+DisplayCaptions_Command;Όταν ανιχνεύεται περιεχόμενο ή εντολή
+DisplayCaptions_Content;Όταν ανιχνεύεται περιεχόμενο
+DisplayCaptions_Stream;Ακόμα και όταν δεν ανιχνεύεται περιεχόμενο ή εντολή
+DistributedBy;Διανομή από
+Distributor;Διανομέας
+Documents;Έγγραφα
+Dolby_Atmos_Metadata;Μεταδεδομένα Dolby Atmos
 DolbyAtmos;
 Donate;Δωρεές
-DotsPerInch;
-DownloadFile;
-DownloadFileError;
+DotsPerInch;Κουκκίδες ανά ίντσα
+DownloadFile;Λήψη αρχείου(ων) %INDEX% από %COUNT% ...
+DownloadFileError;Αδυναμία λήψης του %FILE%
 Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
-Duration;
-Duration_End;
-Duration_End_Command;
-Duration_Source;
-Duration_Start;
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Downmix_5.1.x;Downmix 5.1 και 5.1.x
+Downmix_5to2;Downmix 5.1 σε 2.0
+DrcSets_Count;Αριθμός συνόλων DRC
+DrcSets_Effects;Τύπος(οι) εφέ DRC
+Duration;Διάρκεια
+Duration_End;Χρόνος λήξης
+Duration_End_Command;Χρόνος λήξης (εντολές)
+Duration_Source;Πηγή διάρκειας
+Duration_Start;Χρόνος έναρξης
+Duration_Start_Command;Χρόνος έναρξης (εντολές)
+Duration_Start2End;Διάρκεια του ορατού περιεχομένου
+DynamicObject;Δυναμικό αντικείμενο
+DynamicRangeControl;Έλεγχος δυναμικού εύρους
+dynrngprof;Προφίλ Line (dynrng)
+Eac3DrcProfile;Προφίλ DRC E-AC-3
 Edit;Επεξεργασία
 EditedBy;Τροποποιημένο από
-EditorialClassification;
-ElementaryStream;
-ElementCount;
+EditorialClassification;Συντακτική ταξινόμηση
+ElementaryStream;Στοιχειώδης ροή
+ElementCount;Αριθμός στοιχείων
 EMail;E-Mail
-Enable FFmpeg plugin;
+Enable FFmpeg plugin;Ενεργοποίηση πρόσθετου FFmpeg
 Encoded_Application;Εφαρμογή εγγραφής
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;Όνομα εφαρμογής εγγραφής
+Encoded_Application_Version;Έκδοση εφαρμογής εγγραφής
 Encoded_Date;Ημερομηνία κωδικοποίησης
-Encoded_Hardware;
+Encoded_Hardware;Υλικό εγγραφής
 Encoded_Library;Βιβλιοθήκη κωδικοποιητή
-Encoded_Library_Name;
+Encoded_Library_Name;Όνομα βιβλιοθήκης κωδικοποιητή
 Encoded_Library_Settings;Ρυθμίσεις κωδικοποιητή
-Encoded_Library_Version;
+Encoded_Library_Version;Έκδοση βιβλιοθήκης κωδικοποιητή
 Encoded_Original;Original
 EncodedBy;Κωδικοποιημένο από
-EPG_Positions;
-EpisodeTitleNumber;
-Error;
+EPG_Positions;Θέσεις EPG (εσωτερικό)
+EpisodeTitleNumber;Αριθμός τίτλου επεισοδίου
+Error;Σφάλμα
 Error_File;Παρουσιάστηκε σφάλμα κατά το διάβασμα του αρχείου
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
-ExecutiveProducer;Executive producer
+Error_File_Write;Παρουσιάστηκε σφάλμα κατά την εγγραφή του αρχείου
+Error_Open;Αδυναμία ανοίγματος αρχείου(ων)
+Error_Save;Αδυναμία αποθήκευσης του αρχείου
+Events_MinDuration;Ελάχιστη διάρκεια ανά συμβάν
+Events_PaintOn;Αριθμός συμβάντων PaintOn
+Events_PopOn;Αριθμός συμβάντων PopOn
+Events_RollUp;Αριθμός συμβάντων RollUp
+Events_Total;Αριθμός συμβάντων
+ExecutiveProducer;Εκτελεστικός παραγωγός
 Exit;Έξοδος
 Exit_Hint;Κλείνει το πρόγραμμα
 Export;Εξαγωγή
 Export_Hint;Εξαγωγή σε custom format
 Extensions;Συνήθεις επεκτάσεις
-External_Media_NotMounted;
-Family;
-Fax;Fax
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+External_Media_NotMounted;Το εξωτερικό μέσο δεν είναι προσβάσιμο
+Family;Οικογένεια
+Fax;Φαξ
+Feature_AdvancedMode;Κατάσταση λειτουργίας για προχωρημένους
+Feature_FilesCompare;Σύγκριση αρχείων
+Feature_More;Έρχονται περισσότερα
+Feature_SelectView;Επιλογή προεπιλεγμένης προβολής
+Field;Πεδίο
 File size;Μέγεθος αρχείου
 File;Αρχείο
 File_Append;Πρόσθεση στο τέλος υπάρχοντος αρχείου (Προειδοποίηση : πρέπει να έχουν όμοιους παραμέτρους)
-File_Created_Date;
-File_Created_Date_Local;
+File_Created_Date;Ημερομηνία δημιουργίας αρχείου
+File_Created_Date_Local;Ημερομηνία δημιουργίας αρχείου (τοπική)
 File_Hint;Επιλέξτε ένα αρχείο πολυμέσων για εξέταση
-File_Modified_Date;
-File_Modified_Date_Local;
+File_Modified_Date;Ημερομηνία τελευταίας τροποποίησης αρχείου
+File_Modified_Date_Local;Ημερομηνία τελευταίας τροποποίησης αρχείου (τοπική)
 FileExtension;Επέκταση αρχείου
 FileName;Όνομα αρχείου
-FileNameExtension;
+FileNameExtension;Όνομα και επέκταση αρχείου
 FileSize;Μέγεθος αρχείου
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
+Fill with a Dummy movie;Συμπλήρωση με εικονική ταινία
+Fill with a realistic movie;Συμπλήρωση με ρεαλιστική ταινία
+FirstDisplay_Delay_Frames;Αριθμός πλαισίων πριν από το πρώτο συμβάν
+FirstDisplay_Type;Τύπος του πρώτου συμβάντος
+FirstFrameOfAction;Πρώτο πλαίσιο δράσης
+FlatPanelTv;Επίπεδη τηλεόραση
+FlowID;Αναγνωριστικό flow
 Folder (R);Φάκελος (R)
 Folder (R)_Hint;Επιλέξτε έναν φάκελο για εξέταση (με τους υποφακέλους αναδρομικά)
 Folder (Recursively);Φάκελος (Αναδρομικά)
 Folder;Φάκελος
 Folder_Hint;Επιλέξτε έναν φάκελο για εξέταση
 FolderName;Όνομα φακέλου
-Forced;
+Forced;Εξαναγκασμένο
 Format;Μορφοποίηση
-Format_AdditionalFeatures;
-Format_Commercial;
-Format_Commercial_IfAny;
-Format_Compression;
-Format_Description;
-Format_Info;
-Format_Level;
-Format_Profile;
-Format_Settings;
-Format_Settings_BVOP;
-Format_Settings_CABAC;
-Format_Settings_Emphasis;
-Format_Settings_Endianness;
-Format_Settings_Firm;
-Format_Settings_Floor;
-Format_Settings_FrameMode;
-Format_Settings_GMC;
-Format_Settings_GOP;
-Format_Settings_ITU;
-Format_Settings_Law;
-Format_Settings_Matrix;
-Format_Settings_Matrix_Custom;
-Format_Settings_Matrix_Default;
-Format_Settings_Mode;
-Format_Settings_ModeExtension;
-Format_Settings_PacketBitStream;
-Format_Settings_PictureStructure;
-Format_Settings_PS;
-Format_Settings_Pulldown;
-Format_Settings_QPel;
-Format_Settings_RefFrames;
-Format_Settings_SBR;
-Format_Settings_Sign;
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
-Format_Url;
-Format_Version;
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
-FrameCount;
-FrameCount_Source;
+Format_AdditionalFeatures;Πρόσθετα χαρακτηριστικά
+Format_Commercial;Εμπορική ονομασία
+Format_Commercial_IfAny;Εμπορική ονομασία
+Format_Compression;Συμπίεση
+Format_Description;Περιγραφή μορφοποίησης
+Format_Info;Λεπτομέρειες της μορφοποίησης
+Format_Level;Επίπεδο μορφοποίησης
+Format_Profile;Προφίλ μορφοποίησης
+Format_Settings;Ρυθμίσεις μορφοποίησης
+Format_Settings_BVOP;Ρυθμίσεις μορφοποίησης, BVOP
+Format_Settings_CABAC;Ρυθμίσεις μορφοποίησης, CABAC
+Format_Settings_Emphasis;Έμφαση
+Format_Settings_Endianness;Ρυθμίσεις μορφοποίησης, Σειρά byte
+Format_Settings_Firm;Ρυθμίσεις μορφοποίησης, Firm
+Format_Settings_Floor;Ρυθμίσεις μορφοποίησης, Floor
+Format_Settings_FrameMode;Λειτουργία πλαισίου
+Format_Settings_GMC;Ρυθμίσεις μορφοποίησης, GMC
+Format_Settings_GOP;Ρυθμίσεις μορφοποίησης, GOP
+Format_Settings_ITU;Ρυθμίσεις μορφοποίησης, ITU
+Format_Settings_Law;Ρυθμίσεις μορφοποίησης, Law
+Format_Settings_Matrix;Ρυθμίσεις μορφοποίησης, Πίνακας
+Format_Settings_Matrix_Custom;Προσαρμοσμένος
+Format_Settings_Matrix_Default;Προεπιλεγμένος
+Format_Settings_Mode;Λειτουργία
+Format_Settings_ModeExtension;Επέκταση λειτουργίας
+Format_Settings_PacketBitStream;Ρυθμίσεις μορφοποίησης, Packet bitstream
+Format_Settings_PictureStructure;Ρυθμίσεις μορφοποίησης, δομή εικόνας
+Format_Settings_PS;Ρυθμίσεις μορφοποίησης, PS
+Format_Settings_Pulldown;Ρυθμίσεις μορφοποίησης, Pulldown
+Format_Settings_QPel;Ρυθμίσεις μορφοποίησης, QPel
+Format_Settings_RefFrames;Ρυθμίσεις μορφοποίησης, Πλαίσια αναφοράς
+Format_Settings_SBR;Ρυθμίσεις μορφοποίησης, SBR
+Format_Settings_Sign;Ρυθμίσεις μορφοποίησης, Πρόσημο
+Format_Settings_SliceCount;Ρυθμίσεις μορφοποίησης, Αριθμός slices
+Format_Settings_Wrapping;Ρυθμίσεις μορφοποίησης, λειτουργία ενθυλάκωσης (wrapping)
+Format_Tier;Βαθμίδα μορφοποίησης
+Format_Url;Σύνδεσμος μορφοποίησης (url)
+Format_Version;Έκδοση μορφοποίησης
+FormatDefinition;Ορισμός μορφοποίησης
+FpaManufacturer;Κατασκευαστής FPA
+FpaPass;Επιτυχής έλεγχος FPA
+FpaVersion;Έκδοση FPA
+FrameCount;Αριθμός πλαισίων
+FrameCount_Source;Αριθμός πλαισίων πηγής
 FrameRate;Ρυθμός ανανέωσης πλαισίου
-FrameRate_Den;
+FrameRate_Den;Παρονομαστής ρυθμού ανανέωσης πλαισίου
 FrameRate_Maximum;Μέγιστος ρυθμός ανανέωσης πλαισίου
 FrameRate_Minimum;Ελάχιστος ρυθμός ανανέωσης πλαισίου
-FrameRate_Mode;
-FrameRate_Mode_CFR;
-FrameRate_Mode_VFR;
-FrameRate_Nominal;
-FrameRate_Num;
-FrameRate_Original;
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Mode;Λειτουργία ρυθμού ανανέωσης πλαισίου
+FrameRate_Mode_CFR;Σταθερός
+FrameRate_Mode_VFR;Μεταβλητός
+FrameRate_Nominal;Ονομαστικός ρυθμός ανανέωσης πλαισίου
+FrameRate_Num;Αριθμητής ρυθμού ανανέωσης πλαισίου
+FrameRate_Original;Αρχικός ρυθμός ανανέωσης πλαισίου
+FrameRate_Real;Πραγματικός ρυθμός ανανέωσης πλαισίου
+FullParsing;Πλήρης ανάλυση
+FullParsingTips;Πληρέστερη έξοδος (πιο αργή)
+Gallery;Γκαλερί
 General;Γενικά
-GeneralCompliance;
-Genre;Genre
+GeneralCompliance;Γενική συμμόρφωση
+Genre;Είδος
 Genre_000;Blues
 Genre_001;Classic Rock
 Genre_002;Country
@@ -621,7 +621,7 @@ Genre_008;Jazz
 Genre_009;Metal
 Genre_010;New Age
 Genre_011;Oldies
-Genre_012;Other
+Genre_012;Άλλο
 Genre_013;Pop
 Genre_014;R&B
 Genre_015;Rap
@@ -633,20 +633,20 @@ Genre_020;Alternative
 Genre_021;Ska
 Genre_022;Death Metal
 Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_024;Σάουντρακ
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
-Genre_028;Vocal
+Genre_028;Φωνητική
 Genre_029;Jazz+Funk
 Genre_030;Fusion
 Genre_031;Trance
-Genre_032;Classical
-Genre_033;Instrumental
+Genre_032;Κλασική
+Genre_033;Ορχηστρική
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
-Genre_037;Sound Clip
+Genre_036;Παιχνίδι
+Genre_037;Ηχητικό απόσπασμα
 Genre_038;Gospel
 Genre_039;Noise
 Genre_040;AlternRock
@@ -654,84 +654,84 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
+Genre_045;Διαλογισμού
 Genre_046;Instrumental Pop
 Genre_047;Instrumental Rock
 Genre_048;Ethnic
 Genre_049;Gothic
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronic
+Genre_052;Ηλεκτρονική
 Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
+Genre_057;Κωμωδία
 Genre_058;Cult
 Genre_059;Gangsta
 Genre_060;Top 40
 Genre_061;Christian Rap
 Genre_062;Pop/Funk
 Genre_063;Jungle
-Genre_064;Native American
-Genre_065;Cabaret
+Genre_064;Ιθαγενών Αμερικανών
+Genre_065;Καμπαρέ
 Genre_066;New Wave
 Genre_067;Psychadelic
 Genre_068;Rave
 Genre_069;Showtunes
-Genre_070;Trailer
+Genre_070;Τρέιλερ
 Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid Jazz
-Genre_075;Polka
+Genre_075;Πόλκα
 Genre_076;Retro
-Genre_077;Musical
+Genre_077;Μιούζικαλ
 Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;Παραδοσιακή
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebob
-Genre_086;Latin
+Genre_086;Λάτιν
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Κέλτικη
 Genre_089;Bluegrass
-Genre_090;Avantgarde
+Genre_090;Αβανγκάρντ
 Genre_091;Gothic Rock
 Genre_092;Progressive Rock
 Genre_093;Psychedelic Rock
 Genre_094;Symphonic Rock
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;Χορωδιακή
 Genre_098;Easy Listening
-Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
+Genre_099;Ακουστική
+Genre_100;Χιούμορ
+Genre_101;Ομιλία
 Genre_102;Chanson
-Genre_103;Opera
-Genre_104;Chamber Music
-Genre_105;Sonata
-Genre_106;Symphony
+Genre_103;Όπερα
+Genre_104;Μουσική δωματίου
+Genre_105;Σονάτα
+Genre_106;Συμφωνία
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;Σάτιρα
 Genre_111;Slow Jam
 Genre_112;Club
-Genre_113;Tango
-Genre_114;Samba
-Genre_115;Folklore
-Genre_116;Ballad
+Genre_113;Τάνγκο
+Genre_114;Σάμπα
+Genre_115;Φολκλόρ
+Genre_116;Μπαλάντα
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
-Genre_120;Duet
+Genre_120;Ντουέτο
 Genre_121;Punk Rock
-Genre_122;Drum Solo
+Genre_122;Σόλο ντραμς
 Genre_123;A capella
 Genre_124;Euro-House
 Genre_125;Dance Hall
@@ -749,17 +749,17 @@ Genre_136;Christian Gangsta Rap
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
-Genre_140;Contemporary Christian
+Genre_140;Σύγχρονη χριστιανική
 Genre_141;Christian Rock
 Genre_142;Merengue
-Genre_143;Salsa
+Genre_143;Σάλσα
 Genre_144;Trash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;
+Genre_148;Αφηρημένη
 Genre_149;
-Genre_150;
+Genre_150;Μπαρόκ
 Genre_151;
 Genre_152;
 Genre_153;
@@ -771,7 +771,7 @@ Genre_158;
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;Πειραματική
 Genre_163;
 Genre_164;
 Genre_165;
@@ -790,10 +790,10 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;Μουσική του κόσμου
+Genre_182;Νεοκλασική
+Genre_183;Ηχητικό βιβλίο
+Genre_184;Ραδιοφωνικό θέατρο
 Genre_185;
 Genre_186;
 Genre_187;
@@ -801,755 +801,766 @@ Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
+Geolocation_Permission_Title;Πρόσβαση σε δεδομένα γεωεντοπισμού
+Geolocation_Permission_Summary;Απαιτείται η άδεια «Φωτογραφίες και βίντεο» για την ανάγνωση μεταδεδομένων γεωεντοπισμού από αρχεία πολυμέσων.
+Geolocation_Permission_Help;Για να ενεργοποιήσετε την ανάγνωση μεταδεδομένων γεωεντοπισμού, ακολουθήστε τα παρακάτω βήματα στην επόμενη οθόνη:\n\n1. Ανοίξτε τις «Άδειες»\n2. Επιλέξτε «Φωτογραφίες και βίντεο»\n3. Επιλέξτε «Να επιτρέπεται».
 Go to WebSite;Επίσκεψη του δυκτιακού τόπου
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
+Gop_OpenClosed;GOP, Ανοιχτό/Κλειστό
+Gop_OpenClosed_Closed;Κλειστό
 Gop_OpenClosed_FirstFrame;Групаванне
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed_Open;Ανοιχτό
+Graph;Γράφημα
+Group;Ομάδα
+Grouping;Ομαδοποίηση
+GroupPreset;Προρύθμιση ομάδας
 h; h
-HDR_Format;
+HDR_Format;Μορφοποίηση HDR
 Header file;Δημιουργήστε αρχείο κεφαλίδας
 Height;Ύψος
-Height_CleanAperture;
-Height_Original;
+Height_CleanAperture;Ύψος καθαρού ανοίγματος
+Height_Original;Αρχικό ύψος
 Help;Βοήθεια
 HideOthers;Απόκρυψη άλλων
-Hint;
-HomeTheaterAvr;
+Hint;Υπόδειξη
+HomeTheaterAvr;AVR οικιακού κινηματογράφου
 How many audio streams?;Πόσες ροές ήχου?
 How many chapters streams?;Πόσες ροές κεφαλαίων?
 How many text streams?;Πόσες ρόες κειμένου?
 How many video streams?;Πόσες ροές video?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;Έναρξη ρολογιού ident
+IFrameInterval;Διάστημα I-Frame
 Image stream(s);Ροές εικόνας
 Image;Εικόνα
 Image_Codec_List;Συμπιεστές εικόνας
 ImageCount;Αριθμός των ροών εικόνας
-ImmersiveStereo;
-Info;
+ImmersiveStereo;Καθηλωτικό στέρεο
+Info;Πληροφορίες
 Instruments;Όργανα
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
-Interlaced_BFF;Bottom Field First
+IntegratedLoudness;Ολοκληρωμένη ακουστότητα
+IntegratedLoudness_Level;Ολοκληρωμένη ακουστότητα (πύλη στάθμης)
+IntegratedLoudness_Speech;Ολοκληρωμένη ακουστότητα (πύλη ομιλίας)
+InteractivityEnabled;Διαδραστικότητα ενεργοποιημένη
+Interlaced_BFF;Πρώτα το κάτω πεδίο
 Interlaced_Interlaced;Διαπλεκόμενη σάρωση
 Interlaced_PPF;Συνεχής σάρωση
 Interlaced_Progressive;Συνεχής σάρωση
-Interlaced_TFF;Top Field First
-Interlacement;Interlacement
-Interleave_Duration;
-Interleave_Preload;
-Interleave_VideoFrames;
-Interleaved;
-InternetMediaType;
+Interlaced_TFF;Πρώτα το άνω πεδίο
+Interlacement;Διαπλοκή
+Interleave_Duration;Διεμπλοκή, διάρκεια
+Interleave_Preload;Διεμπλοκή, διάρκεια προφόρτωσης
+Interleave_VideoFrames;Διεμπλοκή, διάρκεια
+Interleaved;Με διεμπλοκή
+InternetMediaType;Τύπος μέσου Internet
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;Κατάλληλο για streaming
 Keywords;Λέξεις κλειδιά
 Known codecs;Γνωστοί συμπιεστές
 Known formats;Γνωστές μορφοποιήσεις
 Known parameters;Γνωστοί παράμετροι
 Label;Ετικέτα
 Language;Γλώσσα
-Language_aa;Afar
-Language_ab;Abkhazian
-Language_ae;Avestan
-Language_af;Afrikaans
-Language_ak;Akan
-Language_am;Amharic
-Language_an;Aragonese
-Language_ar;Arabic
-Language_as;Assamese
-Language_av;Avaric
-Language_ay;Aymara
-Language_az;Azerbaijani
-Language_ba;Bashkir
-Language_be;Belarusian
-Language_bg;Bulgarian
-Language_bh;Bihari
-Language_bi;Bislama
-Language_bm;Bambara
-Language_bn;Bengali
-Language_bo;Tibetan
-Language_br;Breton
-Language_bs;Bosnian
-Language_ca;Catalan
-Language_ce;Chechen
-Language_ch;Chamorro
-Language_cmn;
-Language_co;Corsican
-Language_cr;Cree
-Language_cs;Czech
+Language_aa;Αφάρ
+Language_ab;Αμπχαζικά
+Language_ae;Αβεστάν
+Language_af;Αφρικάανς
+Language_ak;Ακάν
+Language_am;Αμχαρικά
+Language_an;Αραγονικά
+Language_ar;Αραβικά
+Language_as;Ασαμικά
+Language_av;Αβαρικά
+Language_ay;Αϊμάρα
+Language_az;Αζερμπαϊτζανικά
+Language_ba;Μπασκίρ
+Language_be;Λευκορωσικά
+Language_bg;Βουλγαρικά
+Language_bh;Μπιχάρι
+Language_bi;Μπισλάμα
+Language_bm;Μπαμπάρα
+Language_bn;Βεγγαλικά
+Language_bo;Θιβετιανά
+Language_br;Βρετονικά
+Language_bs;Βοσνιακά
+Language_ca;Καταλανικά
+Language_ce;Τσετσενικά
+Language_ch;Τσαμόρο
+Language_cmn;Μανδαρινικά
+Language_co;Κορσικανικά
+Language_cr;Κρι
+Language_cs;Τσεχικά
 Language_cu;Slave
-Language_cv;Chuvash
-Language_cy;Welsh
-Language_da;Danish
-Language_de;German
-Language_dv;Divehi
-Language_dz;Dzongkha
-Language_ee;Ewe
-Language_el;Greek
-Language_en;English
-Language_en-gb;
-Language_en-us;
-Language_eo;Esperanto
-Language_es;Spanish
-Language_es-419;
-Language_et;Estonian
-Language_eu;Basque
-Language_fa;Persian
-Language_ff;Fulah
-Language_fi;Finnish
-Language_fil;
-Language_fj;Fijian
-Language_fo;Faroese
-Language_fr;French
-Language_fy;Frisian
-Language_ga;Irish
-Language_gd;Gaelic
-Language_gl;Galician
-Language_gn;Guarani
-Language_gu;Gujarati
-Language_gv;Manx
-Language_ha;Hausa
-Language_he;Hebrew
-Language_hi;Hindi
-Language_ho;Hiri Motu
-Language_hr;Croatian
-Language_ht;Haitian
-Language_hu;Hungarian
-Language_hy;Armenian
-Language_hy-az;
-Language_hz;Herero
+Language_cv;Τσουβασικά
+Language_cy;Ουαλικά
+Language_da;Δανικά
+Language_de;Γερμανικά
+Language_dv;Ντιβέχι
+Language_dz;Ντζόνγκα
+Language_ee;Έουε
+Language_el;Ελληνικά
+Language_en;Αγγλικά
+Language_en-gb;Αγγλικά (Μεγάλη Βρετανία)
+Language_en-us;Αγγλικά (Ηνωμένες Πολιτείες)
+Language_eo;Εσπεράντο
+Language_es;Ισπανικά
+Language_es-419;Ισπανικά (Λατινική Αμερική)
+Language_et;Εσθονικά
+Language_eu;Βασκικά
+Language_fa;Περσικά
+Language_ff;Φουλά
+Language_fi;Φινλανδικά
+Language_fil;Φιλιππινικά
+Language_fj;Φίτζι
+Language_fo;Φεροϊκά
+Language_fr;Γαλλικά
+Language_fy;Φριζικά
+Language_ga;Ιρλανδικά
+Language_gd;Σκωτικά Κελτικά
+Language_gl;Γαλικιανά
+Language_gn;Γκουαρανί
+Language_gu;Γκουτζαράτι
+Language_gv;Μανξ
+Language_ha;Χάουσα
+Language_he;Εβραϊκά
+Language_hi;Χίντι
+Language_ho;Χίρι Μότου
+Language_hr;Κροατικά
+Language_ht;Αϊτιανά
+Language_hu;Ουγγρικά
+Language_hy;Αρμενικά
+Language_hy-az;Αρμενικά (Αζερμπαϊτζάν)
+Language_hz;Χερέρο
 Language_ia;Auxiliary Language Association
-Language_id;Indonesian
-Language_ie;Interlingue
-Language_ig;Igbo
-Language_ii;Sichuan Yi
-Language_ik;Inupiaq
-Language_Info;Language info
-Language_io;Ido
-Language_is;Icelandic
-Language_it;Italian
-Language_iu;Inuktitut
-Language_ja;Japanese
-Language_jv;Javanese
-Language_ka;Georgian
-Language_kg;Kongo
-Language_ki;Kikuyu
-Language_kj;Kuanyama
-Language_kk;Kazakh
-Language_kl;Kalaallisut
-Language_km;Khmer
-Language_kn;Kannada
-Language_ko;Korean
-Language_kr;Kanuri
-Language_ks;Kashmiri
-Language_ku;Kurdish
-Language_kv;Komi
-Language_kw;Cornish
-Language_ky;Kirghiz
-Language_la;Latin
-Language_lb;Luxembourgish
-Language_lg;Ganda
-Language_li;Limburgish
-Language_ln;Lingala
-Language_lo;Lao
-Language_lt;Lithuanian
-Language_lu;Luba-Katanga
-Language_lv;Latvian
-Language_mg;Malagasy
-Language_mh;Marshallese
-Language_mi;Maori
-Language_mis;
-Language_mk;Macedonian
-Language_ml;Malayalam
-Language_mn;Mongolian
-Language_mn-cn;
-Language_mo;Moldavian
-Language_More;
-Language_mr;Marathi
-Language_ms;Malay
-Language_ms-bn;
-Language_mt;Maltese
+Language_id;Ινδονησιακά
+Language_ie;Ιντερλίνγκουε
+Language_ig;Ίγκμπο
+Language_ii;Σιτσουάν Γι
+Language_ik;Ινουπιάκ
+Language_Info;Πληροφορίες γλώσσας
+Language_io;Ίντο
+Language_is;Ισλανδικά
+Language_it;Ιταλικά
+Language_iu;Ινούκτιτουτ
+Language_ja;Ιαπωνικά
+Language_jv;Ιαβανικά
+Language_ka;Γεωργιανά
+Language_kg;Κονγκό
+Language_ki;Κικούγιου
+Language_kj;Κουανιάμα
+Language_kk;Καζακικά
+Language_kl;Καλαάλισουτ
+Language_km;Χμερ
+Language_kn;Κανάντα
+Language_ko;Κορεατικά
+Language_kr;Κανούρι
+Language_ks;Κασμιρικά
+Language_ku;Κουρδικά
+Language_kv;Κόμι
+Language_kw;Κορνουαλικά
+Language_ky;Κιργιζικά
+Language_la;Λατινικά
+Language_lb;Λουξεμβουργιανά
+Language_lg;Γκάντα
+Language_li;Λιμβουργιανά
+Language_ln;Λινγκάλα
+Language_lo;Λαοτινά
+Language_lt;Λιθουανικά
+Language_lu;Λούμπα-Κατάνγκα
+Language_lv;Λετονικά
+Language_mg;Μαλγασικά
+Language_mh;Μαρσαλέζικα
+Language_mi;Μαορί
+Language_mis;Μη κωδικοποιημένες γλώσσες
+Language_mk;Σλαβομακεδονικά
+Language_ml;Μαλαγιαλαμικά
+Language_mn;Μογγολικά
+Language_mn-cn;Μογγολικά (Κίνα)
+Language_mo;Μολδαβικά
+Language_More;Γλώσσα, περισσότερες πληροφορίες
+Language_mr;Μαραθικά
+Language_ms;Μαλαισιανά
+Language_ms-bn;Μαλαισιανά (Μπρουνέι)
+Language_mt;Μαλτεζικά
 Language_mul;Πολλαπλές γλώσσες
-Language_my;Burmese
-Language_na;Nauru
-Language_nb;Norwegian Bokmal
-Language_nd;Ndebele
-Language_ne;Nepali
-Language_ng;Ndonga
-Language_nl;Dutch
-Language_nl-be;
-Language_nn;Norwegian Nynorsk
-Language_no;Norwegian
-Language_nr;Ndebele
-Language_nv;Navaho
-Language_ny;Nyanja
-Language_oc;Occitan
-Language_oj;Ojibwa
-Language_om;Oromo
-Language_or;Oriya
-Language_os;Ossetic
-Language_pa;Panjabi
-Language_pi;Pali
-Language_pl;Polish
-Language_ps;Pushto
-Language_pt;Portuguese
-Language_pt-br;
-Language_qu;Quechua
-Language_rm;Raeto-Romance
-Language_rn;Rundi
-Language_ro;Romanian
-Language_ru;Russian
-Language_rw;Kinyarwanda
-Language_sa;Sanskrit
-Language_sc;Sardinian
-Language_sd;Sindhi
-Language_se;Northern Sami
-Language_sg;Sango
-Language_si;Sinhala
-Language_sk;Slovak
-Language_sl;Slovenian
-Language_sm;Samoan
-Language_smi;
-Language_sn;Shona
-Language_so;Somali
-Language_sq;Albanian
-Language_sr;Serbian
-Language_ss;Swati
-Language_st;Sotho
-Language_su;Sundanese
-Language_sv;Swedish
-Language_sw;Swahili
-Language_ta;Tamil
-Language_te;Telugu
-Language_tg;Tajik
-Language_th;Thai
-Language_ti;Tigrinya
-Language_tk;Turkmen
-Language_tl;Tagalog
-Language_tn;Tswana
-Language_to;Tonga
-Language_tr;Turkish
-Language_ts;Tsonga
-Language_tt;Tatar
-Language_tw;Twi
-Language_ty;Tahitian
-Language_ug;Uighur
-Language_uk;Ukrainian
-Language_und;
-Language_ur;Urdu
-Language_uz;Uzbek
-Language_ve;Venda
-Language_vi;Vietnamese
-Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
-Language_xh;Xhosa
-Language_yi;Yiddish
-Language_yo;Yoruba
-Language_yue;
-Language_za;Zhuang
-Language_zh;Chinese
-Language_zh-cmn;
-Language_zh-CN;
-Language_zh-cn;
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
-Language_zh-tw;
-Language_zh-yue;
-Language_zu;Zulu
-Language_zxx;
-LanguageChanges;
-Languages;
-LawRating;Law rating
+Language_my;Βιρμανικά
+Language_na;Ναούρου
+Language_nb;Νορβηγικά Μποκμάλ
+Language_nd;Βόρεια Ντεμπέλε
+Language_ne;Νεπαλικά
+Language_ng;Ντόνγκα
+Language_nl;Ολλανδικά
+Language_nl-be;Φλαμανδικά
+Language_nn;Νορβηγικά Νινόρσκ
+Language_no;Νορβηγικά
+Language_nr;Νότια Ντεμπέλε
+Language_nv;Νάβαχο
+Language_ny;Νιάντζα
+Language_oc;Οξιτανικά
+Language_oj;Οζιβίγουα
+Language_om;Ορόμο
+Language_or;Όντια
+Language_os;Οσετικά
+Language_pa;Παντζαπικά
+Language_pi;Πάλι
+Language_pl;Πολωνικά
+Language_ps;Πάστο
+Language_pt;Πορτογαλικά
+Language_pt-br;Πορτογαλικά (Βραζιλία)
+Language_qu;Κέτσουα
+Language_rm;Ρομανσικά
+Language_rn;Ρούντι
+Language_ro;Ρουμανικά
+Language_ru;Ρωσικά
+Language_rw;Κινιαρουάντα
+Language_sa;Σανσκριτικά
+Language_sc;Σαρδηνιακά
+Language_sd;Σίντι
+Language_se;Βόρεια Σάμι
+Language_sg;Σάνγκο
+Language_si;Σινχαλεζικά
+Language_sk;Σλοβακικά
+Language_sl;Σλοβενικά
+Language_sm;Σαμοανά
+Language_smi;Σάμι
+Language_sn;Σόνα
+Language_so;Σομαλικά
+Language_sq;Αλβανικά
+Language_sr;Σερβικά
+Language_ss;Σουάτι
+Language_st;Σόθο
+Language_su;Σουνδανικά
+Language_sv;Σουηδικά
+Language_sw;Σουαχίλι
+Language_ta;Ταμιλικά
+Language_te;Τελούγκου
+Language_tg;Τατζικικά
+Language_th;Ταϊλανδικά
+Language_ti;Τιγκρινικά
+Language_tk;Τουρκμενικά
+Language_tl;Ταγκαλόγκ
+Language_tn;Τσουάνα
+Language_to;Τονγκανικά
+Language_tr;Τουρκικά
+Language_ts;Τσόνγκα
+Language_tt;Ταταρικά
+Language_tw;Τούι
+Language_ty;Ταϊτιανά
+Language_ug;Ουιγουρικά
+Language_uk;Ουκρανικά
+Language_und;Απροσδιόριστη
+Language_ur;Ουρντού
+Language_uz;Ουζμπεκικά
+Language_ve;Βέντα
+Language_vi;Βιετναμικά
+Language_vo;Βολαπιούκ
+Language_wa;Βαλλωνικά
+Language_wo;Γουόλοφ
+Language_xh;Κόσα
+Language_yi;Γίντις
+Language_yo;Γιορούμπα
+Language_yue;Καντονέζικα
+Language_za;Ζουάνγκ
+Language_zh;Κινεζικά
+Language_zh-cmn;Μανδαρινικά
+Language_zh-CN;Κινεζικά (Κίνα)
+Language_zh-cn;Κινεζικά (Κίνα)
+Language_zh-Hans;Κινεζικά (Απλοποιημένα)
+Language_zh-Hant;Κινεζικά (Παραδοσιακά)
+Language_zh-TW;Κινεζικά (Ταϊβάν)
+Language_zh-tw;Κινεζικά (Ταϊβάν)
+Language_zh-yue;Καντονέζικα
+Language_zu;Ζουλού
+Language_zxx;Χωρίς γλωσσικό περιεχόμενο ή μη εφαρμόσιμο
+LanguageChanges;Οι αλλαγές θα εφαρμοστούν μετά την επανεκκίνηση της εφαρμογής
+Languages;Γλώσσες
+LawRating;Καταλληλότητα
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
-Library;Muxing library
-Lifetime_Subscribe_Button;
-Lightness;
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
-List;
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
-Lyricist;Lyricist
-Lyrics;
-MacCreatedBy;
-Mastered_Date;Mastered date
-MasteredBy;Mastered by
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
-matrix_coefficients;
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+LegacyStreamDisplay;Εμφάνιση πληροφοριών συμβατότητας προς τα πίσω για ροές ήχου HD/HE και ροές video 3D/HDR
+LfeAttenuationKnown;Γνωστή εξασθένηση LFE
+LfeMixGain;Απολαβή μίξης LFE
+lfeon;LFE ενεργό
+Library;Βιβλιοθήκη πολύπλεξης
+Lifetime_Subscribe_Button;Ισόβια συνδρομή για %PRICE%
+Lightness;Φωτεινότητα
+Lines_Count;Αριθμός γραμμών
+Lines_MaxCountPerEvent;Μέγιστος αριθμός γραμμών ανά συμβάν
+LineUpStart;Έναρξη line-up
+LinkedTo_Bed_Pos;Αρ. bed
+LinkedTo_ChannelFormat_Pos;Αρ. μορφοποιήσεων καναλιού
+LinkedTo_ComplementaryObject_Pos;Αρ. συμπληρωματικών αντικειμένων
+LinkedTo_Content_Pos;Αρ. περιεχομένων
+LinkedTo_Group_Pos;Αρ. ομάδων
+LinkedTo_Object_Pos;Αρ. αντικειμένων
+LinkedTo_PackFormat_Pos;Αρ. μορφοποιήσεων pack
+LinkedTo_SignalGroup_Pos;Αρ. ομάδων σημάτων
+LinkedTo_StreamFormat_Pos;Αρ. μορφοποιήσεων ροής
+LinkedTo_Substream_Pos;Αρ. υπορροών
+LinkedTo_TrackFormat_Pos;Αρ. μορφοποιήσεων κομματιού
+LinkedTo_TrackUID_Pos;Αρ. UID κομματιού
+List;Λίστα
+LongTermLoudness;Μακροπρόθεσμη ακουστότητα
+LoRoCenterMixGain;Απολαβή μίξης κεντρικού καναλιού LoRo
+LoRoSurroundMixGain;Απολαβή μίξης surround LoRo
+Loudness_Anchor;Ακουστότητα αναφοράς (anchor)
+Loudness_Anchor_Album;Ακουστότητα αναφοράς (anchor) (άλμπουμ)
+Loudness_Count;Αριθμός πληροφοριών ακουστότητας
+Loudness_Count_Album;Αριθμός πληροφοριών ακουστότητας (άλμπουμ)
+Loudness_MaximumMomentary;Μέγιστη στιγμιαία ακουστότητα
+Loudness_MaximumMomentary_Album;Μέγιστη στιγμιαία ακουστότητα (άλμπουμ)
+Loudness_MaximumOfRange;Μέγιστο του εύρους
+Loudness_MaximumOfRange_Album;Μέγιστο του εύρους (άλμπουμ)
+Loudness_MaximumShortTerm;Μέγιστη βραχυπρόθεσμη ακουστότητα
+Loudness_MaximumShortTerm_Album;Μέγιστη βραχυπρόθεσμη ακουστότητα (άλμπουμ)
+Loudness_ProductionMixingLevel;Στάθμη μίξης παραγωγής
+Loudness_ProductionMixingLevel_Album;Στάθμη μίξης παραγωγής (άλμπουμ)
+Loudness_Program;Ακουστότητα προγράμματος
+Loudness_Program_Album;Ακουστότητα προγράμματος (άλμπουμ)
+Loudness_Range;Εύρος ακουστότητας
+Loudness_Range_Album;Εύρος ακουστότητας (άλμπουμ)
+Loudness_RoomType;Τύπος χώρου παραγωγής
+Loudness_RoomType_Album;Τύπος χώρου παραγωγής (άλμπουμ)
+LtRtCenterMixGain;Απολαβή μίξης κεντρικού καναλιού LtRt
+LtRtSurroundMixGain;Απολαβή μίξης surround LtRt
+Lyricist;Στιχουργός
+Lyrics;Στίχοι
+MacCreatedBy;Γραφικό περιβάλλον από τον Max Pozdeev
+Mastered_Date;Ημερομηνία mastering
+MasteredBy;Mastering από
+MasteringDisplay_ColorPrimaries;Πρωτεύοντα χρώματα οθόνης mastering
+MasteringDisplay_Luminance;Λαμπρότητα οθόνης mastering
+Matrix_Channel(s);Κωδικοποίηση matrix, Κανάλι(α)
+Matrix_ChannelPositions;Κωδικοποίηση matrix, θέσεις καναλιών
+matrix_coefficients;Συντελεστές πίνακα
+matrix_coefficients_Source;Συντελεστές πίνακα (πηγή)
+Matrix_Format;Κωδικοποίηση matrix, μορφοποίηση
+MaxCLL;Μέγιστη στάθμη φωτός περιεχομένου
+MaxFALL;Μέγιστη μέση στάθμη φωτός πλαισίου
+MaxGain;Μέγιστη απολαβή
+MaximumMomentaryLoudness;Μέγιστη στιγμιαία ακουστότητα
+MaxTruePeak;Μέγιστη πραγματική κορυφή
 MD5;
-MD5_Unencoded;
+MD5_Unencoded;MD5 του μη κωδικοποιημένου περιεχομένου
 MediaInfo_About;Παρέχει λεπτομερείς πληροφορίες\r\nγια αρχεία πολυμέσων:\r\nMatroska, OGG (συμπεριλαμβάνεται OGM)\r\nMPEG1 (συμπεριλαμβάνεται VCD)\r\nMPEG2 (συμπεριλαμβάνεται DVD και SVCD)\r\nMPEG4 (συμπεριλαμβάνεται Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (συμπεριλαμβάνεται WMV, WMA)\r\nMicrosoft RIFF (συμπεριλαμβάνεται AVI, WAV)\r\nΜορφοποιήσεις ήχου (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
+MediaInfo_About_About;MediaInfo v%MI_VERSION% με χρήση MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;Ιστότοπος MediaInfo
 Menu stream(s);Ροές μενού
 Menu;Μενού
 Menu_Codec_List;Συμπιεστές μενού
 Menu_Hint;Περισσότερες πιθανότητες
 Menu_No;Χωρίς μενού
 MenuCount;Αριθμός των ροών μενού
-MenuID;
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
+MenuID;Αναγνωριστικό μενού
+Metadata_Format;Μορφοποίηση μεταδεδομένων
+Metadata_Format_Type;Τύπος του πλαισίου μεταδεδομένων
+Metadata_MuxingMode;Λειτουργία πολύπλεξης μεταδεδομένων
 Minimize;Ελαχιστοποίηση
-MixType;
+MixType;Τύπος μίξης
 mn; min
-Mood;Mood
+Mood;Διάθεση
 More;Περισσότερα
 Movie;Όνομα ταινίας
 ms; ms
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
-MusicBy;
-MuxingMode;
-MuxingMode_MoreInfo;
-MuxingMode_PackedBitstream;
+MultipleStream;Πολλαπλές ροές
+MultiView_Count;Αριθμός όψεων
+MusicBy;Μουσική από
+MuxingMode;Λειτουργία πολύπλεξης
+MuxingMode_MoreInfo;Λειτουργία πολύπλεξης, περισσότερες πληροφορίες
+MuxingMode_PackedBitstream;Packed bitstream
 Name;Όνομα
-Nationality;Nationality
-NetworkName;
+Nationality;Εθνικότητα
+NetworkName;Όνομα δικτύου
 New;Νέο
 Newest version;Έλεγχος για νεότερη έκδοση (προϋποθέτει ύπαρξη σύνδεσης στο Διαδύκτιο)
-NewVersion_Menu;
-NewVersion_Question_Content;
-NewVersion_Question_Title;
+NewVersion_Menu;Υπάρχει διαθέσιμη νέα έκδοση
+NewVersion_Question_Content;Υπάρχει διαθέσιμη νέα έκδοση (v%Version%), θέλετε να την κατεβάσετε?
+NewVersion_Question_Title;Κυκλοφόρησε νέα έκδοση!
 No;Όχι
-Not yet;
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
-NumColors;
-Object;
-ObjectCount;
+Not yet;Όχι ακόμα
+NumberOfChannelFormats;Αριθμός μορφοποιήσεων καναλιού
+NumberOfContents;Αριθμός περιεχομένων
+NumberOfDynamicObjects;Αριθμός δυναμικών αντικειμένων
+NumberOfElementaryStreams;Αριθμός στοιχειωδών ροών
+NumberOfObjects;Αριθμός αντικειμένων
+NumberOfPackFormats;Αριθμός μορφοποιήσεων pack
+NumberOfPresentations;Αριθμός παρουσιάσεων
+NumberOfProgrammes;Αριθμός προγραμμάτων
+NumberOfStreamFormats;Αριθμός μορφοποιήσεων ροής
+NumberOfSubstreams;Αριθμός υπορροών
+NumberOfTrackFormats;Αριθμός μορφοποιήσεων κομματιού
+NumberOfTrackUIDs;Αριθμός UID κομματιού
+NumColors;Αριθμός χρωμάτων
+Object;Αντικείμενο
+ObjectCount;Αριθμός αντικειμένων
 OK;OK
 One output file per input file;Ένα αρχείο εξόδου για κάθε αρχείο εισόδου
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;Μόνο πεδία με διαφορές
+OnlyIdentical;Μόνο πανομοιότυπα πεδία
 Open;Άνοιγμα
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;Γλώσσα ανοιχτών υποτίτλων
+OpenCaptionsPresent;Ύπαρξη ανοιχτών υποτίτλων
+OpenCaptionsType;Τύπος ανοιχτών υποτίτλων
+OpenFile;Άνοιγμα αρχείου(ων) %INDEX% από %COUNT% ...
+OpenFileError;Αδυναμία ανοίγματος του %FILE%
+OpenRecent;Άνοιγμα πρόσφατου
 Options;Επιλογές
 Options_Hint;Προτιμήσεις
-Original;Original
-OriginalNetworkName;
-OriginalSourceForm;
-OriginalSourceMedium;
-OriginalSourceMedium_ID;
-Originator;
+Original;Πρωτότυπο
+OriginalNetworkName;Όνομα αρχικού δικτύου
+OriginalSourceForm;Μορφή αρχικής πηγής
+OriginalSourceMedium;Μέσο αρχικής πηγής
+OriginalSourceMedium_ID;Αναγνωριστικό στο μέσο αρχικής πηγής
+Originator;Φορέας προέλευσης
 Other;Άλλος
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;Άλλο αναγνωριστικό
+OtherIdentifierType;Τύπος άλλου αναγνωριστικού
+OtherViews;Άλλες προβολές
 Output format;Μορφοποίηση εξόδου
 Output;Έξοδος
 OverallBitRate;Συνολικό BitRate
-OverallBitRate_Maximum;
-OverallBitRate_Minimum;
-OverallBitRate_Mode;
-OverallBitRate_Nominal;
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Maximum;Μέγιστο συνολικό BitRate
+OverallBitRate_Minimum;Ελάχιστο συνολικό BitRate
+OverallBitRate_Mode;Λειτουργία συνολικού BitRate
+OverallBitRate_Nominal;Ονομαστικό συνολικό BitRate
+OverallBitRate_Precision_Max;Ακρίβεια συνολικού BitRate, μέγιστη
+OverallBitRate_Precision_Min;Ακρίβεια συνολικού BitRate, ελάχιστη
+PackageName;Όνομα πακέτου
+PackFormat;Μορφοποίηση pack
 Part;Μέρος
 Part_Count;Συνολικός αριθμός
-PartialParsing;
-PartNumber;
-PartTotal;
-Performer;Performer
+PartialParsing;Μερική ανάλυση
+PartNumber;Αριθμός μέρους
+PartTotal;Σύνολο μερών
+Performer;Ερμηνευτής
 Period;Περίοδος
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;Πληροφορίες φίλτρου Phase 90
+Phase90FilterInfo2ch;Πληροφορίες φίλτρου Phase 90, 2 κανάλια
 Phone;Τηλέφωνο
-PictureRatio;
+PictureRatio;Λόγος εικόνας
 PixelAspectRatio;Λόγος εικονοστοιχείου
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;Λόγος εικονοστοιχείου καθαρού ανοίγματος
 PixelAspectRatio_Original;Λόγος εικονοστοιχείου
-PlayCounter;PlayCounter
-Played_Count;
-Played_First_Date;
-Played_Last_Date;
+PlayCounter;Μετρητής αναπαραγωγών
+Played_Count;Αριθμός αναπαραγωγών
+Played_First_Date;Πρώτη αναπαραγωγή
+Played_Last_Date;Τελευταία αναπαραγωγή
 PlayTime;Διάρκεια
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;Κατηγορία podcast
+PortableHeadphones;Φορητά ακουστικά
+PortableSpeakers;Φορητά ηχεία
 Position;Θέση
-Position_Cartesian;
-Position_Polar;
-Position_Total;
+Position_Cartesian;Θέση (καρτεσιανή)
+Position_Polar;Θέση (πολική)
+Position_Total;Σύνολο
 Preferences;Επιλογές/Προτιμήσεις
-PreferredDownmix;
+PreferredDownmix;Προτιμώμενο downmix
 Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+Premium_Feature;Δυνατότητα Premium του MediaInfo
+Premium_Summary;Δυνατότητες για συνδρομητές Premium
+PreselectionLabel;Ετικέτα προεπιλογής
+Presentation;Παρουσίαση
+PresentationConfig;Διαμόρφωση παρουσίασης
+PresentationConfig_ContentClassifier;Διαμόρφωση παρουσίασης από ταξινομητές περιεχομένου
+PresentationID;Αναγνωριστικό παρουσίασης
+PresentationLevel;Επίπεδο παρουσίασης
+PreviousDownmixType5ch;Προηγούμενος τύπος downmix 5 καναλιών
+PreviousMixType2ch;Προηγούμενος τύπος μίξης 2 καναλιών
+PrimaryAudioLanguage;Κύρια γλώσσα ήχου
 Producer;Παραγωγός
 ProductionDesigner;ProductionDesigner
-ProductionNumber;
+ProductionNumber;Αριθμός παραγωγής
 ProductionStudio;ProductionStudio
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;Τοποθέτηση προϊόντος
+Program name;Όνομα προγράμματος
+Programme;Πρόγραμμα
+ProgrammeHasText;Το πρόγραμμα έχει κείμενο
+ProgrammeTextLanguage;Γλώσσα κειμένου προγράμματος
+ProgrammeTitle;Τίτλος προγράμματος
 Publisher;Εκδώτης
 Purchased_Date;Ημερομηνία αγοράς
-PurchaseInformation;
-Quote character;Quote character
+PurchaseInformation;Πληροφορίες για την αγορά εντός εφαρμογής
+Quote character;Χαρακτήρας εισαγωγικών
 RadioStation;Ραδιοφωνικός σταθμός
 Rating;Αξιολόγηση
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;Διόρθωση ακουστότητας σε πραγματικό χρόνο
 Recorded_Date;Ημερομηνία εγγραφής
 Recorded_Location;Τοποθεσία εγγραφής
-Reel;
+Reel;Μπομπίνα
 Released_Date;Ημερομηνία Έκδοσης
-RemixedBy;Remixed by
-RenderMode;
-Renew;
-ReplayGain_Gain;
-ReplayGain_Peak;
-Report;
-ReportBy;
+RemixedBy;Remix από
+RenderMode;Λειτουργία απόδοσης
+Renew;Ανανέωση
+ReplayGain_Gain;Replay gain
+ReplayGain_Peak;Κορυφή replay gain
+Report;Αναφορά
+ReportBy;Αναφορά από
+ReportFontSize;Μέγεθος γραμματοσειράς για τις αναφορές:
+ReportFontSize_ExtraLarge;Εξαιρετικά μεγάλο
+ReportFontSize_ExtraSmall;Εξαιρετικά μικρό
+ReportFontSize_Large;Μεγάλο
+ReportFontSize_Normal;Κανονικό
+ReportFontSize_Small;Μικρό
+ReportFontSize_VeryLarge;Πολύ μεγάλο
+ReportFont_VerySmall;Πολύ μικρό
 Resolution;Ανάλυση
-RestoreLifetimeSubscription;
-Retry;
+RestoreLifetimeSubscription;Επαναφορά ισόβιας συνδρομής
+Retry;Επανάληψη
 s;s
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
-SamplingCount;
-SamplingCount_Source;
+Sampled_Height;Ύψος δειγματοληψίας
+Sampled_Width;Πλάτος δειγματοληψίας
+SamplePeakLevel;Στάθμη κορυφής δείγματος
+SamplePeakLevel_Album;Στάθμη κορυφής δείγματος (άλμπουμ)
+SamplesPerFrame;Δείγματα ανά πλαίσιο
+SamplingCount;Αριθμός δειγμάτων
+SamplingCount_Source;Αριθμός δειγμάτων πηγής
 SamplingRate;Συχνότητα δειγματοληψίας
 Save;Αποθήκευση
-ScanOrder;
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
-ScanType;
-ScanType_Original;
-ScanType_StoreMethod;
-ScreenplayBy;Screenplay by
-ScreenToCenter;
-ScreenToFront;
-Season;Season
-SecondaryAudioLanguage;
+ScanOrder;Σειρά σάρωσης
+ScanOrder_Original;Αρχική σειρά σάρωσης
+ScanOrder_Stored;Αποθηκευμένη σειρά σάρωσης
+ScanOrder_StoredDisplayedInverted;Σειρά σάρωσης, αντεστραμμένη σειρά αποθήκευσης/εμφάνισης
+ScanOrder_StoreMethod;Σειρά σάρωσης, μέθοδος αποθήκευσης
+ScanType;Τύπος σάρωσης
+ScanType_Original;Αρχικός τύπος σάρωσης
+ScanType_StoreMethod;Τύπος σάρωσης, μέθοδος αποθήκευσης
+ScreenplayBy;Σενάριο από
+ScreenToCenter;Οθόνη προς κέντρο
+ScreenToFront;Οθόνη προς εμπρός
+Season;Σεζόν
+SecondaryAudioLanguage;Δευτερεύουσα γλώσσα ήχου
 see below;δείτε παρακάτω
-Select your directory;
+Select your directory;Επιλέξτε τον φάκελό σας
 SelectAll;Επιλογή όλων
-Send HeaderFile;
+Send HeaderFile;Παρακαλώ στείλτε μου το αρχείο κεφαλίδας εδώ : http://sourceforge.net/projects/mediainfo/ (ενότητα Bug)
 Separator_Columns;διαχωριστής στηλών
 Separator_Lines;διαχωριστής γραμμών
-SeriesTitle;
-ServiceChannel;
-ServiceKind;
-ServiceName;
-ServiceProvider;
+SeriesTitle;Τίτλος σειράς
+ServiceChannel;Αριθμός καναλιού υπηρεσίας
+ServiceKind;Είδος υπηρεσίας
+ServiceName;Όνομα υπηρεσίας
+ServiceProvider;Πάροχος υπηρεσίας
 Services;Υπηρεσίες
-ServiceType;
-Set;Set
-Set_Count;Set count
+ServiceType;Τύπος υπηρεσίας
+Set;Σετ
+Set_Count;Αριθμός σετ
 Setup;Ρυθμίσεις
-Sharpness;
+Sharpness;Οξύτητα
 Sheet (Complete);Φύλλο (Πλήρες)
 Sheet;Φύλλο
-Shell extension, folder;
-Shell extension, separate instance;
+Shell extension, folder;Και για φακέλους
+Shell extension, separate instance;Άνοιγμα κάθε στοιχείου σε ξεχωριστή εκτέλεση του προγράμματος
 Shell extension;Shell extension (in explorer right click there will be a Media Info option)
 Shell InfoTip;Shell InfoTip (in explorer, move the mouse on file, info will be displayed)
-ShimName;
-ShimVersion;
+ShimName;Όνομα shim
+ShimVersion;Έκδοση shim
 Show menu;Εμφάνιση μενού
 Show toolbar;Εμφάνιση εργαλειοθήκης
-Show;
+Show;Εμφάνιση:
 ShowAll;Εμφάνιση όλων
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+ShowMore;Εμφάνιση περισσότερων στην έξοδο, συμπεριλαμβανομένων διαφορετικών μορφών χρόνου ή διάρκειας
+SignalGroup;Ομάδα σημάτων
+SigningPresent;Ύπαρξη νοηματικής διερμηνείας
+SignLanguage;Νοηματική γλώσσα
 Sort;Ταξινόμηση κατά
-SoundCategory;
-SoundEngineer;Sound engineer
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+SoundCategory;Κατηγορία ήχου
+SoundEngineer;Ηχολήπτης
+Source;Πηγή
+Source_Duration;Διάρκεια πηγής
+Source_FrameCount;Αριθμός πλαισίων πηγής
+Source_SamplingCount;Αριθμός δειγμάτων πηγής
+Source_StreamSize;Μέγεθος ροής πηγής
+Source_StreamSize_Encoded;Κωδικοποιημένο μέγεθος ροής πηγής
+SpokenSubtitles;Εκφωνούμενοι υπότιτλοι
 Standard;Στάνταρ
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;Αποθηκευμένο ύψος
+StoreMethod_InterleavedFields;Πεδία με διεμπλοκή
+StoreMethod_SeparatedFields;Διαχωρισμένα πεδία
+StoreMethod_SeparatedFields_1;Διαχωρισμένα πεδία (1 πεδίο ανά μπλοκ)
+StoreMethod_SeparatedFields_2;Διαχωρισμένα πεδία (2 πεδία ανά μπλοκ)
 Stream;Ροή
 Stream_MoreInfo;Περισσότερες πληροφορίες σχετικά με την ροή
 StreamCount;Αριθμός των ροών αυτού του τύπου
-StreamFormat;
-StreamID;Stream ID
-streamIdentifier;
+StreamFormat;Μορφοποίηση ροής
+StreamID;Αναγνωριστικό ροής
+streamIdentifier;Αναγνωριστικό ροής
 StreamKind;Τύπος/Είδος Ροής
-StreamKindID;
-StreamKindPos;
-StreamOrder;
-Streams;
-StreamSize;
-StreamSize_Demuxed;
-StreamSize_Encoded;
-StreamSize_Proportion;
-Subject;Subject
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
-SubTrack;SubTrack
-SubtstreamIdChannel;
+StreamKindID;Αναγνωριστικό ροής
+StreamKindPos;Αναγνωριστικό ροής
+StreamOrder;Σειρά ροής
+Streams;Ροές
+StreamSize;Μέγεθος ροής
+StreamSize_Demuxed;Μέγεθος ροής μετά την αποπολύπλεξη
+StreamSize_Encoded;Κωδικοποιημένο μέγεθος ροής
+StreamSize_Proportion;Αναλογία αυτής της ροής
+Subject;Θέμα
+Subscribe;Συνδρομή
+Subscribe_Button;Συνδρομή (%PRICE% για ένα έτος)
+Subscribe_Failed;Η αγορά ακυρώθηκε ή απέτυχε
+Subscribe_Manage;Διαχείριση συνδρομής
+Subscribe_Premium;Συνδρομή στις δυνατότητες Premium
+Subscribe_Renew;Ανανέωση συνδρομής?
+Subscribe_Renew_Price;Ανανέωση συνδρομής (%PRICE% για ένα έτος)
+Subscribe_Unaviable;Δεν ήταν δυνατή η ανάκτηση των στοιχείων της συνδρομής.
+Subscribe_Waiting;Η αγορά αναμένει έγκριση γονέα
+Subscription_Active;Συνδρομή ενεργή έως %DATE%
+Subscription_Android;Δωρεάν δοκιμαστική περίοδος 3 ημερών.
+Subscription_Ended;Η συνδρομή σας μόλις έληξε.
+Subscription_Expired;Η συνδρομή έληξε στις %DATE%
+Subscription_Lifetime;Εντοπίστηκε ισόβια συνδρομή
+Subscription_Thanks;Εντοπίστηκε συνδρομή. Ευχαριστούμε για την υποστήριξή σας!
+Substream;Υπορροή
+SubTrack;Υποκομμάτι
+SubtstreamIdChannel;Αναγνωριστικό έναρξης υπορροής & δείκτης καναλιού
 Summary;Περίληψη
 Supported formats;Υποστηριζόμενες μορφοποιήσεις
 Supported?;Υποστηρίζεται?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
+SupportUs;Υποστηρίξτε μας. Αποκτήστε το σκούρο θέμα και περισσότερες δυνατότητες που έρχονται.
+SupportUs2;Υποστηρίξτε μας με μια συνδρομή και αποκτήστε αποκλειστικές δυνατότητες.
+surmixlev;Στάθμη μίξης surround (surmixlev)
+SurroundAttenuationKnown;Γνωστή εξασθένηση surround
+SwitchGroup;Ομάδα εναλλαγής
 Synopsis;Σύνοψη
 SystemId;Id
-Tagged_Application;
-Tagged_Date;Tagged date
-TargetDeviceConfig;
+Tagged_Application;Εφαρμογή προσθήκης ετικετών
+Tagged_Date;Ημερομηνία προσθήκης ετικετών
+TargetDeviceConfig;Διαμόρφωση συσκευής προορισμού
 Technician;Τεχνικός
 TermsOfUse;Όροι χρήσης
-TertiaryAudioLanguage;
-TestContinuousFileNames;
+TertiaryAudioLanguage;Τρίτη γλώσσα ήχου
+TestContinuousFileNames;Ανίχνευση συνεχόμενων ονομάτων αρχείων
 Text - Custom;Κείμενο - Προσαρμοσμένο
 Text (HTML);Κείμενο (HTML)
 Text stream(s);Ροές κειμένου
 Text streams;Ροές κειμένου
 Text;Κείμενο
 Text_Codec_List;Συμπιεστές κειμένου
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;Μορφοποιήσεις κειμένου
+Text_Format_WithHint_List;Μορφοποιήσεις κειμένου (με υποδείξεις)
+Text_Language_List;Γλώσσες κειμένου
 Text_No;Χωρίς κείμενο
 Text1;Πρώτη ροή κειμένου
 Text2;Δεύτερη ροή κειμένου
 Text3;Τρίτη ροή κειμένου
 TextCount;Αριθμός ροών κειμένου
-TextlessElementsExist;
+TextlessElementsExist;Ύπαρξη στοιχείων χωρίς κείμενο
 ThanksTo;Ευχαριστώ τους
 Thousands separator;Διαχωριστής χιλιάδων
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
-TimeZone;
+TimeCode;Κωδικός χρόνου
+TimeCode_FirstFrame;Κωδικός χρόνου πρώτου πλαισίου
+TimeCode_LastFrame;Κωδικός χρόνου τελευταίου πλαισίου
+TimeCode_MaxFrameNumber;Μέγιστος αριθμός πλαισίου στους κωδικούς χρόνου
+TimeCode_MaxFrameNumber_Theory;Θεωρητικός μέγιστος αριθμός πλαισίου στους κωδικούς χρόνου
+TimeCode_Settings;Ρυθμίσεις κωδικού χρόνου
+TimeCode_Source;Πηγή κωδικού χρόνου
+TimeCode_Stripped;Κωδικός χρόνου, απογυμνωμένος
+TimeStamp;Χρονική σήμανση
+TimeZone;Ζώνη ώρας
 Title;Τίτλος
 Title_More;Τίτλος, περισσότερες πληροφορίες
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
-Total;Total
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
-Track;Track name
-Track_Count;Track count
-TrackFormat;
-TrackIndex;
-TrackUID;
-transfer_characteristics;
-transfer_characteristics_Source;
-Translate_Reports;
+Top4ToTop2;Τέσσερα άνω σε δύο άνω
+TopBackToFront;Άνω πίσω προς εμπρός
+TopBackToSide;Άνω πίσω προς πλάγια
+TopFrontToBack;Άνω εμπρός προς πίσω
+TopFrontToFront;Άνω εμπρός προς εμπρός
+TopFrontToSide;Άνω εμπρός προς πλάγια
+Total;Σύνολο
+TotalNumberOfParts;Συνολικός αριθμός μερών
+TotalProgrammeDuration;Συνολική διάρκεια προγράμματος
+TraceLevel0;Επίπεδο ιχνηλάτησης - 0
+TraceLevel5;Επίπεδο ιχνηλάτησης - 5
+TraceLevel9;Επίπεδο ιχνηλάτησης - 9
+TraceLevel10;Επίπεδο ιχνηλάτησης - 10
+Track;Όνομα κομματιού
+Track_Count;Αριθμός κομματιών
+TrackFormat;Μορφοποίηση κομματιού
+TrackIndex;Δείκτης κομματιού
+TrackUID;UID κομματιού
+transfer_characteristics;Χαρακτηριστικά μεταφοράς
+transfer_characteristics_Source;Χαρακτηριστικά μεταφοράς (πηγή)
+Translate_Reports;Μετάφραση αναφορών
 Translator;Μεταφραστής
-Transport;
+Transport;Μεταφορά
 Tree & Text;Δένδρο & Κείμενο
 Tree;Δένδρο
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
-UniqueID;
+Trim_Center;Trim κεντρικού καναλιού
+Trim_Height;Trim ύψους
+Trim_Surround;Trim surround
+TrimMode;Λειτουργία trim
+TrimMode0i;Λειτουργία trim για 2.0
+TrimMode1i;Λειτουργία trim για 5.1
+TrimMode2i;Λειτουργία trim για 7.1
+TrimMode3i;Λειτουργία trim για 2.1.2
+TrimMode4i;Λειτουργία trim για 5.1.2
+TrimMode5i;Λειτουργία trim για 7.1.2
+TrimMode6i;Λειτουργία trim για 2.1.4
+TrimMode7i;Λειτουργία trim για 5.1.4
+TrimMode8i;Λειτουργία trim για 7.1.4
+TruePeakLevel;Στάθμη πραγματικής κορυφής
+TruePeakLevel_Album;Στάθμη πραγματικής κορυφής (άλμπουμ)
+Type;Τύπος
+Type_Composer;Συνθέτης
+Type_Conductor;Μαέστρος
+Type_Cover;Εξώφυλλο
+Type_Cover_Back;Εξώφυλλο (πίσω)
+Type_Cover_Media;Εξώφυλλο (μέσο)
+Type_DuringPerformance;Κατά τη διάρκεια της παράστασης
+Type_DuringRecording;Κατά τη διάρκεια της εγγραφής
+Type_FileIcon;Εικονίδιο αρχείου
+Type_FileIcon_32x32;Εικονίδιο αρχείου (32x32)
+Type_Illustration;Εικονογράφηση
+Type_LeafletPage;Σελίδα φυλλαδίου
+Type_Lyricist;Στιχουργός
+Type_Performer;Ερμηνευτής
+Type_Performer_Lead;Ερμηνευτής (κύριος)
+Type_PerformerLogo;Λογότυπο ερμηνευτή
+Type_Picture;Εικόνα
+Type_PublisherLogo;Λογότυπο εκδότη
+Type_RecordingLocation;Τοποθεσία εγγραφής
+Type_ScreenCapture;Στιγμιότυπο οθόνης
+Type_Thumbnail;Μικρογραφία
+TypeDefinition;Ορισμός τύπου
+UniqueID;Μοναδικό αναγνωριστικό
 UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID_Registry;Μητρώο Universal Ad ID
+UniversalAdID_Value;Τιμή Universal Ad ID
 Unknown;Άγνωστο
 Url;Url
-Value;
-Video stream(s);Video stream(s)
+Value;Τιμή
+Video stream(s);Ροές video
 Video;Video
 Video_Codec_List;Συμπιεστές Video
 Video_Delay;Καθηστέριση video
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Format_List;Μορφοποιήσεις video
+Video_Format_WithHint_List;Μορφοποιήσεις video (με υποδείξεις)
+Video_Language_List;Γλώσσες video
 Video_No;Χωρίς video
 Video0_Delay;Καθηστέριση video
 Video1;Πρώτη ροή video
-Video2;
-Video3;
-VideoComments;
+Video2;Δεύτερη ροή video
+Video3;Τρίτη ροή video
+VideoComments;Σχόλια video
 VideoCount;Αριθμός των ροών video
 View;Προβολή
 View_Hint;Αλλάζει τον τρόπο προβολής πληροφοριών
-Views;
+Views;Προβολές
 Warning : more streams in the files;Προειδοποίηση : υπάρχουν περισσότερες ροές στα αρχεία
 Web;Διαδύκτιο
-WebSite;
+WebSite;Ιστότοπος
 WebSite_Audio;Πήγαινε στην ιστοσελίδα αυτού του συμπιεστή ήχου
 WebSite_Audio_More;Πήγαινε στην ιστοσελίδα (%Url%) to find this audio codec
-WebSite_General;Go to the web site of a player for this file
-WebSite_General_More;Go to the web site of a player for this file
+WebSite_General;Πήγαινε στην ιστοσελίδα ενός προγράμματος αναπαραγωγής για αυτό το αρχείο
+WebSite_General_More;Πήγαινε στην ιστοσελίδα ενός προγράμματος αναπαραγωγής για αυτό το αρχείο
 WebSite_Text;Πήγαινε στην ιστοσελίδα αυτού του συμπιεστή κειμένου
 WebSite_Text_More;Πήγαινε στην ιστοσελίδα (%Url%) to find this text codec
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Πήγαινε στην ιστοσελίδα αυτού του συμπιεστή video
 WebSite_Video_More;Πήγαινε στην ιστοσελίδα (%Url%) to find this video codec
 Width;Πλάτος
-Width_CleanAperture;
-Width_Original;
+Width_CleanAperture;Πλάτος καθαρού ανοίγματος
+Width_Original;Αρχικό πλάτος
 Window;Παράθυρο
 WriteMe;Επικοινωνία μαζί μου
 WriteToTranslator;Επικοινωνία με τον μεταφραστή
@@ -1558,7 +1569,7 @@ Written_Location;Τοποθεσία καταγραφής
 WrittenBy;Γραμμένο από
 Yes;Ναι
 Your system;Το σύστημά σας
-Your translation;
+Your translation;Η μετάφρασή σας
 Zoom;Ζουμ
 ZZ_Automatic_Percent;51
 ZZ_AutomaticLanguage_Percent;55

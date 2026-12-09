@@ -801,6 +801,9 @@ Genre_188;G-funk
 Genre_189;Dubstep
 Genre_190;Rock de garagem
 Genre_191;Psybient
+Geolocation_Permission_Title;Acesso aos dados de geolocalização
+Geolocation_Permission_Summary;É necessária a permissão de fotos e vídeos para ler os metadados de geolocalização dos ficheiros multimédia.
+Geolocation_Permission_Help;Para ativar a leitura dos metadados de geolocalização, siga estes passos no ecrã seguinte:\n\n1. Abra Permissões\n2. Selecione Fotos e vídeos\n3. Escolha Permitir.
 Go to WebSite;Ir para o site
 Gop_OpenClosed;GOP, aberto/fechado
 Gop_OpenClosed_Closed;Fechado
@@ -875,10 +878,10 @@ Language_az;Azerbaijano
 Language_ba;Bascírio
 Language_be;Bielorrusso
 Language_bg;Búlgaro
-Language_bh;Bihari
-Language_bi;Bislama
+Language_bh;Biari
+Language_bi;Bislamá
 Language_bm;Bambara
-Language_bn;Bengali
+Language_bn;Bengalês
 Language_bo;Tibetano
 Language_br;Bretão
 Language_bs;Bósnio
@@ -895,7 +898,7 @@ Language_cy;Galês
 Language_da;Dinamarquês
 Language_de;Alemão
 Language_dv;Divehi
-Language_dz;Dzongkha
+Language_dz;Dzonga
 Language_ee;Ewé
 Language_el;Grego
 Language_en;Inglês
@@ -935,7 +938,7 @@ Language_id;Indonésio
 Language_ie;Interlíngue
 Language_ig;Igbo
 Language_ii;Yi de Sichuan
-Language_ik;Inupiaq
+Language_ik;Inupiaque
 Language_Info;Informação de idioma
 Language_io;Ido
 Language_is;Islandês
@@ -960,17 +963,17 @@ Language_kw;Córnico
 Language_ky;Quirguiz
 Language_la;Latim
 Language_lb;Luxemburguês
-Language_lg;Ganda
+Language_lg;Luganda
 Language_li;Limburguês
 Language_ln;Lingala
-Language_lo;Lao
+Language_lo;Laosiano
 Language_lt;Lituano
-Language_lu;Luba-Katanga
+Language_lu;Luba-catanga
 Language_lv;Letão
 Language_mg;Malgaxe
 Language_mh;Marshalês
 Language_mi;Maori
-Language_mis;
+Language_mis;Idiomas não codificados
 Language_mk;Macedónio
 Language_ml;Malaiala
 Language_mn;Mongol
@@ -983,11 +986,11 @@ Language_ms-bn;Malaio (Brunei)
 Language_mt;Maltês
 Language_mul;Vários idiomas
 Language_my;Birmanês
-Language_na;Nauru
+Language_na;Nauruano
 Language_nb;Norueguês (Bokmål)
 Language_nd;Ndebele (do norte)
 Language_ne;Nepalês
-Language_ng;Ndonga
+Language_ng;Dongo
 Language_nl;Neerlandês
 Language_nl-be;Flamengo
 Language_nn;Norueguês (Nynorsk)
@@ -1026,7 +1029,7 @@ Language_sn;Xona
 Language_so;Somali
 Language_sq;Albanês
 Language_sr;Sérvio
-Language_ss;Swati
+Language_ss;Suázi
 Language_st;Soto
 Language_su;Sundanês
 Language_sv;Sueco
@@ -1039,7 +1042,7 @@ Language_ti;Tigrínia
 Language_tk;Turcomano
 Language_tl;Tagalo
 Language_tn;Tsuana
-Language_to;Tonga
+Language_to;Tonganês
 Language_tr;Turco
 Language_ts;Tsonga
 Language_tt;Tártaro
@@ -1047,7 +1050,7 @@ Language_tw;Twi
 Language_ty;Taitiano
 Language_ug;Uigur
 Language_uk;Ucraniano
-Language_und;
+Language_und;Indeterminado
 Language_ur;Urdu
 Language_uz;Usbeque
 Language_ve;Venda
@@ -1070,7 +1073,7 @@ Language_zh-TW;Chinês (Taiwan)
 Language_zh-tw;Chinês (Taiwan)
 Language_zh-yue;Cantonês
 Language_zu;Zulu
-Language_zxx;
+Language_zxx;Sem conteúdo linguístico ou não aplicável
 LanguageChanges;As alterações ao idioma terão efeito após reiniciar a aplicação
 Languages;Idiomas
 LawRating;Classificação legal
@@ -1294,6 +1297,14 @@ ReplayGain_Gain;Ganho ReplayGain
 ReplayGain_Peak;Pico ReplayGain
 Report;Relatório
 ReportBy;Relatado por
+ReportFontSize;Tamanho do tipo de letra dos relatórios:
+ReportFontSize_ExtraLarge;Extra grande
+ReportFontSize_ExtraSmall;Extra pequeno
+ReportFontSize_Large;Grande
+ReportFontSize_Normal;Normal
+ReportFontSize_Small;Pequeno
+ReportFontSize_VeryLarge;Muito grande
+ReportFont_VerySmall;Muito pequeno
 Resolution;Resolução
 RestoreLifetimeSubscription;Restaurar subscrição vitalícia
 Retry;Repetir
@@ -1458,10 +1469,10 @@ TopFrontToSide;Frontais superiores para laterais
 Total;Total
 TotalNumberOfParts;Número total de partes
 TotalProgrammeDuration;Duração total do programa
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TraceLevel0;Nível de rastreio - 0
+TraceLevel5;Nível de rastreio - 5
+TraceLevel9;Nível de rastreio - 9
+TraceLevel10;Nível de rastreio - 10
 Track;Nome da faixa
 Track_Count;Número de faixas
 TrackFormat;Formato da faixa

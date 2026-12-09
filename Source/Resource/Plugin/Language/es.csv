@@ -49,7 +49,7 @@
  day2; días
  day3; días
  day4;
- dB0;
+ dB0;0 dB
  dB1; dB
  dB2; dB
  dB3; dB
@@ -745,12 +745,12 @@ Genre_132;BritPop
 Genre_133;Afro-Punk
 Genre_134;Polsk Punk
 Genre_135;Beat
-Genre_136;Christian Gangsta Rap
+Genre_136;Gangsta rap cristiano
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
-Genre_140;Contemporary Christian
-Genre_141;Christian Rock
+Genre_140;Cristiana contemporánea
+Genre_141;Rock cristiano
 Genre_142;Merengue
 Genre_143;Salsa
 Genre_144;Thrash Metal
@@ -790,7 +790,7 @@ Genre_177;Psytrance
 Genre_178;Shoegaze
 Genre_179;Rock espacial
 Genre_180;Trop Rock
-Genre_181;World Music
+Genre_181;Músicas del mundo
 Genre_182;Neoclásica
 Genre_183;Audiolibro
 Genre_184;Audioteatro
@@ -801,6 +801,9 @@ Genre_188;G-Funk
 Genre_189;Dubstep
 Genre_190;Rock de garaje
 Genre_191;Psybient
+Geolocation_Permission_Title;Acceso a los datos de geolocalización
+Geolocation_Permission_Summary;Se necesita el permiso de fotos y vídeos para leer los metadatos de geolocalización de los archivos multimedia.
+Geolocation_Permission_Help;Para activar la lectura de los metadatos de geolocalización, siga estos pasos en la pantalla siguiente:\n\n1. Abra Permisos\n2. Seleccione Fotos y vídeos\n3. Elija Permitir.
 Go to WebSite;Ir al sitio web
 Gop_OpenClosed;GOP, abierto/cerrado
 Gop_OpenClosed_Closed;Cerrado
@@ -885,7 +888,7 @@ Language_bs;Bosnio
 Language_ca;Catalán
 Language_ce;Checheno
 Language_ch;Chamorro
-Language_cmn;Mandarin
+Language_cmn;Mandarín
 Language_co;Corso
 Language_cr;Cree
 Language_cs;Checo
@@ -896,7 +899,7 @@ Language_da;Danés
 Language_de;Alemán
 Language_dv;Maldivo
 Language_dz;Dzongkha
-Language_ee;Ewe
+Language_ee;Ewé
 Language_el;Griego
 Language_en;Inglés
 Language_en-gb;Inglés (Gran Bretaña)
@@ -972,7 +975,7 @@ Language_mh;Marshalés
 Language_mi;Maorí
 Language_mis;Idiomas sin codificar
 Language_mk;Macedonio
-Language_ml;Malayalam
+Language_ml;Malayálam
 Language_mn;Mongol
 Language_mn-cn;Mongol (China)
 Language_mo;Moldavo
@@ -1054,7 +1057,7 @@ Language_ve;Venda
 Language_vi;Vietnamita
 Language_vo;Volapük
 Language_wa;Valón
-Language_wo;Wolof
+Language_wo;Wólof
 Language_xh;Xhosa
 Language_yi;Yídish
 Language_yo;Yoruba
@@ -1294,6 +1297,14 @@ ReplayGain_Gain;Ganancia de reproducción
 ReplayGain_Peak;Pico de ganancia de reproducción
 Report;Informe
 ReportBy;Informado por
+ReportFontSize;Tamaño de fuente de los informes:
+ReportFontSize_ExtraLarge;Extragrande
+ReportFontSize_ExtraSmall;Extrapequeño
+ReportFontSize_Large;Grande
+ReportFontSize_Normal;Normal
+ReportFontSize_Small;Pequeño
+ReportFontSize_VeryLarge;Muy grande
+ReportFont_VerySmall;Muy pequeño
 Resolution;Resolución
 RestoreLifetimeSubscription;Recuperar suscripción de por vida
 Retry;Volver a intentar
@@ -1458,10 +1469,10 @@ TopFrontToSide;Superiores frontales a laterales
 Total;Total
 TotalNumberOfParts;Número total de partes
 TotalProgrammeDuration;Duración total del programa
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TraceLevel0;Nivel de traza - 0
+TraceLevel5;Nivel de traza - 5
+TraceLevel9;Nivel de traza - 9
+TraceLevel10;Nivel de traza - 10
 Track;Nombre de pista
 Track_Count;Número de pista
 TrackFormat;Formaro de pista

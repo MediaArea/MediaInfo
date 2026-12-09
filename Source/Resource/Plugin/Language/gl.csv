@@ -41,9 +41,9 @@
  chapters stream2; pistas de capítulo
  chapters stream3; pistas de capítulo
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; carácter
+ character2; caracteres
+ character3; caracteres
  character4;
  day1; día
  day2; días
@@ -61,9 +61,9 @@
  fps2; FPS
  fps3; FPS
  fps4;
- frame1;
- frame2;
- frame3;
+ frame1; fotograma
+ frame2; fotogramas
+ frame3; fotogramas
  frame4;
  GB; GB
  Gb; Gb
@@ -152,38 +152,38 @@
  month2; meses
  month3; meses
  month4;
- object1;
- object2;
- object3;
+ object1; obxecto
+ object2; obxectos
+ object3; obxectos
  object4;
- pixel1; pixel
- pixel2; pixels
- pixel3; pixels
+ pixel1; píxel
+ pixel2; píxeles
+ pixel3; píxeles
  pixel4;
  second1; segundo
  second2; segundos
  second3; segundos
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; slice por fotograma
+ slice per frame2; slices por fotograma
+ slice per frame3; slices por fotograma
  slice per frame4;
  text stream1; pista de texto
  text stream2; pistas de texto
  text stream3; pistas de texto
  text stream4;
- video frames1;
- video frames2;
- video frames3;
+ video frames1; fotograma de vídeo
+ video frames2; fotogramas de vídeo
+ video frames3; fotogramas de vídeo
  video frames4;
  video stream1; pista de vídeo
  video stream2; pistas de vídeo
  video stream3; pistas de vídeo
  video stream4;
- warppoint0;
- warppoint1;
- warppoint2;
- warppoint3;
+ warppoint0;Sen warppoints
+ warppoint1; warppoint
+ warppoint2; warppoints
+ warppoint3; warppoints
  warppoint4;
  week1; semana
  week2; semanas
@@ -196,126 +196,126 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;Tipo de 3D
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;Modo de conversión EIA-608
 7.1.2ch;
 7.1ch;
 About;Sobre
 About_Hint;Como contactar comigo e atopar a última versión
-AC3_Metadata;
+AC3_Metadata;Metadatos AC-3
 Accompaniment;Acompañamento
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
-ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+acmod;Modo AC-3 (acmod)
+Active_DisplayAspectRatio;Relación de aspecto activa
+Active_Height;Alto activo
+Active_Width;Ancho activo
+ActiveFormatDescription;Descrición de formato activo (AFD)
+ActiveFormatDescription_MuxingMode;Descrición de formato activo (AFD), modo de multiplexado
 Actor;Actor
 Actor_Character;Personaxe interpretado
-Add creation date to text output;
-Add version to text output;
-Added_Date;
+Add creation date to text output;Engadir a data de creación á saída de texto
+Add version to text output;Engadir a versión á saída de texto
+Added_Date;Data de adición
 Address;Enderezo
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Identificador Ad-ID
+ADM: Show ChannelFormats;ADM: Mostrar ChannelFormats
+ADM: Show TrackUIDs;ADM: Mostrar TrackUIDs
+AdmProfile;Perfil ADM
+Advanced mode -->;Modo avanzado -->
 Advanced mode;Modo avanzado
 Advanced;Avanzado
 Album;Albúm
-Album_ReplayGain_Gain;
-Album_ReplayGain_Peak;
-Alignment;
-Alignment_Aligned;
-Alignment_Split;
+Album_ReplayGain_Gain;Replay gain do álbum
+Album_ReplayGain_Peak;Pico de replay gain do álbum
+Alignment;Aliñamento
+Alignment_Aligned;Aliñado cos intercalados
+Alignment_Split;Dividido entre intercalados
 All;Todo
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
-App_About;
-App_Hide;
-App_Quit;
+AllFields;Todos os campos
+AlternateGroup;Grupo alternativo
+AnalyzeServicesMenu;Analizar con MediaInfo
+App_About;Sobre MediaInfo
+App_Hide;Ocultar MediaInfo
+App_Quit;Saír de MediaInfo
 Archival_Location;Localización de arquivos
 Arranger;Arranxador
 ArtDirector;Director Artístico
 AspectRatio;Relación de aspecto
 AssistantDirector;Director asistente
-AssociatedVideo_FrameRate;
+AssociatedVideo_FrameRate;Frame rate do vídeo asociado
 At least one file;(Debes abrir polo menos un arquivo)
 at;en
-Attachments;
+Attachments;Anexos
 Audio stream(s);Pistas de audio
 Audio;Audio
-Audio_Channels_Total;
+Audio_Channels_Total;Total de canles de audio
 Audio_Codec_List;Codecs de audio
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;Formatos de audio
+Audio_Format_WithHint_List;Formatos de audio (con indicacións)
+Audio_Language_List;Idiomas de audio
 Audio_No;Sen audio
 Audio1;Primeira pista de audio
 Audio2;Segunda pista de audio
-Audio3;
-AudioComments;
+Audio3;Terceira pista de audio
+AudioComments;Comentarios de audio
 AudioCount;Nº pistas audio
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;Audiodescrición
+AudioDescriptionPresent;Audiodescrición presente
+AudioDescriptionType;Tipo de audiodescrición
+AudioLoudnessStandard;Norma de sonoridade do audio
+AudioRenderingIndication;Indicación de renderizado de audio
+AudioSceneInfoID;ID da información da escena de audio
+AudioTrackLayout;Disposición das pistas de audio
 Author;Autor
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
+Back4ToBack2;Catro traseiros a dous traseiros
+Balance_FrontBackListener;Balance frontal/traseiro do oínte
+Balance_FrontBackOverheadFloor;Balance frontal/traseiro superior/chan
 BarCode;Código de Barras
 Basic;Básico
 Basic_Note;Nota : para máis información sobre este arquivo selecciona outra vista (Folla, Árbore...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;Configuración de canles do bed
+BedChannelCount;Número de canles do bed
+BinauralRenderMode;Modo de renderizado binaural
+BitDepth;Profundidade de bits
+BitDepth_Detected;Profundidade de bits detectada
+BitDepth_Stored;Profundidade de bits almacenada
 BitRate;Bit rate
-BitRate_Encoded;
+BitRate_Encoded;BitRate codificado
 BitRate_Maximum;BitRate máximo
 BitRate_Minimum;BitRate mínimo
 BitRate_Mode;Tipo de Bitrate
 BitRate_Mode_CBR;BitRate constante
 BitRate_Mode_VBR;BitRate variable
-BitRate_Nominal;
+BitRate_Nominal;BitRate nominal
 Bits-(Pixel*Frame);Bits/(Pixel*Frame)
-BitstreamLevel;
-Bring All to Front;
-bsid;
-BufferSize;
+BitstreamLevel;Nivel do bitstream
+Bring All to Front;Traer todo á fronte
+bsid;ID do bitstream (bsid)
+BufferSize;Tamaño do búfer
 Cancel;Cancelar
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;Nome do servizo de subtítulos
+CatalogNumber;Número de catálogo
 Channel(s);Canle(s)
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;Canle(s) orixinais
+ChannelCoded;Canle codificada
+ChannelConfiguration;Configuración de canles
+ChannelFormat;Formato de canle
+ChannelLayout;Disposición das canles
+ChannelLayout_Original;Disposición orixinal das canles
+ChannelMode;Modo de canles
 ChannelPositions;Posicións da canle
-ChannelPositions_Original;
+ChannelPositions_Original;Posicións orixinais da canle
 Chapter(s);Capítulo(s)
 Chapters stream(s);Pista(s) do capítulo
 Chapters;Capítulos
 Chapters_Codec_List;Codecs do capítulo
 Chapters_No;Sen capítulos
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;Inicio
+Chapters_Pos_End;Fin
 ChaptersCount;Nº de capítulos
-CharacterSet;
+CharacterSet;Xogo de caracteres
 CheckNewVersion;Busca unha nova versión
 Choose custom sheet;Elixir folla personalizada
 Choose custom text;Elixir texto personalizado
@@ -326,291 +326,291 @@ Choose filename;Elixe o nome do arquivo
 Choose language;Escolle a linguaxe
 Choreographer;Coreografía
 Chroma;Croma
-ChromaSubsampling;
-Classifier;
-ClearList;
+ChromaSubsampling;Submostraxe de croma
+Classifier;Clasificador de contido
+ClearList;Limpar a lista
 Close all before open;Pechar todo antes de abrir
 Close;Pechar
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
-CloseWindow;
-cmixlev;
+CloseAll;Pechar todos os arquivos
+ClosedCaptionsLanguage;Idioma dos subtítulos ocultos
+ClosedCaptionsPresent;Subtítulos ocultos presentes
+ClosedCaptionsType;Tipo de subtítulos ocultos
+CloseFile;Pechar arquivo
+CloseWindow;Pechar xanela
+cmixlev;Nivel de mestura central (cmixlev)
 Codec;Codec
 Codec_Description; Descrición do codec
 Codec_Info;Info do codec
 Codec_Profile;Perfil del codec
 Codec_Settings;Configuración do codec
-Codec_Settings_BVOP;
-Codec_Settings_CABAC;
-Codec_Settings_Endianness;
-Codec_Settings_Firm;
-Codec_Settings_Floor;
-Codec_Settings_GMC;
-Codec_Settings_ITU;
-Codec_Settings_Law;
-Codec_Settings_Matrix;
-Codec_Settings_PacketBitStream;
-Codec_Settings_QPel;
-Codec_Settings_Sign;
+Codec_Settings_BVOP;Configuración do codec, BVOP
+Codec_Settings_CABAC;Configuración do codec, CABAC
+Codec_Settings_Endianness;Configuración do codec, Endianness
+Codec_Settings_Firm;Configuración do codec, Firm
+Codec_Settings_Floor;Configuración do codec, Floor
+Codec_Settings_GMC;Configuración do codec, GMC
+Codec_Settings_ITU;Configuración do codec, ITU
+Codec_Settings_Law;Configuración do codec, Lei
+Codec_Settings_Matrix;Configuración do codec, Matriz
+Codec_Settings_PacketBitStream;Configuración do codec, Packet bitstream
+Codec_Settings_QPel;Configuración do codec, QPel
+Codec_Settings_Sign;Configuración do codec, Signo
 Codec_Url;Web do codec
-CodecConfigurationBox;
-CodecID;
-CodecID_Description;
-CoDirector;
+CodecConfigurationBox;Caixa de configuración do codec
+CodecID;ID do codec
+CodecID_Description;Descrición do codec
+CoDirector;Codirector
 Collection;Colección
-Colorimetry;
-ColorSpace;
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
-colour_primaries;
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+Colorimetry;Colorimetría
+ColorSpace;Espazo de cor
+ColorTheme;Tema
+ColorTheme_Dark;Escuro
+ColorTheme_Light;Claro
+ColorTheme_System;Usar o axuste do sistema
+colour_description_present;Descrición de cor presente
+colour_description_present_Source;Descrición de cor presente (orixe)
+colour_primaries;Cores primarias
+colour_primaries_Source;Cores primarias (orixe)
+colour_range;Intervalo de cor
+colour_range_Source;Intervalo de cor (orixe)
 Comment;Comentario
 CommissionedBy;Encargado por
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+Compare;Comparar
+CompareView;Vista de comparación (función Premium)
+Compilation;Recompilación
+ComplementaryObject;Obxecto complementario
 CompleteName;Nome completo
-CompletionDate;
-ComplexityIndex;
+CompletionDate;Data de finalización
+ComplexityIndex;Índice de complexidade
 Composer;Compositor
-Compression_Mode;
-Compression_Mode_Lossless;
-Compression_Mode_Lossy;
+Compression_Mode;Modo de compresión
+Compression_Mode_Lossless;Sen perdas
+Compression_Mode_Lossy;Con perdas
 Compression_Ratio;Ratio de compresión
-comprprof;
+comprprof;Perfil RF (compr)
 Conductor;Condutor
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+ConformanceCheck;Comprobación de conformidade
+ConformanceErrors;Erros de conformidade
+ConformanceInfos;Información de conformidade
+ConformanceWarnings;Avisos de conformidade
+ContactEmail;Correo electrónico de contacto
+ContactTelephoneNumber;Teléfono de contacto
 Container and general information;Contedor e información xeral
-Content;
+Content;Contido
 ContentType;Tipo de contido
 CoProducer;Co-productor
-Copy;
+Copy;Copiar
 Copyright;Copyright
-CopyrightYear;
+CopyrightYear;Ano do copyright
 CostumeDesigner;Deseñador
 Count;Cantidade
 Country;País
 Cover;Carátula
 Cover_Datas;Datos carátula
-Cover_Description;
-Cover_Mime;
-Cover_Type;
-CoverData;
-CreatedOn;
-Cropped;
+Cover_Description;Descrición da carátula
+Cover_Mime;MIME da carátula
+Cover_Type;Tipo de carátula
+CoverData;Incluír as imaxes de carátula en HTML, XML e JSON
+CreatedOn;Creado o
+Cropped;Dimensións do recorte
 Custom;Personalizado
-CustomDownmixTargets;
+CustomDownmixTargets;Destinos de downmix personalizados
 Customize;Personalizar
-DarkMode;
+DarkMode;Modo escuro
 Date;Data
-Debug;Debug
+Debug;Depuración
 Decimal point;Punto decimal
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
+Default translation;Tradución predeterminada
+Default;Predeterminado
+Default_Setting;Predeterminado do sistema
+DefaultTargetDeviceConfig;Configuración predeterminada do dispositivo de destino
+DefaultView;Vista predeterminada:
 Delay;Retraso
-Delay_Source;
-Delay_Source_Container;
-Delay_Source_Stream;
+Delay_Source;Retraso, orixe
+Delay_Source_Container;Contedor
+Delay_Source_Stream;Pista en bruto
 Delete;Borrar
 Description;Descrición
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
+dialnorm;Normalización do diálogo
+dialnorm_Average;Normalización do diálogo, media
+dialnorm_Count;Número de normalizacións do diálogo
+dialnorm_Maximum;Normalización do diálogo, máximo
+dialnorm_Minimum;Normalización do diálogo, mínimo
+DialogueCorrected;Diálogo corrixido
+DialogueEnhancement;Realce do diálogo
+DialogueNormalization;Normalización do diálogo
 Digitized_Date;Data de dixitalización
-Dimensions;
+Dimensions;Dimensións
 Director;Director
 DirectorOfPhotography;Director de fotografía
-Disabled;
+Disabled;Desactivado
 DisplayAspectRatio;Relación de aspecto
-DisplayAspectRatio_CleanAperture;
-DisplayAspectRatio_Original;
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayAspectRatio_CleanAperture;Relación de aspecto da apertura limpa
+DisplayAspectRatio_Original;Relación de aspecto orixinal
+DisplayCaptions;Tratamento das pistas 608/708:
+DisplayCaptions_Command;Cando se detecta contido ou un comando
+DisplayCaptions_Content;Cando se detecta contido
+DisplayCaptions_Stream;Mesmo cando non se detecta contido nin comandos
 DistributedBy;Distribuido por
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;Distribuidor
+Documents;Documentos
+Dolby_Atmos_Metadata;Metadatos Dolby Atmos
 DolbyAtmos;
 Donate;Doar
 DotsPerInch;Puntos por polgada
-DownloadFile;
-DownloadFileError;
+DownloadFile;Descargando arquivo(s) %INDEX% de %COUNT% ...
+DownloadFileError;Non se pode descargar %FILE%
 Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+Downmix_5.1.x;Downmix 5.1 e 5.1.x
+Downmix_5to2;Downmix de 5.1 a 2.0
+DrcSets_Count;Número de conxuntos DRC
+DrcSets_Effects;Tipo(s) de efecto DRC
 Duration;Duración
-Duration_End;
-Duration_End_Command;
-Duration_Source;
-Duration_Start;
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_End;Tempo de fin
+Duration_End_Command;Tempo de fin (comandos)
+Duration_Source;Orixe da duración
+Duration_Start;Tempo de inicio
+Duration_Start_Command;Tempo de inicio (comandos)
+Duration_Start2End;Duración do contido visible
+DynamicObject;Obxecto dinámico
+DynamicRangeControl;Control de rango dinámico
+dynrngprof;Perfil Line (dynrng)
+Eac3DrcProfile;Perfil DRC de E-AC-3
 Edit;Editar
 EditedBy;Editado por
-EditorialClassification;
-ElementaryStream;
-ElementCount;
-EMail;E-Mail
-Enable FFmpeg plugin;
+EditorialClassification;Clasificación editorial
+ElementaryStream;Fluxo elemental
+ElementCount;Número de elementos
+EMail;Correo electrónico
+Enable FFmpeg plugin;Activar o complemento FFmpeg
 Encoded_Application;Aplicación codificadora
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;Nome da aplicación codificadora
+Encoded_Application_Version;Versión da aplicación codificadora
 Encoded_Date;Data de codificación
-Encoded_Hardware;
+Encoded_Hardware;Hardware de codificación
 Encoded_Library;Librería de codificación
-Encoded_Library_Name;
+Encoded_Library_Name;Nome da librería de codificación
 Encoded_Library_Settings;Parámetros de codificación
-Encoded_Library_Version;
+Encoded_Library_Version;Versión da librería de codificación
 Encoded_Original;Soporte orixinal
 EncodedBy;Codificado por
-EPG_Positions;
-EpisodeTitleNumber;
-Error;
+EPG_Positions;Posicións EPG (interno)
+EpisodeTitleNumber;Número do título do episodio
+Error;Erro
 Error_File;Erro mentres se lía o arquivo
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
+Error_File_Write;Erro mentres se escribía o arquivo
+Error_Open;Non se pode(n) abrir o(s) arquivo(s)
+Error_Save;Non se pode gardar o arquivo
+Events_MinDuration;Duración mínima por evento
+Events_PaintOn;Número de eventos PaintOn
+Events_PopOn;Número de eventos PopOn
+Events_RollUp;Número de eventos RollUp
+Events_Total;Número de eventos
 ExecutiveProducer;Produtor executivo
 Exit;Saír
 Exit_Hint;Saír
 Export;Exportar
 Export_Hint;Exportar nun formato personalizado
 Extensions;Extensións usadas habitualmente
-External_Media_NotMounted;
+External_Media_NotMounted;O soporte externo non está accesible
 Family;Familia
 Fax;Fax
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;Modo avanzado
+Feature_FilesCompare;Comparación de arquivos
+Feature_More;Máis en camiño
+Feature_SelectView;Seleccionar a vista predeterminada
+Field;Campo
 File size;Tamaño do arquivo
 File;Arquivo
 File_Append;Engadir ao arquivo existente (Deben ter os mesmos parámetros)
 File_Created_Date;Data de creación
-File_Created_Date_Local;
+File_Created_Date_Local;Data de creación do arquivo (local)
 File_Hint;Selecciona un arquivo multimedia para analizar
 File_Modified_Date;Data de modificación
-File_Modified_Date_Local;
+File_Modified_Date_Local;Data da última modificación do arquivo (local)
 FileExtension;Extensión do arquivo
 FileName;Nome do arquivo
-FileNameExtension;
+FileNameExtension;Nome e extensión do arquivo
 FileSize;Tamaño do arquivo
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
+Fill with a Dummy movie;Encher cunha película ficticia
+Fill with a realistic movie;Encher cunha película realista
+FirstDisplay_Delay_Frames;Número de fotogramas antes do primeiro evento
+FirstDisplay_Type;Tipo do primeiro evento
+FirstFrameOfAction;Primeiro fotograma de acción
+FlatPanelTv;Televisor de pantalla plana
+FlowID;ID do fluxo
 Folder (R);Carpeta (R)
 Folder (R)_Hint;Selecciona unha carpeta para estudar (Recursivamente)
 Folder (Recursively);Carpeta (Recursivamente)
 Folder;Carpeta
 Folder_Hint;Selecciona unha carpeta para estudar
 FolderName;Nome da carpeta
-Forced;
+Forced;Forzado
 Format;Formato
-Format_AdditionalFeatures;
-Format_Commercial;
-Format_Commercial_IfAny;
-Format_Compression;
-Format_Description;
+Format_AdditionalFeatures;Características adicionais
+Format_Commercial;Nome comercial
+Format_Commercial_IfAny;Nome comercial
+Format_Compression;Compresión
+Format_Description;Descrición do formato
 Format_Info;Info do codec
-Format_Level;
+Format_Level;Nivel do formato
 Format_Profile;Perfil do formato
 Format_Settings;Axustes do formato
-Format_Settings_BVOP;
-Format_Settings_CABAC;
-Format_Settings_Emphasis;
-Format_Settings_Endianness;
-Format_Settings_Firm;
-Format_Settings_Floor;
-Format_Settings_FrameMode;
-Format_Settings_GMC;
-Format_Settings_GOP;
-Format_Settings_ITU;
-Format_Settings_Law;
-Format_Settings_Matrix;
-Format_Settings_Matrix_Custom;
-Format_Settings_Matrix_Default;
-Format_Settings_Mode;Mode
-Format_Settings_ModeExtension;
-Format_Settings_PacketBitStream;
-Format_Settings_PictureStructure;
-Format_Settings_PS;
-Format_Settings_Pulldown;
-Format_Settings_QPel;
-Format_Settings_RefFrames;
-Format_Settings_SBR;
-Format_Settings_Sign;
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
+Format_Settings_BVOP;Axustes do formato, BVOP
+Format_Settings_CABAC;Axustes do formato, CABAC
+Format_Settings_Emphasis;Énfase
+Format_Settings_Endianness;Axustes do formato, Endianness
+Format_Settings_Firm;Axustes do formato, Firm
+Format_Settings_Floor;Axustes do formato, Floor
+Format_Settings_FrameMode;Modo de trama
+Format_Settings_GMC;Axustes do formato, GMC
+Format_Settings_GOP;Axustes do formato, GOP
+Format_Settings_ITU;Axustes do formato, ITU
+Format_Settings_Law;Axustes do formato, Lei
+Format_Settings_Matrix;Axustes do formato, Matriz
+Format_Settings_Matrix_Custom;Personalizado
+Format_Settings_Matrix_Default;Predeterminado
+Format_Settings_Mode;Modo
+Format_Settings_ModeExtension;Extensión de modo
+Format_Settings_PacketBitStream;Axustes do formato, Packet bitstream
+Format_Settings_PictureStructure;Axustes do formato, estrutura de imaxe
+Format_Settings_PS;Axustes do formato, PS
+Format_Settings_Pulldown;Axustes do formato, Pulldown
+Format_Settings_QPel;Axustes do formato, QPel
+Format_Settings_RefFrames;Axustes do formato, Fotogramas de referencia
+Format_Settings_SBR;Axustes do formato, SBR
+Format_Settings_Sign;Axustes do formato, Signo
+Format_Settings_SliceCount;Axustes do formato, Número de slices
+Format_Settings_Wrapping;Axustes do formato, modo de encapsulado
+Format_Tier;Tier do formato
 Format_Url;Web do formato
 Format_Version;Versión do formato
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
-FrameCount;
-FrameCount_Source;
+FormatDefinition;Definición do formato
+FpaManufacturer;Fabricante do FPA
+FpaPass;FPA superado
+FpaVersion;Versión do FPA
+FrameCount;Número de fotogramas
+FrameCount_Source;Número de fotogramas da orixe
 FrameRate;Frame rate
-FrameRate_Den;
-FrameRate_Maximum;
-FrameRate_Minimum;
-FrameRate_Mode;
-FrameRate_Mode_CFR;
-FrameRate_Mode_VFR;
-FrameRate_Nominal;
-FrameRate_Num;
-FrameRate_Original;
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Den;Denominador do frame rate
+FrameRate_Maximum;Frame rate máximo
+FrameRate_Minimum;Frame rate mínimo
+FrameRate_Mode;Modo de frame rate
+FrameRate_Mode_CFR;Constante
+FrameRate_Mode_VFR;Variable
+FrameRate_Nominal;Frame rate nominal
+FrameRate_Num;Numerador do frame rate
+FrameRate_Original;Frame rate orixinal
+FrameRate_Real;Frame rate real
+FullParsing;Análise completa
+FullParsingTips;Saída máis completa (máis lenta)
+Gallery;Galería
 General;Xeral
-GeneralCompliance;
+GeneralCompliance;Conformidade xeral
 Genre;Xenero
 Genre_000;Blues
-Genre_001;Classic Rock
+Genre_001;Rock clásico
 Genre_002;Country
 Genre_003;Dance
 Genre_004;Disco
@@ -621,7 +621,7 @@ Genre_008;Jazz
 Genre_009;Metal
 Genre_010;New Age
 Genre_011;Oldies
-Genre_012;Other
+Genre_012;Outro
 Genre_013;Pop
 Genre_014;R&B
 Genre_015;Rap
@@ -629,24 +629,24 @@ Genre_016;Reggae
 Genre_017;Rock
 Genre_018;Techno
 Genre_019;Industrial
-Genre_020;Alternative
+Genre_020;Alternativa
 Genre_021;Ska
 Genre_022;Death Metal
 Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_024;Banda sonora
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
 Genre_028;Vocal
 Genre_029;Jazz+Funk
-Genre_030;Fusion
+Genre_030;Fusión
 Genre_031;Trance
-Genre_032;Classical
+Genre_032;Clásica
 Genre_033;Instrumental
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
-Genre_037;Sound Clip
+Genre_036;Xogo
+Genre_037;Clip de son
 Genre_038;Gospel
 Genre_039;Noise
 Genre_040;AlternRock
@@ -654,84 +654,84 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
-Genre_046;Instrumental Pop
-Genre_047;Instrumental Rock
-Genre_048;Ethnic
-Genre_049;Gothic
+Genre_045;Meditativa
+Genre_046;Pop instrumental
+Genre_047;Rock instrumental
+Genre_048;Étnica
+Genre_049;Gótica
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronic
+Genre_052;Electrónica
 Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
-Genre_058;Cult
+Genre_057;Comedia
+Genre_058;Culto
 Genre_059;Gangsta
 Genre_060;Top 40
-Genre_061;Christian Rap
+Genre_061;Rap cristián
 Genre_062;Pop/Funk
 Genre_063;Jungle
-Genre_064;Native American
-Genre_065;Cabaret
+Genre_064;Nativa americana
+Genre_065;Cabaré
 Genre_066;New Wave
 Genre_067;Psychadelic
 Genre_068;Rave
 Genre_069;Showtunes
-Genre_070;Trailer
+Genre_070;Tráiler
 Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid Jazz
-Genre_075;Polka
+Genre_075;Polca
 Genre_076;Retro
 Genre_077;Musical
 Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;Folk nacional
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebob
-Genre_086;Latin
+Genre_086;Latina
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Celta
 Genre_089;Bluegrass
-Genre_090;Avantgarde
-Genre_091;Gothic Rock
-Genre_092;Progressive Rock
-Genre_093;Psychedelic Rock
-Genre_094;Symphonic Rock
+Genre_090;Vangarda
+Genre_091;Rock gótico
+Genre_092;Rock progresivo
+Genre_093;Rock psicodélico
+Genre_094;Rock sinfónico
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;Coro
 Genre_098;Easy Listening
-Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
+Genre_099;Acústica
+Genre_100;Humor
+Genre_101;Discurso
 Genre_102;Chanson
-Genre_103;Opera
-Genre_104;Chamber Music
+Genre_103;Ópera
+Genre_104;Música de cámara
 Genre_105;Sonata
-Genre_106;Symphony
+Genre_106;Sinfonía
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;Sátira
 Genre_111;Slow Jam
 Genre_112;Club
 Genre_113;Tango
 Genre_114;Samba
-Genre_115;Folklore
-Genre_116;Ballad
+Genre_115;Folclore
+Genre_116;Balada
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
-Genre_120;Duet
+Genre_120;Dúo
 Genre_121;Punk Rock
-Genre_122;Drum Solo
+Genre_122;Solo de batería
 Genre_123;A capella
 Genre_124;Euro-House
 Genre_125;Dance Hall
@@ -749,17 +749,17 @@ Genre_136;Christian Gangsta Rap
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
-Genre_140;Contemporary Christian
-Genre_141;Christian Rock
+Genre_140;Cristiá contemporánea
+Genre_141;Rock cristián
 Genre_142;Merengue
 Genre_143;Salsa
 Genre_144;Trash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;
+Genre_148;Abstracta
 Genre_149;
-Genre_150;
+Genre_150;Barroca
 Genre_151;
 Genre_152;
 Genre_153;
@@ -767,11 +767,11 @@ Genre_154;
 Genre_155;
 Genre_156;
 Genre_157;
-Genre_158;
+Genre_158;Ecléctica
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;Experimental
 Genre_163;
 Genre_164;
 Genre_165;
@@ -790,10 +790,10 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;Músicas do mundo
+Genre_182;Neoclásica
+Genre_183;Audiolibro
+Genre_184;Teatro radiofónico
 Genre_185;
 Genre_186;
 Genre_187;
@@ -801,59 +801,62 @@ Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
+Geolocation_Permission_Title;Acceso aos datos de xeolocalización
+Geolocation_Permission_Summary;Necesítase o permiso de fotos e vídeos para ler os metadatos de xeolocalización dos arquivos multimedia.
+Geolocation_Permission_Help;Para activar a lectura dos metadatos de xeolocalización, segue estes pasos na seguinte pantalla:\n\n1. Abre Permisos\n2. Selecciona Fotos e vídeos\n3. Escolle Permitir.
 Go to WebSite;Ir ao web
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed;GOP, aberto/pechado
+Gop_OpenClosed_Closed;Pechado
+Gop_OpenClosed_FirstFrame;GOP, aberto/pechado do primeiro fotograma
+Gop_OpenClosed_Open;Aberto
+Graph;Gráfica
+Group;Grupo
+Grouping;Agrupación
+GroupPreset;Preaxuste de grupo
 h; h
-HDR_Format;
+HDR_Format;Formato HDR
 Header file;Crear un arquivo cabeceira
 Height;Alto
-Height_CleanAperture;
-Height_Original;
+Height_CleanAperture;Alto da apertura limpa
+Height_Original;Alto orixinal
 Help;Axuda
-HideOthers;
+HideOthers;Ocultar outros
 Hint;Pista
-HomeTheaterAvr;
+HomeTheaterAvr;AVR de cine na casa
 How many audio streams?;Cantas pistas de audio?
 How many chapters streams?;Cantos capítulos?
 How many text streams?;Cantas pistas de texto?
 How many video streams?;Cantas pistas de vídeo?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;Inicio do reloxo de identificación
+IFrameInterval;Intervalo de fotogramas I
 Image stream(s);Pistas de imaxe
 Image;Imaxe
 Image_Codec_List;Codecs de imaxe
 ImageCount;Nº de pistas de imaxe
-ImmersiveStereo;
-Info;
+ImmersiveStereo;Estéreo inmersivo
+Info;Información
 Instruments;Instrumentos
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
-Interlaced_BFF;
+IntegratedLoudness;Sonoridade integrada
+IntegratedLoudness_Level;Sonoridade integrada (con porta de nivel)
+IntegratedLoudness_Speech;Sonoridade integrada (con porta de voz)
+InteractivityEnabled;Interactividade activada
+Interlaced_BFF;Campo inferior primeiro
 Interlaced_Interlaced;Entrelazado
-Interlaced_PPF;
+Interlaced_PPF;Progresivo
 Interlaced_Progressive;Entrelazado progresivo
-Interlaced_TFF;
+Interlaced_TFF;Campo superior primeiro
 Interlacement;Entrelazado
-Interleave_Duration;
-Interleave_Preload;
-Interleave_VideoFrames;
-Interleaved;
-InternetMediaType;
+Interleave_Duration;Intercalado, duración
+Interleave_Preload;Intercalado, duración da precarga
+Interleave_VideoFrames;Intercalado, duración
+Interleaved;Intercalado
+InternetMediaType;Tipo de medio de Internet
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;Apto para streaming
 Keywords;Palabras chave
 Known codecs;Codecs coñecidos
 Known formats;Formatos coñecidos
@@ -861,477 +864,485 @@ Known parameters;Parámetros coñecidos
 Label;Etiqueta
 Language;Linguaxe
 Language_aa;Afar
-Language_ab;Abkhazian
-Language_ae;Avestan
+Language_ab;Abkhazo
+Language_ae;Avéstico
 Language_af;Afrikaans
 Language_ak;Akan
-Language_am;Amharic
-Language_an;Aragonese
-Language_ar;Arabic
-Language_as;Assamese
-Language_av;Avaric
-Language_ay;Aymara
-Language_az;Azerbaijani
-Language_ba;Bashkir
-Language_be;Belarusian
-Language_bg;Bulgarian
+Language_am;Amhárico
+Language_an;Aragonés
+Language_ar;Árabe
+Language_as;Assamés
+Language_av;Avar
+Language_ay;Aimará
+Language_az;Acerbaixano
+Language_ba;Baxkir
+Language_be;Belaruso
+Language_bg;Búlgaro
 Language_bh;Bihari
 Language_bi;Bislama
 Language_bm;Bambara
-Language_bn;Bengali
-Language_bo;Tibetan
-Language_br;Breton
-Language_bs;Bosnian
-Language_ca;Catalan
-Language_ce;Chechen
+Language_bn;Bengalí
+Language_bo;Tibetano
+Language_br;Bretón
+Language_bs;Bosníaco
+Language_ca;Catalán
+Language_ce;Checheno
 Language_ch;Chamorro
-Language_cmn;
-Language_co;Corsican
+Language_cmn;Mandarín
+Language_co;Corso
 Language_cr;Cree
-Language_cs;Czech
+Language_cs;Checo
 Language_cu;Slave
-Language_cv;Chuvash
-Language_cy;Welsh
-Language_da;Danish
-Language_de;German
+Language_cv;Chuvaxo
+Language_cy;Galés
+Language_da;Dinamarqués
+Language_de;Alemán
 Language_dv;Divehi
 Language_dz;Dzongkha
 Language_ee;Ewe
-Language_el;Greek
-Language_en;English
-Language_en-gb;
-Language_en-us;
+Language_el;Grego
+Language_en;Inglés
+Language_en-gb;Inglés (Gran Bretaña)
+Language_en-us;Inglés (Estados Unidos)
 Language_eo;Esperanto
-Language_es;Spanish
-Language_es-419;
-Language_et;Estonian
-Language_eu;Basque
-Language_fa;Persian
-Language_ff;Fulah
-Language_fi;Finnish
-Language_fil;
-Language_fj;Fijian
-Language_fo;Faroese
-Language_fr;French
-Language_fy;Frisian
-Language_ga;Irish
-Language_gd;Gaelic
-Language_gl;Galician
-Language_gn;Guarani
-Language_gu;Gujarati
+Language_es;Español
+Language_es-419;Español (América Latina)
+Language_et;Estoniano
+Language_eu;Éuscaro
+Language_fa;Persa
+Language_ff;Fula
+Language_fi;Finés
+Language_fil;Filipino
+Language_fj;Fixiano
+Language_fo;Feroés
+Language_fr;Francés
+Language_fy;Frisón
+Language_ga;Irlandés
+Language_gd;Gaélico escocés
+Language_gl;Galego
+Language_gn;Guaraní
+Language_gu;Guxarati
 Language_gv;Manx
 Language_ha;Hausa
-Language_he;Hebrew
+Language_he;Hebreo
 Language_hi;Hindi
 Language_ho;Hiri Motu
-Language_hr;Croatian
-Language_ht;Haitian
-Language_hu;Hungarian
-Language_hy;Armenian
-Language_hy-az;
+Language_hr;Croata
+Language_ht;Crioulo haitiano
+Language_hu;Húngaro
+Language_hy;Armenio
+Language_hy-az;Armenio (Acerbaixán)
 Language_hz;Herero
 Language_ia;Auxiliary Language Association
-Language_id;Indonesian
+Language_id;Indonesio
 Language_ie;Interlingue
 Language_ig;Igbo
-Language_ii;Sichuan Yi
+Language_ii;Yi sichuanés
 Language_ik;Inupiaq
-Language_Info;Language info
+Language_Info;Información do idioma
 Language_io;Ido
-Language_is;Icelandic
-Language_it;Italian
+Language_is;Islandés
+Language_it;Italiano
 Language_iu;Inuktitut
-Language_ja;Japanese
-Language_jv;Javanese
-Language_ka;Georgian
+Language_ja;Xaponés
+Language_jv;Xavanés
+Language_ka;Xeorxiano
 Language_kg;Kongo
 Language_ki;Kikuyu
 Language_kj;Kuanyama
-Language_kk;Kazakh
-Language_kl;Kalaallisut
+Language_kk;Kazako
+Language_kl;Groenlandés
 Language_km;Khmer
-Language_kn;Kannada
-Language_ko;Korean
+Language_kn;Kannará
+Language_ko;Coreano
 Language_kr;Kanuri
-Language_ks;Kashmiri
-Language_ku;Kurdish
+Language_ks;Caxemirés
+Language_ku;Kurdo
 Language_kv;Komi
-Language_kw;Cornish
-Language_ky;Kirghiz
-Language_la;Latin
-Language_lb;Luxembourgish
+Language_kw;Córnico
+Language_ky;Kirguiz
+Language_la;Latín
+Language_lb;Luxemburgués
 Language_lg;Ganda
-Language_li;Limburgish
+Language_li;Limburgués
 Language_ln;Lingala
-Language_lo;Lao
-Language_lt;Lithuanian
+Language_lo;Laosiano
+Language_lt;Lituano
 Language_lu;Luba-Katanga
-Language_lv;Latvian
-Language_mg;Malagasy
-Language_mh;Marshallese
-Language_mi;Maori
-Language_mis;
-Language_mk;Macedonian
-Language_ml;Malayalam
-Language_mn;Mongolian
-Language_mn-cn;
-Language_mo;Moldavian
-Language_More;
+Language_lv;Letón
+Language_mg;Malgaxe
+Language_mh;Marshalés
+Language_mi;Maorí
+Language_mis;Idiomas sen codificar
+Language_mk;Macedonio
+Language_ml;Malabar
+Language_mn;Mongol
+Language_mn-cn;Mongol (China)
+Language_mo;Moldavo
+Language_More;Idioma, máis información
 Language_mr;Marathi
-Language_ms;Malay
-Language_ms-bn;
-Language_mt;Maltese
+Language_ms;Malaio
+Language_ms-bn;Malaio (Brunei)
+Language_mt;Maltés
 Language_mul;Múltiples linguaxes
-Language_my;Burmese
-Language_na;Nauru
-Language_nb;Norwegian Bokmal
-Language_nd;Ndebele
-Language_ne;Nepali
+Language_my;Birmano
+Language_na;Nauruano
+Language_nb;Noruegués bokmål
+Language_nd;Ndebele do norte
+Language_ne;Nepalí
 Language_ng;Ndonga
-Language_nl;Dutch
-Language_nl-be;
-Language_nn;Norwegian Nynorsk
-Language_no;Norwegian
-Language_nr;Ndebele
-Language_nv;Navaho
+Language_nl;Neerlandés
+Language_nl-be;Flamengo
+Language_nn;Noruegués nynorsk
+Language_no;Noruegués
+Language_nr;Ndebele do sur
+Language_nv;Navajo
 Language_ny;Nyanja
-Language_oc;Occitan
+Language_oc;Occitano
 Language_oj;Ojibwa
 Language_om;Oromo
 Language_or;Oriya
-Language_os;Ossetic
-Language_pa;Panjabi
+Language_os;Ossetio
+Language_pa;Panxabí
 Language_pi;Pali
-Language_pl;Polish
-Language_ps;Pushto
-Language_pt;Portuguese
-Language_pt-br;
+Language_pl;Polaco
+Language_ps;Paxto
+Language_pt;Portugués
+Language_pt-br;Portugués (Brasil)
 Language_qu;Quechua
-Language_rm;Raeto-Romance
+Language_rm;Romanche
 Language_rn;Rundi
-Language_ro;Romanian
-Language_ru;Russian
-Language_rw;Kinyarwanda
-Language_sa;Sanskrit
-Language_sc;Sardinian
+Language_ro;Romanés
+Language_ru;Ruso
+Language_rw;Kiñaruanda
+Language_sa;Sánscrito
+Language_sc;Sardo
 Language_sd;Sindhi
-Language_se;Northern Sami
+Language_se;Saami setentrional
 Language_sg;Sango
-Language_si;Sinhala
-Language_sk;Slovak
-Language_sl;Slovenian
-Language_sm;Samoan
-Language_smi;
+Language_si;Cingalés
+Language_sk;Eslovaco
+Language_sl;Esloveno
+Language_sm;Samoano
+Language_smi;Linguas saami
 Language_sn;Shona
-Language_so;Somali
-Language_sq;Albanian
-Language_sr;Serbian
-Language_ss;Swati
-Language_st;Sotho
-Language_su;Sundanese
-Language_sv;Swedish
-Language_sw;Swahili
-Language_ta;Tamil
+Language_so;Somalí
+Language_sq;Albanés
+Language_sr;Serbio
+Language_ss;Suazi
+Language_st;Sesotho
+Language_su;Sundanés
+Language_sv;Sueco
+Language_sw;Suahili
+Language_ta;Támil
 Language_te;Telugu
-Language_tg;Tajik
-Language_th;Thai
-Language_ti;Tigrinya
-Language_tk;Turkmen
-Language_tl;Tagalog
+Language_tg;Taxico
+Language_th;Tailandés
+Language_ti;Tigriña
+Language_tk;Turkmeno
+Language_tl;Tagalo
 Language_tn;Tswana
-Language_to;Tonga
-Language_tr;Turkish
+Language_to;Tongano
+Language_tr;Turco
 Language_ts;Tsonga
-Language_tt;Tatar
+Language_tt;Tártaro
 Language_tw;Twi
-Language_ty;Tahitian
-Language_ug;Uighur
-Language_uk;Ukrainian
-Language_und;
-Language_ur;Urdu
-Language_uz;Uzbek
+Language_ty;Tahitiano
+Language_ug;Uigur
+Language_uk;Ucraíno
+Language_und;Indeterminado
+Language_ur;Urdú
+Language_uz;Uzbeko
 Language_ve;Venda
-Language_vi;Vietnamese
+Language_vi;Vietnamita
 Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
+Language_wa;Valón
+Language_wo;Wólof
 Language_xh;Xhosa
 Language_yi;Yiddish
-Language_yo;Yoruba
-Language_yue;
+Language_yo;Ioruba
+Language_yue;Cantonés
 Language_za;Zhuang
-Language_zh;Chinese
-Language_zh-cmn;
-Language_zh-CN;
-Language_zh-cn;
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
-Language_zh-tw;
-Language_zh-yue;
-Language_zu;Zulu
-Language_zxx;
-LanguageChanges;
-Languages;
+Language_zh;Chinés
+Language_zh-cmn;Mandarín
+Language_zh-CN;Chinés (China)
+Language_zh-cn;Chinés (China)
+Language_zh-Hans;Chinés (simplificado)
+Language_zh-Hant;Chinés (tradicional)
+Language_zh-TW;Chinés (Taiwán)
+Language_zh-tw;Chinés (Taiwán)
+Language_zh-yue;Cantonés
+Language_zu;Zulú
+Language_zxx;Sen contido lingüístico ou non aplicable
+LanguageChanges;Os cambios aplícanse despois de reiniciar a aplicación
+Languages;Idiomas
 LawRating;Valoración legal
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
+LegacyStreamDisplay;Mostrar información de compatibilidade cara atrás para pistas de audio HD/HE e de vídeo 3D/HDR
+LfeAttenuationKnown;Atenuación LFE coñecida
+LfeMixGain;Ganancia de mestura LFE
+lfeon;LFE activo
 Library;Bibliografía
-Lifetime_Subscribe_Button;
-Lightness;
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+Lifetime_Subscribe_Button;Subscrición de por vida por %PRICE%
+Lightness;Luminosidade
+Lines_Count;Número de liñas
+Lines_MaxCountPerEvent;Número máximo de liñas por evento
+LineUpStart;Inicio do line-up
+LinkedTo_Bed_Pos;N.º de bed
+LinkedTo_ChannelFormat_Pos;N.º de formato de canle
+LinkedTo_ComplementaryObject_Pos;N.º de obxecto complementario
+LinkedTo_Content_Pos;N.º de contido
+LinkedTo_Group_Pos;N.º de grupo
+LinkedTo_Object_Pos;N.º de obxecto
+LinkedTo_PackFormat_Pos;N.º de formato de paquete
+LinkedTo_SignalGroup_Pos;N.º de grupo de sinais
+LinkedTo_StreamFormat_Pos;N.º de formato de fluxo
+LinkedTo_Substream_Pos;N.º de subfluxo
+LinkedTo_TrackFormat_Pos;N.º de formato de pista
+LinkedTo_TrackUID_Pos;N.º de UID de pista
 List;Lista
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
+LongTermLoudness;Sonoridade a longo prazo
+LoRoCenterMixGain;Ganancia de mestura central LoRo
+LoRoSurroundMixGain;Ganancia de mestura surround LoRo
+Loudness_Anchor;Sonoridade de áncora
+Loudness_Anchor_Album;Sonoridade de áncora (álbum)
+Loudness_Count;Número de informacións de sonoridade
+Loudness_Count_Album;Número de informacións de sonoridade (álbum)
+Loudness_MaximumMomentary;Sonoridade momentánea máxima
+Loudness_MaximumMomentary_Album;Sonoridade momentánea máxima (álbum)
+Loudness_MaximumOfRange;Máximo do intervalo
+Loudness_MaximumOfRange_Album;Máximo do intervalo (álbum)
+Loudness_MaximumShortTerm;Sonoridade a curto prazo máxima
+Loudness_MaximumShortTerm_Album;Sonoridade a curto prazo máxima (álbum)
+Loudness_ProductionMixingLevel;Nivel de mestura de produción
+Loudness_ProductionMixingLevel_Album;Nivel de mestura de produción (álbum)
+Loudness_Program;Sonoridade do programa
+Loudness_Program_Album;Sonoridade do programa (álbum)
+Loudness_Range;Intervalo de sonoridade
+Loudness_Range_Album;Intervalo de sonoridade (álbum)
+Loudness_RoomType;Tipo de sala de produción
+Loudness_RoomType_Album;Tipo de sala de produción (álbum)
+LtRtCenterMixGain;Ganancia de mestura central LtRt
+LtRtSurroundMixGain;Ganancia de mestura surround LtRt
 Lyricist;Letrista
 Lyrics;Letra
-MacCreatedBy;
+MacCreatedBy;Interface gráfica creada por Max Pozdeev
 Mastered_Date;Data de edición
 MasteredBy;Editado por
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
-matrix_coefficients;
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+MasteringDisplay_ColorPrimaries;Cores primarias da pantalla de masterización
+MasteringDisplay_Luminance;Luminancia da pantalla de masterización
+Matrix_Channel(s);Codificación matricial, canle(s)
+Matrix_ChannelPositions;Codificación matricial, posicións da canle
+matrix_coefficients;Coeficientes da matriz
+matrix_coefficients_Source;Coeficientes da matriz (orixe)
+Matrix_Format;Codificación matricial, formato
+MaxCLL;Nivel máximo de luz do contido
+MaxFALL;Nivel máximo de luz media por fotograma
+MaxGain;Ganancia máxima
+MaximumMomentaryLoudness;Sonoridade momentánea máxima
+MaxTruePeak;Pico real máximo
 MD5;
-MD5_Unencoded;
+MD5_Unencoded;MD5 do contido sen codificar
 MediaInfo_About;Mostra información detallada\r\nsobre un arquivo multimedia:\r\nMatroska, OGG (incluíndo OGM)\r\nMPEG1 (incluíndo VCD)\r\nMPEG2 (incluíndo DVD e SVCD)\r\nMPEG4 (incluíndo Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (incluíndo WMV, WMA)\r\nMicrosoft RIFF (incluíndo AVI, WAV)\r\nformatos de son (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
-Menu stream(s);
+MediaInfo_About_About;MediaInfo v%MI_VERSION% usando MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;Sitio web de MediaInfo
+Menu stream(s);Pistas de menú
 Menu;Menú
-Menu_Codec_List;
+Menu_Codec_List;Codecs de menú
 Menu_Hint;Máis posibilidades
-Menu_No;
-MenuCount;
-MenuID;
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
-Minimize;
-MixType;
+Menu_No;Sen menú
+MenuCount;Nº de pistas de menú
+MenuID;ID do menú
+Metadata_Format;Formato dos metadatos
+Metadata_Format_Type;Tipo da trama de metadatos
+Metadata_MuxingMode;Modo de multiplexado dos metadatos
+Minimize;Minimizar
+MixType;Tipo de mestura
 mn; min
 Mood;Humor
 More;Máis info
 Movie;Nome da película
 ms; ms
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
-MusicBy;
-MuxingMode;
-MuxingMode_MoreInfo;
-MuxingMode_PackedBitstream;
+MultipleStream;Múltiples pistas
+MultiView_Count;Número de vistas
+MusicBy;Música de
+MuxingMode;Modo de multiplexado
+MuxingMode_MoreInfo;Modo de multiplexado, máis información
+MuxingMode_PackedBitstream;Bitstream empaquetado
 Name;Nome
 Nationality;Nacionalidade
-NetworkName;
+NetworkName;Nome da rede
 New;Novo
 Newest version;Buscar nova versión (require conexión a Internet)
-NewVersion_Menu;
-NewVersion_Question_Content;
-NewVersion_Question_Title;
-No;No
+NewVersion_Menu;Hai unha nova versión dispoñible
+NewVersion_Question_Content;Hai unha nova versión (v%Version%) dispoñible, queres descargala?
+NewVersion_Question_Title;Publicouse unha nova versión!
+No;Non
 Not yet;Aínda non dispoñible
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
-NumColors;
-Object;
-ObjectCount;
+NumberOfChannelFormats;Número de formatos de canle
+NumberOfContents;Número de contidos
+NumberOfDynamicObjects;Número de obxectos dinámicos
+NumberOfElementaryStreams;Número de fluxos elementais
+NumberOfObjects;Número de obxectos
+NumberOfPackFormats;Número de formatos de paquete
+NumberOfPresentations;Número de presentacións
+NumberOfProgrammes;Número de programas
+NumberOfStreamFormats;Número de formatos de fluxo
+NumberOfSubstreams;Número de subfluxos
+NumberOfTrackFormats;Número de formatos de pista
+NumberOfTrackUIDs;Número de UID de pista
+NumColors;Número de cores
+Object;Obxecto
+ObjectCount;Número de obxectos
 OK;OK
 One output file per input file;Un arquivo de saída por un de entrada
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;Só os campos con diferenzas
+OnlyIdentical;Só os campos idénticos
 Open;Abrir
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;Idioma dos subtítulos abertos
+OpenCaptionsPresent;Subtítulos abertos presentes
+OpenCaptionsType;Tipo de subtítulos abertos
+OpenFile;Abrindo arquivo(s) %INDEX% de %COUNT% ...
+OpenFileError;Non se pode abrir %FILE%
+OpenRecent;Abrir recentes
 Options;Opcións
 Options_Hint;Preferencias
 Original;Orixinal
-OriginalNetworkName;
-OriginalSourceForm;
-OriginalSourceMedium;
-OriginalSourceMedium_ID;
-Originator;
+OriginalNetworkName;Nome da rede orixinal
+OriginalSourceForm;Forma da fonte orixinal
+OriginalSourceMedium;Soporte da fonte orixinal
+OriginalSourceMedium_ID;ID no soporte da fonte orixinal
+Originator;Orixinador
 Other;Outro
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;Outro identificador
+OtherIdentifierType;Tipo do outro identificador
+OtherViews;Outras vistas
 Output format;Formato de saída
 Output;Saída
 OverallBitRate;BitRate total
-OverallBitRate_Maximum;
-OverallBitRate_Minimum;
-OverallBitRate_Mode;
-OverallBitRate_Nominal;
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Maximum;BitRate total máximo
+OverallBitRate_Minimum;BitRate total mínimo
+OverallBitRate_Mode;Tipo de BitRate total
+OverallBitRate_Nominal;BitRate total nominal
+OverallBitRate_Precision_Max;Precisión máxima do BitRate total
+OverallBitRate_Precision_Min;Precisión mínima do BitRate total
+PackageName;Nome do paquete
+PackFormat;Formato de paquete
 Part;Parte
 Part_Count;Total
-PartialParsing;
-PartNumber;
-PartTotal;
+PartialParsing;Análise parcial
+PartNumber;Número de parte
+PartTotal;Total de partes
 Performer;Realizador
 Period;Período
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;Información do filtro de fase de 90°
+Phase90FilterInfo2ch;Información do filtro de fase de 90°, 2 canles
 Phone;Teléfono
-PictureRatio;
+PictureRatio;Relación de aspecto da imaxe
 PixelAspectRatio;Pixel ratio
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;Pixel ratio da apertura limpa
 PixelAspectRatio_Original;Pixel ratio
 PlayCounter;Contador
 Played_Count;Nº de reproduccións
 Played_First_Date;Primeira reproducción
 Played_Last_Date;Última reproducción
 PlayTime;Duración
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;Categoría do podcast
+PortableHeadphones;Auriculares portátiles
+PortableSpeakers;Altofalantes portátiles
 Position;Posición
-Position_Cartesian;
-Position_Polar;
-Position_Total;
+Position_Cartesian;Posición (cartesiana)
+Position_Polar;Posición (polar)
+Position_Total;Total
 Preferences;Preferencias
-PreferredDownmix;
+PreferredDownmix;Downmix preferido
 Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+Premium_Feature;Función Premium de MediaInfo
+Premium_Summary;Funcións para subscritores Premium
+PreselectionLabel;Etiqueta de preselección
+Presentation;Presentación
+PresentationConfig;Configuración da presentación
+PresentationConfig_ContentClassifier;Configuración da presentación a partir dos clasificadores de contido
+PresentationID;ID da presentación
+PresentationLevel;Nivel da presentación
+PreviousDownmixType5ch;Tipo de downmix previo, 5 canles
+PreviousMixType2ch;Tipo de mestura previa, 2 canles
+PrimaryAudioLanguage;Idioma de audio principal
 Producer;Produtor
 ProductionDesigner;Diseñador
-ProductionNumber;
+ProductionNumber;Número de produción
 ProductionStudio;Estudo
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;Emprazamento de produto
+Program name;Nome do programa
+Programme;Programa
+ProgrammeHasText;O programa ten texto
+ProgrammeTextLanguage;Idioma do texto do programa
+ProgrammeTitle;Título do programa
 Publisher;Editor
 Purchased_Date;Data compra
-PurchaseInformation;
+PurchaseInformation;Información sobre a compra na aplicación
 Quote character;Carácter para citar
 RadioStation;Radio
 Rating;Valoración
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;Sonoridade corrixida en tempo real
 Recorded_Date;Data de grabación
 Recorded_Location;Lugar de grabación
-Reel;
+Reel;Bobina
 Released_Date;Data de distribución
 RemixedBy;Mesturado por
-RenderMode;
-Renew;
-ReplayGain_Gain;
-ReplayGain_Peak;
-Report;
-ReportBy;
+RenderMode;Modo de renderizado
+Renew;Renovar
+ReplayGain_Gain;Replay gain
+ReplayGain_Peak;Pico de replay gain
+Report;Informe
+ReportBy;Informado por
+ReportFontSize;Tamaño da letra dos informes:
+ReportFontSize_ExtraLarge;Extragrande
+ReportFontSize_ExtraSmall;Extrapequeno
+ReportFontSize_Large;Grande
+ReportFontSize_Normal;Normal
+ReportFontSize_Small;Pequeno
+ReportFontSize_VeryLarge;Moi grande
+ReportFont_VerySmall;Moi pequeno
 Resolution;Resolución
-RestoreLifetimeSubscription;
-Retry;
+RestoreLifetimeSubscription;Restaurar a subscrición de por vida
+Retry;Reintentar
 s;s
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
-SamplingCount;
-SamplingCount_Source;
+Sampled_Height;Alto mostreado
+Sampled_Width;Ancho mostreado
+SamplePeakLevel;Nivel de pico de mostra
+SamplePeakLevel_Album;Nivel de pico de mostra (álbum)
+SamplesPerFrame;Mostras por trama
+SamplingCount;Número de mostras
+SamplingCount_Source;Número de mostras da orixe
 SamplingRate;Ratio de mostraxe
 Save;Gardar
-ScanOrder;
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
-ScanType;
-ScanType_Original;
-ScanType_StoreMethod;
+ScanOrder;Orde de varrido
+ScanOrder_Original;Orde de varrido orixinal
+ScanOrder_Stored;Orde de varrido almacenada
+ScanOrder_StoredDisplayedInverted;Orde de varrido, orde almacenada/mostrada invertida
+ScanOrder_StoreMethod;Orde de varrido, método de almacenamento
+ScanType;Tipo de varrido
+ScanType_Original;Tipo de varrido orixinal
+ScanType_StoreMethod;Tipo de varrido, método de almacenamento
 ScreenplayBy;Guión de
-ScreenToCenter;
-ScreenToFront;
+ScreenToCenter;Pantalla a centro
+ScreenToFront;Pantalla a frontal
 Season;Tempada
-SecondaryAudioLanguage;
+SecondaryAudioLanguage;Idioma de audio secundario
 see below;ver abaixo
-Select your directory;
-SelectAll;
+Select your directory;Selecciona o teu directorio
+SelectAll;Seleccionar todo
 Send HeaderFile;Por favor envíame o arquivo de cabeceira aquí : http://sourceforge.net/projects/mediainfo/ (Bug section)
 Separator_Columns;Separador de columnas
 Separator_Lines;Separador de liñas
-SeriesTitle;
+SeriesTitle;Título da serie
 ServiceChannel;Canle
-ServiceKind;
+ServiceKind;Clase de servizo
 ServiceName;Nome
 ServiceProvider;Provedor
-Services;
+Services;Servizos
 ServiceType;Tipo
 Set;Configurar
 Set_Count;Establecer cantidade
@@ -1339,205 +1350,205 @@ Setup;Configuración
 Sharpness;Brillo
 Sheet (Complete);Folla (Completa)
 Sheet;Folla
-Shell extension, folder;
-Shell extension, separate instance;
+Shell extension, folder;Tamén para carpetas
+Shell extension, separate instance;Abrir cada elemento nunha instancia separada
 Shell extension;Shell extension (ao picar co botón dereito do rato aparecerá unha opción Media Info ...)
 Shell InfoTip;Shell InfoTip (no explorer, situa o rato sobre o arquivo para ver a información)
-ShimName;
-ShimVersion;
+ShimName;Nome do shim
+ShimVersion;Versión do shim
 Show menu;Mostrar menú
 Show toolbar;Mostrar barra de ferramentas
-Show;
-ShowAll;
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+Show;Mostrar:
+ShowAll;Mostrar todo
+ShowMore;Mostrar máis na saída, incluídos distintos formatos de tempo ou duración
+SignalGroup;Grupo de sinais
+SigningPresent;Lingua de signos presente
+SignLanguage;Lingua de signos
 Sort;Ordear por
-SoundCategory;
+SoundCategory;Categoría de son
 SoundEngineer;Enxeñeiro de son
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+Source;Orixe
+Source_Duration;Duración da orixe
+Source_FrameCount;Número de fotogramas da orixe
+Source_SamplingCount;Número de mostras da orixe
+Source_StreamSize;Tamaño da pista de orixe
+Source_StreamSize_Encoded;Tamaño da pista de orixe codificada
+SpokenSubtitles;Subtítulos falados
 Standard;Estándar
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;Alto almacenado
+StoreMethod_InterleavedFields;Campos intercalados
+StoreMethod_SeparatedFields;Campos separados
+StoreMethod_SeparatedFields_1;Campos separados (1 campo por bloque)
+StoreMethod_SeparatedFields_2;Campos separados (2 campos por bloque)
 Stream;Pista
 Stream_MoreInfo;Máis información sobre esta pista
 StreamCount;Pistas desta clase
-StreamFormat;
+StreamFormat;Formato de fluxo
 StreamID;ID pista
-streamIdentifier;
+streamIdentifier;Identificador da pista
 StreamKind;Clase de pista
-StreamKindID;
-StreamKindPos;
-StreamOrder;
-Streams;
-StreamSize;
-StreamSize_Demuxed;
-StreamSize_Encoded;
-StreamSize_Proportion;
+StreamKindID;Identificador da pista
+StreamKindPos;Identificador da pista
+StreamOrder;Orde da pista
+Streams;Pistas
+StreamSize;Tamaño da pista
+StreamSize_Demuxed;Tamaño da pista desmultiplexada
+StreamSize_Encoded;Tamaño da pista codificada
+StreamSize_Proportion;Proporción desta pista
 Subject;Asunto
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
+Subscribe;Subscribirse
+Subscribe_Button;Subscribirse (%PRICE% por un ano)
+Subscribe_Failed;Compra cancelada ou fallida
+Subscribe_Manage;Xestionar a subscrición
+Subscribe_Premium;Subscribirse ás funcións Premium
+Subscribe_Renew;Renovar a subscrición?
+Subscribe_Renew_Price;Renovar a subscrición (%PRICE% por un ano)
+Subscribe_Unaviable;Non se puideron obter os detalles da subscrición.
+Subscribe_Waiting;Compra á espera da aprobación dos pais
+Subscription_Active;Subscrición activa ata %DATE%
+Subscription_Android;Período de proba gratuíto de 3 días.
+Subscription_Ended;A túa subscrición acaba de rematar.
+Subscription_Expired;Subscrición caducada desde %DATE%
+Subscription_Lifetime;Detectouse unha subscrición de por vida
+Subscription_Thanks;Subscrición detectada. Grazas polo teu apoio!
+Substream;Subfluxo
 SubTrack;SubPista
-SubtstreamIdChannel;
+SubtstreamIdChannel;ID de inicio do subfluxo e índice de canle
 Summary;Sumario
 Supported formats;Formatos soportados
 Supported?;Soportado?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
+SupportUs;Apóianos. Consegue o tema escuro e máis funcións que están por chegar.
+SupportUs2;Apóianos subscribíndote e consegue funcións exclusivas.
+surmixlev;Nivel de mestura surround (surmixlev)
+SurroundAttenuationKnown;Atenuación surround coñecida
+SwitchGroup;Grupo de conmutación
 Synopsis;Sinopsis
 SystemId;Id do sistema
 Tagged_Application;Aplicación de etiquetado
 Tagged_Date;Data de etiqueta
-TargetDeviceConfig;
+TargetDeviceConfig;Configuración do dispositivo de destino
 Technician;Técnico
 TermsOfUse;Condicións de uso
-TertiaryAudioLanguage;
-TestContinuousFileNames;
+TertiaryAudioLanguage;Idioma de audio terciario
+TestContinuousFileNames;Detectar nomes de arquivo consecutivos
 Text - Custom;Texto - Personalizar
 Text (HTML);Texto (HTML)
 Text stream(s);Pistas(s) de texto
 Text streams;Pistas de texto
 Text;Texto
 Text_Codec_List;Codecs de texto
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;Formatos de texto
+Text_Format_WithHint_List;Formatos de texto (con indicacións)
+Text_Language_List;Idiomas de texto
 Text_No;Sen texto
 Text1;Primeira pista de texto
 Text2;Segunda pista de texto
 Text3;Terceira pista de texto
 TextCount;Nº pistas texto
-TextlessElementsExist;
+TextlessElementsExist;Existen elementos sen texto
 ThanksTo;Gracias a
 Thousands separator;Separador de millares
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
+TimeCode;Código de tempo
+TimeCode_FirstFrame;Código de tempo do primeiro fotograma
+TimeCode_LastFrame;Código de tempo do último fotograma
+TimeCode_MaxFrameNumber;Número máximo de fotograma nos códigos de tempo
+TimeCode_MaxFrameNumber_Theory;Número máximo teórico de fotograma nos códigos de tempo
+TimeCode_Settings;Axustes do código de tempo
+TimeCode_Source;Orixe do código de tempo
 TimeCode_Stripped;
-TimeStamp;
-TimeZone;
+TimeStamp;Marca de tempo
+TimeZone;Fuso horario
 Title;Título
 Title_More;Título, máis información
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;Catro superiores a dous superiores
+TopBackToFront;Superiores traseiros a frontal
+TopBackToSide;Superiores traseiros a lateral
+TopFrontToBack;Superiores frontais a traseiro
+TopFrontToFront;Superiores frontais a frontal
+TopFrontToSide;Superiores frontais a lateral
 Total;Total
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TotalNumberOfParts;Número total de partes
+TotalProgrammeDuration;Duración total do programa
+TraceLevel0;Nivel de traza - 0
+TraceLevel5;Nivel de traza - 5
+TraceLevel9;Nivel de traza - 9
+TraceLevel10;Nivel de traza - 10
 Track;Nome da pista
 Track_Count;Número de pistas
-TrackFormat;
-TrackIndex;
-TrackUID;
-transfer_characteristics;
-transfer_characteristics_Source;
-Translate_Reports;
+TrackFormat;Formato de pista
+TrackIndex;Índice da pista
+TrackUID;UID de pista
+transfer_characteristics;Características de transferencia
+transfer_characteristics_Source;Características de transferencia (orixe)
+Translate_Reports;Traducir os informes
 Translator;Tradutor
-Transport;
+Transport;Transporte
 Tree & Text;Árbore & Texto
 Tree;Árbore
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
-UniqueID;
+Trim_Center;Trim central
+Trim_Height;Trim de altura
+Trim_Surround;Trim surround
+TrimMode;Modo de trim
+TrimMode0i;Modo de trim para 2.0
+TrimMode1i;Modo de trim para 5.1
+TrimMode2i;Modo de trim para 7.1
+TrimMode3i;Modo de trim para 2.1.2
+TrimMode4i;Modo de trim para 5.1.2
+TrimMode5i;Modo de trim para 7.1.2
+TrimMode6i;Modo de trim para 2.1.4
+TrimMode7i;Modo de trim para 5.1.4
+TrimMode8i;Modo de trim para 7.1.4
+TruePeakLevel;Nivel de pico real
+TruePeakLevel_Album;Nivel de pico real (álbum)
+Type;Tipo
+Type_Composer;Compositor
+Type_Conductor;Director de orquestra
+Type_Cover;Carátula
+Type_Cover_Back;Carátula (traseira)
+Type_Cover_Media;Carátula (soporte)
+Type_DuringPerformance;Durante a actuación
+Type_DuringRecording;Durante a gravación
+Type_FileIcon;Icona do arquivo
+Type_FileIcon_32x32;Icona do arquivo (32x32)
+Type_Illustration;Ilustración
+Type_LeafletPage;Páxina do libreto
+Type_Lyricist;Letrista
+Type_Performer;Intérprete
+Type_Performer_Lead;Intérprete (principal)
+Type_PerformerLogo;Logotipo do intérprete
+Type_Picture;Imaxe
+Type_PublisherLogo;Logotipo do editor
+Type_RecordingLocation;Lugar de gravación
+Type_ScreenCapture;Captura de pantalla
+Type_Thumbnail;Miniatura
+TypeDefinition;Definición do tipo
+UniqueID;ID único
 UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID_Registry;Rexistro de Universal Ad ID
+UniversalAdID_Value;Valor de Universal Ad ID
 Unknown;Descoñecido
 Url;Url
-Value;
+Value;Valor
 Video stream(s);Pistas(s) de vídeo
 Video;Vídeo
 Video_Codec_List;Codecs de vídeo
 Video_Delay;Retraso do vídeo
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Format_List;Formatos de vídeo
+Video_Format_WithHint_List;Formatos de vídeo (con indicacións)
+Video_Language_List;Idiomas de vídeo
 Video_No;Sen vídeo
 Video0_Delay;Retraso do vídeo
 Video1;Primeira pista de vídeo
-Video2;
-Video3;
-VideoComments;
+Video2;Segunda pista de vídeo
+Video3;Terceira pista de vídeo
+VideoComments;Comentarios de vídeo
 VideoCount;Cantidade de pistas de vídeo
 View;Ver
 View_Hint;Cambia o modo de presentar a información
-Views;
+Views;Vistas
 Warning : more streams in the files;Atención : hai máis pistas nos arquivos
 Web;Web
-WebSite;
+WebSite;Sitio web
 WebSite_Audio;Vai ao sito web deste codec de audio
 WebSite_Audio_More;Visita a páxina (%Url%) para atopar este codec de audio
 WebSite_General;Vai ao sito web dun reproductor para este arquivo
@@ -1548,9 +1559,9 @@ WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Visita o sitio web deste codec de vídeo
 WebSite_Video_More;Vai a páxina (%Url%) para atopar este codec de vídeo
 Width;Ancho
-Width_CleanAperture;
-Width_Original;
-Window;
+Width_CleanAperture;Ancho da apertura limpa
+Width_Original;Ancho orixinal
+Window;Xanela
 WriteMe;Escríbeme
 WriteToTranslator;Escribe ao tradutor
 Written_Date;Escrito en data:
@@ -1558,7 +1569,7 @@ Written_Location;Escrito en:
 WrittenBy;Escrito por
 Yes;Si
 Your system;O teu sistema
-Your translation;
+Your translation;A túa tradución
 Zoom;
 ZZ_Automatic_Percent;51
 ZZ_AutomaticLanguage_Percent;56

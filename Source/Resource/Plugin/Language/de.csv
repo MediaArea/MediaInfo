@@ -19,9 +19,9 @@
  audio stream2; Audio-Streams
  audio stream3; Audio-Streams
  audio stream4;
- bit1; bit
- bit2; bits
- bit3; bits
+ bit1; Bit
+ bit2; Bit
+ bit3; Bit
  bit4;
  Bps; B/s
  bps; b/s
@@ -61,9 +61,9 @@
  fps2; FPS
  fps3; FPS
  fps4;
- frame1; frame
- frame2; frames
- frame3; frames
+ frame1; Frame
+ frame2; Frames
+ frame3; Frames
  frame4;
  GB; GB
  Gb; Gb
@@ -72,17 +72,17 @@
  GHz; GHz
  GiB; GiB
  GibiByte1; GibiBytes
- GibiByte2; GibiBytes
- GibiByte3; GibiBytes
+ GibiByte2; Gibibytes
+ GibiByte3; Gibibytes
  GibiByte4;
  GiBps; GiB/s
- GigaBit1; GigaBit
- GigaBit2; GigaBits
- GigaBit3; GigaBits
+ GigaBit1; Gigabit
+ GigaBit2; Gigabit
+ GigaBit3; Gigabit
  GigaBit4;
  GigaByte1; Gigabyte
- GigaByte2; GigaBytes
- GigaByte3; GigaBytes
+ GigaByte2; Gigabytes
+ GigaByte3; Gigabytes
  GigaByte4;
  hour1; Stunde
  hour2; Stunden
@@ -99,42 +99,42 @@
  Kbps; kb/s
  KHz; kHz
  KiB; KiB
- KibiBit1; KibiBit
- KibiBit2; KibiBits
- KibiBit3; KibiBits
+ KibiBit1; Kibibit
+ KibiBit2; Kibibit
+ KibiBit3; Kibibit
  KibiBit4;
- KibiByte1; KibiByte
- KibiByte2; KibiBytes
- KibiByte3; KibiBytes
+ KibiByte1; Kibibyte
+ KibiByte2; Kibibytes
+ KibiByte3; Kibibytes
  KibiByte4;
  KiBps; KiB/s
- KiloBit1; KiloBit
- KiloBit2; KiloBits
- KiloBit3; KiloBits
+ KiloBit1; Kilobit
+ KiloBit2; Kilobit
+ KiloBit3; Kilobit
  KiloBit4;
- KiloByte1; KiloByte
- KiloByte2; KiloBytes
- KiloByte3; KiloBytes
+ KiloByte1; Kilobyte
+ KiloByte2; Kilobytes
+ KiloByte3; Kilobytes
  KiloByte4;
  MB; MB
  Mb; Mb
  MBps; MebiBytes
  Mbps; Mb/s
- MebiBit1; MebiBit
- MebiBit2; MebiBits
- MebiBit3; MebiBits
+ MebiBit1; Mebibit
+ MebiBit2; Mebibit
+ MebiBit3; Mebibit
  MebiBit4;
- MebiByte1; MebiByte
- MebiByte2; MebiBytes
- MebiByte3; MebiBytes
+ MebiByte1; Mebibyte
+ MebiByte2; Mebibytes
+ MebiByte3; Mebibytes
  MebiByte4;
- MegaBit1; MegaBit
- MegaBit2; MegaBits
- MegaBit3; MegaBits
+ MegaBit1; Megabit
+ MegaBit2; Megabit
+ MegaBit3; Megabit
  MegaBit4;
- MegaByte1; MegaByte
- MegaByte2; MegaBytes
- MegaByte3; MegaBytes
+ MegaByte1; Megabyte
+ MegaByte2; Megabytes
+ MegaByte3; Megabytes
  MegaByte4;
  MHz; MHz
  MiB; MiB
@@ -196,7 +196,7 @@
 , ;, 
 : ;: 
 3D;3D
-3DType;3D Type
+3DType;3D-Typ
 5.1.2ch;5.1.2
 5.1.4ch;5.1.4
 5.1ch;5.1
@@ -241,7 +241,7 @@ App_Hide;MediaInfo ausblenden
 App_Quit;MediaInfo beenden
 Archival_Location;Aufbewahrungsort
 Arranger;Arrangeur
-ArtDirector;ArtDirector
+ArtDirector;Art Director
 AspectRatio;Bildseitenverhältnis
 AssistantDirector;Regie-Assistent
 AssociatedVideo_FrameRate;Zugehörige Video-Bildrate
@@ -428,7 +428,7 @@ DefaultView;Standardansicht:
 Delay;Verzögerung
 Delay_Source;Verzögerung (Quelle)
 Delay_Source_Container;Container
-Delay_Source_Stream;Raw stream
+Delay_Source_Stream;Rohdaten-Stream
 Delete;Löschen
 Description;Beschreibung
 Details;Details
@@ -539,7 +539,7 @@ FirstDisplay_Delay_Frames;Anzahl der Frames vor dem ersten Ereignis
 FirstDisplay_Type;Art des ersten Ereignisses
 FirstFrameOfAction;Erstes Handlungsbild
 FlatPanelTv;Flachbildfernseher
-FlowID;Flow ID
+FlowID;Flow-ID
 Folder (R);Ordner (R)
 Folder (R)_Hint;Ordner zum Analysieren auswählen (rekursiv mit allen Unterverzeichnissen)
 Folder (Recursively);Ordner (rekursiv)
@@ -621,7 +621,7 @@ Genre_008;Jazz
 Genre_009;Metal
 Genre_010;New Age
 Genre_011;Oldies
-Genre_012;Other
+Genre_012;Sonstige
 Genre_013;Pop
 Genre_014;R&B
 Genre_015;Rap
@@ -637,16 +637,16 @@ Genre_024;Soundtrack
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
-Genre_028;Vocal
+Genre_028;Gesang
 Genre_029;Jazz+Funk
 Genre_030;Fusion
 Genre_031;Trance
-Genre_032;Classical
+Genre_032;Klassik
 Genre_033;Instrumental
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
-Genre_037;Sound Clip
+Genre_036;Spiel
+Genre_037;Soundclip
 Genre_038;Gospel
 Genre_039;Noise
 Genre_040;Alt. Rock
@@ -654,29 +654,29 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
-Genre_046;Instrumental Pop
-Genre_047;Instrumental Rock
-Genre_048;Ethnic
+Genre_045;Meditativ
+Genre_046;Instrumental-Pop
+Genre_047;Instrumental-Rock
+Genre_048;Ethno
 Genre_049;Gothic
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronic
+Genre_052;Elektronisch
 Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
 Genre_057;Comedy
-Genre_058;Cult
+Genre_058;Kult
 Genre_059;Gangsta Rap
 Genre_060;Top 40
-Genre_061;Christian Rap
+Genre_061;Christlicher Rap
 Genre_062;Pop/Funk
 Genre_063;Jungle
 Genre_064;Native American
-Genre_065;Cabaret
+Genre_065;Kabarett
 Genre_066;New Wave
-Genre_067;Psychedelic
+Genre_067;Psychedelisch
 Genre_068;Rave
 Genre_069;Showtunes
 Genre_070;Trailer
@@ -691,13 +691,13 @@ Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;Volksmusik
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Keltisch
 Genre_089;Bluegrass
 Genre_090;Avantgarde
 Genre_091;Gothic Rock
@@ -706,16 +706,16 @@ Genre_093;Psychedelic Rock
 Genre_094;Symphonic Rock
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;Chor
 Genre_098;Easy Listening
-Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
+Genre_099;Akustik
+Genre_100;Humor
+Genre_101;Sprache
 Genre_102;Chanson
-Genre_103;Opera
-Genre_104;Chamber Music
-Genre_105;Sonata
-Genre_106;Symphony
+Genre_103;Oper
+Genre_104;Kammermusik
+Genre_105;Sonate
+Genre_106;Sinfonie
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
@@ -725,13 +725,13 @@ Genre_112;Club
 Genre_113;Tango
 Genre_114;Samba
 Genre_115;Folklore
-Genre_116;Ballad
-Genre_117;Power Ballad
+Genre_116;Ballade
+Genre_117;Power-Ballade
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
-Genre_120;Duet
+Genre_120;Duett
 Genre_121;Punk Rock
-Genre_122;Drum Solo
+Genre_122;Schlagzeugsolo
 Genre_123;A capella
 Genre_124;Euro-House
 Genre_125;Dance Hall
@@ -743,23 +743,23 @@ Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
 Genre_133;Afropunk
-Genre_134;Polsk Punk
+Genre_134;Polnischer Punk
 Genre_135;Beat
-Genre_136;Christian Gangsta Rap
+Genre_136;Christlicher Gangsta-Rap
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
-Genre_140;Contemporary Christian
-Genre_141;Christian Rock
+Genre_140;Zeitgenössische christliche Musik
+Genre_141;Christlicher Rock
 Genre_142;Merengue
 Genre_143;Salsa
 Genre_144;Thrash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;Abstract
+Genre_148;Abstrakt
 Genre_149;Art Rock
-Genre_150;Baroque
+Genre_150;Barock
 Genre_151;Bhangra
 Genre_152;Big Beat
 Genre_153;Breakbeat
@@ -767,11 +767,11 @@ Genre_154;Chillout
 Genre_155;Downtempo
 Genre_156;Dub
 Genre_157;EBM
-Genre_158;Eclectic
+Genre_158;Eklektisch
 Genre_159;Electro
 Genre_160;Electroclash
 Genre_161;Emo
-Genre_162;Experimental
+Genre_162;Experimentell
 Genre_163;Garage
 Genre_164;Global
 Genre_165;IDM
@@ -790,10 +790,10 @@ Genre_177;Psytrance
 Genre_178;Shoegaze
 Genre_179;Space Rock
 Genre_180;Trop Rock
-Genre_181;World Music
-Genre_182;Neoclassical
-Genre_183;Audiobook
-Genre_184;Audio Theatre
+Genre_181;Weltmusik
+Genre_182;Neoklassik
+Genre_183;Hörbuch
+Genre_184;Hörspiel
 Genre_185;Neue Deutsche Welle
 Genre_186;Podcast
 Genre_187;Indie Rock
@@ -801,6 +801,9 @@ Genre_188;G-Funk
 Genre_189;Dubstep
 Genre_190;Garage Rock
 Genre_191;Psybient
+Geolocation_Permission_Title;Zugriff auf Standortdaten
+Geolocation_Permission_Summary;Die Berechtigung „Fotos und Videos“ wird benötigt, um Standort-Metadaten aus Mediendateien zu lesen.
+Geolocation_Permission_Help;Um das Lesen von Standort-Metadaten zu aktivieren, führen Sie auf dem nächsten Bildschirm folgende Schritte aus:\n\n1. „Berechtigungen“ öffnen\n2. „Fotos und Videos“ auswählen\n3. „Zulassen“ wählen.
 Go to WebSite;Zur Webseite gehen
 Gop_OpenClosed;GOP (Offen/Geschlossen)
 Gop_OpenClosed_Closed;Geschlossen
@@ -907,7 +910,7 @@ Language_es-419;Spanisch (Lateinamerika)
 Language_et;Estnisch
 Language_eu;Baskisch
 Language_fa;Persisch
-Language_ff;Fulah
+Language_ff;Ful
 Language_fi;Finnisch
 Language_fil;Pilipino
 Language_fj;Fidschianisch
@@ -917,24 +920,24 @@ Language_fy;Friesisch
 Language_ga;Irisch
 Language_gd;Schottisches Gälisch
 Language_gl;Galicisch
-Language_gn;Guarani
+Language_gn;Guaraní
 Language_gu;Gudscharati
 Language_gv;Manx
-Language_ha;Hausa
+Language_ha;Haussa
 Language_he;Hebräisch
 Language_hi;Hindi
-Language_ho;Hiri Motu
+Language_ho;Hiri-Motu
 Language_hr;Kroatisch
 Language_ht;Haitianisch
 Language_hu;Ungarisch
 Language_hy;Armenisch
 Language_hy-az;Armenisch (Aserbaidschan)
 Language_hz;Herero
-Language_ia;Interlingua (International Auxiliary Language Association)
+Language_ia;Interlingua
 Language_id;Indonesisch
 Language_ie;Interlingue
 Language_ig;Ibo
-Language_ii;Sichuan Yi
+Language_ii;Yi
 Language_ik;Inupiak
 Language_Info;Informationen zur Sprache
 Language_io;Ido
@@ -946,7 +949,7 @@ Language_jv;Javanisch
 Language_ka;Georgisch
 Language_kg;Kongolesisch
 Language_ki;Kikuyu
-Language_kj;Kuanyama
+Language_kj;Kwanyama
 Language_kk;Kasachisch
 Language_kl;Grönländisch
 Language_km;Kambodschanisch
@@ -968,7 +971,7 @@ Language_lt;Litauisch
 Language_lu;Luba-Katanga
 Language_lv;Lettisch
 Language_mg;Madagassisch
-Language_mh;Marshallese
+Language_mh;Marshallesisch
 Language_mi;Maorisch
 Language_mis;Einzelne andere Sprachen
 Language_mk;Mazedonisch
@@ -1094,7 +1097,7 @@ LinkedTo_Object_Pos;Objekt #s
 LinkedTo_PackFormat_Pos;Pack-Format #s
 LinkedTo_SignalGroup_Pos;Signal-Gruppe #s
 LinkedTo_StreamFormat_Pos;Stream-Format #s
-LinkedTo_Substream_Pos;Substream #s
+LinkedTo_Substream_Pos;Sub-Stream #s
 LinkedTo_TrackFormat_Pos;Track-Format #s
 LinkedTo_TrackUID_Pos;Track-UID #s
 List;Liste
@@ -1294,6 +1297,14 @@ ReplayGain_Gain;Wiedergabe-Verstärkung
 ReplayGain_Peak;Wiedergabe-Verstärkung, Spitze
 Report;Bericht
 ReportBy;Bericht von
+ReportFontSize;Schriftgröße für die Berichte:
+ReportFontSize_ExtraLarge;Extra groß
+ReportFontSize_ExtraSmall;Extra klein
+ReportFontSize_Large;Groß
+ReportFontSize_Normal;Normal
+ReportFontSize_Small;Klein
+ReportFontSize_VeryLarge;Sehr groß
+ReportFont_VerySmall;Sehr klein
 Resolution;Auflösung
 RestoreLifetimeSubscription;Lebenslanges Abonnement wiederherstellen
 Retry;Erneut versuchen
@@ -1458,10 +1469,10 @@ TopFrontToSide;Obere vordere Kanäle zu seitlichen Kanälen
 Total;Gesamt
 TotalNumberOfParts;Gesamtzahl der Teile
 TotalProgrammeDuration;Gesamtprogrammdauer
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TraceLevel0;Trace-Level - 0
+TraceLevel5;Trace-Level - 5
+TraceLevel9;Trace-Level - 9
+TraceLevel10;Trace-Level - 10
 Track;Track-Name
 Track_Count;Anzahl der Tracks
 TrackFormat;Track-Format

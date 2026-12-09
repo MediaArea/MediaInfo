@@ -49,7 +49,7 @@
  day2; dias
  day3; dias
  day4;
- dB0;
+ dB0;0 dB
  dB1; dB
  dB2; dB
  dB3; dB
@@ -411,7 +411,7 @@ Cover_Description;Descrição da capa
 Cover_Mime;MIME da capa
 Cover_Type;Tipo de capa
 CoverData;Inclua imagens de capa em HTML, XML e JSON
-CreatedOn;
+CreatedOn;Criado em
 Cropped;Dimensões de corte
 Custom;Personalizado
 CustomDownmixTargets;Destinos de downmix personalizados
@@ -482,7 +482,7 @@ EditedBy;Editado por
 EditorialClassification;Classificação editorial
 ElementaryStream;Fluxo elementar
 ElementCount;Contagem de elementos
-EMail;E-Mail
+EMail;E-mail
 Enable FFmpeg plugin;Habilitar plugin FFmpeg
 Encoded_Application;Programa usado
 Encoded_Application_Name;Nome do aplicativo de gravação
@@ -632,8 +632,8 @@ Genre_019;Industrial
 Genre_020;Alternativo
 Genre_021;Ska
 Genre_022;Death Metal
-Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_023;Pegadinhas
+Genre_024;Trilha Sonora
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
@@ -645,8 +645,8 @@ Genre_032;Clássico
 Genre_033;Instrumental
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
-Genre_037;Sound Clip
+Genre_036;Jogo
+Genre_037;Clipe de Som
 Genre_038;Gospel
 Genre_039;Noise
 Genre_040;Rock Alternativo
@@ -654,11 +654,11 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
+Genre_045;Meditativo
 Genre_046;Pop Instrumental
 Genre_047;Rock Instrumental
-Genre_048;Ethnic
-Genre_049;Gothic
+Genre_048;Étnico
+Genre_049;Gótico
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
 Genre_052;Eletrônico
@@ -666,15 +666,15 @@ Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
+Genre_057;Comédia
 Genre_058;Cult
 Genre_059;Gangsta
 Genre_060;Top 40
-Genre_061;Christian Rap
+Genre_061;Rap Cristão
 Genre_062;Pop/Funk
 Genre_063;Jungle
-Genre_064;Native American
-Genre_065;Cabaret
+Genre_064;Nativo Americano
+Genre_065;Cabaré
 Genre_066;New Wave
 Genre_067;Psychadelic
 Genre_068;Rave
@@ -684,54 +684,54 @@ Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid Jazz
-Genre_075;Polka
-Genre_076;Retro
+Genre_075;Polca
+Genre_076;Retrô
 Genre_077;Musical
 Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;Folk Nacional
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebob
 Genre_086;Latino
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Celta
 Genre_089;Bluegrass
-Genre_090;Avantgarde
-Genre_091;Gothic Rock
+Genre_090;Vanguarda
+Genre_091;Rock Gótico
 Genre_092;Rock Progressivo
 Genre_093;Rock Psicodélico
 Genre_094;Rock Sinfônico
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;Coral
 Genre_098;Easy Listening
 Genre_099;Acústico
-Genre_100;Humour
-Genre_101;Speech
+Genre_100;Humor
+Genre_101;Fala
 Genre_102;Chanson
 Genre_103;Ópera
-Genre_104;Chamber Music
+Genre_104;Música de Câmara
 Genre_105;Sonata
 Genre_106;Sinfonia
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;Sátira
 Genre_111;Slow Jam
 Genre_112;Club
 Genre_113;Tango
 Genre_114;Samba
-Genre_115;Folklore
-Genre_116;Ballad
+Genre_115;Folclore
+Genre_116;Balada
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
 Genre_120;Dueto
 Genre_121;Punk Rock
-Genre_122;Drum Solo
+Genre_122;Solo de Bateria
 Genre_123;A capella
 Genre_124;Euro-House
 Genre_125;Dance Hall
@@ -745,21 +745,21 @@ Genre_132;Britpop
 Genre_133;Negerpunk
 Genre_134;Polsk Punk
 Genre_135;Beat
-Genre_136;Christian Gangsta Rap
+Genre_136;Gangsta Rap Cristão
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
-Genre_140;Contemporary Christian
-Genre_141;Christian Rock
+Genre_140;Cristão Contemporâneo
+Genre_141;Rock Cristão
 Genre_142;Merengue
 Genre_143;Salsa
 Genre_144;Trash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;Abstract
+Genre_148;Abstrato
 Genre_149;Art Rock
-Genre_150;Baroque
+Genre_150;Barroco
 Genre_151;Bhangra
 Genre_152;Big Beat
 Genre_153;Breakbeat
@@ -767,7 +767,7 @@ Genre_154;Chillout
 Genre_155;Downtempo
 Genre_156;Dub
 Genre_157;EBM
-Genre_158;Eclectic
+Genre_158;Eclético
 Genre_159;Electro
 Genre_160;Electroclash
 Genre_161;Emo
@@ -784,16 +784,16 @@ Genre_171;Lounge
 Genre_172;Math Rock
 Genre_173;New Romantic
 Genre_174;Nu-Breakz
-Genre_175;Post-Punk
-Genre_176;Post-Rock
+Genre_175;Pós-Punk
+Genre_176;Pós-Rock
 Genre_177;Psytrance
 Genre_178;Shoegaze
 Genre_179;Space Rock
 Genre_180;Trop Rock
 Genre_181;World Music
-Genre_182;Neoclassical
-Genre_183;Audiobook
-Genre_184;Audio Theatre
+Genre_182;Neoclássico
+Genre_183;Audiolivro
+Genre_184;Radioteatro
 Genre_185;Neue Deutsche Welle
 Genre_186;Podcast
 Genre_187;Indie Rock
@@ -871,15 +871,15 @@ Language_ak;Akan
 Language_am;Amárico
 Language_an;Aragonês
 Language_ar;Árabe
-Language_as;Assamese
+Language_as;Assamês
 Language_av;Avar
-Language_ay;Aymara
+Language_ay;Aimará
 Language_az;Azeri
 Language_ba;Bashkir
 Language_be;Bielorusso
 Language_bg;Búlgaro
-Language_bh;Bihari
-Language_bi;Bislama
+Language_bh;Biari
+Language_bi;Bislamá
 Language_bm;Bambara
 Language_bn;Bengali
 Language_bo;Tibetano
@@ -898,8 +898,8 @@ Language_cy;Galês
 Language_da;Dinamarquês
 Language_de;Alemão
 Language_dv;Divehi
-Language_dz;Dzongkha
-Language_ee;Ewe
+Language_dz;Dzonga
+Language_ee;Eve
 Language_el;Grego
 Language_en;Inglês
 Language_en-gb;Inglês (Grã-Bretanha)
@@ -910,10 +910,10 @@ Language_es-419;Espanhol (América Latina)
 Language_et;Estoniano
 Language_eu;Basco
 Language_fa;Persa
-Language_ff;Fulah
+Language_ff;Fula
 Language_fi;Finlandês
 Language_fil;Filipino
-Language_fj;Fijian
+Language_fj;Fijiano
 Language_fo;Feroês
 Language_fr;Francês
 Language_fy;Frísia
@@ -921,11 +921,11 @@ Language_ga;Irlandês
 Language_gd;Gaélico
 Language_gl;Galego
 Language_gn;Guarani
-Language_gu;Gujarati
+Language_gu;Guzerate
 Language_gv;Manx
-Language_ha;Hausa
+Language_ha;Hauçá
 Language_he;Hebreu
-Language_hi;Hindi
+Language_hi;Híndi
 Language_ho;Hiri Motu
 Language_hr;Croata
 Language_ht;Haitiano
@@ -938,7 +938,7 @@ Language_id;Indonésio
 Language_ie;Interlíngue
 Language_ig;Ibo
 Language_ii;Sichuan Yi
-Language_ik;Inupiaq
+Language_ik;Inupiaque
 Language_Info;Info do idioma
 Language_io;Ido
 Language_is;Islandês
@@ -947,26 +947,26 @@ Language_iu;Inuktitut
 Language_ja;Japonês
 Language_jv;Javanês
 Language_ka;Georgiano
-Language_kg;Kongo
-Language_ki;Kikuyu
-Language_kj;Kuanyama
+Language_kg;Congolês
+Language_ki;Quicuio
+Language_kj;Cuanhama
 Language_kk;Cazaque
-Language_kl;Kalaallisut
+Language_kl;Groenlandês
 Language_km;Khmer
-Language_kn;Kannada
+Language_kn;Canarim
 Language_ko;Coreano
-Language_kr;Kanuri
-Language_ks;Kashmiri
+Language_kr;Canúri
+Language_ks;Caxemira
 Language_ku;Curdo
 Language_kv;Komi
 Language_kw;Córnico
 Language_ky;Quirguistanês
 Language_la;Latim
 Language_lb;Luxemburguês
-Language_lg;Ganda
+Language_lg;Luganda
 Language_li;Limburguês
 Language_ln;Lingala
-Language_lo;Lao
+Language_lo;Laosiano
 Language_lt;Lituano
 Language_lu;Luba-Katanga
 Language_lv;Letão
@@ -980,44 +980,44 @@ Language_mn;Mongol
 Language_mn-cn;Mongol (China)
 Language_mo;Moldávio
 Language_More;Idioma, mais informações
-Language_mr;Marathi
+Language_mr;Marati
 Language_ms;Malaio
 Language_ms-bn;Malaio (Brunei)
 Language_mt;Maltês
 Language_mul;Múltiplos Idiomas
 Language_my;Birmanês
-Language_na;Nauru
+Language_na;Nauruano
 Language_nb;Norueguês
-Language_nd;Ndebele
-Language_ne;Nepali
-Language_ng;Ndonga
+Language_nd;Ndebele do Norte
+Language_ne;Nepalês
+Language_ng;Dongo
 Language_nl;Holandês
 Language_nl-be;Holandês (Bélgica)
 Language_nn;Norueguês Nynorsk
 Language_no;Norueguês
-Language_nr;Ndebele
-Language_nv;Navaho
-Language_ny;Nyanja
+Language_nr;Ndebele do Sul
+Language_nv;Navajo
+Language_ny;Nianja
 Language_oc;Occitano
-Language_oj;Ojibwa
+Language_oj;Ojíbua
 Language_om;Oromo
-Language_or;Oriya
+Language_or;Oriá
 Language_os;Osseto
 Language_pa;Panjabi
-Language_pi;Pali
+Language_pi;Páli
 Language_pl;Polonês
 Language_ps;Pachto
 Language_pt;Português
 Language_pt-br;Português (Brazil)
-Language_qu;Quechua
+Language_qu;Quíchua
 Language_rm;Reto-Romance
 Language_rn;Rundi
 Language_ro;Romeno
 Language_ru;Russo
-Language_rw;Kinyarwanda
+Language_rw;Quiniaruanda
 Language_sa;Sânscrito
 Language_sc;Sardo
-Language_sd;Sindhi
+Language_sd;Sindi
 Language_se;Sami do Norte
 Language_sg;Sango
 Language_si;Cingalês
@@ -1025,27 +1025,27 @@ Language_sk;Eslovaco
 Language_sl;Esloveno
 Language_sm;Samoano
 Language_smi;Sami
-Language_sn;Shona
+Language_sn;Xona
 Language_so;Somali
 Language_sq;Albanês
 Language_sr;Sérvio
-Language_ss;Swati
-Language_st;Sotho
+Language_ss;Suázi
+Language_st;Soto do Sul
 Language_su;Sundanês
 Language_sv;Sueco
 Language_sw;Suaíli
-Language_ta;Tamil
-Language_te;Telugu
+Language_ta;Tâmil
+Language_te;Télugo
 Language_tg;Tadjique
 Language_th;Tailandês
-Language_ti;Tigrinya
+Language_ti;Tigrínia
 Language_tk;Turcomano
 Language_tl;Tagalo
 Language_tn;Tswana
-Language_to;Tonga
+Language_to;Tonganês
 Language_tr;Turco
 Language_ts;Tsonga
-Language_tt;Tatar
+Language_tt;Tártaro
 Language_tw;Twi
 Language_ty;Taitiano
 Language_ug;Uigure
@@ -1055,9 +1055,9 @@ Language_ur;Urdu
 Language_uz;Uzbeque
 Language_ve;Venda
 Language_vi;Vietnamita
-Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
+Language_vo;Volapuque
+Language_wa;Valão
+Language_wo;Uolofe
 Language_xh;Xhosa
 Language_yi;Iídiche
 Language_yo;Iorubá
@@ -1297,6 +1297,14 @@ ReplayGain_Gain;Replay gain
 ReplayGain_Peak;Pico do replay gain
 Report;Reportar
 ReportBy;Reportado por
+ReportFontSize;Tamanho da fonte dos relatórios:
+ReportFontSize_ExtraLarge;Extragrande
+ReportFontSize_ExtraSmall;Extrapequeno
+ReportFontSize_Large;Grande
+ReportFontSize_Normal;Normal
+ReportFontSize_Small;Pequeno
+ReportFontSize_VeryLarge;Muito grande
+ReportFont_VerySmall;Muito pequeno
 Resolution;Resolução
 RestoreLifetimeSubscription;Restaurar assinatura vitalícia
 Retry;Tentar de novo
@@ -1519,7 +1527,7 @@ UniversalAdID;ID Universal de Anúncios
 UniversalAdID_Registry;Registro do ID Universal de Anúncios
 UniversalAdID_Value;Valor do ID Universal de Anúncios
 Unknown;Desconhecido
-Url;Url
+Url;URL
 Value;Valor
 Video stream(s);Fluxo(s) de vídeo
 Video;Vídeo

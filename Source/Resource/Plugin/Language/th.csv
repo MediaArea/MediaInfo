@@ -41,18 +41,18 @@
  chapters stream2; เชฟเตอร์สตรีม
  chapters stream3; เชฟเตอร์สตรีม
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; อักขระ
+ character2; อักขระ
+ character3; อักขระ
  character4;
  day1; วัน
  day2; วัน
  day3; วัน
  day4;
- dB0;
- dB1;
- dB2;
- dB3;
+ dB0;0 dB
+ dB1; dB
+ dB2; dB
+ dB3; dB
  file1; ไฟล์
  file2; ไฟล์
  file3; ไฟล์
@@ -61,9 +61,9 @@
  fps2; fps
  fps3; fps
  fps4;
- frame1;
- frame2;
- frame3;
+ frame1; เฟรม
+ frame2; เฟรม
+ frame3; เฟรม
  frame4;
  GB; GB
  Gb; Gb
@@ -99,13 +99,13 @@
  Kbps; Kbps
  KHz; KHz
  KiB; KiB
- KibiBit1; KibiBit
- KibiBit2; KibiBits
- KibiBit3; KibiBits
+ KibiBit1; คิบิบิต
+ KibiBit2; คิบิบิต
+ KibiBit3; คิบิบิต
  KibiBit4;
- KibiByte1; KibiByte
- KibiByte2; KibiBytes
- KibiByte3; KibiBytes
+ KibiByte1; คิบิไบต์
+ KibiByte2; คิบิไบต์
+ KibiByte3; คิบิไบต์
  KibiByte4;
  KiBps; KiBps
  KiloBit1; กิโลบิต
@@ -120,13 +120,13 @@
  Mb; Mb
  MBps; MebiBytes
  Mbps; Mbps
- MebiBit1; MebiBit
- MebiBit2; MebiBits
- MebiBit3; MebiBits
+ MebiBit1; เมบิบิต
+ MebiBit2; เมบิบิต
+ MebiBit3; เมบิบิต
  MebiBit4;
- MebiByte1; MebiByte
- MebiByte2; MebiBytes
- MebiByte3; MebiBytes
+ MebiByte1; เมบิไบต์
+ MebiByte2; เมบิไบต์
+ MebiByte3; เมบิไบต์
  MebiByte4;
  MegaBit1; เมกะบิต
  MegaBit2; เมกะบิต
@@ -152,9 +152,9 @@
  month2; เดือน
  month3; เดือน
  month4;
- object1;
- object2;
- object3;
+ object1; ออบเจ็กต์
+ object2; ออบเจ็กต์
+ object3; ออบเจ็กต์
  object4;
  pixel1; พิกเซล
  pixel2; พิกเซล
@@ -164,26 +164,26 @@
  second2; วินาที
  second3; วินาที
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; สไลซ์ต่อเฟรม
+ slice per frame2; สไลซ์ต่อเฟรม
+ slice per frame3; สไลซ์ต่อเฟรม
  slice per frame4;
  text stream1; สตรีมข้อความ
  text stream2; สตรีมข้อความ
  text stream3; สตรีมข้อความ
  text stream4;
- video frames1;
- video frames2;
- video frames3;
+ video frames1; เฟรมวีดีโอ
+ video frames2; เฟรมวีดีโอ
+ video frames3; เฟรมวีดีโอ
  video frames4;
  video stream1; สตรีมวีดีโอ
  video stream2; สตรีมวีดีโอ
  video stream3; สตรีมวีดีโอ
  video stream4;
- warppoint0;
- warppoint1;
- warppoint2;
- warppoint3;
+ warppoint0;ไม่มี warppoint
+ warppoint1; warppoint
+ warppoint2; warppoint
+ warppoint3; warppoint
  warppoint4;
  week1; สัปดาห์
  week2; สัปดาห์
@@ -196,126 +196,126 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;ชนิด 3D
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;โหมดการแปลง EIA-608
 7.1.2ch;
 7.1ch;
 About;เกี่ยวกับ
 About_Hint;วิธีติดต่อฉันและค้นหาเวอร์ชันล่าสุด
-AC3_Metadata;
-Accompaniment;Accompaniment
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
+AC3_Metadata;เมตาดาต้า AC-3
+Accompaniment;ดนตรีบรรเลงประกอบ
+acmod;โหมด AC-3 (acmod)
+Active_DisplayAspectRatio;อัตราการแสดงผลของพื้นที่ภาพจริง
+Active_Height;ความสูงของพื้นที่ภาพจริง
+Active_Width;ความกว้างของพื้นที่ภาพจริง
 ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+ActiveFormatDescription_MuxingMode;Active Format Description, โหมด Muxing
 Actor;นักแสดง
-Actor_Character;Character played
-Add creation date to text output;
-Add version to text output;
-Added_Date;
+Actor_Character;ตัวละครที่รับบท
+Add creation date to text output;เพิ่มวันที่สร้างลงในผลลัพธ์แบบข้อความ
+Add version to text output;เพิ่มเวอร์ชันลงในผลลัพธ์แบบข้อความ
+Added_Date;วันที่เพิ่ม
 Address;ที่อยู่
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;รหัสประจำตัว Ad-ID
+ADM: Show ChannelFormats;ADM: แสดง ChannelFormats
+ADM: Show TrackUIDs;ADM: แสดง TrackUIDs
+AdmProfile;โพรไฟล์ ADM
+Advanced mode -->;โหมดขั้นสูง -->
 Advanced mode;โหมดขั้นสูง
 Advanced;ขั้นสูง
 Album;อัลบั้ม
-Album_ReplayGain_Gain;
-Album_ReplayGain_Peak;
-Alignment;
-Alignment_Aligned;
-Alignment_Split;
+Album_ReplayGain_Gain;Replay gain ของอัลบั้ม
+Album_ReplayGain_Peak;ค่าพีค Replay gain ของอัลบั้ม
+Alignment;การจัดแนว
+Alignment_Aligned;จัดแนวตรงกับอินเตอร์ลีฟ
+Alignment_Split;แบ่งข้ามอินเตอร์ลีฟ
 All;ทั้งหมด
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
+AllFields;ฟิลด์ทั้งหมด
+AlternateGroup;กลุ่มทางเลือก
+AnalyzeServicesMenu;วิเคราะห์ด้วย MediaInfo
 App_About;เกี่ยวกับMediaInfo
 App_Hide;ซ่อนMediaInfo
 App_Quit;ออกจากMediaInfo
-Archival_Location;Archival location
-Arranger;Arranger
+Archival_Location;สถานที่จัดเก็บ
+Arranger;ผู้เรียบเรียงเสียงประสาน
 ArtDirector;ผู้กำกับศิลป์
 AspectRatio;อัตราการแสดง
 AssistantDirector;ผู้ช่วยผู้กำกับ
-AssociatedVideo_FrameRate;
+AssociatedVideo_FrameRate;เฟรมเรตของวีดีโอที่เกี่ยวข้อง
 At least one file;(คุณต้องเปิดอย่างน้อยหนึ่งไฟล์)
 at;ที่
-Attachments;
+Attachments;ไฟล์แนบ
 Audio stream(s);สตรีมเสียง
 Audio;เสียง
-Audio_Channels_Total;
+Audio_Channels_Total;จำนวนช่องเสียงทั้งหมด
 Audio_Codec_List;codecs เสียง
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;รูปแบบเสียง
+Audio_Format_WithHint_List;รูปแบบเสียง (พร้อมคำแนะนำ)
+Audio_Language_List;ภาษาของเสียง
 Audio_No;ไม่มีเสียง
 Audio1;สตรีมเสียงแรก
 Audio2;สตรีมเสียงที่สอง
-Audio3;
-AudioComments;
+Audio3;สตรีมเสียงที่สาม
+AudioComments;คอมเมนต์เสียง
 AudioCount;จำนวนของสตรีมเสียง
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;เสียงบรรยายภาพ
+AudioDescriptionPresent;มีเสียงบรรยายภาพ
+AudioDescriptionType;ชนิดของเสียงบรรยายภาพ
+AudioLoudnessStandard;มาตรฐานความดังของเสียง
+AudioRenderingIndication;ข้อบ่งชี้การเรนเดอร์เสียง
+AudioSceneInfoID;รหัสประจำตัวข้อมูลฉากเสียง
+AudioTrackLayout;การจัดวางแทร็กเสียง
 Author;ผู้เขียน
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
+Back4ToBack2;ช่องหลัง 4 ช่องเป็น 2 ช่อง
+Balance_FrontBackListener;สมดุลหน้า/หลังของผู้ฟัง
+Balance_FrontBackOverheadFloor;สมดุลหน้า/หลังของเหนือศีรษะ/พื้น
 BarCode;บาร์โค้ด
 Basic;พื้นฐาน
 Basic_Note;หมายเหตุ : สำหรับข้อมูลเพิ่มเติมเกี่ยวกับไฟล์นี้, คุณต้องเลือกการแสดงแบบอื่นๆ (ชีต, Tree...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;การกำหนดค่าช่อง bed
+BedChannelCount;จำนวนช่อง bed
+BinauralRenderMode;โหมดเรนเดอร์แบบไบนอรัล
+BitDepth;ความลึกบิต
+BitDepth_Detected;ความลึกบิตที่ตรวจพบ
+BitDepth_Stored;ความลึกบิตที่จัดเก็บ
 BitRate;บิตเรต
-BitRate_Encoded;
+BitRate_Encoded;บิตเรตที่เข้ารหัส
 BitRate_Maximum;บิตเรตสูงสุด
 BitRate_Minimum;บิตเรตต่ำสุด
 BitRate_Mode;บิตเรตโหมด
-BitRate_Mode_CBR;
-BitRate_Mode_VBR;
-BitRate_Nominal;Nominal bit rate
+BitRate_Mode_CBR;คงที่
+BitRate_Mode_VBR;แปรผัน
+BitRate_Nominal;บิตเรต Nominal
 Bits-(Pixel*Frame);บิต/(พิกเซล*เฟรม)
-BitstreamLevel;
+BitstreamLevel;ระดับบิตสตรีม
 Bring All to Front;นำทั้งหมดมาด้านหน้า
-bsid;
-BufferSize;
+bsid;รหัสประจำตัวบิตสตรีม (bsid)
+BufferSize;ขนาดบัฟเฟอร์
 Cancel;ยกเลิก
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;ชื่อบริการคำบรรยายแทนเสียง
+CatalogNumber;หมายเลขแค็ตตาล็อก
 Channel(s);ช่อง
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;ช่องต้นฉบับ
+ChannelCoded;ช่องที่เข้ารหัส
+ChannelConfiguration;การกำหนดค่าช่อง
+ChannelFormat;รูปแบบช่อง
+ChannelLayout;การจัดวางช่อง
+ChannelLayout_Original;การจัดวางช่องต้นฉบับ
+ChannelMode;โหมดช่อง
 ChannelPositions;ตำแหน่งช่อง
-ChannelPositions_Original;
+ChannelPositions_Original;ตำแหน่งช่องต้นฉบับ
 Chapter(s);เชฟเตอร์
 Chapters stream(s);เชฟเตอร์สตรีม
 Chapters;เชฟเตอร์
 Chapters_Codec_List;เชฟเตอร์ Codecs
 Chapters_No;ไม่มีเชฟเตอร์
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;เริ่มต้น
+Chapters_Pos_End;สิ้นสุด
 ChaptersCount;จำนวนของสตรีมเชฟเตอร์
-CharacterSet;
+CharacterSet;ชุดอักขระ
 CheckNewVersion;ตรวจสอบรุ่นใหม่
 Choose custom sheet;เลือกชีตที่คุณต้องการ
 Choose custom text;เลือกข้อความที่คุณต้องการ
@@ -324,20 +324,20 @@ Choose export format;เลือกรูปแบบผลลัพธ์ท�
 Choose file(s);เลือกไฟล์ที่จะเปิด
 Choose filename;เลือกชื่อไฟล์ที่คุณต้องการ
 Choose language;เลือกภาษาที่คุณต้องการ
-Choreographer;Choreographer
+Choreographer;นักออกแบบท่าเต้น
 Chroma;Chroma
 ChromaSubsampling;
-Classifier;
-ClearList;
+Classifier;ตัวจำแนกเนื้อหา
+ClearList;ล้างรายการ
 Close all before open;ปิดทั้งหมดก่อนเปิด
 Close;ปิด
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
+CloseAll;ปิดไฟล์ทั้งหมด
+ClosedCaptionsLanguage;ภาษาของคำบรรยายแทนเสียงแบบปิด
+ClosedCaptionsPresent;มีคำบรรยายแทนเสียงแบบปิด
+ClosedCaptionsType;ชนิดของคำบรรยายแทนเสียงแบบปิด
+CloseFile;ปิดไฟล์
 CloseWindow;ปิดหน้าต่าง
-cmixlev;
+cmixlev;ระดับมิกซ์ช่องกลาง (cmixlev)
 Codec;Codec
 Codec_Description;รายละเอียด Codec
 Codec_Info;รายละเอียดของ codec
@@ -356,205 +356,205 @@ Codec_Settings_PacketBitStream;ตั้งค่า Codec, Packet bitstream
 Codec_Settings_QPel;ตั้งค่า Codec, QPel
 Codec_Settings_Sign;ตั้งค่า Codec, Sign
 Codec_Url;เว็บลิงค์ของ codec
-CodecConfigurationBox;
+CodecConfigurationBox;กล่องการกำหนดค่า Codec
 CodecID;รหัสประจำตัว Codec
-CodecID_Description;
-CoDirector;
-Collection;Collection
+CodecID_Description;รายละเอียดของ Codec
+CoDirector;ผู้กำกับร่วม
+Collection;คอลเลกชัน
 Colorimetry;
-ColorSpace;
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
-colour_primaries;
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+ColorSpace;ปริภูมิสี
+ColorTheme;ธีม
+ColorTheme_Dark;มืด
+ColorTheme_Light;สว่าง
+ColorTheme_System;ใช้การตั้งค่าของระบบ
+colour_description_present;มีคำอธิบายสี
+colour_description_present_Source;มีคำอธิบายสี (แหล่งที่มา)
+colour_primaries;สีปฐมภูมิ
+colour_primaries_Source;สีปฐมภูมิ (แหล่งที่มา)
+colour_range;ช่วงสี
+colour_range_Source;ช่วงสี (แหล่งที่มา)
 Comment;คอมเมนต์
-CommissionedBy;Commissioned by
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+CommissionedBy;ว่าจ้างโดย
+Compare;เปรียบเทียบ
+CompareView;มุมมองเปรียบเทียบ (ฟีเจอร์พรีเมียม)
+Compilation;อัลบั้มรวมเพลง
+ComplementaryObject;ออบเจ็กต์เสริม
 CompleteName;ชื่อเต็ม
-CompletionDate;
-ComplexityIndex;
+CompletionDate;วันที่เสร็จสมบูรณ์
+ComplexityIndex;ดัชนีความซับซ้อน
 Composer;ผู้เรียบเรียง
-Compression_Mode;
-Compression_Mode_Lossless;
-Compression_Mode_Lossy;
-Compression_Ratio;
-comprprof;
+Compression_Mode;โหมดการบีบอัด
+Compression_Mode_Lossless;ไม่สูญเสียข้อมูล
+Compression_Mode_Lossy;สูญเสียข้อมูล
+Compression_Ratio;อัตราส่วนการบีบอัด
+comprprof;โพรไฟล์ RF (compr)
 Conductor;ผู้อำนวยเพลง
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+ConformanceCheck;การตรวจสอบความสอดคล้อง
+ConformanceErrors;ข้อผิดพลาดด้านความสอดคล้อง
+ConformanceInfos;ข้อมูลด้านความสอดคล้อง
+ConformanceWarnings;คำเตือนด้านความสอดคล้อง
+ContactEmail;อีเมลติดต่อ
+ContactTelephoneNumber;หมายเลขโทรศัพท์ติดต่อ
 Container and general information;ตัวบรรจุและข้อมูลทั่วไป
-Content;
+Content;เนื้อหา
 ContentType;ชนิดที่บรรจุ
 CoProducer;ผู้อำนวยการสร้างร่วม
 Copy;คัดลอก
 Copyright;ลิขสิทธิ์
-CopyrightYear;
+CopyrightYear;ปีลิขสิทธิ์
 CostumeDesigner;ผู้ออกแบบเครื่องแต่งกาย
-Count;Count
+Count;จำนวน
 Country;ประเทศ
-Cover;Cover
-Cover_Datas;Cover datas
-Cover_Description;
-Cover_Mime;
-Cover_Type;
-CoverData;
-CreatedOn;
-Cropped;
+Cover;ปก
+Cover_Datas;ข้อมูลปก
+Cover_Description;รายละเอียดปก
+Cover_Mime;MIME ของปก
+Cover_Type;ชนิดของปก
+CoverData;รวมภาพปกใน HTML, XML และ JSON
+CreatedOn;สร้างเมื่อ
+Cropped;ขนาดการครอบตัด
 Custom;กำหนดเอง
-CustomDownmixTargets;
+CustomDownmixTargets;เป้าหมายดาวน์มิกซ์แบบกำหนดเอง
 Customize;กำหนดเอง
-DarkMode;
+DarkMode;โหมดมืด
 Date;วันที่
 Debug;ดีบั๊ก
 Decimal point;จุดทศนิยม
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
-Delay;Delay
-Delay_Source;
-Delay_Source_Container;
-Delay_Source_Stream;
+Default translation;คำแปลเริ่มต้น
+Default;ค่าเริ่มต้น
+Default_Setting;ค่าเริ่มต้นของระบบ
+DefaultTargetDeviceConfig;การกำหนดค่าอุปกรณ์เป้าหมายเริ่มต้น
+DefaultView;มุมมองเริ่มต้น:
+Delay;ดีเลย์
+Delay_Source;ดีเลย์, แหล่งที่มา
+Delay_Source_Container;ตัวบรรจุ
+Delay_Source_Stream;สตรีมดิบ
 Delete;ลบ
 Description;รายละเอียด
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
-Digitized_Date;Digitized date
-Dimensions;
+dialnorm;การปรับระดับเสียงบทสนทนา
+dialnorm_Average;การปรับระดับเสียงบทสนทนา, เฉลี่ย
+dialnorm_Count;จำนวนการปรับระดับเสียงบทสนทนา
+dialnorm_Maximum;การปรับระดับเสียงบทสนทนา, สูงสุด
+dialnorm_Minimum;การปรับระดับเสียงบทสนทนา, ต่ำสุด
+DialogueCorrected;ปรับแก้ตามบทสนทนาแล้ว
+DialogueEnhancement;การเพิ่มความชัดของบทสนทนา
+DialogueNormalization;การปรับระดับเสียงบทสนทนา
+Digitized_Date;วันที่แปลงเป็นดิจิทัล
+Dimensions;ขนาด
 Director;ผู้กำกับการแสดง
 DirectorOfPhotography;ผู้กำกับการถ่ายภาพ
-Disabled;
+Disabled;ปิดใช้งาน
 DisplayAspectRatio;อัตราการแสดงผล
-DisplayAspectRatio_CleanAperture;
-DisplayAspectRatio_Original;
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayAspectRatio_CleanAperture;อัตราการแสดงผลของ Clean aperture
+DisplayAspectRatio_Original;อัตราการแสดงผลต้นฉบับ
+DisplayCaptions;การจัดการสตรีม 608/708:
+DisplayCaptions_Command;เมื่อตรวจพบเนื้อหาหรือคำสั่ง
+DisplayCaptions_Content;เมื่อตรวจพบเนื้อหา
+DisplayCaptions_Stream;แม้ไม่พบเนื้อหาหรือคำสั่ง
 DistributedBy;เผยแพร่โดย
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;ผู้จัดจำหน่าย
+Documents;เอกสาร
+Dolby_Atmos_Metadata;เมตาดาต้า Dolby Atmos
 DolbyAtmos;
 Donate;บริจาค
-DotsPerInch;
-DownloadFile;
-DownloadFileError;
-Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+DotsPerInch;จุดต่อนิ้ว
+DownloadFile;กำลังดาวน์โหลดไฟล์ที่ %INDEX% จาก %COUNT% ...
+DownloadFileError;ไม่สามารถดาวน์โหลด %FILE%
+Downmix;ดาวน์มิกซ์
+Downmix_5.1.x;ดาวน์มิกซ์ 5.1 และ 5.1.x
+Downmix_5to2;ดาวน์มิกซ์ 5.1 เป็น 2.0
+DrcSets_Count;จำนวนชุด DRC
+DrcSets_Effects;ชนิดเอฟเฟกต์ DRC
 Duration;ระยะเวลา
-Duration_End;
-Duration_End_Command;
-Duration_Source;
-Duration_Start;
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_End;เวลาสิ้นสุด
+Duration_End_Command;เวลาสิ้นสุด (คำสั่ง)
+Duration_Source;แหล่งที่มาของระยะเวลา
+Duration_Start;เวลาเริ่มต้น
+Duration_Start_Command;เวลาเริ่มต้น (คำสั่ง)
+Duration_Start2End;ระยะเวลาของเนื้อหาที่มองเห็น
+DynamicObject;ออบเจ็กต์ไดนามิก
+DynamicRangeControl;การควบคุมช่วงไดนามิก
+dynrngprof;โพรไฟล์ Line (dynrng)
+Eac3DrcProfile;โพรไฟล์ DRC ของ E-AC-3
 Edit;แก้ไข
 EditedBy;แก้ไขโดย
-EditorialClassification;
+EditorialClassification;การจัดประเภทเชิงบรรณาธิการ
 ElementaryStream;
-ElementCount;
+ElementCount;จำนวนองค์ประกอบ
 EMail;อี-เมลล์
-Enable FFmpeg plugin;
-Encoded_Application;Writing application
-Encoded_Application_Name;
-Encoded_Application_Version;
+Enable FFmpeg plugin;เปิดใช้งานปลั๊กอิน FFmpeg
+Encoded_Application;แอปพลิเคชันที่ใช้เขียน
+Encoded_Application_Name;ชื่อแอปพลิเคชันที่ใช้เขียน
+Encoded_Application_Version;เวอร์ชันแอปพลิเคชันที่ใช้เขียน
 Encoded_Date;วันที่เข้ารหัส
-Encoded_Hardware;
+Encoded_Hardware;ฮาร์ดแวร์ที่ใช้เขียน
 Encoded_Library;การเขียนไลบรารี
-Encoded_Library_Name;
+Encoded_Library_Name;ชื่อไลบรารีที่ใช้เขียน
 Encoded_Library_Settings;ตั้งค่าการเข้ารหัส
-Encoded_Library_Version;
+Encoded_Library_Version;เวอร์ชันไลบรารีที่ใช้เขียน
 Encoded_Original;ต้นฉบับ
 EncodedBy;เข้ารหัสโดย
-EPG_Positions;
-EpisodeTitleNumber;
-Error;
+EPG_Positions;ตำแหน่ง EPG (ภายใน)
+EpisodeTitleNumber;หมายเลขชื่อตอน
+Error;ข้อผิดพลาด
 Error_File;เกิดข้อผิดพลาดขณะที่กำลังไฟล์
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
-ExecutiveProducer;Executive producer
+Error_File_Write;เกิดข้อผิดพลาดขณะที่กำลังเขียนไฟล์
+Error_Open;ไม่สามารถเปิดไฟล์
+Error_Save;ไม่สามารถบันทึกไฟล์
+Events_MinDuration;ระยะเวลาต่ำสุดต่อเหตุการณ์
+Events_PaintOn;จำนวนเหตุการณ์ PaintOn
+Events_PopOn;จำนวนเหตุการณ์ PopOn
+Events_RollUp;จำนวนเหตุการณ์ RollUp
+Events_Total;จำนวนเหตุการณ์
+ExecutiveProducer;ผู้อำนวยการสร้างบริหาร
 Exit;ออก
 Exit_Hint;ออกจากโปรแกรม
 Export;ส่งออก
 Export_Hint;ส่งออกในรูปแบบที่กำหนดเอง
-Extensions;
-External_Media_NotMounted;
-Family;Family
+Extensions;นามสกุลไฟล์ที่ใช้โดยทั่วไป
+External_Media_NotMounted;ไม่สามารถเข้าถึงสื่อภายนอกได้
+Family;ตระกูล
 Fax;แฟ็ก
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;โหมดขั้นสูง
+Feature_FilesCompare;เปรียบเทียบไฟล์
+Feature_More;จะมีเพิ่มเติมเร็วๆ นี้
+Feature_SelectView;เลือกมุมมองเริ่มต้น
+Field;ฟิลด์
 File size;ขนาดไฟล์
 File;แฟ้ม
 File_Append;เพิ่มเติมไปยังไฟล์ที่มีอยู่ (คำเตือน : โปรดระมัดระวังเมื่อมีตัวแปรเดียวกัน)
 File_Created_Date;วันที่สร้างไฟล์
-File_Created_Date_Local;
+File_Created_Date_Local;วันที่สร้างไฟล์ (เวลาท้องถิ่น)
 File_Hint;เลือกไฟล์มัลติมีเดียเพื่อเรียนรู้
 File_Modified_Date;วันที่แก้ไขไฟล์ล่าสุด
-File_Modified_Date_Local;
+File_Modified_Date_Local;วันที่แก้ไขไฟล์ล่าสุด (เวลาท้องถิ่น)
 FileExtension;ชนิดไฟล์
 FileName;ชื่อไฟล์
-FileNameExtension;
+FileNameExtension;ชื่อไฟล์และนามสกุล
 FileSize;ขนาดไฟล์
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
+Fill with a Dummy movie;เติมด้วยภาพยนตร์จำลอง
+Fill with a realistic movie;เติมด้วยภาพยนตร์ที่สมจริง
+FirstDisplay_Delay_Frames;จำนวนเฟรมก่อนเหตุการณ์แรก
+FirstDisplay_Type;ชนิดของเหตุการณ์แรก
+FirstFrameOfAction;เฟรมแรกของแอ็กชัน
+FlatPanelTv;ทีวีจอแบน
+FlowID;รหัสประจำตัว Flow
 Folder (R);โฟลเดอร์ (R)
 Folder (R)_Hint;เลือกโฟลเดอร์เพื่อเรียนรู้ (พร้อมทั้งโฟลเดอร์ย่อยทั้งหมด)
 Folder (Recursively);โฟลเดอร์ (Recursively)
 Folder;โฟลเดอร์
 Folder_Hint;เลือกโฟลเดอร์เพื่อเรียนรู้
 FolderName;ชื่อโฟลเดอร์
-Forced;
+Forced;บังคับ
 Format;รูปแบบ
-Format_AdditionalFeatures;
-Format_Commercial;
-Format_Commercial_IfAny;
-Format_Compression;
+Format_AdditionalFeatures;คุณสมบัติเพิ่มเติม
+Format_Commercial;ชื่อทางการค้า
+Format_Commercial_IfAny;ชื่อทางการค้า
+Format_Compression;การบีบอัด
 Format_Description;รายละเอียดของรูปแบบ
 Format_Info;ข้อมูลของรูปแบบ
-Format_Level;
+Format_Level;ระดับรูปแบบ
 Format_Profile;โพรไฟล์รูปแบบ
 Format_Settings;ตั้งค่ารูปแบบ
 Format_Settings_BVOP;ตั้งค่ารูปแบบ, BVOP
@@ -563,51 +563,51 @@ Format_Settings_Emphasis;
 Format_Settings_Endianness;ตั้งค่ารูปแบบ, Endianness
 Format_Settings_Firm;ตั้งค่ารูปแบบ, Firm
 Format_Settings_Floor;ตั้งค่ารูปแบบ, Floor
-Format_Settings_FrameMode;
+Format_Settings_FrameMode;โหมดเฟรม
 Format_Settings_GMC;ตั้งค่ารูปแบบ, GMC
-Format_Settings_GOP;
+Format_Settings_GOP;ตั้งค่ารูปแบบ, GOP
 Format_Settings_ITU;ตั้งค่ารูปแบบ, ITU
 Format_Settings_Law;ตั้งค่ารูปแบบ, Law
 Format_Settings_Matrix;ตั้งค่ารูปแบบ, Matrix
-Format_Settings_Matrix_Custom;
-Format_Settings_Matrix_Default;
-Format_Settings_Mode;
-Format_Settings_ModeExtension;
+Format_Settings_Matrix_Custom;กำหนดเอง
+Format_Settings_Matrix_Default;ค่าเริ่มต้น
+Format_Settings_Mode;โหมด
+Format_Settings_ModeExtension;ส่วนขยายโหมด
 Format_Settings_PacketBitStream;ตั้งค่ารูปแบบ, พ็อกเก็ตบิตสตรีม
-Format_Settings_PictureStructure;
+Format_Settings_PictureStructure;ตั้งค่ารูปแบบ, โครงสร้างภาพ
 Format_Settings_PS;ตั้งค่ารูปแบบ, PS
 Format_Settings_Pulldown;ตั้งค่ารูปแบบ, Pulldown
 Format_Settings_QPel;ตั้งค่ารูปแบบ, QPel
 Format_Settings_RefFrames;ตั้งค่ารูปแบบ, RefFrames
 Format_Settings_SBR;ตั้งค่ารูปแบบ, SBR
 Format_Settings_Sign;ตั้งค่ารูปแบบ, Sign
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
-Format_Url;
+Format_Settings_SliceCount;ตั้งค่ารูปแบบ, จำนวนสไลซ์
+Format_Settings_Wrapping;ตั้งค่ารูปแบบ, โหมด wrapping
+Format_Tier;Tier ของรูปแบบ
+Format_Url;เว็บลิงค์ของรูปแบบ
 Format_Version;เวอร์ชันรูปแบบ
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
-FrameCount;
-FrameCount_Source;
+FormatDefinition;นิยามรูปแบบ
+FpaManufacturer;ผู้ผลิต FPA
+FpaPass;ผ่าน FPA
+FpaVersion;เวอร์ชัน FPA
+FrameCount;จำนวนเฟรม
+FrameCount_Source;จำนวนเฟรมของแหล่งที่มา
 FrameRate;เฟรมเรต
-FrameRate_Den;
+FrameRate_Den;ตัวส่วนของเฟรมเรต
 FrameRate_Maximum;เฟรมเรตสูงสุด
 FrameRate_Minimum;เฟรมเรตต่ำสุด
 FrameRate_Mode;เฟรมเรตโหมด
-FrameRate_Mode_CFR;
-FrameRate_Mode_VFR;
+FrameRate_Mode_CFR;คงที่
+FrameRate_Mode_VFR;แปรผัน
 FrameRate_Nominal;เฟรมเรต Nominal
-FrameRate_Num;
+FrameRate_Num;ตัวเศษของเฟรมเรต
 FrameRate_Original;เฟรมเรตต้นฉบับ
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Real;เฟรมเรตจริง
+FullParsing;แยกวิเคราะห์เต็มรูปแบบ
+FullParsingTips;ผลลัพธ์สมบูรณ์ยิ่งขึ้น (ช้ากว่า)
+Gallery;แกลเลอรี
 General;ทั่วไป
-GeneralCompliance;
+GeneralCompliance;ความสอดคล้องทั่วไป
 Genre;แนวเพลง
 Genre_000;บลู
 Genre_001;คลาสสิคร็อค
@@ -633,7 +633,7 @@ Genre_020;อัลเทอร์เนทีฟ
 Genre_021;Ska
 Genre_022;เด็ทเมทอล
 Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_024;เพลงประกอบภาพยนตร์
 Genre_025;ยูโร-เทคโน
 Genre_026;Ambient
 Genre_027;Trip-Hop
@@ -642,21 +642,21 @@ Genre_029;แจ๊ส+ฟังค์
 Genre_030;Fusion
 Genre_031;Trance
 Genre_032;คลาสสิค
-Genre_033;Instrumental
+Genre_033;เพลงบรรเลง
 Genre_034;Acid
 Genre_035;House
 Genre_036;เกม
 Genre_037;คลิปเสียง
-Genre_038;Gospel
+Genre_038;กอสเปล
 Genre_039;Noise
 Genre_040;AlternRock
 Genre_041;Bass
-Genre_042;Soul
-Genre_043;Punk
+Genre_042;โซล
+Genre_043;พังค์
 Genre_044;Space
 Genre_045;Meditative
-Genre_046;Instrumental Pop
-Genre_047;Instrumental Rock
+Genre_046;ป๊อบบรรเลง
+Genre_047;ร็อคบรรเลง
 Genre_048;Ethnic
 Genre_049;Gothic
 Genre_050;Darkwave
@@ -666,7 +666,7 @@ Genre_053;ป๊อบ-โฟล์ค
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
+Genre_057;ตลก
 Genre_058;Cult
 Genre_059;Gangsta
 Genre_060;Top 40
@@ -679,14 +679,14 @@ Genre_066;New Wave
 Genre_067;Psychadelic
 Genre_068;แร็ฟ
 Genre_069;Showtunes
-Genre_070;Trailer
+Genre_070;ตัวอย่างภาพยนตร์
 Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid Jazz
 Genre_075;Polka
 Genre_076;Retro
-Genre_077;Musical
+Genre_077;ละครเพลง
 Genre_078;ร็อค & โรล
 Genre_079;ฮาร์ดร็อค
 Genre_080;โฟล์ค
@@ -704,34 +704,34 @@ Genre_091;Gothic Rock
 Genre_092;Progressive Rock
 Genre_093;Psychedelic Rock
 Genre_094;Symphonic Rock
-Genre_095;Slow Rock
+Genre_095;สโลว์ร็อค
 Genre_096;Big Band
 Genre_097;ลูกคู่
 Genre_098;Easy Listening
-Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
+Genre_099;อะคูสติก
+Genre_100;ตลกขบขัน
+Genre_101;เสียงพูด
 Genre_102;Chanson
 Genre_103;โอเปร่า
-Genre_104;Chamber Music
-Genre_105;Sonata
+Genre_104;แชมเบอร์มิวสิก
+Genre_105;โซนาตา
 Genre_106;ซิมโฟนี
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;เสียดสี
 Genre_111;Slow Jam
 Genre_112;Club
 Genre_113;แทงโก
 Genre_114;แซมบา
 Genre_115;โฟลโคเร
-Genre_116;Ballad
+Genre_116;บัลลาด
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;ฟรีสไตล์
-Genre_120;Duet
+Genre_120;เพลงคู่
 Genre_121;พังค์ร็อค
-Genre_122;Drum Solo
+Genre_122;โซโลกลอง
 Genre_123;อะ คัปเปลา
 Genre_124;Euro-House
 Genre_125;Dance Hall
@@ -752,14 +752,14 @@ Genre_139;Crossover
 Genre_140;Contemporary Christian
 Genre_141;คริสเตียนร็อค
 Genre_142;Merengue
-Genre_143;Salsa
+Genre_143;ซัลซา
 Genre_144;Trash Metal
-Genre_145;Anime
+Genre_145;อนิเมะ
 Genre_146;เจป๊อบ
 Genre_147;Synthpop
 Genre_148;
 Genre_149;
-Genre_150;
+Genre_150;บาโรก
 Genre_151;
 Genre_152;
 Genre_153;
@@ -771,7 +771,7 @@ Genre_158;
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;ดนตรีทดลอง
 Genre_163;
 Genre_164;
 Genre_165;
@@ -790,431 +790,434 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;เวิลด์มิวสิก
+Genre_182;นีโอคลาสสิค
+Genre_183;หนังสือเสียง
+Genre_184;ละครเสียง
 Genre_185;
-Genre_186;
-Genre_187;
+Genre_186;พอดแคสต์
+Genre_187;อินดี้ร็อค
 Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
+Geolocation_Permission_Title;การเข้าถึงข้อมูลตำแหน่งทางภูมิศาสตร์
+Geolocation_Permission_Summary;จำเป็นต้องได้รับสิทธิ์เข้าถึงรูปภาพและวีดีโอเพื่ออ่านเมตาดาต้าตำแหน่งทางภูมิศาสตร์จากไฟล์สื่อ
+Geolocation_Permission_Help;หากต้องการเปิดใช้การอ่านเมตาดาต้าตำแหน่งทางภูมิศาสตร์ ให้ทำตามขั้นตอนต่อไปนี้ในหน้าจอถัดไป:\n\n1. เปิด สิทธิ์\n2. เลือก รูปภาพและวีดีโอ\n3. เลือก อนุญาต
 Go to WebSite;ไปที่เว็บไซต์
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed;GOP, เปิด/ปิด
+Gop_OpenClosed_Closed;ปิด
+Gop_OpenClosed_FirstFrame;GOP, เปิด/ปิดของเฟรมแรก
+Gop_OpenClosed_Open;เปิด
+Graph;กราฟ
+Group;กลุ่ม
+Grouping;การจัดกลุ่ม
+GroupPreset;พรีเซ็ตกลุ่ม
 h; h
-HDR_Format;
+HDR_Format;รูปแบบ HDR
 Header file;สร้างไฟล์ header
 Height;ความสูง
-Height_CleanAperture;
-Height_Original;
+Height_CleanAperture;ความสูงของ Clean aperture
+Height_Original;ความสูงต้นฉบับ
 Help;ช่วยเหลือ
 HideOthers;ซ่อนอื่นๆ
 Hint;คำแนะนำ
-HomeTheaterAvr;
+HomeTheaterAvr;AVR โฮมเธียเตอร์
 How many audio streams?;มีจำนวนสตรีมเสียงเท่าไหร่?
 How many chapters streams?;มีจำนวนเชฟเตอร์สตรีมเท่าไหร่?
 How many text streams?;มีจำนวนสตรีมข้อความเท่าไหร่?
 How many video streams?;มีจำนวนสตรีมวีดีโอเท่าไหร่?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;เวลาเริ่ม Ident Clock
+IFrameInterval;ระยะห่าง I-Frame
 Image stream(s);สตรีมรูปภาพ
 Image;ภาพ
 Image_Codec_List;Codecs รูปภาพ
 ImageCount;จำนวนของสตรีมภาพ
-ImmersiveStereo;
+ImmersiveStereo;สเตอริโอแบบอิมเมอร์ซีฟ
 Info;ข้อมูล
-Instruments;Instruments
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
+Instruments;เครื่องดนตรี
+IntegratedLoudness;ความดังแบบ Integrated
+IntegratedLoudness_Level;ความดังแบบ Integrated (เกตตามระดับ)
+IntegratedLoudness_Speech;ความดังแบบ Integrated (เกตตามเสียงพูด)
+InteractivityEnabled;เปิดใช้งานการโต้ตอบ
 Interlaced_BFF;ช่องล่างก่อน
 Interlaced_Interlaced;Interlaced
 Interlaced_PPF;Progressive
 Interlaced_Progressive;Progressive
 Interlaced_TFF;ช่องบนสุดก่อน
 Interlacement;Interlacement
-Interleave_Duration;
-Interleave_Preload;
-Interleave_VideoFrames;
-Interleaved;
-InternetMediaType;
+Interleave_Duration;อินเตอร์ลีฟ, ระยะเวลา
+Interleave_Preload;อินเตอร์ลีฟ, ระยะเวลาพรีโหลด
+Interleave_VideoFrames;อินเตอร์ลีฟ, ระยะเวลา
+Interleaved;แบบอินเตอร์ลีฟ
+InternetMediaType;ชนิดสื่ออินเตอร์เน็ต
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;สตรีมได้
 Keywords;คีย์เวิร์ด
 Known codecs;codecs ที่รู้จัก
 Known formats;รูปแบบที่รู้จัก
 Known parameters;พารามิเตอร์ที่รู้จัก
 Label;ป้ายชื่อ
 Language;ภาษา
-Language_aa;Afar
-Language_ab;Abkhazian
-Language_ae;Avestan
+Language_aa;อะฟาร์
+Language_ab;อับฮาเซีย
+Language_ae;อเวสตะ
 Language_af;แอฟริกา
-Language_ak;Akan
+Language_ak;อาคาน
 Language_am;อัมฮาริค
-Language_an;Aragonese
+Language_an;อารากอน
 Language_ar;อาหรับ
 Language_as;อัสสมี
-Language_av;Avaric
-Language_ay;Aymara
-Language_az;Azerbaijani
-Language_ba;Bashkir
+Language_av;อาวาร์
+Language_ay;ไอย์มารา
+Language_az;อาเซอร์ไบจาน
+Language_ba;บัชคีร์
 Language_be;เบลารูเชียน
 Language_bg;บัลแกเรีย
 Language_bh;พิหาร
-Language_bi;Bislama
-Language_bm;Bambara
+Language_bi;บิสลามา
+Language_bm;บัมบารา
 Language_bn;เบงกอล
 Language_bo;ทิเบต
-Language_br;Breton
+Language_br;เบรตัน
 Language_bs;บอซเนีย
 Language_ca;คาตะลาน
-Language_ce;Chechen
-Language_ch;Chamorro
-Language_cmn;
+Language_ce;เชเชน
+Language_ch;ชามอร์โร
+Language_cmn;จีนกลาง
 Language_co;คอร์ซิกา
-Language_cr;Cree
+Language_cr;ครี
 Language_cs;เช็ก
 Language_cu;Slave
-Language_cv;Chuvash
+Language_cv;ชูวัช
 Language_cy;เวลส์
 Language_da;เดนมาร์ก
 Language_de;เยอรมัน
-Language_dv;Divehi
-Language_dz;Dzongkha
-Language_ee;Ewe
+Language_dv;ธิเวหิ
+Language_dz;ซองคา
+Language_ee;เอเว
 Language_el;กรีก
 Language_en;อังกฤษ
-Language_en-gb;
-Language_en-us;
-Language_eo;Esperanto
+Language_en-gb;อังกฤษ (สหราชอาณาจักร)
+Language_en-us;อังกฤษ (สหรัฐอเมริกา)
+Language_eo;เอสเปรันโต
 Language_es;สเปน
-Language_es-419;
+Language_es-419;สเปน (ละตินอเมริกา)
 Language_et;เอสโตเนีย
 Language_eu;แบ็ซค์
 Language_fa;เปอร์เซีย
-Language_ff;Fulah
+Language_ff;ฟูลาห์
 Language_fi;ฟินแลนด์
-Language_fil;
+Language_fil;ฟิลิปปินส์
 Language_fj;ฟิจิ
 Language_fo;แฟโร
 Language_fr;ฝรั่งเศส
-Language_fy;Frisian
+Language_fy;ฟริเซียน
 Language_ga;ไอริช
-Language_gd;Gaelic
+Language_gd;เกลิก
 Language_gl;กาลิเชียน
-Language_gn;Guarani
+Language_gn;กัวรานี
 Language_gu;คุชราตี
-Language_gv;Manx
-Language_ha;Hausa
+Language_gv;มานซ์
+Language_ha;เฮาซา
 Language_he;ฮิบรู
 Language_hi;ฮินดี
-Language_ho;Hiri Motu
+Language_ho;ฮีรีโมตู
 Language_hr;โครเอเชีย
-Language_ht;Haitian
+Language_ht;เฮติ
 Language_hu;ฮังการี
 Language_hy;อาร์เมเนียน
-Language_hy-az;
-Language_hz;Herero
+Language_hy-az;อาร์เมเนียน (อาเซอร์ไบจาน)
+Language_hz;เฮเรโร
 Language_ia;Auxiliary Language Association
 Language_id;อินโดนีเซีย
-Language_ie;Interlingue
-Language_ig;Igbo
-Language_ii;Sichuan Yi
-Language_ik;Inupiaq
+Language_ie;อินเตอร์ลิงกิว
+Language_ig;อิกโบ
+Language_ii;เสฉวนยี่
+Language_ik;อีนูเปียก
 Language_Info;ข้อมูลภาษา
-Language_io;Ido
+Language_io;อีโด
 Language_is;ไอซ์แลนด์
 Language_it;อิตาลี
-Language_iu;Inuktitut
+Language_iu;อินุกติตุต
 Language_ja;ญี่ปุ่น
-Language_jv;Javanese
+Language_jv;ชวา
 Language_ka;จอร์เจีย
 Language_kg;คองโก
-Language_ki;Kikuyu
-Language_kj;Kuanyama
-Language_kk;Kazakh
-Language_kl;Kalaallisut
+Language_ki;กีกูยู
+Language_kj;กวนยามา
+Language_kk;คาซัค
+Language_kl;กรีนแลนด์
 Language_km;เขมร
 Language_kn;กัณณาท
 Language_ko;เกาหลี
-Language_kr;Kanuri
+Language_kr;คานูรี
 Language_ks;กัศมีรี
-Language_ku;Kurdish
-Language_kv;Komi
-Language_kw;Cornish
-Language_ky;Kirghiz
-Language_la;Latin
-Language_lb;Luxembourgish
-Language_lg;Ganda
-Language_li;Limburgish
-Language_ln;Lingala
+Language_ku;เคิร์ด
+Language_kv;โกมิ
+Language_kw;คอร์นิช
+Language_ky;คีร์กีซ
+Language_la;ละติน
+Language_lb;ลักเซมเบิร์ก
+Language_lg;ยูกันดา
+Language_li;ลิมเบิร์ก
+Language_ln;ลิงกาลา
 Language_lo;ลาว
 Language_lt;ลิทัวเนีย
-Language_lu;Luba-Katanga
+Language_lu;ลูบา-กาตองกา
 Language_lv;ลัตเวีย
-Language_mg;Malagasy
+Language_mg;มาลากาซี
 Language_mh;มาร์แชล
 Language_mi;เมารี
-Language_mis;
+Language_mis;ภาษาที่ไม่มีรหัส
 Language_mk;มาซิโดเนีย
 Language_ml;มะละยาลัม
 Language_mn;มองโกเลีย
-Language_mn-cn;
+Language_mn-cn;มองโกเลีย (จีน)
 Language_mo;มอลเดเวีย
-Language_More;
+Language_More;ภาษา, ข้อมูลเพิ่มเติม
 Language_mr;มาราฐี
 Language_ms;มาเลย์
-Language_ms-bn;
+Language_ms-bn;มาเลย์ (บรูไน)
 Language_mt;มัลตีส
-Language_mul;Multiple languages
+Language_mul;หลายภาษา
 Language_my;พม่า
 Language_na;นาอูรู
-Language_nb;Norwegian Bokmal
-Language_nd;Ndebele
+Language_nb;นอร์เวย์บุคมอล
+Language_nd;เอ็นเดเบเลเหนือ
 Language_ne;เนปาล
-Language_ng;Ndonga
+Language_ng;ดองกา
 Language_nl;ดัทช์
-Language_nl-be;
-Language_nn;Norwegian Nynorsk
-Language_no;Norwegian
-Language_nr;Ndebele
-Language_nv;Navaho
-Language_ny;Nyanja
+Language_nl-be;เฟลมิช
+Language_nn;นอร์เวย์นีนอสก์
+Language_no;นอร์เวย์
+Language_nr;เอ็นเดเบเลใต้
+Language_nv;นาวาโฮ
+Language_ny;เนียนจา
 Language_oc;ออกซิตัน
-Language_oj;Ojibwa
-Language_om;Oromo
+Language_oj;โอจิบวา
+Language_om;โอโรโม
 Language_or;โอริยา
-Language_os;Ossetic
+Language_os;ออสเซเตีย
 Language_pa;ปันจาบ
 Language_pi;บาลี
 Language_pl;โปแลนด์
-Language_ps;Pushto
+Language_ps;พัชโต
 Language_pt;โปรตุเกส
-Language_pt-br;
-Language_qu;Quechua
-Language_rm;Raeto-Romance
-Language_rn;Rundi
+Language_pt-br;โปรตุเกส (บราซิล)
+Language_qu;เคชัว
+Language_rm;โรแมนซ์
+Language_rn;บุรุนดี
 Language_ro;โรมาเนีย
 Language_ru;รัสเซีย
-Language_rw;Kinyarwanda
+Language_rw;รวันดา
 Language_sa;สันสกฤต
 Language_sc;ซาร์ดิเนีย
 Language_sd;สินธี
-Language_se;Northern Sami
-Language_sg;Sango
+Language_se;ซามิเหนือ
+Language_sg;ซันโก
 Language_si;สิงหล
 Language_sk;สโลวะเกีย
 Language_sl;สโลเวเนียน
 Language_sm;ซามัว
-Language_smi;
-Language_sn;Shona
+Language_smi;ซามิ
+Language_sn;โชนา
 Language_so;โซมาเลีย
 Language_sq;อัลบาเนียน
 Language_sr;เซอร์เบียน
-Language_ss;Swati
-Language_st;Sotho
+Language_ss;สวาติ
+Language_st;โซโท
 Language_su;ซุนดา
 Language_sv;สวีเดน
 Language_sw;สวาฮีลี
 Language_ta;ทมิฬ
 Language_te;เตลุคู
-Language_tg;Tajik
+Language_tg;ทาจิก
 Language_th;ไทย
 Language_ti;ทีกรินยา
 Language_tk;เติร์กเมนิสถาน
 Language_tl;ตากาลอค
-Language_tn;Tswana
+Language_tn;สวานา
 Language_to;ตองกา
 Language_tr;ตุรกี
-Language_ts;Tsonga
-Language_tt;Tatar
-Language_tw;Twi
+Language_ts;ซิตซองกา
+Language_tt;ตาตาร์
+Language_tw;ทวิ
 Language_ty;ตาฮิติ
-Language_ug;Uighur
+Language_ug;อุยกูร์
 Language_uk;ยูเครน
-Language_und;
+Language_und;ไม่ระบุ
 Language_ur;อูรดู
 Language_uz;อุบเบกิสถาน
 Language_ve;เวนดา
 Language_vi;เวียดนาม
-Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
-Language_xh;Xhosa
-Language_yi;Yiddish
-Language_yo;Yoruba
-Language_yue;
-Language_za;Zhuang
+Language_vo;โวลาพึค
+Language_wa;วาโลนี
+Language_wo;โวลอฟ
+Language_xh;โคซา
+Language_yi;ยิดดิช
+Language_yo;โยรูบา
+Language_yue;กวางตุ้ง
+Language_za;จ้วง
 Language_zh;จีน
-Language_zh-cmn;
-Language_zh-CN;
-Language_zh-cn;
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
-Language_zh-tw;
-Language_zh-yue;
+Language_zh-cmn;จีนกลาง
+Language_zh-CN;จีน (จีน)
+Language_zh-cn;จีน (จีน)
+Language_zh-Hans;จีน (ตัวย่อ)
+Language_zh-Hant;จีน (ตัวเต็ม)
+Language_zh-TW;จีน (ไต้หวัน)
+Language_zh-tw;จีน (ไต้หวัน)
+Language_zh-yue;กวางตุ้ง
 Language_zu;ซูลู
-Language_zxx;
-LanguageChanges;
-Languages;
-LawRating;Law rating
+Language_zxx;ไม่มีเนื้อหาทางภาษาหรือไม่เกี่ยวข้อง
+LanguageChanges;การเปลี่ยนแปลงจะมีผลหลังจากเริ่มแอปพลิเคชันใหม่
+Languages;ภาษา
+LawRating;เรตติ้งตามกฎหมาย
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
-Library;Muxing library
-Lifetime_Subscribe_Button;
-Lightness;
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+LegacyStreamDisplay;แสดงข้อมูลความเข้ากันได้ย้อนหลังสำหรับสตรีมเสียง HD/HE และสตรีมวีดีโอ 3D/HDR
+LfeAttenuationKnown;ทราบค่าการลดทอน LFE
+LfeMixGain;เกนมิกซ์ LFE
+lfeon;เปิด LFE
+Library;ไลบรารี Muxing
+Lifetime_Subscribe_Button;สมัครสมาชิกตลอดชีพในราคา %PRICE%
+Lightness;ความสว่าง
+Lines_Count;จำนวนบรรทัด
+Lines_MaxCountPerEvent;จำนวนบรรทัดสูงสุดต่อเหตุการณ์
+LineUpStart;เวลาเริ่ม Line-up
+LinkedTo_Bed_Pos;หมายเลข bed
+LinkedTo_ChannelFormat_Pos;หมายเลขรูปแบบช่อง
+LinkedTo_ComplementaryObject_Pos;หมายเลขออบเจ็กต์เสริม
+LinkedTo_Content_Pos;หมายเลขเนื้อหา
+LinkedTo_Group_Pos;หมายเลขกลุ่ม
+LinkedTo_Object_Pos;หมายเลขออบเจ็กต์
+LinkedTo_PackFormat_Pos;หมายเลขรูปแบบ pack
+LinkedTo_SignalGroup_Pos;หมายเลขกลุ่มสัญญาณ
+LinkedTo_StreamFormat_Pos;หมายเลขรูปแบบสตรีม
+LinkedTo_Substream_Pos;หมายเลขสตรีมย่อย
+LinkedTo_TrackFormat_Pos;หมายเลขรูปแบบแทร็ก
+LinkedTo_TrackUID_Pos;หมายเลข Track UID
 List;รายการ
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
-Lyricist;Lyricist
-Lyrics;
-MacCreatedBy;
-Mastered_Date;Mastered date
-MasteredBy;Mastered by
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
-matrix_coefficients;
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+LongTermLoudness;ความดังระยะยาว
+LoRoCenterMixGain;เกนมิกซ์ช่องกลาง LoRo
+LoRoSurroundMixGain;เกนมิกซ์ช่องเซอร์ราวด์ LoRo
+Loudness_Anchor;ความดังของ Anchor
+Loudness_Anchor_Album;ความดังของ Anchor (อัลบั้ม)
+Loudness_Count;จำนวนข้อมูลความดัง
+Loudness_Count_Album;จำนวนข้อมูลความดัง (อัลบั้ม)
+Loudness_MaximumMomentary;ความดังแบบ Momentary สูงสุด
+Loudness_MaximumMomentary_Album;ความดังแบบ Momentary สูงสุด (อัลบั้ม)
+Loudness_MaximumOfRange;ค่าสูงสุดของช่วง
+Loudness_MaximumOfRange_Album;ค่าสูงสุดของช่วง (อัลบั้ม)
+Loudness_MaximumShortTerm;ความดังแบบ Short-term สูงสุด
+Loudness_MaximumShortTerm_Album;ความดังแบบ Short-term สูงสุด (อัลบั้ม)
+Loudness_ProductionMixingLevel;ระดับการมิกซ์ในการผลิต
+Loudness_ProductionMixingLevel_Album;ระดับการมิกซ์ในการผลิต (อัลบั้ม)
+Loudness_Program;ความดังของรายการ
+Loudness_Program_Album;ความดังของรายการ (อัลบั้ม)
+Loudness_Range;ช่วงความดัง
+Loudness_Range_Album;ช่วงความดัง (อัลบั้ม)
+Loudness_RoomType;ชนิดของห้องที่ใช้ผลิต
+Loudness_RoomType_Album;ชนิดของห้องที่ใช้ผลิต (อัลบั้ม)
+LtRtCenterMixGain;เกนมิกซ์ช่องกลาง LtRt
+LtRtSurroundMixGain;เกนมิกซ์ช่องเซอร์ราวด์ LtRt
+Lyricist;ผู้แต่งคำร้อง
+Lyrics;เนื้อเพลง
+MacCreatedBy;GUI สร้างโดย Max Pozdeev
+Mastered_Date;วันที่ทำมาสเตอร์
+MasteredBy;ทำมาสเตอร์โดย
+MasteringDisplay_ColorPrimaries;สีปฐมภูมิของจอมาสเตอริง
+MasteringDisplay_Luminance;ความส่องสว่างของจอมาสเตอริง
+Matrix_Channel(s);การเข้ารหัส Matrix, ช่อง
+Matrix_ChannelPositions;การเข้ารหัส Matrix, ตำแหน่งช่อง
+matrix_coefficients;สัมประสิทธิ์ Matrix
+matrix_coefficients_Source;สัมประสิทธิ์ Matrix (แหล่งที่มา)
+Matrix_Format;การเข้ารหัส Matrix, รูปแบบ
+MaxCLL;ระดับแสงของเนื้อหาสูงสุด
+MaxFALL;ระดับแสงเฉลี่ยต่อเฟรมสูงสุด
+MaxGain;เกนสูงสุด
+MaximumMomentaryLoudness;ความดังแบบ Momentary สูงสุด
+MaxTruePeak;True peak สูงสุด
 MD5;
-MD5_Unencoded;
+MD5_Unencoded;MD5 ของเนื้อหาที่ไม่ได้เข้ารหัส
 MediaInfo_About;แสดงข้อมูลอย่างละเอียด\r\nของไฟล์มัลติมีเดีย:\r\nMatroska, OGG (รวมทั้ง OGM)\r\nMPEG1 (รวมทั้ง VCD)\r\nMPEG2 (รวมทั้ง DVD และ SVCD)\r\nMPEG4 (รวมทั้ง Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (รวมทั้ง WMV, WMA)\r\nMicrosoft RIFF (รวมทั้ง AVI, WAV)\r\nรูปแบบเสียงอย่างเดียว (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
+MediaInfo_About_About;MediaInfo v%MI_VERSION% ใช้ MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;เว็บไซต์ MediaInfo
 Menu stream(s);สตรีมเมนู
 Menu;เมนู
 Menu_Codec_List;codecs เมนู
-Menu_Hint;More possibilities
+Menu_Hint;ตัวเลือกเพิ่มเติม
 Menu_No;ไม่มีเมนู
 MenuCount;จำนวนของสตรีมเมนู
 MenuID;รหัสประจำตัวเมนู
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
+Metadata_Format;รูปแบบเมตาดาต้า
+Metadata_Format_Type;ชนิดของเฟรมเมตาดาต้า
+Metadata_MuxingMode;โหมด Muxing ของเมตาดาต้า
 Minimize;ย่อ
-MixType;
+MixType;ชนิดการมิกซ์
 mn;mn
-Mood;Mood
+Mood;อารมณ์
 More;เพิ่มเติม
 Movie;ชื่อภาพยนตร์
 ms;ms
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
-MusicBy;
+MultipleStream;หลายสตรีม
+MultiView_Count;จำนวนมุมมอง
+MusicBy;ดนตรีโดย
 MuxingMode;โหมด Muxing
-MuxingMode_MoreInfo;
+MuxingMode_MoreInfo;โหมด Muxing, ข้อมูลเพิ่มเติม
 MuxingMode_PackedBitstream;
 Name;ชื่อ
-Nationality;Nationality
-NetworkName;
+Nationality;สัญชาติ
+NetworkName;ชื่อเครือข่าย
 New;ใหม่
 Newest version;ตรวจสอบเวอร์ชันใหม่ล่าสุด (ต้องการการเชื่อมต่ออินเตอร์เน็ต)
-NewVersion_Menu;
-NewVersion_Question_Content;
-NewVersion_Question_Title;
+NewVersion_Menu;มีเวอร์ชันใหม่
+NewVersion_Question_Content;มีเวอร์ชันใหม่ (v%Version%) คุณต้องการดาวน์โหลดหรือไม่?
+NewVersion_Question_Title;มีเวอร์ชันใหม่ออกแล้ว!
 No;ไม่ใช่
-Not yet;
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
-NumColors;
-Object;
-ObjectCount;
+Not yet;ยังไม่
+NumberOfChannelFormats;จำนวนรูปแบบช่อง
+NumberOfContents;จำนวนเนื้อหา
+NumberOfDynamicObjects;จำนวนออบเจ็กต์ไดนามิก
+NumberOfElementaryStreams;จำนวน Elementary stream
+NumberOfObjects;จำนวนออบเจ็กต์
+NumberOfPackFormats;จำนวนรูปแบบ pack
+NumberOfPresentations;จำนวนพรีเซนเทชัน
+NumberOfProgrammes;จำนวนรายการ
+NumberOfStreamFormats;จำนวนรูปแบบสตรีม
+NumberOfSubstreams;จำนวนสตรีมย่อย
+NumberOfTrackFormats;จำนวนรูปแบบแทร็ก
+NumberOfTrackUIDs;จำนวน Track UID
+NumColors;จำนวนสี
+Object;ออบเจ็กต์
+ObjectCount;จำนวนออบเจ็กต์
 OK;ตกลง
 One output file per input file;หนึ่งไฟล์ผลลัพธ์ต่อไฟล์นำเข้า
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;เฉพาะฟิลด์ที่แตกต่างกัน
+OnlyIdentical;เฉพาะฟิลด์ที่เหมือนกัน
 Open;เปิด
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;ภาษาของคำบรรยายแทนเสียงแบบเปิด
+OpenCaptionsPresent;มีคำบรรยายแทนเสียงแบบเปิด
+OpenCaptionsType;ชนิดของคำบรรยายแทนเสียงแบบเปิด
+OpenFile;กำลังเปิดไฟล์ที่ %INDEX% จาก %COUNT% ...
+OpenFileError;ไม่สามารถเปิด %FILE%
+OpenRecent;เปิดไฟล์ล่าสุด
 Options;ตัวเลือก
 Options_Hint;การปรับแต่ง
 Original;ต้นฉบับ
-OriginalNetworkName;
-OriginalSourceForm;
-OriginalSourceMedium;
-OriginalSourceMedium_ID;
-Originator;
+OriginalNetworkName;ชื่อเครือข่ายต้นฉบับ
+OriginalSourceForm;ลักษณะของแหล่งที่มาต้นฉบับ
+OriginalSourceMedium;สื่อของแหล่งที่มาต้นฉบับ
+OriginalSourceMedium_ID;รหัสประจำตัวในสื่อของแหล่งที่มาต้นฉบับ
+Originator;ผู้สร้างต้นทาง
 Other;อื่นๆ
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;รหัสประจำตัวอื่น
+OtherIdentifierType;ชนิดของรหัสประจำตัวอื่น
+OtherViews;มุมมองอื่นๆ
 Output format;รูปแบบผลลัพธ์
 Output;ผลลัพธ์
 OverallBitRate;บิตเรตทั้งหมด
@@ -1222,322 +1225,330 @@ OverallBitRate_Maximum;บิตเรตทั้งหมดสูงสุด
 OverallBitRate_Minimum;บิตเรตทั้งหมดต่ำสุด
 OverallBitRate_Mode;โหมดบิตเรตทั้งหมด
 OverallBitRate_Nominal;บิตเรต Nominal ทั้งหมด
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Precision_Max;ความแม่นยำสูงสุดของบิตเรตทั้งหมด
+OverallBitRate_Precision_Min;ความแม่นยำต่ำสุดของบิตเรตทั้งหมด
+PackageName;ชื่อแพ็กเกจ
+PackFormat;รูปแบบ pack
 Part;ส่วน
-Part_Count;Total count
-PartialParsing;
-PartNumber;
-PartTotal;
-Performer;Performer
-Period;Period
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Part_Count;จำนวนทั้งหมด
+PartialParsing;แยกวิเคราะห์บางส่วน
+PartNumber;หมายเลขส่วน
+PartTotal;จำนวนส่วนทั้งหมด
+Performer;ผู้แสดง
+Period;ยุคสมัย
+Phase90FilterInfo;ข้อมูลฟิลเตอร์เฟส 90
+Phase90FilterInfo2ch;ข้อมูลฟิลเตอร์เฟส 90 แบบ 2 ช่อง
 Phone;โทรศัพท์
-PictureRatio;
+PictureRatio;อัตราส่วนภาพ
 PixelAspectRatio;Pixel Aspect Ratio
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;Pixel Aspect Ratio ของ Clean aperture
 PixelAspectRatio_Original;Pixel Aspect Ratio
-PlayCounter;PlayCounter
-Played_Count;
-Played_First_Date;
-Played_Last_Date;
+PlayCounter;จำนวนครั้งที่เล่น
+Played_Count;จำนวนครั้งที่เล่น
+Played_First_Date;เล่นครั้งแรก
+Played_Last_Date;เล่นครั้งล่าสุด
 PlayTime;เวลาเล่น
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;หมวดหมู่พอดแคสต์
+PortableHeadphones;หูฟังแบบพกพา
+PortableSpeakers;ลำโพงแบบพกพา
 Position;ตำแหน่ง
-Position_Cartesian;
-Position_Polar;
+Position_Cartesian;ตำแหน่ง (พิกัดคาร์ทีเซียน)
+Position_Polar;ตำแหน่ง (พิกัดเชิงขั้ว)
 Position_Total;ทั้งหมด
 Preferences;การปรับแต่ง
-PreferredDownmix;
-Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+PreferredDownmix;ดาวน์มิกซ์ที่ต้องการ
+Premium;พรีเมียม
+Premium_Feature;ฟีเจอร์พรีเมียมของ MediaInfo
+Premium_Summary;ฟีเจอร์สำหรับสมาชิกพรีเมียม
+PreselectionLabel;ป้ายชื่อ Preselection
+Presentation;พรีเซนเทชัน
+PresentationConfig;การกำหนดค่าพรีเซนเทชัน
+PresentationConfig_ContentClassifier;การกำหนดค่าพรีเซนเทชันจากตัวจำแนกเนื้อหา
+PresentationID;รหัสประจำตัวพรีเซนเทชัน
+PresentationLevel;ระดับพรีเซนเทชัน
+PreviousDownmixType5ch;ชนิดดาวน์มิกซ์ก่อนหน้าแบบ 5 ช่อง
+PreviousMixType2ch;ชนิดการมิกซ์ก่อนหน้าแบบ 2 ช่อง
+PrimaryAudioLanguage;ภาษาเสียงหลัก
 Producer;โพรดิวเซอร์
 ProductionDesigner;ผู้ออกแบบการแสดง
-ProductionNumber;
+ProductionNumber;หมายเลขการผลิต
 ProductionStudio;ProductionStudio
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;โฆษณาแฝง
+Program name;ชื่อรายการ
+Programme;รายการ
+ProgrammeHasText;รายการมีข้อความ
+ProgrammeTextLanguage;ภาษาข้อความของรายการ
+ProgrammeTitle;ชื่อรายการ
 Publisher;ผู้เผยแพร่
-Purchased_Date;purchased date
-PurchaseInformation;
-Quote character;Quote character
+Purchased_Date;วันที่ซื้อ
+PurchaseInformation;ข้อมูลเกี่ยวกับการซื้อภายในแอป
+Quote character;อักขระอัญประกาศ
 RadioStation;สถานีวิทยุ
 Rating;เรตติ้ง
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;ปรับแก้ความดังแบบเรียลไทม์แล้ว
 Recorded_Date;วันที่บันทึก
-Recorded_Location;Recorded location
-Reel;
-Released_Date;Released date
+Recorded_Location;สถานที่บันทึก
+Reel;รีล
+Released_Date;วันที่เผยแพร่
 RemixedBy;รีมิกซ์โดย
-RenderMode;
-Renew;
+RenderMode;โหมดเรนเดอร์
+Renew;ต่ออายุ
 ReplayGain_Gain;
-ReplayGain_Peak;
-Report;
-ReportBy;
+ReplayGain_Peak;ค่าพีค Replay gain
+Report;รายงาน
+ReportBy;รายงานโดย
+ReportFontSize;ขนาดตัวอักษรสำหรับรายงาน:
+ReportFontSize_ExtraLarge;ใหญ่พิเศษ
+ReportFontSize_ExtraSmall;เล็กพิเศษ
+ReportFontSize_Large;ใหญ่
+ReportFontSize_Normal;ปกติ
+ReportFontSize_Small;เล็ก
+ReportFontSize_VeryLarge;ใหญ่มาก
+ReportFont_VerySmall;เล็กมาก
 Resolution;ความละเอียด
-RestoreLifetimeSubscription;
-Retry;
+RestoreLifetimeSubscription;กู้คืนการสมัครสมาชิกตลอดชีพ
+Retry;ลองใหม่
 s;s
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
-SamplingCount;
-SamplingCount_Source;
-SamplingRate;
+Sampled_Height;ความสูงที่สุ่มตัวอย่าง
+Sampled_Width;ความกว้างที่สุ่มตัวอย่าง
+SamplePeakLevel;ระดับ Sample peak
+SamplePeakLevel_Album;ระดับ Sample peak (อัลบั้ม)
+SamplesPerFrame;จำนวนตัวอย่างต่อเฟรม
+SamplingCount;จำนวนตัวอย่าง
+SamplingCount_Source;จำนวนตัวอย่างของแหล่งที่มา
+SamplingRate;อัตราการสุ่มตัวอย่าง
 Save;บันทึก
-ScanOrder;
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
-ScanType;
-ScanType_Original;
-ScanType_StoreMethod;
-ScreenplayBy;Screenplay by
-ScreenToCenter;
-ScreenToFront;
-Season;Season
-SecondaryAudioLanguage;
+ScanOrder;ลำดับการสแกน
+ScanOrder_Original;ลำดับการสแกนต้นฉบับ
+ScanOrder_Stored;ลำดับการสแกนที่จัดเก็บ
+ScanOrder_StoredDisplayedInverted;ลำดับการสแกน, ลำดับที่จัดเก็บ/แสดงผลกลับกัน
+ScanOrder_StoreMethod;ลำดับการสแกน, วิธีจัดเก็บ
+ScanType;ชนิดการสแกน
+ScanType_Original;ชนิดการสแกนต้นฉบับ
+ScanType_StoreMethod;ชนิดการสแกน, วิธีจัดเก็บ
+ScreenplayBy;บทภาพยนตร์โดย
+ScreenToCenter;ช่องจอไปยังช่องกลาง
+ScreenToFront;ช่องจอไปยังช่องหน้า
+Season;ซีซัน
+SecondaryAudioLanguage;ภาษาเสียงรอง
 see below;ดูด้านล่าง
-Select your directory;
+Select your directory;เลือกไดเรกทอรีของคุณ
 SelectAll;เลือกทั้งหมด
 Send HeaderFile;โปรดส่งไฟล์ Header (หัวข้อ)ให้ฉันที่นี่ : http://sourceforge.net/projects/mediainfo/ (Bug section)
 Separator_Columns;ตัวแยกคอลัมน์
 Separator_Lines;ตัวแยกบรรทัด
-SeriesTitle;
-ServiceChannel;
-ServiceKind;
-ServiceName;
-ServiceProvider;
+SeriesTitle;ชื่อซีรีส์
+ServiceChannel;หมายเลขช่องบริการ
+ServiceKind;ประเภทบริการ
+ServiceName;ชื่อบริการ
+ServiceProvider;ผู้ให้บริการ
 Services;บริการ
-ServiceType;
+ServiceType;ชนิดบริการ
 Set;กำหนด
-Set_Count;Set count
+Set_Count;จำนวนชุด
 Setup;ติดตั้ง
-Sharpness;
-Sheet (Complete);Sheet (Complete)
+Sharpness;ความคมชัด
+Sheet (Complete);ชีต (สมบูรณ์)
 Sheet;ชีต
-Shell extension, folder;
-Shell extension, separate instance;
+Shell extension, folder;สำหรับโฟลเดอร์ด้วย
+Shell extension, separate instance;เปิดแต่ละรายการในอินสแตนซ์แยกกัน
 Shell extension;ลงทะเบียนชนิดไฟล์ (เมื่อคลิกขวาใน explorer จะแสดงตัวเลือกของ Media)
 Shell InfoTip;ข้อมูลเคล็บลับ Shell (ใน explorer, เมื่อชี้เม้าท์ที่ไฟล์, จะแสดงข้อมูลไฟล์)
-ShimName;
-ShimVersion;
+ShimName;ชื่อ Shim
+ShimVersion;เวอร์ชัน Shim
 Show menu;แสดงเมนู
 Show toolbar;แสดงแถบเครื่องมือ
-Show;
+Show;แสดง:
 ShowAll;แสดงทั้งหมด
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+ShowMore;แสดงข้อมูลเพิ่มเติมในผลลัพธ์ รวมถึงรูปแบบต่างๆ ของเวลาหรือระยะเวลา
+SignalGroup;กลุ่มสัญญาณ
+SigningPresent;มีภาษามือ
+SignLanguage;ภาษามือ
 Sort;จัดเรียงโดย
-SoundCategory;
+SoundCategory;หมวดหมู่เสียง
 SoundEngineer;ซาวน์เอนจิเนียร์
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+Source;แหล่งที่มา
+Source_Duration;ระยะเวลาของแหล่งที่มา
+Source_FrameCount;จำนวนเฟรมของแหล่งที่มา
+Source_SamplingCount;จำนวนตัวอย่างของแหล่งที่มา
+Source_StreamSize;ขนาดสตรีมของแหล่งที่มา
+Source_StreamSize_Encoded;ขนาดสตรีมที่เข้ารหัสของแหล่งที่มา
+SpokenSubtitles;คำบรรยายแบบเสียงพูด
 Standard;มาตรฐาน
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;ความสูงที่จัดเก็บ
+StoreMethod_InterleavedFields;ฟิลด์แบบอินเตอร์ลีฟ
+StoreMethod_SeparatedFields;ฟิลด์แยกกัน
+StoreMethod_SeparatedFields_1;ฟิลด์แยกกัน (1 ฟิลด์ต่อบล็อก)
+StoreMethod_SeparatedFields_2;ฟิลด์แยกกัน (2 ฟิลด์ต่อบล็อก)
 Stream;สตรีม
 Stream_MoreInfo;ข้อมูลเพิ่มเติมเกี่ยวกับสตรีม
 StreamCount;จำนวนสตรีมของชนิดนี้
-StreamFormat;
+StreamFormat;รูปแบบสตรีม
 StreamID;รหัสประจำตัวสตรีม
-streamIdentifier;
+streamIdentifier;รหัสประจำตัวสตรีม
 StreamKind;ชนิดของสตรีม
-StreamKindID;
-StreamKindPos;
-StreamOrder;
-Streams;
+StreamKindID;รหัสประจำตัวสตรีม
+StreamKindPos;รหัสประจำตัวสตรีม
+StreamOrder;ลำดับสตรีม
+Streams;สตรีม
 StreamSize;ขนาดสตรีม
-StreamSize_Demuxed;
-StreamSize_Encoded;
-StreamSize_Proportion;
-Subject;Subject
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
+StreamSize_Demuxed;ขนาดสตรีมเมื่อ demux แล้ว
+StreamSize_Encoded;ขนาดสตรีมที่เข้ารหัส
+StreamSize_Proportion;สัดส่วนของสตรีมนี้
+Subject;หัวเรื่อง
+Subscribe;สมัครสมาชิก
+Subscribe_Button;สมัครสมาชิก (%PRICE% ต่อหนึ่งปี)
+Subscribe_Failed;การซื้อถูกยกเลิกหรือล้มเหลว
+Subscribe_Manage;จัดการการสมัครสมาชิก
+Subscribe_Premium;สมัครสมาชิกเพื่อใช้ฟีเจอร์พรีเมียม
+Subscribe_Renew;ต่ออายุการสมัครสมาชิก?
+Subscribe_Renew_Price;ต่ออายุการสมัครสมาชิก (%PRICE% ต่อหนึ่งปี)
+Subscribe_Unaviable;ไม่สามารถดึงรายละเอียดการสมัครสมาชิกได้
+Subscribe_Waiting;การซื้อกำลังรอการอนุมัติจากผู้ปกครอง
+Subscription_Active;การสมัครสมาชิกใช้งานได้ถึง %DATE%
+Subscription_Android;ช่วงทดลองใช้ฟรี 3 วัน
+Subscription_Ended;การสมัครสมาชิกของคุณเพิ่งสิ้นสุดลง
+Subscription_Expired;การสมัครสมาชิกหมดอายุตั้งแต่ %DATE%
+Subscription_Lifetime;ตรวจพบการสมัครสมาชิกตลอดชีพ
+Subscription_Thanks;ตรวจพบการสมัครสมาชิก ขอบคุณสำหรับการสนับสนุนของคุณ!
+Substream;สตรีมย่อย
 SubTrack;แทร็กย่อย
-SubtstreamIdChannel;
+SubtstreamIdChannel;รหัสประจำตัวเริ่มต้นของสตรีมย่อย & ดัชนีช่อง
 Summary;สรุป
 Supported formats;รูปแบบที่สนับสนุน
 Supported?;สนับสนุนแล้ว?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
-Synopsis;Synopsis
+SupportUs;สนับสนุนเรา รับธีมมืดและฟีเจอร์อื่นๆ ที่จะตามมา
+SupportUs2;สนับสนุนเราด้วยการสมัครสมาชิกและรับฟีเจอร์พิเศษเฉพาะสมาชิก
+surmixlev;ระดับมิกซ์ช่องเซอร์ราวด์ (surmixlev)
+SurroundAttenuationKnown;ทราบค่าการลดทอนเซอร์ราวด์
+SwitchGroup;กลุ่มสลับ
+Synopsis;เรื่องย่อ
 SystemId;Id
 Tagged_Application;tagging application
-Tagged_Date;Tagged date
-TargetDeviceConfig;
-Technician;Technician
+Tagged_Date;วันที่ติดแท็ก
+TargetDeviceConfig;การกำหนดค่าอุปกรณ์เป้าหมาย
+Technician;ช่างเทคนิค
 TermsOfUse;ข้อตกลงการใช้
-TertiaryAudioLanguage;
-TestContinuousFileNames;
-Text - Custom;Text - Custom
+TertiaryAudioLanguage;ภาษาเสียงที่สาม
+TestContinuousFileNames;ตรวจหาชื่อไฟล์ที่ต่อเนื่องกัน
+Text - Custom;ข้อความ - กำหนดเอง
 Text (HTML);ข้อความ (HTML)
 Text stream(s);สตรีมข้อความ
 Text streams;สตรีมข้อความ
 Text;ข้อความ
 Text_Codec_List;codecs ข้อความ
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;รูปแบบข้อความ
+Text_Format_WithHint_List;รูปแบบข้อความ (พร้อมคำแนะนำ)
+Text_Language_List;ภาษาของข้อความ
 Text_No;ไม่มีข้อความ
 Text1;ข้อความสตรีมแรก
 Text2;ข้อความสตรีมที่สอง
 Text3;ข้อความสตรีมที่สาม
 TextCount;จำนวนของสตรีมข้อความ
-TextlessElementsExist;
+TextlessElementsExist;มีองค์ประกอบแบบไม่มีข้อความ
 ThanksTo;ขอขอบคุณ
 Thousands separator;ตัวแบ่งหลักพัน
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
-TimeZone;
+TimeCode;ไทม์โค้ด
+TimeCode_FirstFrame;ไทม์โค้ดของเฟรมแรก
+TimeCode_LastFrame;ไทม์โค้ดของเฟรมสุดท้าย
+TimeCode_MaxFrameNumber;หมายเลขเฟรมสูงสุดในไทม์โค้ด
+TimeCode_MaxFrameNumber_Theory;หมายเลขเฟรมสูงสุดตามทฤษฎีในไทม์โค้ด
+TimeCode_Settings;ตั้งค่าไทม์โค้ด
+TimeCode_Source;แหล่งที่มาของไทม์โค้ด
+TimeCode_Stripped;ไทม์โค้ด, แบบ stripped
+TimeStamp;ประทับเวลา
+TimeZone;เขตเวลา
 Title;ชื่อเรื่อง
 Title_More;ชื่อเรื่อง, ข้อมูลเพิ่มเติม
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;ช่องบน 4 ช่องเป็น 2 ช่อง
+TopBackToFront;ช่องบนหลังไปยังช่องหน้า
+TopBackToSide;ช่องบนหลังไปยังช่องข้าง
+TopFrontToBack;ช่องบนหน้าไปยังช่องหลัง
+TopFrontToFront;ช่องบนหน้าไปยังช่องหน้า
+TopFrontToSide;ช่องบนหน้าไปยังช่องข้าง
 Total;ทั้งหมด
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TotalNumberOfParts;จำนวนส่วนทั้งหมด
+TotalProgrammeDuration;ระยะเวลารวมของรายการ
+TraceLevel0;ระดับ Trace - 0
+TraceLevel5;ระดับ Trace - 5
+TraceLevel9;ระดับ Trace - 9
+TraceLevel10;ระดับ Trace - 10
 Track;ชื่อแทร็ค
-Track_Count;Track count
-TrackFormat;
-TrackIndex;
+Track_Count;จำนวนแทร็ก
+TrackFormat;รูปแบบแทร็ก
+TrackIndex;ดัชนีแทร็ก
 TrackUID;
-transfer_characteristics;
-transfer_characteristics_Source;
-Translate_Reports;
+transfer_characteristics;คุณลักษณะการถ่ายโอน
+transfer_characteristics_Source;คุณลักษณะการถ่ายโอน (แหล่งที่มา)
+Translate_Reports;แปลรายงาน
 Translator;แปลไทยโดย
-Transport;
-Tree & Text;Tree & Text
+Transport;ทรานสปอร์ต
+Tree & Text;Tree & ข้อความ
 Tree;Tree
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
-UniqueID;
+Trim_Center;ทริมช่องกลาง
+Trim_Height;ทริมช่องความสูง
+Trim_Surround;ทริมช่องเซอร์ราวด์
+TrimMode;โหมดทริม
+TrimMode0i;โหมดทริมสำหรับ 2.0
+TrimMode1i;โหมดทริมสำหรับ 5.1
+TrimMode2i;โหมดทริมสำหรับ 7.1
+TrimMode3i;โหมดทริมสำหรับ 2.1.2
+TrimMode4i;โหมดทริมสำหรับ 5.1.2
+TrimMode5i;โหมดทริมสำหรับ 7.1.2
+TrimMode6i;โหมดทริมสำหรับ 2.1.4
+TrimMode7i;โหมดทริมสำหรับ 5.1.4
+TrimMode8i;โหมดทริมสำหรับ 7.1.4
+TruePeakLevel;ระดับ True peak
+TruePeakLevel_Album;ระดับ True peak (อัลบั้ม)
+Type;ชนิด
+Type_Composer;ผู้เรียบเรียง
+Type_Conductor;ผู้อำนวยเพลง
+Type_Cover;ปก
+Type_Cover_Back;ปก (ด้านหลัง)
+Type_Cover_Media;ปก (สื่อ)
+Type_DuringPerformance;ระหว่างการแสดง
+Type_DuringRecording;ระหว่างการบันทึก
+Type_FileIcon;ไอคอนไฟล์
+Type_FileIcon_32x32;ไอคอนไฟล์ (32x32)
+Type_Illustration;ภาพประกอบ
+Type_LeafletPage;หน้าแผ่นพับ
+Type_Lyricist;ผู้แต่งคำร้อง
+Type_Performer;ผู้แสดง
+Type_Performer_Lead;ผู้แสดง (นำ)
+Type_PerformerLogo;โลโก้ผู้แสดง
+Type_Picture;รูปภาพ
+Type_PublisherLogo;โลโก้ผู้เผยแพร่
+Type_RecordingLocation;สถานที่บันทึก
+Type_ScreenCapture;ภาพจับหน้าจอ
+Type_Thumbnail;ภาพขนาดย่อ
+TypeDefinition;นิยามชนิด
+UniqueID;รหัสประจำตัวเฉพาะ
 UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID_Registry;รีจิสทรี Universal Ad ID
+UniversalAdID_Value;ค่า Universal Ad ID
 Unknown;ไม่รู้จัก
 Url;Url
-Value;
+Value;ค่า
 Video stream(s);สตรีมวีดีโอ
 Video;วีดีโอ
 Video_Codec_List;Codecs วีดีโอ
 Video_Delay;Video delay
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Format_List;รูปแบบวีดีโอ
+Video_Format_WithHint_List;รูปแบบวีดีโอ (พร้อมคำแนะนำ)
+Video_Language_List;ภาษาของวีดีโอ
 Video_No;ไม่มีวีดีโอ
 Video0_Delay;Video0 delay
 Video1;สตรีมวีดีโอแรก
-Video2;
-Video3;
-VideoComments;
+Video2;สตรีมวีดีโอที่สอง
+Video3;สตรีมวีดีโอที่สาม
+VideoComments;คอมเมนต์วีดีโอ
 VideoCount;จำนวนของสตรีมวีดีโอ
 View;มุมมอง
 View_Hint;เปลี่ยนรูปแบบของการแสดงข้อมูล
-Views;
+Views;มุมมอง
 Warning : more streams in the files;คำเตือน : มีหลายสตรีมในไฟล์
 Web;เว็บ
-WebSite;
+WebSite;เว็บไซต์
 WebSite_Audio;ไปที่เว็บไซต์ของ audio codec นี้
 WebSite_Audio_More;ไปที่เว็บไซต์ (%Url%) เพื่อค้นหา audio codec นี้
 WebSite_General;ไปที่เว็บไซต์ของตัวเล่นไฟล์นี้
@@ -1547,9 +1558,9 @@ WebSite_Text_More;ไปที่เว็บไซต์ (%Url%) เพื่�
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;ไปที่เว็บไซต์ของ video codec นี้
 WebSite_Video_More;ไปที่เว็บไซต์ (%Url%) เพื่อค้นหา video codec นี้
-Width;Width
-Width_CleanAperture;
-Width_Original;
+Width;ความกว้าง
+Width_CleanAperture;ความกว้างของ Clean aperture
+Width_Original;ความกว้างต้นฉบับ
 Window;หน้าต่าง
 WriteMe;เขียนถึงฉัน
 WriteToTranslator;เขียนถึงผู้แปล
@@ -1558,7 +1569,7 @@ Written_Location;สถานที่เขียน
 WrittenBy;เขียนโดย
 Yes;ใช่
 Your system;ระบบของคุณ
-Your translation;
+Your translation;คำแปลของคุณ
 Zoom;ย่อ/ขยาย
 ZZ_Automatic_Percent;55
 ZZ_AutomaticLanguage_Percent;59
