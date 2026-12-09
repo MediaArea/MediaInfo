@@ -301,6 +301,9 @@ jobs:
         uses: ./MediaInfo/.github/actions/setup-msvc
         with:
           arch: ${{ matrix.vcvarsall }}
+      - name: unzip for the compiler cache
+        if: ${{ matrix.ccache }}
+        uses: ./MediaInfo/.github/actions/setup-unzip
       - name: Compiler cache
         if: ${{ matrix.ccache }}
         uses: hendrikmuhs/ccache-action@v1.2.24
@@ -452,6 +455,9 @@ jobs:
       - name: Setup MSVC Environment
         if: ${{ runner.os == 'Windows' }}
         uses: ./MediaInfo/.github/actions/setup-msvc
+      - name: unzip for the compiler cache
+        if: ${{ runner.os == 'Windows' }}
+        uses: ./MediaInfo/.github/actions/setup-unzip
       - name: Compiler cache
         uses: hendrikmuhs/ccache-action@v1.2.24
         with:

@@ -1,0 +1,15 @@
+name: 'Setup unzip'
+description: 'unzip for the installation of ccache on Windows when the runner image has none'
+
+runs:
+  using: "composite"
+  steps:
+    - name: unzip
+      shell: bash
+      run: |
+        # The installation of ccache runs "unzip <archive> -d <directory>", unzip is not in all the runner images: tar of Windows instead
+        if ! command -v unzip >/dev/null ; then
+          mkdir -p "${RUNNER_TEMP}/unzip"
+          printf '%s\n' '#!/bin/sh' 'exec "${SYSTEMROOT}/System32/tar.exe" -xf "$1" -C "$3"' > "${RUNNER_TEMP}/unzip/unzip"
+          cygpath -w "${RUNNER_TEMP}/unzip" >> "${GITHUB_PATH}"
+        fi
