@@ -1552,7 +1552,7 @@ WebSite;Site web
 WebSite_Audio;Accesați site-ul web al acestui codec audio
 WebSite_Audio_More;Accesați site-ul web (%Url%) pentru a găsi acest codec audio
 WebSite_General;Accesați site-ul web al unui player pentru acest fișier
-WebSite_General_More;Accesați site-ul web al unui player pentru acest fișier
+WebSite_General_More;Accesați site-ul web (%Url%) al unui player pentru acest fișier
 WebSite_Text;Accesați site-ul web al acestui codec text
 WebSite_Text_More;Accesați site-ul web (%Url%) pentru a găsi acest codec text
 WebSite_Url;

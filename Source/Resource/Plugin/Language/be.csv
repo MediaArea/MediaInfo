@@ -1552,7 +1552,7 @@ WebSite;Сайт
 WebSite_Audio;Сайт аўдыякодэка
 WebSite_Audio_More;Перайсці на сайт (%Url%) для пошуку гэтага аўдыякодэка
 WebSite_General;Перайсці на сайт прайгравальніка для гэтага файла
-WebSite_General_More;Перайсці на сайт прайгравальніка для гэтага файла
+WebSite_General_More;Перайсці на сайт (%Url%) прайгравальніка для гэтага файла
 WebSite_Text;Перайсці на сайт гэтага тэкставага кодэка
 WebSite_Text_More;Перайсці на сайт (%Url%) для пошуку гэтага тэкставага кодэка
 WebSite_Url;http://MediaArea.net/MediaInfo

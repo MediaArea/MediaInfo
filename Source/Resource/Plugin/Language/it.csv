@@ -1552,7 +1552,7 @@ WebSite;Sito web
 WebSite_Audio;Vai al sito web di questo codec audio
 WebSite_Audio_More;Per info su questo codec audio vai al sito web (%Url%)
 WebSite_General;Per questo file vai al sito web del riproduttore
-WebSite_General_More;Per questo file vai al sito web del riproduttore
+WebSite_General_More;Per questo file vai al sito web (%Url%) del riproduttore
 WebSite_Text;Per questo sottotitolo vai al sito web
 WebSite_Text_More;Vai al sito web (%Url%) per info su questo sottotitolo
 WebSite_Url;http://MediaArea.net/MediaInfo

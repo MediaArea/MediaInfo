@@ -1552,7 +1552,7 @@ WebSite;Situs web
 WebSite_Audio;Ke situs web dari kodek audio ini
 WebSite_Audio_More;Ke situs web (%Url%) untuk temukan kodek audio ini
 WebSite_General;Ke situs web dari pemutar untuk berkas ini
-WebSite_General_More;Ke situs web dari pemutar untuk berkas ini
+WebSite_General_More;Ke situs web (%Url%) dari pemutar untuk berkas ini
 WebSite_Text;Ke situs web dari kodek teks ini
 WebSite_Text_More;Ke situs web (%Url%) untuk temukan kodek teks ini
 WebSite_Url;http://MediaArea.net/MediaInfo

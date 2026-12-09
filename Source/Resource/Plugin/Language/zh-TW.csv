@@ -1552,7 +1552,7 @@ WebSite;網站
 WebSite_Audio;前往此音訊編解碼器的網站
 WebSite_Audio_More;前往網站 (%Url%) 找尋此音訊編解碼器
 WebSite_General;前往此播放程式的網站
-WebSite_General_More;前往此播放程式的網站
+WebSite_General_More;前往此播放程式的網站 (%Url%)
 WebSite_Text;前往此文字編解碼器的網站
 WebSite_Text_More;前往網站 (%Url%) 找尋此文字編解碼器
 WebSite_Url;http://MediaArea.net/MediaInfo/zh-TW

@@ -1552,7 +1552,7 @@ WebSite;Webová stránka
 WebSite_Audio;Navštív webstránku tohoto audiokodeku
 WebSite_Audio_More;Vyhľadaj tento audiokodek na webstránke (%Url%)
 WebSite_General;Prejsť na webovú stránku prehrávača pre tento súbor
-WebSite_General_More;Prejsť na webovú stránku prehrávača pre tento súbor
+WebSite_General_More;Prejsť na webovú stránku (%Url%) prehrávača pre tento súbor
 WebSite_Text;Prejsť na webovú stránku tohto textového kodeku
 WebSite_Text_More;Vyhľadaj tento textový kodek na webstránke (%Url%)
 WebSite_Url;http://MediaArea.net/MediaInfo

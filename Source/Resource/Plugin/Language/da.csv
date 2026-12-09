@@ -1552,7 +1552,7 @@ WebSite;Websted
 WebSite_Audio;Gå til denne lyd-codecs websted
 WebSite_Audio_More;Gå til webstedet (%Url%) for at finde denne lyd-codec
 WebSite_General;Gå til webstedet for en afspiller til denne fil
-WebSite_General_More;Gå til webstedet for en afspiller til denne fil
+WebSite_General_More;Gå til webstedet (%Url%) for en afspiller til denne fil
 WebSite_Text;Gå til denne tekst-codecs websted
 WebSite_Text_More;Gå til webstedet (%Url%) for at finde denne tekst-codec
 WebSite_Url;http://MediaArea.net/MediaInfo

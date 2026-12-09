@@ -1552,7 +1552,7 @@ WebSite;ウェブサイト
 WebSite_Audio;この音声コーデックのウェブサイトを開く
 WebSite_Audio_More;ウェブサイト（%Url%）を開いてこの音声コーデックを探す
 WebSite_General;このファイルを再生できるプレーヤーのウェブサイトを開く
-WebSite_General_More;このファイルを再生できるプレーヤーのウェブサイトを開く
+WebSite_General_More;このファイルを再生できるプレーヤーのウェブサイト（%Url%）を開く
 WebSite_Text;この字幕コーデックのウェブサイトを開く
 WebSite_Text_More;ウェブサイト（%Url%）を開いてこの字幕コーデックを探す
 WebSite_Url;http://MediaArea.net/MediaInfo

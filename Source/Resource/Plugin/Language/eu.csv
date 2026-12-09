@@ -1552,7 +1552,7 @@ WebSite;Webgunea
 WebSite_Audio;Joan audio kodek honen webgunera
 WebSite_Audio_More;Joan webgunera (%Url%) audio kodek hau bilatzeko
 WebSite_General;Joan fitxategi honentzako irakurgailu webgunera
-WebSite_General_More;Joan fitxategi honentzako irakurgailu webgunera
+WebSite_General_More;Joan webgunera (%Url%) fitxategi honentzako irakurgailu bat bilatzeko
 WebSite_Text;Joan testu kodek honen webgunera
 WebSite_Text_More;Joan webgunera (%Url%) testu kodek hau bilatzeko
 WebSite_Url;http://MediaArea.net/MediaInfo

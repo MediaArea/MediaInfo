@@ -1552,7 +1552,7 @@ WebSite;Spletna stranica
 WebSite_Audio;Prijeći na spletnu stranicu ovog kôdeka
 WebSite_Audio_More;Prijeći na spletni sadržaj (%Url%) za pronalaženje tog audio-kôdeka
 WebSite_General;Prijeći na spletni sadržaj nekog programa za izvođenje ove datoteke
-WebSite_General_More;Prijeći na spletni sadržaj nekog programa za izvođenje ove datoteke
+WebSite_General_More;Prijeći na spletni sadržaj (%Url%) nekog programa za izvođenje ove datoteke
 WebSite_Text;Prijeći na spletnu stranicu tog tekstualnog kôdeka
 WebSite_Text_More;Prijeći na spletni sadržaj (%Url%) za pronalaženje tog tekstualnog kôdeka
 WebSite_Url;http://MediaArea.net/MediaInfo

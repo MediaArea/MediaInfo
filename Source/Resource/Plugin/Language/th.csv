@@ -1552,7 +1552,7 @@ WebSite;เว็บไซต์
 WebSite_Audio;ไปที่เว็บไซต์ของ audio codec นี้
 WebSite_Audio_More;ไปที่เว็บไซต์ (%Url%) เพื่อค้นหา audio codec นี้
 WebSite_General;ไปที่เว็บไซต์ของตัวเล่นไฟล์นี้
-WebSite_General_More;ไปที่เว็บไซต์ของตัวเล่นไฟล์นี้
+WebSite_General_More;ไปที่เว็บไซต์ (%Url%) ของตัวเล่นไฟล์นี้
 WebSite_Text;ไปที่เว็บไซต์เพื่อค้นหาของ text codec นี้
 WebSite_Text_More;ไปที่เว็บไซต์ (%Url%) เพื่อค้นหา text codec นี้
 WebSite_Url;http://MediaArea.net/MediaInfo

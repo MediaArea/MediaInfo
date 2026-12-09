@@ -1552,7 +1552,7 @@ WebSite;ვებ-გვერდი
 WebSite_Audio;შედი ამ აუდიოს კოდეკის ვებ-გვერდზე
 WebSite_Audio_More;შედი ამ ვებ-გვერდზე (%Url%) ,რომ იპოვო ამ აუდიოს კოდეკი
 WebSite_General;ამ ფაილის ფლეიერის ვებ-გვერდზე გადასვლა
-WebSite_General_More;ამ ფაილის ფლეიერის ვებ-გვერდზე გადასვლა
+WebSite_General_More;ამ ფაილის ფლეიერის ვებ-გვერდზე (%Url%) გადასვლა
 WebSite_Text;შედი ამ ტექსტის კოდეკის ვებ-გვერდზე
 WebSite_Text_More;შედი ამ ვებ-გვერდზე (%Url%) ,რომ იპოვო ამ ტექსტის კოდეკი
 WebSite_Url;http://MediaArea.net/MediaInfo

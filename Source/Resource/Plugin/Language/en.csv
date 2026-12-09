@@ -1552,7 +1552,7 @@ WebSite;WebSite
 WebSite_Audio;Go to the web site of this audio codec
 WebSite_Audio_More;Go to the web site (%Url%) to find this audio codec
 WebSite_General;Go to the web site of a player for this file
-WebSite_General_More;Go to the web site of a player for this file
+WebSite_General_More;Go to the web site (%Url%) to find a player for this file
 WebSite_Text;Go to the web site of this text codec
 WebSite_Text_More;Go to the web site (%Url%) to find this text codec
 WebSite_Url;http://MediaArea.net/MediaInfo

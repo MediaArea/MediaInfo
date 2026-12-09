@@ -1552,7 +1552,7 @@ WebSite;Trualli në rrjetë
 WebSite_Audio;Shko te trualli në rrjetë i kodekut për audio
 WebSite_Audio_More;Shko te trualli në rrjetë (%Url%) për të gjetur kodekun për audio
 WebSite_General;Shko te trualli në rrjetë i luajtësit për këtë skedë
-WebSite_General_More;Shko te trualli në rrjetë i luajtësit për këtë skedë
+WebSite_General_More;Shko te trualli në rrjetë (%Url%) i luajtësit për këtë skedë
 WebSite_Text;Shko te trualli në rrjetë i kodekut për tekst
 WebSite_Text_More;Shko te trualli në rrjetë (%Url%) për të gjetur kodekun për tekst
 WebSite_Url;http://MediaArea.net/MediaInfo
