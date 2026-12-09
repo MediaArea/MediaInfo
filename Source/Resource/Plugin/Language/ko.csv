@@ -41,15 +41,15 @@
  chapters stream2; 개의 챕터 스트림
  chapters stream3; 개의 챕터 스트림
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; 문자
+ character2; 문자
+ character3; 문자
  character4;
  day1; 일
  day2; 일
  day3; 일
  day4;
- dB0;
+ dB0;0 dB
  dB1; dB
  dB2; dB
  dB3; dB
@@ -71,18 +71,18 @@
  Gbps; Gbps
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
- GibiByte2; GibiBytes
- GibiByte3; GibiBytes
+ GibiByte1; 기비바이트
+ GibiByte2; 기비바이트
+ GibiByte3; 기비바이트
  GibiByte4;
  GiBps; GiBps
- GigaBit1; GigaBit
- GigaBit2; GigaBits
- GigaBit3; GigaBits
+ GigaBit1; 기가비트
+ GigaBit2; 기가비트
+ GigaBit3; 기가비트
  GigaBit4;
- GigaByte1; GigaByte
- GigaByte2; GigaBytes
- GigaByte3; GigaBytes
+ GigaByte1; 기가바이트
+ GigaByte2; 기가바이트
+ GigaByte3; 기가바이트
  GigaByte4;
  hour1; 시간
  hour2; 시간
@@ -97,44 +97,44 @@
  Kb; Kb
  KBps; KBps
  Kbps; Kbps
- KHz; KHz
+ KHz; kHz
  KiB; KiB
- KibiBit1; KibiBit
- KibiBit2; KibiBits
- KibiBit3; KibiBits
+ KibiBit1; 키비비트
+ KibiBit2; 키비비트
+ KibiBit3; 키비비트
  KibiBit4;
- KibiByte1; KibiByte
- KibiByte2; KibiBytes
- KibiByte3; KibiBytes
+ KibiByte1; 키비바이트
+ KibiByte2; 키비바이트
+ KibiByte3; 키비바이트
  KibiByte4;
  KiBps; KiBps
- KiloBit1; KiloBit
- KiloBit2; KiloBits
- KiloBit3; KiloBits
+ KiloBit1; 킬로비트
+ KiloBit2; 킬로비트
+ KiloBit3; 킬로비트
  KiloBit4;
- KiloByte1; KiloByte
- KiloByte2; KiloBytes
- KiloByte3; KiloBytes
+ KiloByte1; 킬로바이트
+ KiloByte2; 킬로바이트
+ KiloByte3; 킬로바이트
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MBps
  Mbps; Mbps
- MebiBit1; MebiBit
- MebiBit2; MebiBits
- MebiBit3; MebiBits
+ MebiBit1; 메비비트
+ MebiBit2; 메비비트
+ MebiBit3; 메비비트
  MebiBit4;
- MebiByte1; MebiByte
- MebiByte2; MebiBytes
- MebiByte3; MebiBytes
+ MebiByte1; 메비바이트
+ MebiByte2; 메비바이트
+ MebiByte3; 메비바이트
  MebiByte4;
- MegaBit1; MegaBit
- MegaBit2; MegaBits
- MegaBit3; MegaBits
+ MegaBit1; 메가비트
+ MegaBit2; 메가비트
+ MegaBit3; 메가비트
  MegaBit4;
- MegaByte1; MegaByte
- MegaByte2; MegaBytes
- MegaByte3; MegaBytes
+ MegaByte1; 메가바이트
+ MegaByte2; 메가바이트
+ MegaByte3; 메가바이트
  MegaByte4;
  MHz; MHz
  MiB; MiB
@@ -152,9 +152,9 @@
  month2; 개월
  month3; 개월
  month4;
- object1;
- object2;
- object3;
+ object1; 객체
+ object2; 객체
+ object3; 객체
  object4;
  pixel1; 픽셀
  pixel2; 픽셀
@@ -164,9 +164,9 @@
  second2; 초
  second3; 초
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; 프레임당 슬라이스
+ slice per frame2; 프레임당 슬라이스
+ slice per frame3; 프레임당 슬라이스
  slice per frame4;
  text stream1; 개의 텍스트 스트림
  text stream2; 개의 텍스트 스트림
@@ -196,34 +196,34 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;3D 종류
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;EIA-608 변환 모드
 7.1.2ch;
 7.1ch;
 About;정보
 About_Hint;연락처와 최신 버전 확인
-AC3_Metadata;
+AC3_Metadata;AC-3 메타데이터
 Accompaniment;반주
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
+acmod;AC-3 모드 (acmod)
+Active_DisplayAspectRatio;활성 화면 종횡비
+Active_Height;활성 높이
+Active_Width;활성 폭
 ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+ActiveFormatDescription_MuxingMode;Active Format Description, 먹싱 모드
 Actor;배우
 Actor_Character;배역
-Add creation date to text output;
-Add version to text output;
+Add creation date to text output;텍스트 출력에 생성 날짜 추가
+Add version to text output;텍스트 출력에 버전 추가
 Added_Date;추가된 날짜
 Address;주소
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Ad-ID 식별자
+ADM: Show ChannelFormats;ADM: ChannelFormats 표시
+ADM: Show TrackUIDs;ADM: TrackUIDs 표시
+AdmProfile;ADM 프로파일
+Advanced mode -->;고급 모드 -->
 Advanced mode;고급 모드
 Advanced;고급
 Album;앨범
@@ -233,56 +233,56 @@ Alignment;정렬
 Alignment_Aligned;인터리브에 정렬
 Alignment_Split;인터리브로 분할
 All;전체
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
+AllFields;모든 필드
+AlternateGroup;대체 그룹
+AnalyzeServicesMenu;MediaInfo로 분석
 App_About;MediaInfo에 관하여
 App_Hide;MediaInfo 가리기
 App_Quit;MediaInfo 종료
-Archival_Location;기록 장소
+Archival_Location;보관 장소
 Arranger;편곡자
 ArtDirector;미술 감독
 AspectRatio;종횡비
 AssistantDirector;조감독
-AssociatedVideo_FrameRate;
+AssociatedVideo_FrameRate;연관 비디오 프레임레이트
 At least one file;(최소한 하나의 파일을 열어야 합니다)
 at;at
-Attachments;
+Attachments;첨부 파일
 Audio stream(s);오디오 스트림
 Audio;오디오
-Audio_Channels_Total;
+Audio_Channels_Total;총 오디오 채널
 Audio_Codec_List;오디오 코덱
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;오디오 포맷
+Audio_Format_WithHint_List;오디오 포맷 (힌트 포함)
+Audio_Language_List;오디오 언어
 Audio_No;오디오 없음
 Audio1;첫번째 오디오 스트림
 Audio2;두번째 오디오 스트림
-Audio3;
-AudioComments;
+Audio3;세번째 오디오 스트림
+AudioComments;오디오 주석
 AudioCount;오디오 스트림 개수
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;화면 해설
+AudioDescriptionPresent;화면 해설 있음
+AudioDescriptionType;화면 해설 종류
+AudioLoudnessStandard;오디오 라우드니스 표준
+AudioRenderingIndication;오디오 렌더링 표시
+AudioSceneInfoID;오디오 장면 정보 ID
+AudioTrackLayout;오디오 트랙 레이아웃
 Author;작가
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
+Back4ToBack2;후방 4개를 후방 2개로
+Balance_FrontBackListener;전방/후방 청취자 밸런스
+Balance_FrontBackOverheadFloor;전방/후방 오버헤드/플로어 밸런스
 BarCode;바코드
 Basic;기본
 Basic_Note;노트 : 이 파일에 관한 더 자세한 정보를 원하시면 다른 보기를 선택하세요(시트, 트리...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;베드 채널 구성
+BedChannelCount;베드 채널 개수
+BinauralRenderMode;바이노럴 렌더 모드
+BitDepth;비트 심도
+BitDepth_Detected;감지된 비트 심도
+BitDepth_Stored;저장된 비트 심도
 BitRate;비트레이트
-BitRate_Encoded;
+BitRate_Encoded;인코딩된 비트레이트
 BitRate_Maximum;최고 비트레이트
 BitRate_Minimum;최소 비트레이트
 BitRate_Mode;비트레이트 모드
@@ -290,32 +290,32 @@ BitRate_Mode_CBR;고정
 BitRate_Mode_VBR;변동
 BitRate_Nominal;명목상의 비트레이트
 Bits-(Pixel*Frame);비트/(픽셀*프레임)
-BitstreamLevel;
+BitstreamLevel;비트스트림 레벨
 Bring All to Front;모두 앞으로 가져오기
-bsid;
-BufferSize;
+bsid;비트스트림 ID (bsid)
+BufferSize;버퍼 크기
 Cancel;취소
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;자막 서비스 이름
+CatalogNumber;카탈로그 번호
 Channel(s);채널
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;원본 채널
+ChannelCoded;코딩된 채널
+ChannelConfiguration;채널 구성
+ChannelFormat;채널 포맷
+ChannelLayout;채널 레이아웃
+ChannelLayout_Original;원본 채널 레이아웃
+ChannelMode;채널 모드
 ChannelPositions;채널 위치
-ChannelPositions_Original;
+ChannelPositions_Original;원본 채널 위치
 Chapter(s);챕터
 Chapters stream(s);챕터 스트림
 Chapters;챕터
 Chapters_Codec_List;챕터 코덱
 Chapters_No;챕터 없음
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;시작
+Chapters_Pos_End;끝
 ChaptersCount;챕터 스트림 개수
-CharacterSet;
+CharacterSet;문자 집합
 CheckNewVersion;최신 버전 확인
 Choose custom sheet;원하는 커스텀 시트를 선택하세요
 Choose custom text;원하는 커스텀 텍스트를 선택하세요
@@ -326,18 +326,18 @@ Choose filename;원하는 파일명을 선택하세요
 Choose language;원하는 언어를 선택하세요
 Choreographer;안무가
 Chroma;색차
-ChromaSubsampling;
-Classifier;
-ClearList;
+ChromaSubsampling;크로마 서브샘플링
+Classifier;콘텐츠 분류자
+ClearList;목록 지우기
 Close all before open;열기 전에 모두 닫기
 Close;닫기
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
+CloseAll;모든 파일 닫기
+ClosedCaptionsLanguage;폐쇄 자막 언어
+ClosedCaptionsPresent;폐쇄 자막 있음
+ClosedCaptionsType;폐쇄 자막 종류
+CloseFile;파일 닫기
 CloseWindow;창 닫기
-cmixlev;
+cmixlev;센터 믹스 레벨 (cmixlev)
 Codec;코덱
 Codec_Description;코덱 설명
 Codec_Info;코덱에 대한 상세 정보
@@ -356,52 +356,52 @@ Codec_Settings_PacketBitStream;코덱 설정, 패킷 비트스트림
 Codec_Settings_QPel;코덱 설정, QPel
 Codec_Settings_Sign;코덱 설정, Sign
 Codec_Url;코덱 웹링크
-CodecConfigurationBox;
+CodecConfigurationBox;코덱 구성 박스
 CodecID;코덱 ID
 CodecID_Description;코덱 설명
-CoDirector;
+CoDirector;공동 감독
 Collection;콜렉션
 Colorimetry;색체계
-ColorSpace;
+ColorSpace;색 공간
 ColorTheme;테마
 ColorTheme_Dark;어둠
 ColorTheme_Light;밝음
 ColorTheme_System;시스템 설정 사용
-colour_description_present;
-colour_description_present_Source;
-colour_primaries;
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+colour_description_present;색 정보 있음
+colour_description_present_Source;색 정보 있음 (출처)
+colour_primaries;색 원색
+colour_primaries_Source;색 원색 (출처)
+colour_range;색 범위
+colour_range_Source;색 범위 (출처)
 Comment;주석
 CommissionedBy;의뢰
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+Compare;비교
+CompareView;비교 보기 (프리미엄 기능)
+Compilation;컴필레이션
+ComplementaryObject;보완 객체
 CompleteName;전체 이름
-CompletionDate;
-ComplexityIndex;
+CompletionDate;완료일
+ComplexityIndex;복잡도 지수
 Composer;작곡가
-Compression_Mode;
-Compression_Mode_Lossless;
-Compression_Mode_Lossy;
+Compression_Mode;압축 모드
+Compression_Mode_Lossless;무손실
+Compression_Mode_Lossy;손실
 Compression_Ratio;압축률
-comprprof;
+comprprof;RF (compr) 프로파일
 Conductor;지휘자
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+ConformanceCheck;적합성 검사
+ConformanceErrors;적합성 오류
+ConformanceInfos;적합성 정보
+ConformanceWarnings;적합성 경고
+ContactEmail;연락처 이메일
+ContactTelephoneNumber;연락처 전화번호
 Container and general information;컨테이너와 일반 정보
-Content;
+Content;콘텐츠
 ContentType;내용 종류
 CoProducer;공동 제작자
 Copy;복사하기
 Copyright;저작권
-CopyrightYear;
+CopyrightYear;저작권 연도
 CostumeDesigner;의상 디자이너
 Count;개수
 Country;국가
@@ -410,117 +410,117 @@ Cover_Datas;표지 정보
 Cover_Description;표지 설명
 Cover_Mime;표지 MIME
 Cover_Type;표지 타입
-CoverData;
-CreatedOn;
+CoverData;HTML, XML 및 JSON에 표지 이미지 포함
+CreatedOn;생성일
 Cropped;자른 영역
 Custom;커스텀
-CustomDownmixTargets;
+CustomDownmixTargets;커스텀 다운믹스 대상
 Customize;커스터마이즈
-DarkMode;
+DarkMode;다크 모드
 Date;날짜
 Debug;디버그
 Decimal point;소수점
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
+Default translation;기본 번역
+Default;기본
+Default_Setting;시스템 기본값
+DefaultTargetDeviceConfig;기본 대상 기기 구성
+DefaultView;기본 보기:
 Delay;딜레이
-Delay_Source;
-Delay_Source_Container;
-Delay_Source_Stream;
+Delay_Source;딜레이 출처
+Delay_Source_Container;컨테이너
+Delay_Source_Stream;원시 스트림
 Delete;삭제
 Description;설명
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
+dialnorm;대화 정규화
+dialnorm_Average;대화 정규화, 평균
+dialnorm_Count;대화 정규화 개수
+dialnorm_Maximum;대화 정규화, 최대
+dialnorm_Minimum;대화 정규화, 최소
+DialogueCorrected;대화 보정됨
+DialogueEnhancement;대화 향상
+DialogueNormalization;대화 정규화
 Digitized_Date;디지털화 날짜
 Dimensions;영역
 Director;감독
 DirectorOfPhotography;촬영 감독
-Disabled;
+Disabled;사용 안 함
 DisplayAspectRatio;화면 종횡비
-DisplayAspectRatio_CleanAperture;
+DisplayAspectRatio_CleanAperture;클린 애퍼처 화면 종횡비
 DisplayAspectRatio_Original;원본 화면 종횡비
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayCaptions;608/708 스트림 처리:
+DisplayCaptions_Command;콘텐츠 또는 명령이 감지된 경우
+DisplayCaptions_Content;콘텐츠가 감지된 경우
+DisplayCaptions_Stream;콘텐츠나 명령이 감지되지 않은 경우에도
 DistributedBy;배포
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;배포자
+Documents;문서
+Dolby_Atmos_Metadata;Dolby Atmos 메타데이터
 DolbyAtmos;
 Donate;기부하기
 DotsPerInch;인치당 도트
-DownloadFile;
-DownloadFileError;
-Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+DownloadFile;파일 다운로드 중 (%INDEX%/%COUNT%) ...
+DownloadFileError;%FILE% 파일을 다운로드할 수 없습니다
+Downmix;다운믹스
+Downmix_5.1.x;5.1 및 5.1.x 다운믹스
+Downmix_5to2;5.1 → 2.0 다운믹스
+DrcSets_Count;DRC 세트 개수
+DrcSets_Effects;DRC 효과 종류
 Duration;길이
 Duration_End;종료 시간
-Duration_End_Command;
-Duration_Source;
+Duration_End_Command;종료 시간 (명령)
+Duration_Source;길이 출처
 Duration_Start;시작 시간
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_Start_Command;시작 시간 (명령)
+Duration_Start2End;표시되는 콘텐츠의 길이
+DynamicObject;동적 객체
+DynamicRangeControl;다이내믹 레인지 컨트롤
+dynrngprof;라인 (dynrng) 프로파일
+Eac3DrcProfile;E-AC-3 DRC 프로파일
 Edit;편집
 EditedBy;편집
-EditorialClassification;
-ElementaryStream;
-ElementCount;
+EditorialClassification;편집 분류
+ElementaryStream;엘리멘터리 스트림
+ElementCount;요소 개수
 EMail;이메일
-Enable FFmpeg plugin;
+Enable FFmpeg plugin;FFmpeg 플러그인 사용
 Encoded_Application;인코딩 프로그램
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;인코딩 프로그램 이름
+Encoded_Application_Version;인코딩 프로그램 버전
 Encoded_Date;인코딩 날짜
-Encoded_Hardware;
+Encoded_Hardware;인코딩 하드웨어
 Encoded_Library;인코딩 라이브러리
-Encoded_Library_Name;
+Encoded_Library_Name;인코딩 라이브러리 이름
 Encoded_Library_Settings;인코딩 설정
-Encoded_Library_Version;
+Encoded_Library_Version;인코딩 라이브러리 버전
 Encoded_Original;원본
 EncodedBy;인코딩
 EPG_Positions;EPG 포지션 (내부)
-EpisodeTitleNumber;
-Error;
+EpisodeTitleNumber;에피소드 제목 번호
+Error;에러
 Error_File;파일을 읽는 중 에러
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
+Error_File_Write;파일을 쓰는 중 에러
+Error_Open;파일을 열 수 없습니다
+Error_Save;파일을 저장할 수 없습니다
+Events_MinDuration;이벤트당 최소 길이
+Events_PaintOn;PaintOn 이벤트 개수
+Events_PopOn;PopOn 이벤트 개수
+Events_RollUp;RollUp 이벤트 개수
+Events_Total;이벤트 개수
 ExecutiveProducer;제작 감독
 Exit;종료
 Exit_Hint;프로그램을 종료합니다
 Export;내보내기
 Export_Hint;원하는 형식으로 내보냅니다
 Extensions;일반적인 확장자
-External_Media_NotMounted;
+External_Media_NotMounted;외부 미디어에 접근할 수 없습니다
 Family;가족
 Fax;팩스
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;고급 모드
+Feature_FilesCompare;파일 비교
+Feature_More;추가 예정
+Feature_SelectView;기본 보기 선택
+Field;필드
 File size;파일 크기
 File;파일
 File_Append;존재하는 파일에 이어쓰기 (경고 : 같은 파라미터인지 주의하세요)
@@ -531,83 +531,83 @@ File_Modified_Date;파일 수정한 날짜
 File_Modified_Date_Local;파일 수정한 날짜 (로컬)
 FileExtension;파일 확장자
 FileName;파일명
-FileNameExtension;
+FileNameExtension;파일명과 확장자
 FileSize;파일 크기
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
+Fill with a Dummy movie;더미 영화로 채우기
+Fill with a realistic movie;실제와 유사한 영화로 채우기
+FirstDisplay_Delay_Frames;첫 이벤트 전 프레임 개수
+FirstDisplay_Type;첫 이벤트 종류
+FirstFrameOfAction;본편 첫 프레임
+FlatPanelTv;평판 TV
+FlowID;플로우 ID
 Folder (R);폴더 (R)
 Folder (R)_Hint;조사할 폴더를 선택 (모든 하위 폴더를 포함)
 Folder (Recursively);폴더 (하위 포함)
 Folder;폴더
 Folder_Hint;조사할 폴더를 선택
 FolderName;폴더명
-Forced;
+Forced;강제
 Format;포맷
-Format_AdditionalFeatures;
-Format_Commercial;
-Format_Commercial_IfAny;
-Format_Compression;
+Format_AdditionalFeatures;추가 기능
+Format_Commercial;상용 이름
+Format_Commercial_IfAny;상용 이름
+Format_Compression;압축
 Format_Description;포맷 설명
 Format_Info;포맷 정보
-Format_Level;
+Format_Level;포맷 레벨
 Format_Profile;포맷 프로파일
 Format_Settings;포맷 설정
 Format_Settings_BVOP;포맷 설정, BVOP
 Format_Settings_CABAC;포맷 설정, CABAC
-Format_Settings_Emphasis;
+Format_Settings_Emphasis;엠퍼시스
 Format_Settings_Endianness;포맷 설정, Endianness
 Format_Settings_Firm;포맷 설정, Firm
 Format_Settings_Floor;포맷 설정, Floor
-Format_Settings_FrameMode;
+Format_Settings_FrameMode;프레임 모드
 Format_Settings_GMC;포맷 설정, GMC
-Format_Settings_GOP;
+Format_Settings_GOP;포맷 설정, GOP
 Format_Settings_ITU;포맷 설정, ITU
 Format_Settings_Law;포맷 설정, Law
 Format_Settings_Matrix;포맷 설정, 매트릭스
 Format_Settings_Matrix_Custom;커스텀
 Format_Settings_Matrix_Default;기본
-Format_Settings_Mode;
-Format_Settings_ModeExtension;
-Format_Settings_PacketBitStream;포맷 설정, 패킷 스트림
-Format_Settings_PictureStructure;
+Format_Settings_Mode;모드
+Format_Settings_ModeExtension;모드 확장
+Format_Settings_PacketBitStream;포맷 설정, 패킷 비트스트림
+Format_Settings_PictureStructure;포맷 설정, 픽처 구조
 Format_Settings_PS;포맷 설정, PS
 Format_Settings_Pulldown;포맷 설정, Pulldown
 Format_Settings_QPel;포맷 설정, QPel
 Format_Settings_RefFrames;포맷 설정, RefFrames
 Format_Settings_SBR;포맷 설정, SBR
 Format_Settings_Sign;포맷 설정, Sign
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
+Format_Settings_SliceCount;포맷 설정, 슬라이스 개수
+Format_Settings_Wrapping;포맷 설정, 래핑 모드
+Format_Tier;포맷 티어
 Format_Url;포맷 웹링크
 Format_Version;포맷 버전
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
-FrameCount;포맷 개수
-FrameCount_Source;
+FormatDefinition;포맷 정의
+FpaManufacturer;FPA 제조사
+FpaPass;FPA 통과
+FpaVersion;FPA 버전
+FrameCount;프레임 개수
+FrameCount_Source;소스 프레임 개수
 FrameRate;프레임레이트
-FrameRate_Den;
+FrameRate_Den;프레임레이트 분모
 FrameRate_Maximum;최대 프레임레이트
 FrameRate_Minimum;최소 프레임레이트
 FrameRate_Mode;프레임레이트 모드
 FrameRate_Mode_CFR;고정
 FrameRate_Mode_VFR;변동
 FrameRate_Nominal;명목상의 프레임레이트
-FrameRate_Num;
+FrameRate_Num;프레임레이트 분자
 FrameRate_Original;원본 프레임레이트
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Real;실제 프레임레이트
+FullParsing;전체 분석
+FullParsingTips;더 완전한 출력 (느림)
+Gallery;갤러리
 General;일반
-GeneralCompliance;
+GeneralCompliance;일반 적합성
 Genre;장르
 Genre_000;Blues
 Genre_001;Classic Rock
@@ -621,7 +621,7 @@ Genre_008;Jazz
 Genre_009;Metal
 Genre_010;New Age
 Genre_011;Oldies
-Genre_012;Other
+Genre_012;기타
 Genre_013;Pop
 Genre_014;R&B
 Genre_015;Rap
@@ -633,7 +633,7 @@ Genre_020;Alternative
 Genre_021;Ska
 Genre_022;Death Metal
 Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_024;사운드트랙
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
@@ -641,11 +641,11 @@ Genre_028;Vocal
 Genre_029;Jazz+Funk
 Genre_030;Fusion
 Genre_031;Trance
-Genre_032;Classical
-Genre_033;Instrumental
+Genre_032;클래식
+Genre_033;연주곡
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
+Genre_036;게임
 Genre_037;Sound Clip
 Genre_038;Gospel
 Genre_039;Noise
@@ -654,10 +654,10 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
+Genre_045;명상 음악
 Genre_046;Instrumental Pop
 Genre_047;Instrumental Rock
-Genre_048;Ethnic
+Genre_048;민족 음악
 Genre_049;Gothic
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
@@ -666,35 +666,35 @@ Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
+Genre_057;코미디
 Genre_058;Cult
 Genre_059;Gangsta
 Genre_060;Top 40
 Genre_061;Christian Rap
 Genre_062;Pop/Funk
 Genre_063;Jungle
-Genre_064;Native American
+Genre_064;아메리카 원주민 음악
 Genre_065;Cabaret
 Genre_066;New Wave
-Genre_067;Psychadelic
+Genre_067;Psychedelic
 Genre_068;Rave
 Genre_069;Showtunes
-Genre_070;Trailer
+Genre_070;예고편
 Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid Jazz
 Genre_075;Polka
 Genre_076;Retro
-Genre_077;Musical
+Genre_077;뮤지컬
 Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;민요
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
 Genre_088;Celtic
@@ -706,33 +706,33 @@ Genre_093;Psychedelic Rock
 Genre_094;Symphonic Rock
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;합창
 Genre_098;Easy Listening
 Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
+Genre_100;유머
+Genre_101;연설
 Genre_102;Chanson
-Genre_103;Opera
-Genre_104;Chamber Music
-Genre_105;Sonata
-Genre_106;Symphony
+Genre_103;오페라
+Genre_104;실내악
+Genre_105;소나타
+Genre_106;교향곡
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;풍자
 Genre_111;Slow Jam
 Genre_112;Club
 Genre_113;Tango
 Genre_114;Samba
-Genre_115;Folklore
+Genre_115;민속 음악
 Genre_116;Ballad
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
-Genre_120;Duet
+Genre_120;듀엣
 Genre_121;Punk Rock
-Genre_122;Drum Solo
-Genre_123;A capella
+Genre_122;드럼 솔로
+Genre_123;A Cappella
 Genre_124;Euro-House
 Genre_125;Dance Hall
 Genre_126;Goa
@@ -742,7 +742,7 @@ Genre_129;Hardcore
 Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
-Genre_133;Negerpunk
+Genre_133;Afro-Punk
 Genre_134;Polsk Punk
 Genre_135;Beat
 Genre_136;Christian Gangsta Rap
@@ -753,13 +753,13 @@ Genre_140;Contemporary Christian
 Genre_141;Christian Rock
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
-Genre_145;Anime
+Genre_144;Thrash Metal
+Genre_145;애니메이션
 Genre_146;JPop
 Genre_147;Synthpop
 Genre_148;
 Genre_149;
-Genre_150;
+Genre_150;바로크
 Genre_151;
 Genre_152;
 Genre_153;
@@ -771,7 +771,7 @@ Genre_158;
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;실험 음악
 Genre_163;
 Genre_164;
 Genre_165;
@@ -790,359 +790,362 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;월드 뮤직
+Genre_182;신고전주의
+Genre_183;오디오북
+Genre_184;오디오 드라마
 Genre_185;
-Genre_186;
+Genre_186;팟캐스트
 Genre_187;
 Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
+Geolocation_Permission_Title;위치 정보 데이터 접근
+Geolocation_Permission_Summary;미디어 파일에서 위치 정보 메타데이터를 읽으려면 사진 및 동영상 권한이 필요합니다.
+Geolocation_Permission_Help;위치 정보 메타데이터 읽기를 사용하려면 다음 화면에서 아래 단계를 따르세요:\n\n1. 권한 열기\n2. 사진 및 동영상 선택\n3. 허용 선택.
 Go to WebSite;웹사이트로 가기
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed;GOP, 열림/닫힘
+Gop_OpenClosed_Closed;닫힘
+Gop_OpenClosed_FirstFrame;GOP, 첫 프레임의 열림/닫힘
+Gop_OpenClosed_Open;열림
+Graph;그래프
+Group;그룹
+Grouping;그룹화
+GroupPreset;그룹 프리셋
 h;시
-HDR_Format;
+HDR_Format;HDR 포맷
 Header file;헤더 파일 만들기
 Height;높이
-Height_CleanAperture;
-Height_Original;
+Height_CleanAperture;클린 애퍼처 높이
+Height_Original;원본 높이
 Help;도움말
 HideOthers;기타 가리기
 Hint;힌트
-HomeTheaterAvr;
+HomeTheaterAvr;홈시어터 AVR
 How many audio streams?;몇 개의 오디오 스트림?
 How many chapters streams?;몇 개의 챕터 스트림?
 How many text streams?;몇 개의 텍스트 스트림?
 How many video streams?;몇 개의 비디오 스트림?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;아이덴트 클록 시작
+IFrameInterval;I-프레임 간격
 Image stream(s);이미지 스트림
 Image;이미지
 Image_Codec_List;이미지 코덱
 ImageCount;이미지 스트림 개수
-ImmersiveStereo;
+ImmersiveStereo;이머시브 스테레오
 Info;정보
 Instruments;악기
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
-Interlaced_BFF;Bottom Field First
+IntegratedLoudness;통합 라우드니스
+IntegratedLoudness_Level;통합 라우드니스 (레벨 게이팅)
+IntegratedLoudness_Speech;통합 라우드니스 (음성 게이팅)
+InteractivityEnabled;상호작용 사용
+Interlaced_BFF;하위 필드 먼저
 Interlaced_Interlaced;인터레이스
 Interlaced_PPF;프로그레시브
 Interlaced_Progressive;프로그레시브
-Interlaced_TFF;Top Field First
+Interlaced_TFF;상위 필드 먼저
 Interlacement;인터레이스방식
 Interleave_Duration;인터리브,길이
 Interleave_Preload;인터리브,프리로드 길이
-Interleave_VideoFrames;인터리브,길이
-Interleaved;
-InternetMediaType;
+Interleave_VideoFrames;인터리브,길이 (비디오 프레임)
+Interleaved;인터리브됨
+InternetMediaType;인터넷 미디어 타입
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;스트리밍 가능
 Keywords;키워드
 Known codecs;알고 있는 코덱
 Known formats;알고 있는 포맷
 Known parameters;알고 있는 파라미터
 Label;라벨
 Language;언어
-Language_aa;Afar
-Language_ab;Abkhazian
-Language_ae;Avestan
-Language_af;Afrikaans
-Language_ak;Akan
-Language_am;Amharic
-Language_an;Aragonese
-Language_ar;Arabic
-Language_as;Assamese
-Language_av;Avaric
-Language_ay;Aymara
-Language_az;Azerbaijani
-Language_ba;Bashkir
-Language_be;Belarusian
-Language_bg;Bulgarian
-Language_bh;Bihari
-Language_bi;Bislama
-Language_bm;Bambara
-Language_bn;Bengali
-Language_bo;Tibetan
-Language_br;Breton
-Language_bs;Bosnian
-Language_ca;Catalan
-Language_ce;Chechen
-Language_ch;Chamorro
-Language_cmn;
-Language_co;Corsican
-Language_cr;Cree
-Language_cs;Czech
-Language_cu;Slave
-Language_cv;Chuvash
-Language_cy;Welsh
-Language_da;Danish
-Language_de;German
-Language_dv;Divehi
-Language_dz;Dzongkha
-Language_ee;Ewe
-Language_el;Greek
-Language_en;English
-Language_en-gb;English (Great Britain)
-Language_en-us;English (United States)
-Language_eo;Esperanto
-Language_es;Spanish
-Language_es-419;
-Language_et;Estonian
-Language_eu;Basque
-Language_fa;Persian
-Language_ff;Fulah
-Language_fi;Finnish
-Language_fil;
-Language_fj;Fijian
-Language_fo;Faroese
-Language_fr;French
-Language_fy;Frisian
-Language_ga;Irish
-Language_gd;Gaelic
-Language_gl;Galician
-Language_gn;Guarani
-Language_gu;Gujarati
-Language_gv;Manx
-Language_ha;Hausa
-Language_he;Hebrew
-Language_hi;Hindi
-Language_ho;Hiri Motu
-Language_hr;Croatian
-Language_ht;Haitian
-Language_hu;Hungarian
-Language_hy;Armenian
-Language_hy-az;
-Language_hz;Herero
-Language_ia;Auxiliary Language Association
-Language_id;Indonesian
-Language_ie;Interlingue
-Language_ig;Igbo
-Language_ii;Sichuan Yi
-Language_ik;Inupiaq
-Language_Info;Language info
-Language_io;Ido
-Language_is;Icelandic
-Language_it;Italian
-Language_iu;Inuktitut
-Language_ja;Japanese
-Language_jv;Javanese
-Language_ka;Georgian
-Language_kg;Kongo
-Language_ki;Kikuyu
-Language_kj;Kuanyama
-Language_kk;Kazakh
-Language_kl;Kalaallisut
-Language_km;Khmer
-Language_kn;Kannada
-Language_ko;Korean
-Language_kr;Kanuri
-Language_ks;Kashmiri
-Language_ku;Kurdish
-Language_kv;Komi
-Language_kw;Cornish
-Language_ky;Kirghiz
-Language_la;Latin
-Language_lb;Luxembourgish
-Language_lg;Ganda
-Language_li;Limburgish
-Language_ln;Lingala
-Language_lo;Lao
-Language_lt;Lithuanian
-Language_lu;Luba-Katanga
-Language_lv;Latvian
-Language_mg;Malagasy
-Language_mh;Marshallese
-Language_mi;Maori
-Language_mis;
-Language_mk;Macedonian
-Language_ml;Malayalam
-Language_mn;Mongolian
-Language_mn-cn;
-Language_mo;Moldavian
+Language_aa;아파르어
+Language_ab;압카즈어
+Language_ae;아베스타어
+Language_af;아프리칸스어
+Language_ak;아칸어
+Language_am;암하라어
+Language_an;아라곤어
+Language_ar;아랍어
+Language_as;아삼어
+Language_av;아바르어
+Language_ay;아이마라어
+Language_az;아제르바이잔어
+Language_ba;바슈키르어
+Language_be;벨라루스어
+Language_bg;불가리아어
+Language_bh;비하르어
+Language_bi;비슬라마어
+Language_bm;밤바라어
+Language_bn;벵골어
+Language_bo;티베트어
+Language_br;브르타뉴어
+Language_bs;보스니아어
+Language_ca;카탈로니아어
+Language_ce;체첸어
+Language_ch;차모로어
+Language_cmn;중국어 (만다린)
+Language_co;코르시카어
+Language_cr;크리어
+Language_cs;체코어
+Language_cu;교회 슬라브어
+Language_cv;추바시어
+Language_cy;웨일스어
+Language_da;덴마크어
+Language_de;독일어
+Language_dv;디베히어
+Language_dz;종카어
+Language_ee;에웨어
+Language_el;그리스어
+Language_en;영어
+Language_en-gb;영어 (영국)
+Language_en-us;영어 (미국)
+Language_eo;에스페란토어
+Language_es;스페인어
+Language_es-419;스페인어 (라틴 아메리카)
+Language_et;에스토니아어
+Language_eu;바스크어
+Language_fa;페르시아어
+Language_ff;풀라어
+Language_fi;핀란드어
+Language_fil;필리핀어
+Language_fj;피지어
+Language_fo;페로어
+Language_fr;프랑스어
+Language_fy;프리지아어
+Language_ga;아일랜드어
+Language_gd;스코틀랜드 게일어
+Language_gl;갈리시아어
+Language_gn;과라니어
+Language_gu;구자라트어
+Language_gv;맨섬어
+Language_ha;하우사어
+Language_he;히브리어
+Language_hi;힌디어
+Language_ho;히리 모투어
+Language_hr;크로아티아어
+Language_ht;아이티어
+Language_hu;헝가리어
+Language_hy;아르메니아어
+Language_hy-az;아르메니아어 (아제르바이잔)
+Language_hz;헤레로어
+Language_ia;인터링구아
+Language_id;인도네시아어
+Language_ie;인테르링구에
+Language_ig;이그보어
+Language_ii;쓰촨 이어
+Language_ik;이누피아크어
+Language_Info;언어 정보
+Language_io;이도어
+Language_is;아이슬란드어
+Language_it;이탈리아어
+Language_iu;이눅티투트어
+Language_ja;일본어
+Language_jv;자바어
+Language_ka;조지아어
+Language_kg;콩고어
+Language_ki;키쿠유어
+Language_kj;쿠안야마어
+Language_kk;카자흐어
+Language_kl;그린란드어
+Language_km;크메르어
+Language_kn;칸나다어
+Language_ko;한국어
+Language_kr;카누리어
+Language_ks;카슈미르어
+Language_ku;쿠르드어
+Language_kv;코미어
+Language_kw;콘월어
+Language_ky;키르기스어
+Language_la;라틴어
+Language_lb;룩셈부르크어
+Language_lg;간다어
+Language_li;림뷔르흐어
+Language_ln;링갈라어
+Language_lo;라오어
+Language_lt;리투아니아어
+Language_lu;루바-카탕가어
+Language_lv;라트비아어
+Language_mg;말라가시어
+Language_mh;마셜어
+Language_mi;마오리어
+Language_mis;코드화되지 않은 언어
+Language_mk;마케도니아어
+Language_ml;말라얄람어
+Language_mn;몽골어
+Language_mn-cn;몽골어 (중국)
+Language_mo;몰도바어
 Language_More;언어, 추가 정보
-Language_mr;Marathi
-Language_ms;Malay
-Language_ms-bn;
-Language_mt;Maltese
-Language_mul;Multiple languages
-Language_my;Burmese
-Language_na;Nauru
-Language_nb;Norwegian Bokmal
-Language_nd;Ndebele
-Language_ne;Nepali
-Language_ng;Ndonga
-Language_nl;Dutch
-Language_nl-be;
-Language_nn;Norwegian Nynorsk
-Language_no;Norwegian
-Language_nr;Ndebele
-Language_nv;Navaho
-Language_ny;Nyanja
-Language_oc;Occitan
-Language_oj;Ojibwa
-Language_om;Oromo
-Language_or;Oriya
-Language_os;Ossetic
-Language_pa;Panjabi
-Language_pi;Pali
-Language_pl;Polish
-Language_ps;Pushto
-Language_pt;Portuguese
-Language_pt-br;Portuguese (Brazil)
-Language_qu;Quechua
-Language_rm;Raeto-Romance
-Language_rn;Rundi
-Language_ro;Romanian
-Language_ru;Russian
-Language_rw;Kinyarwanda
-Language_sa;Sanskrit
-Language_sc;Sardinian
-Language_sd;Sindhi
-Language_se;Northern Sami
-Language_sg;Sango
-Language_si;Sinhala
-Language_sk;Slovak
-Language_sl;Slovenian
-Language_sm;Samoan
-Language_smi;
-Language_sn;Shona
-Language_so;Somali
-Language_sq;Albanian
-Language_sr;Serbian
-Language_ss;Swati
-Language_st;Sotho
-Language_su;Sundanese
-Language_sv;Swedish
-Language_sw;Swahili
-Language_ta;Tamil
-Language_te;Telugu
-Language_tg;Tajik
-Language_th;Thai
-Language_ti;Tigrinya
-Language_tk;Turkmen
-Language_tl;Tagalog
-Language_tn;Tswana
-Language_to;Tonga
-Language_tr;Turkish
-Language_ts;Tsonga
-Language_tt;Tatar
-Language_tw;Twi
-Language_ty;Tahitian
-Language_ug;Uighur
-Language_uk;Ukrainian
-Language_und;
-Language_ur;Urdu
-Language_uz;Uzbek
-Language_ve;Venda
-Language_vi;Vietnamese
-Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
-Language_xh;Xhosa
-Language_yi;Yiddish
-Language_yo;Yoruba
-Language_yue;
-Language_za;Zhuang
-Language_zh;Chinese
-Language_zh-cmn;
-Language_zh-CN;
-Language_zh-cn;Chinese (China)
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
-Language_zh-tw;Chinese (Taiwan)
-Language_zh-yue;
-Language_zu;Zulu
-Language_zxx;
-LanguageChanges;
-Languages;
+Language_mr;마라티어
+Language_ms;말레이어
+Language_ms-bn;말레이어 (브루나이)
+Language_mt;몰타어
+Language_mul;다중 언어
+Language_my;버마어
+Language_na;나우루어
+Language_nb;노르웨이어 (보크몰)
+Language_nd;북부 은데벨레어
+Language_ne;네팔어
+Language_ng;은동가어
+Language_nl;네덜란드어
+Language_nl-be;플라망어
+Language_nn;노르웨이어 (뉘노르스크)
+Language_no;노르웨이어
+Language_nr;남부 은데벨레어
+Language_nv;나바호어
+Language_ny;냔자어
+Language_oc;오크어
+Language_oj;오지브와어
+Language_om;오로모어
+Language_or;오리야어
+Language_os;오세트어
+Language_pa;펀자브어
+Language_pi;팔리어
+Language_pl;폴란드어
+Language_ps;파슈토어
+Language_pt;포르투갈어
+Language_pt-br;포르투갈어 (브라질)
+Language_qu;케추아어
+Language_rm;로만시어
+Language_rn;룬디어
+Language_ro;루마니아어
+Language_ru;러시아어
+Language_rw;르완다어
+Language_sa;산스크리트어
+Language_sc;사르디니아어
+Language_sd;신디어
+Language_se;북부 사미어
+Language_sg;산고어
+Language_si;싱할라어
+Language_sk;슬로바키아어
+Language_sl;슬로베니아어
+Language_sm;사모아어
+Language_smi;사미어
+Language_sn;쇼나어
+Language_so;소말리아어
+Language_sq;알바니아어
+Language_sr;세르비아어
+Language_ss;스와티어
+Language_st;소토어
+Language_su;순다어
+Language_sv;스웨덴어
+Language_sw;스와힐리어
+Language_ta;타밀어
+Language_te;텔루구어
+Language_tg;타지크어
+Language_th;태국어
+Language_ti;티그리냐어
+Language_tk;투르크멘어
+Language_tl;타갈로그어
+Language_tn;츠와나어
+Language_to;통가어
+Language_tr;터키어
+Language_ts;총가어
+Language_tt;타타르어
+Language_tw;트위어
+Language_ty;타히티어
+Language_ug;위구르어
+Language_uk;우크라이나어
+Language_und;미확정
+Language_ur;우르두어
+Language_uz;우즈베크어
+Language_ve;벤다어
+Language_vi;베트남어
+Language_vo;볼라퓌크어
+Language_wa;왈론어
+Language_wo;월로프어
+Language_xh;코사어
+Language_yi;이디시어
+Language_yo;요루바어
+Language_yue;광둥어
+Language_za;주앙어
+Language_zh;중국어
+Language_zh-cmn;중국어 (만다린)
+Language_zh-CN;중국어 (중국)
+Language_zh-cn;중국어 (중국)
+Language_zh-Hans;중국어 (간체)
+Language_zh-Hant;중국어 (번체)
+Language_zh-TW;중국어 (대만)
+Language_zh-tw;중국어 (대만)
+Language_zh-yue;광둥어
+Language_zu;줄루어
+Language_zxx;언어적 내용 없음 또는 해당 없음
+LanguageChanges;변경 사항은 프로그램을 다시 시작한 후 적용됩니다
+Languages;언어
 LawRating;법률 등급
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
-Library;Muxing 라이브러리
-Lifetime_Subscribe_Button;
+LegacyStreamDisplay;HD/HE 오디오 및 3D/HDR 비디오 스트림의 하위 호환 정보 표시
+LfeAttenuationKnown;LFE 감쇠 알려짐
+LfeMixGain;LFE 믹스 게인
+lfeon;LFE 사용
+Library;먹싱 라이브러리
+Lifetime_Subscribe_Button;평생 구독 (%PRICE%)
 Lightness;밝기
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+Lines_Count;줄 개수
+Lines_MaxCountPerEvent;이벤트당 최대 줄 개수
+LineUpStart;라인업 시작
+LinkedTo_Bed_Pos;베드 번호
+LinkedTo_ChannelFormat_Pos;채널 포맷 번호
+LinkedTo_ComplementaryObject_Pos;보완 객체 번호
+LinkedTo_Content_Pos;콘텐츠 번호
+LinkedTo_Group_Pos;그룹 번호
+LinkedTo_Object_Pos;객체 번호
+LinkedTo_PackFormat_Pos;팩 포맷 번호
+LinkedTo_SignalGroup_Pos;신호 그룹 번호
+LinkedTo_StreamFormat_Pos;스트림 포맷 번호
+LinkedTo_Substream_Pos;서브스트림 번호
+LinkedTo_TrackFormat_Pos;트랙 포맷 번호
+LinkedTo_TrackUID_Pos;트랙 UID 번호
 List;목록
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
+LongTermLoudness;장기 라우드니스
+LoRoCenterMixGain;LoRo 센터 믹스 게인
+LoRoSurroundMixGain;LoRo 서라운드 믹스 게인
+Loudness_Anchor;앵커 라우드니스
+Loudness_Anchor_Album;앵커 라우드니스 (앨범)
+Loudness_Count;라우드니스 정보 개수
+Loudness_Count_Album;라우드니스 정보 개수 (앨범)
+Loudness_MaximumMomentary;최대 순간 라우드니스
+Loudness_MaximumMomentary_Album;최대 순간 라우드니스 (앨범)
+Loudness_MaximumOfRange;범위의 최대값
+Loudness_MaximumOfRange_Album;범위의 최대값 (앨범)
+Loudness_MaximumShortTerm;최대 단기 라우드니스
+Loudness_MaximumShortTerm_Album;최대 단기 라우드니스 (앨범)
+Loudness_ProductionMixingLevel;제작 믹싱 레벨
+Loudness_ProductionMixingLevel_Album;제작 믹싱 레벨 (앨범)
+Loudness_Program;프로그램 라우드니스
+Loudness_Program_Album;프로그램 라우드니스 (앨범)
+Loudness_Range;라우드니스 범위
+Loudness_Range_Album;라우드니스 범위 (앨범)
+Loudness_RoomType;제작 룸 종류
+Loudness_RoomType_Album;제작 룸 종류 (앨범)
+LtRtCenterMixGain;LtRt 센터 믹스 게인
+LtRtSurroundMixGain;LtRt 서라운드 믹스 게인
 Lyricist;작사가
 Lyrics;가사
-MacCreatedBy;
+MacCreatedBy;GUI 제작: Max Pozdeev
 Mastered_Date;마스터 날짜
 MasteredBy;마스터
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
-matrix_coefficients;
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+MasteringDisplay_ColorPrimaries;마스터링 디스플레이 색 원색
+MasteringDisplay_Luminance;마스터링 디스플레이 휘도
+Matrix_Channel(s);매트릭스 인코딩, 채널
+Matrix_ChannelPositions;매트릭스 인코딩, 채널 위치
+matrix_coefficients;매트릭스 계수
+matrix_coefficients_Source;매트릭스 계수 (출처)
+Matrix_Format;매트릭스 인코딩, 포맷
+MaxCLL;최대 콘텐츠 밝기 레벨
+MaxFALL;최대 프레임 평균 밝기 레벨
+MaxGain;최대 게인
+MaximumMomentaryLoudness;최대 순간 라우드니스
+MaxTruePeak;최대 트루 피크
 MD5;
-MD5_Unencoded;
+MD5_Unencoded;인코딩되지 않은 콘텐츠의 MD5
 MediaInfo_About;미디어 파일에 대한\r\n상세한 정보를 제공:\r\nMatroska, OGG (OGM 포함)\r\nMPEG1 (VCD 포함)\r\nMPEG2 (DVD와 SVCD 포함)\r\nMPEG4 (Itunes M4A 포함)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (WMV, WMA 포함)\r\nMicrosoft RIFF (AVI, WAV 포함)\r\n음악 포맷 (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
+MediaInfo_About_About;MediaInfo v%MI_VERSION% (MediaInfoLib v%MIL_VERSION% 사용)
+MediaInfo_WebSite;MediaInfo 웹사이트
 Menu stream(s);메뉴 스트림
 Menu;메뉴
 Menu_Codec_List;메뉴 코덱
@@ -1150,19 +1153,19 @@ Menu_Hint;더 자세히
 Menu_No;메뉴 없음
 MenuCount;메뉴 스트림 개수
 MenuID;메뉴 ID
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
+Metadata_Format;메타데이터 포맷
+Metadata_Format_Type;메타데이터 프레임 종류
+Metadata_MuxingMode;메타데이터 먹싱 모드
 Minimize;최소화
-MixType;
+MixType;믹스 종류
 mn;분
 Mood;무드
 More;상세
 Movie;영화 이름
-ms;미리초
+ms;밀리초
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
+MultipleStream;다중 스트림
+MultiView_Count;뷰 개수
 MusicBy;음악
 MuxingMode;먹싱 모드
 MuxingMode_MoreInfo;먹싱 모드, 추가 정보
@@ -1177,44 +1180,44 @@ NewVersion_Question_Content;새 버전(v%Version%)이 사용 가능합니다, �
 NewVersion_Question_Title;새 버전이 릴리즈되었습니다!
 No;아니오
 Not yet;미정
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
+NumberOfChannelFormats;채널 포맷 개수
+NumberOfContents;콘텐츠 개수
+NumberOfDynamicObjects;동적 객체 개수
+NumberOfElementaryStreams;엘리멘터리 스트림 개수
+NumberOfObjects;객체 개수
+NumberOfPackFormats;팩 포맷 개수
+NumberOfPresentations;프레젠테이션 개수
+NumberOfProgrammes;프로그램 개수
+NumberOfStreamFormats;스트림 포맷 개수
+NumberOfSubstreams;서브스트림 개수
+NumberOfTrackFormats;트랙 포맷 개수
+NumberOfTrackUIDs;트랙 UID 개수
 NumColors;색상수
-Object;
-ObjectCount;
+Object;객체
+ObjectCount;객체 개수
 OK;확인
 One output file per input file;입력 파일 마다 하나의 출력 파일
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;차이가 있는 필드만
+OnlyIdentical;동일한 필드만
 Open;열기
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;개방 자막 언어
+OpenCaptionsPresent;개방 자막 있음
+OpenCaptionsType;개방 자막 종류
+OpenFile;파일 여는 중 (%INDEX%/%COUNT%) ...
+OpenFileError;%FILE% 파일을 열 수 없습니다
+OpenRecent;최근 파일 열기
 Options;옵션
 Options_Hint;환경 설정
 Original;원본
 OriginalNetworkName;원본 네트워크 이름
 OriginalSourceForm;원본 소스 폼
 OriginalSourceMedium;원본 소스 미디어
-OriginalSourceMedium_ID;
-Originator;
+OriginalSourceMedium_ID;원본 소스 미디어의 ID
+Originator;원작성자
 Other;기타
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;기타 식별자
+OtherIdentifierType;기타 식별자 종류
+OtherViews;다른 보기
 Output format;출력 형식
 Output;출력
 OverallBitRate;총 비트레이트
@@ -1222,113 +1225,121 @@ OverallBitRate_Maximum;최대 총 비트레이트
 OverallBitRate_Minimum;최소 총 비트레이트
 OverallBitRate_Mode;총 비트레이트 모드
 OverallBitRate_Nominal;명목상의 총 비트레이트
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Precision_Max;최대 총 비트레이트 정밀도
+OverallBitRate_Precision_Min;최소 총 비트레이트 정밀도
+PackageName;패키지 이름
+PackFormat;팩 포맷
 Part;파트
 Part_Count;총계
-PartialParsing;
-PartNumber;
-PartTotal;
-Performer;연기자
+PartialParsing;부분 분석
+PartNumber;파트 번호
+PartTotal;총 파트 개수
+Performer;아티스트
 Period;시대
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;90도 위상 필터 정보
+Phase90FilterInfo2ch;90도 위상 필터 정보 2채널
 Phone;전화
-PictureRatio;
+PictureRatio;화면 비율
 PixelAspectRatio;픽셀 종횡비
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;클린 애퍼처 픽셀 종횡비
 PixelAspectRatio_Original;원본 픽셀 종횡비
 PlayCounter;재생 횟수
 Played_Count;재생 횟수
 Played_First_Date;최초 재생
 Played_Last_Date;마지막 재생
 PlayTime;재생시간
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;팟캐스트 카테고리
+PortableHeadphones;휴대용 헤드폰
+PortableSpeakers;휴대용 스피커
 Position;위치
-Position_Cartesian;
-Position_Polar;
+Position_Cartesian;위치 (직교 좌표)
+Position_Polar;위치 (극좌표)
 Position_Total;전체
 Preferences;환경 설정
-PreferredDownmix;
-Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+PreferredDownmix;선호 다운믹스
+Premium;프리미엄
+Premium_Feature;MediaInfo 프리미엄 기능
+Premium_Summary;프리미엄 구독자 기능
+PreselectionLabel;사전 선택 라벨
+Presentation;프레젠테이션
+PresentationConfig;프레젠테이션 구성
+PresentationConfig_ContentClassifier;콘텐츠 분류자 기반 프레젠테이션 구성
+PresentationID;프레젠테이션 ID
+PresentationLevel;프레젠테이션 레벨
+PreviousDownmixType5ch;이전 다운믹스 종류 5채널
+PreviousMixType2ch;이전 믹스 종류 2채널
+PrimaryAudioLanguage;주 오디오 언어
 Producer;제작자
-ProductionDesigner;프로덕션
-ProductionNumber;
+ProductionDesigner;프로덕션 디자이너
+ProductionNumber;제작 번호
 ProductionStudio;스튜디오
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;간접 광고
+Program name;프로그램 이름
+Programme;프로그램
+ProgrammeHasText;프로그램에 텍스트 있음
+ProgrammeTextLanguage;프로그램 텍스트 언어
+ProgrammeTitle;프로그램 제목
 Publisher;발행자
 Purchased_Date;구매일
-PurchaseInformation;
+PurchaseInformation;인앱 구매 정보
 Quote character;인용 문자
 RadioStation;라디오 스테이션
 Rating;등급
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;실시간 라우드니스 보정됨
 Recorded_Date;기록일
 Recorded_Location;기록 장소
-Reel;
+Reel;릴
 Released_Date;개봉일
 RemixedBy;리믹스
-RenderMode;
-Renew;
+RenderMode;렌더 모드
+Renew;갱신
 ReplayGain_Gain;재생 게인
 ReplayGain_Peak;재생 게인 피크
-Report;
-ReportBy;
+Report;보고서
+ReportBy;보고서 작성
+ReportFontSize;보고서 글꼴 크기:
+ReportFontSize_ExtraLarge;아주 크게
+ReportFontSize_ExtraSmall;아주 작게
+ReportFontSize_Large;크게
+ReportFontSize_Normal;보통
+ReportFontSize_Small;작게
+ReportFontSize_VeryLarge;매우 크게
+ReportFont_VerySmall;매우 작게
 Resolution;해상도
-RestoreLifetimeSubscription;
-Retry;
+RestoreLifetimeSubscription;평생 구독 복원
+Retry;다시 시도
 s;초
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
-SamplingCount;
-SamplingCount_Source;
+Sampled_Height;샘플링된 높이
+Sampled_Width;샘플링된 폭
+SamplePeakLevel;샘플 피크 레벨
+SamplePeakLevel_Album;샘플 피크 레벨 (앨범)
+SamplesPerFrame;프레임당 샘플
+SamplingCount;샘플 개수
+SamplingCount_Source;소스 샘플 개수
 SamplingRate;샘플링레이트
 Save;저장
 ScanOrder;스캔 순서
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
+ScanOrder_Original;원본 스캔 순서
+ScanOrder_Stored;저장된 스캔 순서
+ScanOrder_StoredDisplayedInverted;스캔 순서, 저장/표시 순서 반전
+ScanOrder_StoreMethod;스캔 순서, 저장 방식
 ScanType;스캔 방식
-ScanType_Original;
-ScanType_StoreMethod;
+ScanType_Original;원본 스캔 방식
+ScanType_StoreMethod;스캔 방식, 저장 방식
 ScreenplayBy;각본
-ScreenToCenter;
-ScreenToFront;
+ScreenToCenter;스크린을 센터로
+ScreenToFront;스크린을 전방으로
 Season;시즌
-SecondaryAudioLanguage;
+SecondaryAudioLanguage;보조 오디오 언어
 see below;아래 참고
-Select your directory;
+Select your directory;폴더를 선택하세요
 SelectAll;전체 선택
 Send HeaderFile;여기로 헤더 파일을 보내주세요 : http://sourceforge.net/projects/mediainfo/ (Bug section)
 Separator_Columns;컬럼 구분자
 Separator_Lines;라인 구분자
-SeriesTitle;
+SeriesTitle;시리즈 제목
 ServiceChannel;서비스 채널 번호
-ServiceKind;
+ServiceKind;서비스 유형
 ServiceName;서비스 이름
 ServiceProvider;서비스 제공자
 Services;서비스
@@ -1340,225 +1351,225 @@ Sharpness;샤프니스
 Sheet (Complete);시트 (전체)
 Sheet;시트
 Shell extension, folder;폴더에도 추가
-Shell extension, separate instance;
-Shell extension;쉘 익스텐션 (탐색기 마우스 오른쪽 버튼 메뉴에 Media Info를 추가합니다)
+Shell extension, separate instance;각 항목을 별도의 인스턴스에서 열기
+Shell extension;쉘 익스텐션 (탐색기 마우스 오른쪽 버튼 메뉴에 MediaInfo를 추가합니다)
 Shell InfoTip;쉘 인포팁 (탐색기에서 파일에 마우스를 올려 놓으면 정보를 보여줍니다)
-ShimName;
-ShimVersion;
+ShimName;Shim 이름
+ShimVersion;Shim 버전
 Show menu;메뉴 보기
 Show toolbar;도구 모음 보기
-Show;
+Show;표시:
 ShowAll;모두 보기
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+ShowMore;여러 형식의 시간 또는 길이를 포함하여 출력에 더 많은 정보 표시
+SignalGroup;신호 그룹
+SigningPresent;수어 있음
+SignLanguage;수어
 Sort;소팅
-SoundCategory;
+SoundCategory;사운드 카테고리
 SoundEngineer;사운드 엔지니어
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+Source;소스
+Source_Duration;소스 길이
+Source_FrameCount;소스 프레임 개수
+Source_SamplingCount;소스 샘플 개수
+Source_StreamSize;소스 스트림 크기
+Source_StreamSize_Encoded;소스 인코딩된 스트림 크기
+SpokenSubtitles;음성 자막
 Standard;표준
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;저장된 높이
+StoreMethod_InterleavedFields;인터리브 필드
+StoreMethod_SeparatedFields;분리 필드
+StoreMethod_SeparatedFields_1;분리 필드 (블록당 필드 1개)
+StoreMethod_SeparatedFields_2;분리 필드 (블록당 필드 2개)
 Stream;스트림
 Stream_MoreInfo;이 스트림에 대한 자세한 정보
 StreamCount;이 종류의 스트림 개수
-StreamFormat;
+StreamFormat;스트림 포맷
 StreamID;스트림 ID
-streamIdentifier;
+streamIdentifier;스트림 식별자
 StreamKind;스트림 종류
 StreamKindID;스트림 ID
 StreamKindPos;스트림 ID
-StreamOrder;
-Streams;
+StreamOrder;스트림 순서
+Streams;스트림
 StreamSize;스트림 크기
-StreamSize_Demuxed;
-StreamSize_Encoded;
+StreamSize_Demuxed;디먹싱 시 스트림 크기
+StreamSize_Encoded;인코딩된 스트림 크기
 StreamSize_Proportion;이 스트림의 비율
-Subject;제목
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
+Subject;주제
+Subscribe;구독
+Subscribe_Button;구독 (1년 %PRICE%)
+Subscribe_Failed;구매가 취소되었거나 실패했습니다
+Subscribe_Manage;구독 관리
+Subscribe_Premium;프리미엄 기능 구독
+Subscribe_Renew;구독을 갱신하시겠습니까?
+Subscribe_Renew_Price;구독 갱신 (1년 %PRICE%)
+Subscribe_Unaviable;구독 정보를 가져올 수 없습니다.
+Subscribe_Waiting;구매가 보호자의 승인을 기다리고 있습니다
+Subscription_Active;구독이 %DATE%까지 유효합니다
+Subscription_Android;3일 무료 체험 기간.
+Subscription_Ended;구독이 방금 종료되었습니다.
+Subscription_Expired;구독이 %DATE%에 만료되었습니다
+Subscription_Lifetime;평생 구독이 확인되었습니다
+Subscription_Thanks;구독이 확인되었습니다. 후원해 주셔서 감사합니다!
+Substream;서브스트림
 SubTrack;서브트랙
-SubtstreamIdChannel;
+SubtstreamIdChannel;서브스트림 시작 ID 및 채널 인덱스
 Summary;요약
 Supported formats;지원하는 포맷
 Supported?;지원?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
+SupportUs;저희를 후원해 주세요. 다크 테마와 앞으로 추가될 기능을 이용할 수 있습니다.
+SupportUs2;구독으로 저희를 후원하고 전용 기능을 이용하세요.
+surmixlev;서라운드 믹스 레벨 (surmixlev)
+SurroundAttenuationKnown;서라운드 감쇠 알려짐
+SwitchGroup;스위치 그룹
 Synopsis;시놉시스
 SystemId;Id
 Tagged_Application;태깅 어플리케이션
 Tagged_Date;태깅한 날짜
-TargetDeviceConfig;
+TargetDeviceConfig;대상 기기 구성
 Technician;기술자
-TermsOfUse;사용권한
-TertiaryAudioLanguage;
-TestContinuousFileNames;
+TermsOfUse;이용 약관
+TertiaryAudioLanguage;제3 오디오 언어
+TestContinuousFileNames;연속된 파일명 감지
 Text - Custom;텍스트 - 커스텀
 Text (HTML);텍스트 (HTML)
 Text stream(s);텍스트 스트림
-Text streams;텍스트 스트팀
+Text streams;텍스트 스트림
 Text;텍스트
 Text_Codec_List;텍스트 코덱
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;텍스트 포맷
+Text_Format_WithHint_List;텍스트 포맷 (힌트 포함)
+Text_Language_List;텍스트 언어
 Text_No;텍스트 없음
 Text1;첫번째 텍스트 스트림
 Text2;두번째 텍스트 스트림
 Text3;세번째 텍스트 스트림
 TextCount;텍스트 스트림 개수
-TextlessElementsExist;
+TextlessElementsExist;텍스트리스 요소 있음
 ThanksTo;감사
 Thousands separator;천단위 구분자
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
+TimeCode;타임코드
+TimeCode_FirstFrame;첫 프레임의 타임코드
+TimeCode_LastFrame;마지막 프레임의 타임코드
+TimeCode_MaxFrameNumber;타임코드의 최대 프레임 번호
+TimeCode_MaxFrameNumber_Theory;타임코드의 이론상 최대 프레임 번호
+TimeCode_Settings;타임코드 설정
+TimeCode_Source;타임코드 출처
+TimeCode_Stripped;타임코드, 스트립됨
+TimeStamp;타임스탬프
 TimeZone;시간대
 Title;제목
 Title_More;제목, 자세히
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;상단 4개를 상단 2개로
+TopBackToFront;상단 후방을 전방으로
+TopBackToSide;상단 후방을 측면으로
+TopFrontToBack;상단 전방을 후방으로
+TopFrontToFront;상단 전방을 전방으로
+TopFrontToSide;상단 전방을 측면으로
 Total;총
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TotalNumberOfParts;총 파트 개수
+TotalProgrammeDuration;총 프로그램 길이
+TraceLevel0;추적 레벨 - 0
+TraceLevel5;추적 레벨 - 5
+TraceLevel9;추적 레벨 - 9
+TraceLevel10;추적 레벨 - 10
 Track;트랙 이름
 Track_Count;트랙 개수
-TrackFormat;
-TrackIndex;
-TrackUID;
-transfer_characteristics;
-transfer_characteristics_Source;
-Translate_Reports;
+TrackFormat;트랙 포맷
+TrackIndex;트랙 인덱스
+TrackUID;트랙 UID
+transfer_characteristics;전달 특성
+transfer_characteristics_Source;전달 특성 (출처)
+Translate_Reports;보고서 번역
 Translator;번역
-Transport;
+Transport;전송
 Tree & Text;트리 & 텍스트
 Tree;트리
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
-UniqueID;
+Trim_Center;센터 트림
+Trim_Height;높이 트림
+Trim_Surround;서라운드 트림
+TrimMode;트림 모드
+TrimMode0i;2.0용 트림 모드
+TrimMode1i;5.1용 트림 모드
+TrimMode2i;7.1용 트림 모드
+TrimMode3i;2.1.2용 트림 모드
+TrimMode4i;5.1.2용 트림 모드
+TrimMode5i;7.1.2용 트림 모드
+TrimMode6i;2.1.4용 트림 모드
+TrimMode7i;5.1.4용 트림 모드
+TrimMode8i;7.1.4용 트림 모드
+TruePeakLevel;트루 피크 레벨
+TruePeakLevel_Album;트루 피크 레벨 (앨범)
+Type;종류
+Type_Composer;작곡가
+Type_Conductor;지휘자
+Type_Cover;표지
+Type_Cover_Back;표지 (뒷면)
+Type_Cover_Media;표지 (미디어)
+Type_DuringPerformance;공연 중
+Type_DuringRecording;녹음 중
+Type_FileIcon;파일 아이콘
+Type_FileIcon_32x32;파일 아이콘 (32x32)
+Type_Illustration;일러스트
+Type_LeafletPage;리플릿 페이지
+Type_Lyricist;작사가
+Type_Performer;아티스트
+Type_Performer_Lead;아티스트 (리드)
+Type_PerformerLogo;아티스트 로고
+Type_Picture;사진
+Type_PublisherLogo;발행자 로고
+Type_RecordingLocation;녹음 장소
+Type_ScreenCapture;화면 캡처
+Type_Thumbnail;썸네일
+TypeDefinition;종류 정의
+UniqueID;고유 ID
 UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID_Registry;Universal Ad ID 레지스트리
+UniversalAdID_Value;Universal Ad ID 값
 Unknown;알 수 없음
 Url;Url
-Value;
+Value;값
 Video stream(s);비디오 스트림
 Video;비디오
 Video_Codec_List;비디오 코덱
 Video_Delay;비디오 딜레이
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Format_List;비디오 포맷
+Video_Format_WithHint_List;비디오 포맷 (힌트 포함)
+Video_Language_List;비디오 언어
 Video_No;비디오 없음
 Video0_Delay;비디오0 딜레이
 Video1;첫번째 비디오 스트림
-Video2;
-Video3;
-VideoComments;
+Video2;두번째 비디오 스트림
+Video3;세번째 비디오 스트림
+VideoComments;비디오 주석
 VideoCount;비디오 스트림 개수
 View;보기
 View_Hint;정보를 보는 방식을 변경합니다.
-Views;
+Views;보기
 Warning : more streams in the files;경고 : 파일에 더 많은 스트림이 있습니다
 Web;웹
-WebSite;
+WebSite;웹사이트
 WebSite_Audio;이 오디오 코덱의 웹사이트로 가기
 WebSite_Audio_More;이 오디오 코덱을 찾기 위한 웹사이트(%Url%)로 가기
 WebSite_General;이 파일을 재생하기 위한 플레이어의 웹사이트로 가기
-WebSite_General_More;이 파일을 재생하기 위한 플레이어의 웹사이트로 가기
+WebSite_General_More;이 파일을 재생하기 위한 플레이어의 웹사이트(%Url%)로 가기
 WebSite_Text;이 텍스트 코덱의 웹사이트로 가기
 WebSite_Text_More;이 텍스트 코덱을 찾기 위한 웹사이트(%Url%)로 가기
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;이 비디오 코덱의 웹사이트로 가기
 WebSite_Video_More;이 비디오 코덱을 찾기 위한 웹사이트(%Url%)로 가기
 Width;폭
-Width_CleanAperture;
-Width_Original;
+Width_CleanAperture;클린 애퍼처 폭
+Width_Original;원본 폭
 Window;윈도우
 WriteMe;제작자에게 메일쓰기
 WriteToTranslator;번역자에게 메일쓰기
-Written_Date;제작일
-Written_Location;제작 장소
-WrittenBy;제작자
+Written_Date;작성일
+Written_Location;작성 장소
+WrittenBy;작성자
 Yes;예
 Your system;이 시스템
-Your translation;
+Your translation;사용자 번역
 Zoom;확대/축소
 ZZ_Automatic_Percent;60
 ZZ_AutomaticLanguage_Percent;64

@@ -187,6 +187,8 @@ MainWindow::MainWindow(const QStringList& filesnames, int viewasked, QWidget *pa
 
     translator = new QTranslator(this);
     settings = new QSettings("MediaArea.net", "MediaInfo", this);
+    if (settings->value("language").toString() == "gr") // Greek language file was renamed to "el" (ISO 639-1 code)
+        settings->setValue("language", "el");
     defaultSettings();
     applySettings();
 

@@ -71,18 +71,18 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
  GiBps; GiB/s
- GigaBit1; GigaBit
- GigaBit2; GigaBits
- GigaBit3; GigaBits
+ GigaBit1; 吉位
+ GigaBit2; 吉位
+ GigaBit3; 吉位
  GigaBit4;
- GigaByte1; GigaByte
- GigaByte2; GigaBytes
- GigaByte3; GigaBytes
+ GigaByte1; 吉字节
+ GigaByte2; 吉字节
+ GigaByte3; 吉字节
  GigaByte4;
  hour1; 小时
  hour2; 小时
@@ -108,13 +108,13 @@
  KibiByte3; KibiBytes
  KibiByte4;
  KiBps; KiB/s
- KiloBit1; KiloBit
- KiloBit2; KiloBits
- KiloBit3; KiloBits
+ KiloBit1; 千位
+ KiloBit2; 千位
+ KiloBit3; 千位
  KiloBit4;
- KiloByte1; KiloByte
- KiloByte2; KiloBytes
- KiloByte3; KiloBytes
+ KiloByte1; 千字节
+ KiloByte2; 千字节
+ KiloByte3; 千字节
  KiloByte4;
  MB; MB
  Mb; Mb
@@ -128,13 +128,13 @@
  MebiByte2; MebiBytes
  MebiByte3; MebiBytes
  MebiByte4;
- MegaBit1; MegaBit
- MegaBit2; MegaBits
- MegaBit3; MegaBits
+ MegaBit1; 兆位
+ MegaBit2; 兆位
+ MegaBit3; 兆位
  MegaBit4;
- MegaByte1; MegaByte
- MegaByte2; MegaBytes
- MegaByte3; MegaBytes
+ MegaByte1; 兆字节
+ MegaByte2; 兆字节
+ MegaByte3; 兆字节
  MegaByte4;
  MHz; MHz
  MiB; MiB
@@ -324,7 +324,7 @@ Choose export format;选择输出格式
 Choose file(s);选择文件
 Choose filename;选择文件名
 Choose language;选择语言
-Choreographer;动作指导
+Choreographer;编舞
 Chroma;色度
 ChromaSubsampling;色度抽样
 Classifier;内容类别
@@ -813,7 +813,7 @@ Graph;图表
 Group;分组
 Grouping;分组
 GroupPreset;分组预设
-h;小时
+h; 小时
 HDR_Format;HDR 格式
 Header file;创建头文件
 Height;高度
@@ -892,7 +892,7 @@ Language_cmn;普通话 (Mandarin)
 Language_co;科西嘉语 (Corsican)
 Language_cr;克里语 (Cree)
 Language_cs;捷克语 (Czech)
-Language_cu;古教会斯拉夫语 (Slavonic)
+Language_cu;教会斯拉夫语 (Church Slavic)
 Language_cv;楚瓦什语 (Chuvash)
 Language_cy;威尔士语 (Welsh)
 Language_da;丹麦语 (Danish)
@@ -968,7 +968,7 @@ Language_li;林堡语 (Limburgish)
 Language_ln;林加拉语 (Lingala)
 Language_lo;老挝语 (Lao)
 Language_lt;立陶宛语 (Lithuanian)
-Language_lu;契卢巴语 (Luba-Katanga)
+Language_lu;鲁巴加丹加语 (Luba-Katanga)
 Language_lv;拉脱维亚语 (Latvian)
 Language_mg;马达加斯加语 (Malagasy)
 Language_mh;马绍尔语 (Marshallese)
@@ -983,7 +983,7 @@ Language_More;语言详情
 Language_mr;马拉地语 (Marathi)
 Language_ms-bn;马来语 (文莱)
 Language_ms;马来语 (Malay)
-Language_mt;马尔他语 (Maltese)
+Language_mt;马耳他语 (Maltese)
 Language_mul;多国语言
 Language_my;缅甸语 (Burmese)
 Language_na;瑙鲁语 (Nauru)
@@ -1087,7 +1087,7 @@ Lifetime_Subscribe_Button;%PRICE% 终身订阅
 Lightness;亮度
 Lines_Count;行数
 Lines_MaxCountPerEvent;每个事件的最大行数
-LineUpStart;起始行
+LineUpStart;校准信号起始点
 LinkedTo_Bed_Pos;音床 #s
 LinkedTo_ChannelFormat_Pos;声道格式 #s
 LinkedTo_ComplementaryObject_Pos;互补对象 #s
@@ -1169,9 +1169,9 @@ MultiView_Count;视图数量
 MusicBy;音乐制作
 MuxingMode;混流模式
 MuxingMode_MoreInfo;混流模式详细信息
-MuxingMode_PackedBitstream;Packed bitstream
+MuxingMode_PackedBitstream;打包比特流
 Name;名称
-Nationality;国藉
+Nationality;国籍
 NetworkName;网络名称
 New;新建
 Newest version;检查更新 (需要连接网络)
@@ -1273,7 +1273,7 @@ Producer;制片人
 ProductionDesigner;制作设计师
 ProductionNumber;制作编号
 ProductionStudio;出品工作室
-ProductPlacement;产品布置
+ProductPlacement;产品植入
 Program name;节目名称
 Programme;节目
 ProgrammeHasText;节目含有文本
@@ -1297,6 +1297,14 @@ ReplayGain_Gain;播放增益
 ReplayGain_Peak;播放增益峰值
 Report;报告
 ReportBy;报告人
+ReportFontSize;报告字体大小：
+ReportFontSize_ExtraLarge;超大
+ReportFontSize_ExtraSmall;超小
+ReportFontSize_Large;大
+ReportFontSize_Normal;标准
+ReportFontSize_Small;小
+ReportFontSize_VeryLarge;特大
+ReportFont_VerySmall;特小
 Resolution;分辨率
 RestoreLifetimeSubscription;恢复终身订阅
 Retry;重试
@@ -1319,8 +1327,8 @@ ScanType;扫描类型
 ScanType_Original;原始扫描类型
 ScanType_StoreMethod;扫描类型储存方式
 ScreenplayBy;编剧
-ScreenToCenter;Screen to center
-ScreenToFront;Screen to front
+ScreenToCenter;屏幕到中央
+ScreenToFront;屏幕到前
 Season;季期
 SecondaryAudioLanguage;第二音频语言
 see below;点击展开详情
@@ -1354,8 +1362,8 @@ Show;显示：
 ShowAll;全部显示
 ShowMore;在输出中显示更多内容，包括时间或时长的不同格式
 SignalGroup;信号组
-SigningPresent;含有签名
-SignLanguage;签名语言
+SigningPresent;含有手语
+SignLanguage;手语语言
 Sort;排序
 SoundCategory;声音类别
 SoundEngineer;录音师
@@ -1452,19 +1460,19 @@ TimeStamp;时间戳
 TimeZone;时区
 Title;标题
 Title_More;标题及更多信息
-Top4ToTop2;Four fronts to two fronts
-TopBackToFront;Top backs to front
-TopBackToSide;Top backs to side
-TopFrontToBack;Top fronts to back
-TopFrontToFront;Top fronts to front
-TopFrontToSide;Top fronts to side
+Top4ToTop2;四顶到两顶
+TopBackToFront;顶后到前
+TopBackToSide;顶后到侧
+TopFrontToBack;顶前到后
+TopFrontToFront;顶前到前
+TopFrontToSide;顶前到侧
 Total;总计
 TotalNumberOfParts;分段总数
 TotalProgrammeDuration;节目时长总计
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TraceLevel0;跟踪级别 - 0
+TraceLevel5;跟踪级别 - 5
+TraceLevel9;跟踪级别 - 9
+TraceLevel10;跟踪级别 - 10
 Track;轨道名称
 Track_Count;轨道数
 TrackFormat;轨道格式
@@ -1477,19 +1485,19 @@ Translator;翻译者
 Transport;传输
 Tree & Text;树状图和文本
 Tree;树状图
-Trim_Center;Center trim
-Trim_Height;Height trim
-Trim_Surround;Surround trim
-TrimMode0i;Trim mode for 2.0
-TrimMode1i;Trim mode for 5.1
-TrimMode2i;Trim mode for 7.1
-TrimMode3i;Trim mode for 2.1.2
-TrimMode4i;Trim mode for 5.1.2
-TrimMode5i;Trim mode for 7.1.2
-TrimMode6i;Trim mode for 2.1.4
-TrimMode7i;Trim mode for 5.1.4
-TrimMode8i;Trim mode for 7.1.4
-TrimMode;Trim mode
+Trim_Center;中央修整
+Trim_Height;高度修整
+Trim_Surround;环绕修整
+TrimMode0i;2.0 修整模式
+TrimMode1i;5.1 修整模式
+TrimMode2i;7.1 修整模式
+TrimMode3i;2.1.2 修整模式
+TrimMode4i;5.1.2 修整模式
+TrimMode5i;7.1.2 修整模式
+TrimMode6i;2.1.4 修整模式
+TrimMode7i;5.1.4 修整模式
+TrimMode8i;7.1.4 修整模式
+TrimMode;修整模式
 TruePeakLevel;真实峰值等级
 TruePeakLevel_Album;真实峰值等级 (专辑)
 Type;类型
@@ -1514,7 +1522,7 @@ Type_RecordingLocation;录制地点
 Type_ScreenCapture;屏幕截图
 Type_Thumbnail;缩略图
 TypeDefinition;类型定义
-UniqueID;特征 ID
+UniqueID;唯一 ID
 UniversalAdID;通用广告 ID
 UniversalAdID_Registry;通用广告 ID 登记处
 UniversalAdID_Value;通用广告 ID 值
@@ -1544,7 +1552,7 @@ WebSite;网站
 WebSite_Audio;访问此音频解码器的网站
 WebSite_Audio_More;访问网站 (%Url%) 查找此音频解码器
 WebSite_General;访问此文件播放器的网站
-WebSite_General_More;访问此文件播放器的网站
+WebSite_General_More;访问此文件播放器的网站 (%Url%)
 WebSite_Text;访问此字幕解码器的网站
 WebSite_Text_More;访问网站 (%Url%) 查找此字幕解码器
 WebSite_Url;http://MediaArea.net/MediaInfo

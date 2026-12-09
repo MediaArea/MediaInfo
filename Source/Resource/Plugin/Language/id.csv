@@ -75,7 +75,7 @@
  GibiByte2; GibiBita
  GibiByte3; GibiBita
  GibiByte4;
- GiBps; GiB/s
+ GiBps; GiB/d
  GigaBit1; GigaBit
  GigaBit2; GigaBit
  GigaBit3; GigaBit
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBita
+ MBps; MB/d
  Mbps; Mb/d
  MebiBit1; MebiBit
  MebiBit2; MebiBit
@@ -205,14 +205,14 @@
 7.1ch;7.1
 About;Tentang
 About_Hint;Cara hubungi saya dan temukan versi terakhir
-AC3_Metadata;
+AC3_Metadata;Metadata AC-3
 Accompaniment;Iringan
-acmod;
+acmod;Mode AC-3 (acmod)
 Active_DisplayAspectRatio;Rasio aspek tampilan aktif
 Active_Height;Tinggi aktif
 Active_Width;Lebar aktif
-ActiveFormatDescription;Deksripsi Format Aktif
-ActiveFormatDescription_MuxingMode;Deksripsi Format Aktif, mode multipleks
+ActiveFormatDescription;Deskripsi Format Aktif
+ActiveFormatDescription_MuxingMode;Deskripsi Format Aktif, mode multipleks
 Actor;Aktor
 Actor_Character;Karakter diperankan
 Add creation date to text output;Tambahkan tanggal pembuatan ke keluaran teks
@@ -233,14 +233,14 @@ Alignment;Penjajaran
 Alignment_Aligned;Dijajarkan pada jalinan
 Alignment_Split;Dibagi sepanjang jalinan
 All;Semua
-AllFields;
+AllFields;Semua ruas
 AlternateGroup;Kelompok alternatif
-AnalyzeServicesMenu;
+AnalyzeServicesMenu;Analisis dengan MediaInfo
 App_About;Mengenai MediaInfo
 App_Hide;Sembunyikan MediaInfo
 App_Quit;Tutup MediaInfo
 Archival_Location;Lokasi pengarsipan
-Arranger;Aransemen
+Arranger;Pengaransemen
 ArtDirector;Pengarah Seni
 AspectRatio;Rasio aspek
 AssistantDirector;Asisten Sutradara
@@ -250,7 +250,7 @@ at;pada
 Attachments;Lampiran
 Audio stream(s);Aliran audio
 Audio;Audio
-Audio_Channels_Total;
+Audio_Channels_Total;Total kanal audio
 Audio_Codec_List;Kodek audio
 Audio_Format_List;Format audio
 Audio_Format_WithHint_List;Format audio (berpetunjuk)
@@ -262,7 +262,7 @@ Audio3;Aliran audio ketiga
 AudioComments;Komentar Audio
 AudioCount;Banyaknya aliran audio
 AudioDescription;Deskripsi audio
-AudioDescriptionPresent;Presentasi Deskripsi Audio
+AudioDescriptionPresent;Deskripsi Audio Tersedia
 AudioDescriptionType;Jenis Deskripsi Audio
 AudioLoudnessStandard;Standar Kekencangan Audio
 AudioRenderingIndication;Indikasi render audio
@@ -274,7 +274,7 @@ Balance_FrontBackListener;Keseimbangan pendengar depan/belakang
 Balance_FrontBackOverheadFloor;Keseimbangan langit/lantai depan/belakang
 BarCode;Barcode
 Basic;Dasar
-Basic_Note;Catatan: untuk informasi berkas ini selengkapnya, silakan pilih tampilan lain (Lembar, Pohon...) 
+Basic_Note;Catatan: untuk informasi berkas ini selengkapnya, silakan pilih tampilan lain (Lembar, Pohon...)
 BedChannelConfiguration;Konfigurasi kanal alas
 BedChannelCount;Banyaknya kanal alas
 BinauralRenderMode;Mode render binaural
@@ -290,9 +290,9 @@ BitRate_Mode_CBR;Konstan
 BitRate_Mode_VBR;Variabel
 BitRate_Nominal;Laju bit nominal
 Bits-(Pixel*Frame);Bit/(Piksel*Bingkai)
-BitstreamLevel;
+BitstreamLevel;Tingkat aliran bit
 Bring All to Front;Pindahkan Semua ke Depan
-bsid;
+bsid;ID aliran bit (bsid)
 BufferSize;Ukuran penyangga
 Cancel;Batal
 CaptionServiceName;Nama layanan takarir
@@ -306,7 +306,7 @@ ChannelLayout;Tata letak kanal
 ChannelLayout_Original;Tata letak kanal asli
 ChannelMode;Mode kanal
 ChannelPositions;Posisi kanal
-ChannelPositions_Original;Properti kanal asli
+ChannelPositions_Original;Posisi kanal asli
 Chapter(s);Bab
 Chapters stream(s);Aliran bab
 Chapters;Bab
@@ -331,13 +331,13 @@ Classifier;Klasifikasi konten
 ClearList;Kosongkan daftar
 Close all before open;Tutup semua sebelum membuka
 Close;Tutup
-CloseAll;
+CloseAll;Tutup Semua Berkas
 ClosedCaptionsLanguage;Bahasa Teks Penjelas Tertutup
-ClosedCaptionsPresent;Presentasi Teks Penjelas Tertutup
+ClosedCaptionsPresent;Teks Penjelas Tertutup Tersedia
 ClosedCaptionsType;Jenis Teks Penjelas Tertutup
-CloseFile;
+CloseFile;Tutup Berkas
 CloseWindow;Tutup Jendela
-cmixlev;
+cmixlev;Tingkat padu tengah (cmixlev)
 Codec;Kodek
 Codec_Description;Deskripsi kodek
 Codec_Info;Rincian untuk kodek
@@ -367,16 +367,16 @@ ColorTheme;Tema
 ColorTheme_Dark;Gelap
 ColorTheme_Light;Terang
 ColorTheme_System;Gunakan setelan sistem
-colour_description_present;
-colour_description_present_Source;
+colour_description_present;Deskripsi warna tersedia
+colour_description_present_Source;Deskripsi warna tersedia (sumber)
 colour_primaries;Primer warna
-colour_primaries_Source;
+colour_primaries_Source;Primer warna (sumber)
 colour_range;Rentang warna
-colour_range_Source;
+colour_range_Source;Rentang warna (sumber)
 Comment;Komentar
 CommissionedBy;Dipesan oleh
-Compare;
-CompareView;
+Compare;Bandingkan
+CompareView;Tampilan Perbandingan (fitur Premium)
 Compilation;Kompilasi
 ComplementaryObject;Objek komplementer
 CompleteName;Nama lengkap
@@ -387,12 +387,12 @@ Compression_Mode;Mode kompresi
 Compression_Mode_Lossless;Tanpa lesap (Lossless)
 Compression_Mode_Lossy;Lesapan (Lossy)
 Compression_Ratio;Rasio kompresi
-comprprof;
+comprprof;Profil RF (compr)
 Conductor;Konduktor
-ConformanceCheck;Uji kesusukan
-ConformanceErrors;Galat kesusukan
-ConformanceInfos;Informasi kesusukan
-ConformanceWarnings;Peringatan kesusukan
+ConformanceCheck;Uji kesesuaian
+ConformanceErrors;Galat kesesuaian
+ConformanceInfos;Informasi kesesuaian
+ConformanceWarnings;Peringatan kesesuaian
 ContactEmail;Surel Kontak
 ContactTelephoneNumber;Nomor Telepon Kontak
 Container and general information;Wadah dan informasi umum
@@ -411,7 +411,7 @@ Cover_Description;Deskripsi sampul
 Cover_Mime;MIME sampul
 Cover_Type;Jenis sampul
 CoverData;Sertakan gambar-gambar sampul dalam HTML, XML, dan JSON
-CreatedOn;
+CreatedOn;Dibuat pada
 Cropped;Dimensi pangkas
 Custom;Ubah suai
 CustomDownmixTargets;Sasaran downmix ubah suaian
@@ -424,7 +424,7 @@ Default translation;Terjemahan bawaan
 Default;Bawaan
 Default_Setting;Bawaan sistem
 DefaultTargetDeviceConfig;Konfigurasi perangkat sasaran bawaan
-DefaultView;
+DefaultView;Tampilan bawaan:
 Delay;Penundaan
 Delay_Source;Penundaan asli
 Delay_Source_Container;Wadah
@@ -433,10 +433,10 @@ Delete;Hapus
 Description;Deskripsi
 Details;Rincian
 dialnorm;Normalisasi Dialog
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
+dialnorm_Average;Normalisasi dialog, rerata
+dialnorm_Count;Banyaknya normalisasi dialog
+dialnorm_Maximum;Normalisasi dialog, maksimum
+dialnorm_Minimum;Normalisasi dialog, minimum
 DialogueCorrected;Dialog dikoreksi
 DialogueEnhancement;Peningkatan dialog
 DialogueNormalization;Normalisasi dialog
@@ -449,18 +449,18 @@ DisplayAspectRatio;Rasio aspek tampilan
 DisplayAspectRatio_CleanAperture;Rasio aspek tampilan bukaan jernih
 DisplayAspectRatio_Original;Rasio aspek tampilan asli
 DisplayCaptions;Penanganan aliran 608/708:
-DisplayCaptions_Command;Saat konten maupun perindah terdeteksi
+DisplayCaptions_Command;Saat konten maupun perintah terdeteksi
 DisplayCaptions_Content;Saat konten terdeteksi
-DisplayCaptions_Stream;Meski saat tak ada konten maupun perindah terdeteksi
+DisplayCaptions_Stream;Meski saat tak ada konten maupun perintah terdeteksi
 DistributedBy;Didistribusikan oleh
 Distributor;Distributor
-Documents;
+Documents;Dokumen
 Dolby_Atmos_Metadata;Metadata Dolby Atmos
 DolbyAtmos;Dolby Atmos
 Donate;Beri sumbangan
 DotsPerInch;Titik per inci
-DownloadFile;
-DownloadFileError;
+DownloadFile;Mengunduh berkas %INDEX% dari %COUNT% ...
+DownloadFileError;Tidak dapat mengunduh %FILE%
 Downmix;Downmix
 Downmix_5.1.x;Downmix 5.1 dan 5.1.x
 Downmix_5to2;Downmix 5.1 ke 2.0
@@ -475,8 +475,8 @@ Duration_Start_Command;Waktu mulai (perintah)
 Duration_Start2End;Durasi konten yang terlihat
 DynamicObject;Objek dinamis
 DynamicRangeControl;Kendali Rentang Dinamis
-dynrngprof;
-Eac3DrcProfile;Profil E-AC-3
+dynrngprof;Profil Line (dynrng)
+Eac3DrcProfile;Profil DRC E-AC-3
 Edit;Sunting
 EditedBy;Disunting oleh
 EditorialClassification;Klasifikasi editorial
@@ -485,23 +485,23 @@ ElementCount;Banyaknya elemen
 EMail;Surel
 Enable FFmpeg plugin;Aktifkan pengaya FFmpeg
 Encoded_Application;Aplikasi penulisan
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;Nama aplikasi penulisan
+Encoded_Application_Version;Versi aplikasi penulisan
 Encoded_Date;Tanggal dikodekan
-Encoded_Hardware;
+Encoded_Hardware;Perangkat keras penulisan
 Encoded_Library;Pustaka penulisan
 Encoded_Library_Name;Nama pustaka penulisan
-Encoded_Library_Settings;Setelan_pengkodean
+Encoded_Library_Settings;Setelan pengkodean
 Encoded_Library_Version;Versi pustaka penulisan
 Encoded_Original;Dukungan asli
 EncodedBy;Dikodekan oleh
 EPG_Positions;Posisi EPG (internal)
 EpisodeTitleNumber;Nomor Judul Episode
-Error;
+Error;Galat
 Error_File;Galat saat membaca berkas
 Error_File_Write;Galat saat menulis berkas
-Error_Open;
-Error_Save;
+Error_Open;Tidak dapat membuka berkas
+Error_Save;Tidak dapat menyimpan berkas
 Events_MinDuration;Durasi minimum per peristiwa
 Events_PaintOn;Banyaknya peristiwa PaintOn
 Events_PopOn;Banyaknya peristiwa PopOn
@@ -516,11 +516,11 @@ Extensions;Ekstensi yang biasa dipakai
 External_Media_NotMounted;Media eksternal tidak dapat diakses
 Family;Famili
 Fax;Faks
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;Mode tingkat lanjut
+Feature_FilesCompare;Perbandingan berkas
+Feature_More;Fitur lainnya segera hadir
+Feature_SelectView;Pilih tampilan bawaan
+Field;Ruas
 File size;Ukuran berkas
 File;Berkas
 File_Append;Gabungkan ke berkas yang ada (Peringatan: pastikan memiliki parameter yang sama)
@@ -604,8 +604,8 @@ FrameRate_Num;Pembilang laju bingkai
 FrameRate_Original;Laju bingkai asli
 FrameRate_Real;Laju bingkai sesungguhnya
 FullParsing;Analisis sintaks penuh
-FullParsingTips;
-Gallery;
+FullParsingTips;Keluaran lebih lengkap (lebih lambat)
+Gallery;Galeri
 General;Umum
 GeneralCompliance;Kepatuhan umum
 Genre;Aliran
@@ -697,7 +697,7 @@ Genre_084;Fusion Cepat
 Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Keltik
 Genre_089;Bluegrass
 Genre_090;Avantgarde
 Genre_091;Rock Gotik
@@ -759,7 +759,7 @@ Genre_146;Pop Jepang
 Genre_147;Pop Sintesis
 Genre_148;Abstrak
 Genre_149;Rock Art
-Genre_150;Baroque
+Genre_150;Barok
 Genre_151;Bhangra
 Genre_152;Big Beat
 Genre_153;Breakbeat
@@ -801,6 +801,9 @@ Genre_188;G-Funk
 Genre_189;Dubstep
 Genre_190;Rock Garage
 Genre_191;Psybient
+Geolocation_Permission_Title;Akses data geolokasi
+Geolocation_Permission_Summary;Izin Foto dan video diperlukan untuk membaca metadata geolokasi dari berkas media.
+Geolocation_Permission_Help;Untuk mengaktifkan pembacaan metadata geolokasi, ikuti langkah-langkah berikut di layar selanjutnya:\n\n1. Buka Izin\n2. Pilih Foto dan video\n3. Pilih Izinkan.
 Go to WebSite;Ke situs web
 Gop_OpenClosed;GOP, Buka/Tutup
 Gop_OpenClosed_Closed;Tertutup
@@ -847,7 +850,7 @@ Interlaced_TFF;Bidang Atas Dahulu (TFF)
 Interlacement;Keterselang-selingan
 Interleave_Duration;Jalinan, durasi
 Interleave_Preload;Jalinan, durasi pramuat
-Interleave_VideoFrames;Jalinan, durasi
+Interleave_VideoFrames;Jalinan, durasi (bingkai video)
 Interleaved;Jalinan
 InternetMediaType;Jenis media Internet
 IRCA;IRCA
@@ -882,14 +885,14 @@ Language_bn;Bhs. Bengali
 Language_bo;Bhs. Tibet
 Language_br;Bhs. Breton
 Language_bs;Bhs. Bosnia
-Language_ca;Bhs. Katala
+Language_ca;Bhs. Katalan
 Language_ce;Bhs. Chechnya
 Language_ch;Bhs. Chamorro
 Language_cmn;Bhs. Mandarin
 Language_co;Bhs. Korsika
 Language_cr;Bhs. Cree
 Language_cs;Bhs. Ceska
-Language_cu;Bhs. Slavia Kuno
+Language_cu;Bhs. Slavonia Gereja
 Language_cv;Bhs. Chuvash
 Language_cy;Bhs. Wales
 Language_da;Bhs. Denmark
@@ -974,7 +977,7 @@ Language_mis;Bhs.-bhs. yang tidak terkode
 Language_mk;Bhs. Makedonia
 Language_ml;Bhs. Malayalam
 Language_mn;Bhs. Mongol
-Language_mn-cn;Bhs. Mongol (Tionghoa)
+Language_mn-cn;Bhs. Mongol (Tiongkok)
 Language_mo;Bhs. Moldavia
 Language_More;Bahasa, info selengkapnya
 Language_mr;Bhs. Marathi
@@ -1071,20 +1074,20 @@ Language_zh-tw;Bhs. Tionghoa (Taiwan)
 Language_zh-yue;Bhs. Kanton
 Language_zu;Bhs. Zulu
 Language_zxx;Tidak ada konten linguistik atau tidak berlaku
-LanguageChanges;
+LanguageChanges;Perubahan berlaku setelah aplikasi dimulai ulang
 Languages;Bahasa
 LawRating;Peringkat usia
 LCCN;LCCN
 LegacyStreamDisplay;Tampilkan informasi kompatibilitas mundur untuk aliran audio HD/HE dan video 3D/HDR
 LfeAttenuationKnown;Atenuasi LFE yang diketahui
 LfeMixGain;Peningkatan Padu LFE
-lfeon;
+lfeon;LFE aktif
 Library;Pustaka multipleks
-Lifetime_Subscribe_Button;Langganan seumur hidup seharga %HARGA%
+Lifetime_Subscribe_Button;Langganan seumur hidup seharga %PRICE%
 Lightness;Kecerahan
 Lines_Count;Banyaknya garis
 Lines_MaxCountPerEvent;Maksimum banyaknya garis per peristiwa
-LineUpStart;Mulai Daftar Pemain
+LineUpStart;Mulai Line-Up
 LinkedTo_Bed_Pos;Bantalan #s
 LinkedTo_ChannelFormat_Pos;Format kanal #s
 LinkedTo_ComplementaryObject_Pos;Objek komplementer #s
@@ -1123,26 +1126,26 @@ LtRtCenterMixGain;Peningkatan padu tengah LtRt
 LtRtSurroundMixGain;Peningkatan padu sekeliling LtRt
 Lyricist;Penulis lirik
 Lyrics;Lirik
-MacCreatedBy;
-Mastered_Date;Tangal diindukkan
+MacCreatedBy;Antarmuka grafis dibuat oleh Max Pozdeev
+Mastered_Date;Tanggal diindukkan
 MasteredBy;Diindukkan oleh
 MasteringDisplay_ColorPrimaries;Primer warna layar pengindukan
 MasteringDisplay_Luminance;Pencahayaan layar pengindukan
 Matrix_Channel(s);Pengkodean matriks, kanal
 Matrix_ChannelPositions;Pengkodean matriks, posisi kanal
 matrix_coefficients;Koefisien matriks
-matrix_coefficients_Source;
+matrix_coefficients_Source;Koefisien matriks (sumber)
 Matrix_Format;Pengkodean matriks, format
 MaxCLL;Tingkat Cahaya Konten (CLL) Maksimum
 MaxFALL;Tingkat Cahaya Rerata Bingkai (FALL) Maksimum
 MaxGain;Peningkatan maksimum
 MaximumMomentaryLoudness;Kekencangan sementara maksimum
-MaxTruePeak;Punjak sejati maksimum
+MaxTruePeak;Puncak sejati maksimum
 MD5;MD5
 MD5_Unencoded;MD5 dari konten tak terkodekan
 MediaInfo_About;MediaInfo menyediakan akses mudah ke informasi penandaan dan teknis dari berkas video dan audio.\r\nSelain antarmuka pengguna grafis Mac App Store, aplikasi ini merupakan perangkat lunak sumber terbuka, sehingga pengguna akhir tidak dibebankan biaya, dan pengembang bebas meneliti, meningkatkan, serta mendistribusikannya (lisensi BSD).
 MediaInfo_About_About;MediaInfo v%MI_VERSION% menggunakan MediaInfoLib v%MIL_VERSION%
-MediaInfo_WebSite;
+MediaInfo_WebSite;Situs web MediaInfo
 Menu stream(s);Aliran menu
 Menu;Menu
 Menu_Codec_List;Kodek menu
@@ -1194,15 +1197,15 @@ Object;Objek
 ObjectCount;Banyaknya Objek
 OK;Oke
 One output file per input file;Satu berkas keluaran per berkas masukan
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;Hanya ruas yang berbeda
+OnlyIdentical;Hanya ruas yang identik
 Open;Buka
 OpenCaptionsLanguage;Bahasa Teks Penjelas Terbuka
-OpenCaptionsPresent;Presentasi Teks Penjelas Terbuka
+OpenCaptionsPresent;Teks Penjelas Terbuka Tersedia
 OpenCaptionsType;Jenis Teks Penjelas Terbuka
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenFile;Membuka berkas %INDEX% dari %COUNT% ...
+OpenFileError;Tidak dapat membuka %FILE%
+OpenRecent;Buka Terkini
 Options;Opsi
 Options_Hint;Preferensi
 Original;Asli
@@ -1214,7 +1217,7 @@ Originator;Originator
 Other;Lainnya
 OtherIdentifier;ID Lainnya
 OtherIdentifierType;Jenis ID Lainnya
-OtherViews;
+OtherViews;Tampilan lainnya
 Output format;Format keluaran
 Output;Keluaran
 OverallBitRate;Laju bit keseluruhan
@@ -1222,18 +1225,18 @@ OverallBitRate_Maximum;Laju bit keseluruhan maksimum
 OverallBitRate_Minimum;Laju bit keseluruhan minimum
 OverallBitRate_Mode;Mode laju bit keseluruhan
 OverallBitRate_Nominal;Laju bit keseluruhan nominal
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
+OverallBitRate_Precision_Max;Presisi laju bit keseluruhan maksimum
+OverallBitRate_Precision_Min;Presisi laju bit keseluruhan minimum
 PackageName;Nama paket
 PackFormat;Format pak
 Part;Bagian
 Part_Count;Total banyaknya
-PartialParsing;
+PartialParsing;Analisis sintaks parsial
 PartNumber;Nomor Bagian
 PartTotal;Total Bagian
 Performer;Artis
 Period;Periode
-Phase90FilterInfo;Info filter Pahse 90
+Phase90FilterInfo;Info filter Phase 90
 Phase90FilterInfo2ch;Info filter Phase 90 2-kanal
 Phone;Telepon
 PictureRatio;Rasio gambar
@@ -1255,14 +1258,14 @@ Position_Total;Total
 Preferences;Preferensi
 PreferredDownmix;Downmix dipreferensikan
 Premium;Premium
-Premium_Feature;
+Premium_Feature;Fitur premium MediaInfo
 Premium_Summary;Fitur pelanggan premium
 PreselectionLabel;Label prapilih
 Presentation;Presentasi
 PresentationConfig;Konfigurasi presentasi
 PresentationConfig_ContentClassifier;Konfigurasi presentasi dari pengklasifikasi konten
 PresentationID;ID presentasi
-PresentationLevel;
+PresentationLevel;Tingkat presentasi
 PreviousDownmixType5ch;Downmix Jenis 5-kanal Sebelumnya
 PreviousMixType2ch;Mix Jenis 2-kanal Sebelumnya
 PrimaryAudioLanguage;Bahasa Audio Primer
@@ -1278,7 +1281,7 @@ ProgrammeTextLanguage;Bahasa Teks Program
 ProgrammeTitle;Judul Program
 Publisher;Penerbit
 Purchased_Date;Tanggal dibeli
-PurchaseInformation;
+PurchaseInformation;Informasi tentang pembelian dalam aplikasi
 Quote character;Karakter kutipan
 RadioStation;Stasiun radio
 Rating;Peringkat
@@ -1289,14 +1292,22 @@ Reel;Kumpar
 Released_Date;Tanggal dirilis
 RemixedBy;Dipadu ulang oleh
 RenderMode;Mode render
-Renew;Diperbarui
+Renew;Perpanjang
 ReplayGain_Gain;Peningkatan putar ulang
 ReplayGain_Peak;Puncak peningkatan putar ulang
 Report;Laporan
-ReportBy;
+ReportBy;Dilaporkan oleh
+ReportFontSize;Ukuran fon untuk laporan:
+ReportFontSize_ExtraLarge;Ekstra besar
+ReportFontSize_ExtraSmall;Ekstra kecil
+ReportFontSize_Large;Besar
+ReportFontSize_Normal;Normal
+ReportFontSize_Small;Kecil
+ReportFontSize_VeryLarge;Sangat besar
+ReportFont_VerySmall;Sangat kecil
 Resolution;Resolusi
 RestoreLifetimeSubscription;Pulihkan langganan seumur hidup
-Retry;
+Retry;Coba lagi
 s; d
 Sampled_Height;Tinggi tersampel
 Sampled_Width;Lebar tersampel
@@ -1347,9 +1358,9 @@ ShimName;Nama pemampas
 ShimVersion;Versi pemampas
 Show menu;Tampilkan menu
 Show toolbar;Tampilkan bilah alat
-Show;
+Show;Tampilkan:
 ShowAll;Tampilkan Semua
-ShowMore;
+ShowMore;Tampilkan lebih banyak dalam keluaran, termasuk berbagai format waktu atau durasi
 SignalGroup;Kelompok isyarat
 SigningPresent;Isyarat Tersedia
 SignLanguage;Bahasa Isyarat
@@ -1364,7 +1375,7 @@ Source_StreamSize;Ukuran aliran sumber
 Source_StreamSize_Encoded;Ukuran aliran terkodekan sumber
 SpokenSubtitles;Subtitel dituturkan
 Standard;Standar
-Stored_Height;
+Stored_Height;Tinggi tersimpan
 StoreMethod_InterleavedFields;Bidang jalinan
 StoreMethod_SeparatedFields;Bidang terpisah
 StoreMethod_SeparatedFields_1;Bidang terpisah (1 bidang per blok)
@@ -1379,7 +1390,7 @@ StreamKind;Macam aliran
 StreamKindID;Identifikasi aliran
 StreamKindPos;Posisi aliran
 StreamOrder;Urutan aliran
-Streams;
+Streams;Aliran
 StreamSize;Ukuran aliran
 StreamSize_Demuxed;Ukuran aliran saat demultipleks
 StreamSize_Encoded;Ukuran aliran terkodekan
@@ -1389,7 +1400,7 @@ Subscribe;Langganan
 Subscribe_Button;Berlangganan (%PRICE% setahun)
 Subscribe_Failed;Pembelian dibatalkan atau gagal
 Subscribe_Manage;Kelola langganan
-Subscribe_Premium;
+Subscribe_Premium;Berlangganan fitur premium
 Subscribe_Renew;Perpanjang langganan?
 Subscribe_Renew_Price;Perpanjang langganan (%PRICE% setahun)
 Subscribe_Unaviable;Tidak dapat mengambil rincian langganan.
@@ -1407,8 +1418,8 @@ Summary;Ringkasan
 Supported formats;Format yang didukung
 Supported?;Didukung?
 SupportUs;Dukung kami. Dapatkan tema gelap dan fitur yang lebih banyak segera.
-SupportUs2;
-surmixlev;
+SupportUs2;Dukung kami dengan berlangganan dan dapatkan fitur eksklusif.
+surmixlev;Tingkat padu sekeliling (surmixlev)
 SurroundAttenuationKnown;Atenuasi sekeliling yang diketahui
 SwitchGroup;Tukar kelompok
 Synopsis;Sinopsis
@@ -1419,7 +1430,7 @@ TargetDeviceConfig;Konfigurasi perangkat sasaran
 Technician;Teknisi
 TermsOfUse;Syarat penggunaan
 TertiaryAudioLanguage;Bahasa Audio Tersier
-TestContinuousFileNames;
+TestContinuousFileNames;Deteksi nama berkas berurutan
 Text - Custom;Teks - Ubah suai
 Text (HTML);Teks (HTML)
 Text stream(s);Aliran teks
@@ -1449,7 +1460,7 @@ TimeStamp;Cap waktu
 TimeZone;Zona waktu
 Title;Judul
 Title_More;Judul, info selengkapnya
-Top4ToTop2;Empat depan ke dua depan
+Top4ToTop2;Empat atas ke dua atas
 TopBackToFront;Belakang atas ke depan
 TopBackToSide;Belakang atas ke samping
 TopFrontToBack;Depan atas ke belakang
@@ -1458,17 +1469,17 @@ TopFrontToSide;Depan atas ke samping
 Total;Total
 TotalNumberOfParts;Total Banyaknya Bagian
 TotalProgrammeDuration;Total Durasi Program
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TraceLevel0;Tingkat jejak - 0
+TraceLevel5;Tingkat jejak - 5
+TraceLevel9;Tingkat jejak - 9
+TraceLevel10;Tingkat jejak - 10
 Track;Nama trek
 Track_Count;Banyaknya trek
 TrackFormat;Format trek
 TrackIndex;Indeks trek
 TrackUID;UID trek
 transfer_characteristics;Karakteristik transfer
-transfer_characteristics_Source;
+transfer_characteristics_Source;Karakteristik transfer (sumber)
 Translate_Reports;Terjemahkan laporan
 Translator;Penerjemah
 Transport;Transpor
@@ -1476,7 +1487,7 @@ Tree & Text;Pohon & Teks
 Tree;Pohon
 Trim_Center;Pangkas tengah
 Trim_Height;Pangkas tinggi
-Trim_Surround;Pangkas sekeliing
+Trim_Surround;Pangkas sekeliling
 TrimMode;Mode pangkas
 TrimMode0i;Mode pangkas untuk 2.0
 TrimMode1i;Mode pangkas untuk 5.1
@@ -1490,26 +1501,26 @@ TrimMode8i;Mode pangkas untuk 7.1.4
 TruePeakLevel;Tingkat puncak sejati
 TruePeakLevel_Album;Tingkat puncak sejati (album)
 Type;Jenis
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
+Type_Composer;Komponis
+Type_Conductor;Konduktor
+Type_Cover;Sampul
+Type_Cover_Back;Sampul (belakang)
+Type_Cover_Media;Sampul (media)
+Type_DuringPerformance;Saat pertunjukan
+Type_DuringRecording;Saat perekaman
+Type_FileIcon;Ikon berkas
+Type_FileIcon_32x32;Ikon berkas (32x32)
+Type_Illustration;Ilustrasi
+Type_LeafletPage;Halaman selebaran
+Type_Lyricist;Penulis lirik
+Type_Performer;Artis
+Type_Performer_Lead;Artis (utama)
+Type_PerformerLogo;Logo artis
+Type_Picture;Gambar
+Type_PublisherLogo;Logo penerbit
+Type_RecordingLocation;Lokasi Perekaman
+Type_ScreenCapture;Tangkapan layar
+Type_Thumbnail;Gambar mini
 TypeDefinition;Jenis definisi
 UniqueID;ID unik
 UniversalAdID;Ad-ID universal
@@ -1517,7 +1528,7 @@ UniversalAdID_Registry;Registri Ad-ID universal
 UniversalAdID_Value;Nilai Ad-ID universal
 Unknown;Tak dikenal
 Url;URL
-Value;
+Value;Nilai
 Video stream(s);Aliran video
 Video;Video
 Video_Codec_List;Kodek video
@@ -1541,7 +1552,7 @@ WebSite;Situs web
 WebSite_Audio;Ke situs web dari kodek audio ini
 WebSite_Audio_More;Ke situs web (%Url%) untuk temukan kodek audio ini
 WebSite_General;Ke situs web dari pemutar untuk berkas ini
-WebSite_General_More;Ke situs web dari pemutar untuk berkas ini
+WebSite_General_More;Ke situs web (%Url%) dari pemutar untuk berkas ini
 WebSite_Text;Ke situs web dari kodek teks ini
 WebSite_Text_More;Ke situs web (%Url%) untuk temukan kodek teks ini
 WebSite_Url;http://MediaArea.net/MediaInfo

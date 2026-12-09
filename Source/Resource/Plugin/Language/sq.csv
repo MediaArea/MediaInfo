@@ -11,13 +11,13 @@
   Author_OldNames;Përkthyesi i parë
   Language_Name;Shqip
   Config_Text_ColumnSize;40
-  Config_Text_Separator; :
+  Config_Text_Separator; : 
   Config_Text_NumberTag; #
   Config_Text_FloatSeparator;.
   Config_Text_ThousandsSeparator; 
  audio stream1; rrymë audio
- audio stream2; rrymë audio
- audio stream3; rrymë audio
+ audio stream2; rryma audio
+ audio stream3; rryma audio
  audio stream4;
  bit1; bit
  bit2; bit
@@ -38,12 +38,12 @@
  chapter3; kapituj
  chapter4;
  chapters stream1; rrymë kapitulli
- chapters stream2; rrymë kapitulli
- chapters stream3; rrymë kapitulli
+ chapters stream2; rryma kapitujsh
+ chapters stream3; rryma kapitujsh
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; karakter
+ character2; karaktere
+ character3; karaktere
  character4;
  day1; ditë
  day2; ditë
@@ -72,8 +72,8 @@
  GHz; GHz
  GiB; GiB
  GibiByte1; GibiBajt
- GibiByte2; Gibibajt
- GibiByte3; Gibibajt
+ GibiByte2; GibiBajt
+ GibiByte3; GibiBajt
  GibiByte4;
  GiBps; GiB/s
  GigaBit1; GigaBit
@@ -90,8 +90,8 @@
  hour4;
  Hz; Hz
  image stream1; rrymë figure
- image stream2; rrymë figure
- image stream3; rrymë figure
+ image stream2; rryma figure
+ image stream3; rryma figure
  image stream4;
  KB; kB
  Kb; kb
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBajt
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBit
@@ -152,9 +152,9 @@
  month2; muaj
  month3; muaj
  month4;
- object1;
- object2;
- object3;
+ object1; objekt
+ object2; objekte
+ object3; objekte
  object4;
  pixel1; piksel
  pixel2; piksela
@@ -164,24 +164,24 @@
  second2; sekonda
  second3; sekonda
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; slice për kuadër
+ slice per frame2; slice për kuadër
+ slice per frame3; slice për kuadër
  slice per frame4;
  text stream1; rrymë teksti
- text stream2; rrymë teksti
- text stream3; rrymë teksti
+ text stream2; rryma teksti
+ text stream3; rryma teksti
  text stream4;
  video frames1; kuadër video
  video frames2; kuadro video
  video frames3; kuadro video
  video frames4;
  video stream1; rrymë video
- video stream2; rrymë video
- video stream3; rrymë video
+ video stream2; rryma video
+ video stream3; rryma video
  video stream4;
  warppoint0;Pa pikëdeformime
- warppoint1; pikëdoformim
+ warppoint1; pikëdeformim
  warppoint2; pikëdeformime
  warppoint3; pikëdeformime
  warppoint4;
@@ -196,34 +196,34 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;Lloji 3D
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;Mënyra e konvertimit EIA-608
 7.1.2ch;
 7.1ch;
 About;Për
 About_Hint;Si të kontaktohem dhe të gjendet versioni i fundit
-AC3_Metadata;
+AC3_Metadata;Metadatat AC-3
 Accompaniment;Shoqëruesi
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
-ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+acmod;Mënyra AC-3 (acmod)
+Active_DisplayAspectRatio;Raporti aktiv i aspektit në ekran
+Active_Height;Lartësia aktive
+Active_Width;Gjerësia aktive
+ActiveFormatDescription;Përshkrimi i formatit aktiv
+ActiveFormatDescription_MuxingMode;Përshkrimi i formatit aktiv, mënyra e muksimit
 Actor;Aktori
 Actor_Character;Personazhi i luajtur
-Add creation date to text output;
-Add version to text output;
+Add creation date to text output;Shto datën e krijimit në outputin tekst
+Add version to text output;Shto versionin në outputin tekst
 Added_Date;Data e shtimit
 Address;Adresa
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Identifikuesi Ad-ID
+ADM: Show ChannelFormats;ADM: Trego ChannelFormats
+ADM: Show TrackUIDs;ADM: Trego TrackUIDs
+AdmProfile;Profili ADM
+Advanced mode -->;Mënyrë e avancuar -->
 Advanced mode;Mënyrë e avancuar
 Advanced;Avancuar
 Album;Albumi
@@ -233,56 +233,56 @@ Alignment;Radhitja
 Alignment_Aligned;Radhitur te gërshetimet
 Alignment_Split;Ndarë te gërshetimet
 All;Gjithçka
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
-App_About;
-App_Hide;
-App_Quit;
+AllFields;Të gjitha fushat
+AlternateGroup;Grupi alternativ
+AnalyzeServicesMenu;Analizo me MediaInfo
+App_About;Për MediaInfo
+App_Hide;Fshih MediaInfo
+App_Quit;Dil nga MediaInfo
 Archival_Location;Vendi i arkivimit
-Arranger;Radhitësi
+Arranger;Aranzhuesi
 ArtDirector;RegjisorArtistik
 AspectRatio;Raporti i aspektit
 AssistantDirector;RegjisorAsistent
-AssociatedVideo_FrameRate;
+AssociatedVideo_FrameRate;Raporti i kuadrit të videos shoqëruese
 At least one file;(Duhet hapur të paktën një skedë)
 at;në
-Attachments;
+Attachments;Bashkëngjitje
 Audio stream(s);Rrymat e audios
 Audio;Audio
-Audio_Channels_Total;
+Audio_Channels_Total;Totali i kanaleve audio
 Audio_Codec_List;Kodekët e audios
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;Formatet e audios
+Audio_Format_WithHint_List;Formatet e audios (me këshilla)
+Audio_Language_List;Gjuhët e audios
 Audio_No;Pa audio
 Audio1;Rryma e parë audio
 Audio2;Rryma e dytë audio
-Audio3;
-AudioComments;
+Audio3;Rryma e tretë audio
+AudioComments;Komentet e audios
 AudioCount;Numri i rrymave të audios
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;Përshkrim audio
+AudioDescriptionPresent;Përshkrim audio i pranishëm
+AudioDescriptionType;Lloji i përshkrimit audio
+AudioLoudnessStandard;Standardi i fortësisë së audios
+AudioRenderingIndication;Treguesi i renderimit të audios
+AudioSceneInfoID;ID i infos së skenës audio
+AudioTrackLayout;Skema e kolonave audio
 Author;Autori
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
-BarCode;BarCode
+Back4ToBack2;Katër kanale të pasme në dy të pasme
+Balance_FrontBackListener;Balanca para/prapa e dëgjuesit
+Balance_FrontBackOverheadFloor;Balanca para/prapa e kanaleve të sipërme/të dyshemesë
+BarCode;Barkodi
 Basic;Kryesor
 Basic_Note;Shënim : për më shumë info rreth skedës, mund të zgjidhet një pamje tjetër (Fletë, Pemë...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;Konfigurimi i kanaleve bed
+BedChannelCount;Numri i kanaleve bed
+BinauralRenderMode;Mënyra e renderimit binaural
+BitDepth;Thellësia e bitit
+BitDepth_Detected;Thellësia e bitit e zbuluar
+BitDepth_Stored;Thellësia e bitit e ruajtur
 BitRate;Raporti i bitit
-BitRate_Encoded;
+BitRate_Encoded;Raporti i koduar i bitit
 BitRate_Maximum;Raporti maksimal i bitit
 BitRate_Minimum;Raporti minimal i bitit
 BitRate_Mode;Mënyra e raportit të bitit
@@ -290,32 +290,32 @@ BitRate_Mode_CBR;Konstant
 BitRate_Mode_VBR;Variabël
 BitRate_Nominal;Raporti nominal i bitit
 Bits-(Pixel*Frame);Bit/(Piksel*Kuadër)
-BitstreamLevel;
-Bring All to Front;
-bsid;
-BufferSize;
+BitstreamLevel;Niveli i rrymës së bitit
+Bring All to Front;Sill të gjitha përpara
+bsid;ID i rrymës së bitit (bsid)
+BufferSize;Masa e buferit
 Cancel;Anulo
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;Emri i shërbimit të titrave
+CatalogNumber;Numri i katalogut
 Channel(s);Kanale
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;Kanale origjinale
+ChannelCoded;Kanal i koduar
+ChannelConfiguration;Konfigurimi i kanaleve
+ChannelFormat;Formati i kanalit
+ChannelLayout;Skema e kanaleve
+ChannelLayout_Original;Skema origjinale e kanaleve
+ChannelMode;Mënyra e kanaleve
 ChannelPositions;Pozicionet e kanalit
-ChannelPositions_Original;
+ChannelPositions_Original;Pozicionet origjinale të kanalit
 Chapter(s);Kapitull
 Chapters stream(s);Rryma(t) e kapitujve
 Chapters;Kapituj
 Chapters_Codec_List;Kodekët e Kapitujve
 Chapters_No;Pa kapituj
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;Fillimi
+Chapters_Pos_End;Fundi
 ChaptersCount;Numri i rrymave të kapitujve
-CharacterSet;
+CharacterSet;Bashkësia e karaktereve
 CheckNewVersion;Verifiko versionin e ri
 Choose custom sheet;Zgjedh me porosi fletën e dëshiruar
 Choose custom text;Zgjedh me porosi tekstin e dëshiruar
@@ -326,18 +326,18 @@ Choose filename;Zgjedh emrin e skedës së dëshiruar
 Choose language;Zgjedh gjuhën e dëshiruar
 Choreographer;Koreografi
 Chroma;Kroma
-ChromaSubsampling;
-Classifier;
-ClearList;
+ChromaSubsampling;Nënshëmbëllimi i kromës
+Classifier;Klasifikuesi i përmbajtjes
+ClearList;Pastro listën
 Close all before open;Mbyll infot para hapjes
 Close;Mbyll
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
-CloseWindow;
-cmixlev;
+CloseAll;Mbyll të gjitha skedat
+ClosedCaptionsLanguage;Gjuha e titrave të mbyllura
+ClosedCaptionsPresent;Titra të mbyllura të pranishme
+ClosedCaptionsType;Lloji i titrave të mbyllura
+CloseFile;Mbyll skedën
+CloseWindow;Mbyll dritaren
+cmixlev;Niveli i miksimit të qendrës (cmixlev)
 Codec;Kodeku
 Codec_Description;Përshkrimi i kodekut
 Codec_Info;Detajet e kodekut
@@ -356,52 +356,52 @@ Codec_Settings_PacketBitStream;Vendosjet e kodekut, Packet bitstream
 Codec_Settings_QPel;Vendosjet e kodekut, QPel
 Codec_Settings_Sign;Vendosjet e kodekut, Sign
 Codec_Url;Lidhësi në rrjetë i kodekut
-CodecConfigurationBox;
+CodecConfigurationBox;Kutia e konfigurimit të kodekut
 CodecID;ID i kodekut
 CodecID_Description;Përshkrimi i kodekut
-CoDirector;
+CoDirector;Bashkëregjisori
 Collection;Koleksioni
 Colorimetry;Kolorimetria
-ColorSpace;
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
+ColorSpace;Hapësira e ngjyrave
+ColorTheme;Tema
+ColorTheme_Dark;E errët
+ColorTheme_Light;E çelët
+ColorTheme_System;Përdor vendosjen e sistemit
+colour_description_present;Përshkrimi i ngjyrës i pranishëm
+colour_description_present_Source;Përshkrimi i ngjyrës i pranishëm (burimi)
 colour_primaries;Primarët e ngjyrës
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+colour_primaries_Source;Primarët e ngjyrës (burimi)
+colour_range;Diapazoni i ngjyrës
+colour_range_Source;Diapazoni i ngjyrës (burimi)
 Comment;Komenti
 CommissionedBy;Autorizuar nga
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+Compare;Krahaso
+CompareView;Pamje krahasimi (veçori Premium)
+Compilation;Kompilim
+ComplementaryObject;Objekt plotësues
 CompleteName;Emri i plotë
-CompletionDate;
-ComplexityIndex;
+CompletionDate;Data e përfundimit
+ComplexityIndex;Indeksi i kompleksitetit
 Composer;Kompozitori
-Compression_Mode;
-Compression_Mode_Lossless;
-Compression_Mode_Lossy;
+Compression_Mode;Mënyra e kompresimit
+Compression_Mode_Lossless;Pa humbje
+Compression_Mode_Lossy;Me humbje
 Compression_Ratio;Raporti i kompresimit
-comprprof;
+comprprof;Profili RF (compr)
 Conductor;Dirigjenti
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+ConformanceCheck;Kontrolli i konformitetit
+ConformanceErrors;Gabimet e konformitetit
+ConformanceInfos;Informacionet e konformitetit
+ConformanceWarnings;Paralajmërimet e konformitetit
+ContactEmail;Posta-e e kontaktit
+ContactTelephoneNumber;Numri i telefonit të kontaktit
 Container and general information;Mbajtësi dhe info në përgjithësi
-Content;
+Content;Përmbajtja
 ContentType;Lloji i përmbajtjes
 CoProducer;Koproducent
-Copy;
+Copy;Kopjo
 Copyright;Të drejtat e autorit
-CopyrightYear;
+CopyrightYear;Viti i të drejtave të autorit
 CostumeDesigner;Modeluesi i kostumit
 Count;Numërimi
 Country;Vendi
@@ -410,117 +410,117 @@ Cover_Datas;Të dhënat e cover-it
 Cover_Description;Përshkrimi i cover-it
 Cover_Mime;MIME i cover-it
 Cover_Type;Lloji i cover-it
-CoverData;
-CreatedOn;
+CoverData;Përfshi imazhet e cover-it në HTML, XML dhe JSON
+CreatedOn;Krijuar më
 Cropped;Dimensionet e prerjes
 Custom;Me porosi
-CustomDownmixTargets;
+CustomDownmixTargets;Objektivat e downmix-it me porosi
 Customize;Porosit
-DarkMode;
+DarkMode;Mënyra e errët
 Date;Data
 Debug;Debug
 Decimal point;Pika dhjetore
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
+Default translation;Përkthimi i parazgjedhur
+Default;Parazgjedhur
+Default_Setting;Parazgjedhja e sistemit
+DefaultTargetDeviceConfig;Konfigurimi i parazgjedhur i pajisjes së synuar
+DefaultView;Pamja e parazgjedhur:
 Delay;Vonesa
-Delay_Source;
-Delay_Source_Container;
-Delay_Source_Stream;
+Delay_Source;Vonesa, origjina
+Delay_Source_Container;Mbajtësi
+Delay_Source_Stream;Rryma e papërpunuar
 Delete;Fshij
 Description;Përshkrimi
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
-Digitized_Date;Data e shifruar
+dialnorm;Normalizimi i dialogut
+dialnorm_Average;Normalizimi i dialogut, mesatarja
+dialnorm_Count;Numri i normalizimeve të dialogut
+dialnorm_Maximum;Normalizimi i dialogut, maksimumi
+dialnorm_Minimum;Normalizimi i dialogut, minimumi
+DialogueCorrected;Dialog i korrigjuar
+DialogueEnhancement;Përmirësimi i dialogut
+DialogueNormalization;Normalizimi i dialogut
+Digitized_Date;Data e dixhitalizimit
 Dimensions;Dimensione
 Director;Regjisori
 DirectorOfPhotography;Regjisori i fotografisë
-Disabled;
+Disabled;Çaktivizuar
 DisplayAspectRatio;Raporti i aspektit në ekran
-DisplayAspectRatio_CleanAperture;
+DisplayAspectRatio_CleanAperture;Raporti i aspektit në ekran i hapjes së pastër
 DisplayAspectRatio_Original;Raporti origjinal i aspektit në ekran
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayCaptions;Trajtimi i rrymave 608/708:
+DisplayCaptions_Command;Kur zbulohet përmbajtje ose një komandë
+DisplayCaptions_Content;Kur zbulohet përmbajtje
+DisplayCaptions_Stream;Edhe kur nuk zbulohet përmbajtje apo komandë
 DistributedBy;Shpërndarë nga
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;Shpërndarësi
+Documents;Dokumente
+Dolby_Atmos_Metadata;Metadatat Dolby Atmos
 DolbyAtmos;
 Donate;Jep kontribut
 DotsPerInch;Pika për inç
-DownloadFile;
-DownloadFileError;
+DownloadFile;Po shkarkohet skeda %INDEX% nga %COUNT% ...
+DownloadFileError;Nuk mund të shkarkohet %FILE%
 Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+Downmix_5.1.x;Downmix 5.1 dhe 5.1.x
+Downmix_5to2;Downmix nga 5.1 në 2.0
+DrcSets_Count;Numri i grupeve DRC
+DrcSets_Effects;Lloji(et) e efekteve DRC
 Duration;Kohëzgjatja
 Duration_End;Koha e përfundimit
-Duration_End_Command;
-Duration_Source;
+Duration_End_Command;Koha e përfundimit (komanda)
+Duration_Source;Burimi i kohëzgjatjes
 Duration_Start;Koha e nisjes
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_Start_Command;Koha e nisjes (komanda)
+Duration_Start2End;Kohëzgjatja e përmbajtjes së dukshme
+DynamicObject;Objekt dinamik
+DynamicRangeControl;Kontrolli i diapazonit dinamik
+dynrngprof;Profili Line (dynrng)
+Eac3DrcProfile;Profili DRC E-AC-3
 Edit;Edito
 EditedBy;Edituar nga
-EditorialClassification;
-ElementaryStream;
-ElementCount;
+EditorialClassification;Klasifikimi editorial
+ElementaryStream;Rryma elementare
+ElementCount;Numri i elementeve
 EMail;Posta-e
-Enable FFmpeg plugin;
+Enable FFmpeg plugin;Aktivizo shtojcën FFmpeg
 Encoded_Application;Aplikimi i shkrimit
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;Emri i aplikimit të shkrimit
+Encoded_Application_Version;Versioni i aplikimit të shkrimit
 Encoded_Date;Data e kodimit
-Encoded_Hardware;
+Encoded_Hardware;Hardueri i shkrimit
 Encoded_Library;Libraria e shkrimit
-Encoded_Library_Name;
+Encoded_Library_Name;Emri i librarisë së shkrimit
 Encoded_Library_Settings;Vendosjet e kodimit
-Encoded_Library_Version;
+Encoded_Library_Version;Versioni i librarisë së shkrimit
 Encoded_Original;Origjinal
 EncodedBy;Koduar nga
 EPG_Positions;Pozicionet EPG (të brendshme)
-EpisodeTitleNumber;
-Error;
+EpisodeTitleNumber;Numri i titullit të episodit
+Error;Gabim
 Error_File;Gabim gjatë leximit të skedës
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
+Error_File_Write;Gabim gjatë shkrimit të skedës
+Error_Open;Nuk mund të hapet skeda
+Error_Save;Nuk mund të ruhet skeda
+Events_MinDuration;Kohëzgjatja minimale për ngjarje
+Events_PaintOn;Numri i ngjarjeve PaintOn
+Events_PopOn;Numri i ngjarjeve PopOn
+Events_RollUp;Numri i ngjarjeve RollUp
+Events_Total;Numri i ngjarjeve
 ExecutiveProducer;Producenti ekzekutiv
 Exit;Dalje
 Exit_Hint;Mbyll Programin
 Export;Eksporto
 Export_Hint;Eksporto në format të porositur
 Extensions;Siglat e zakonshme
-External_Media_NotMounted;
+External_Media_NotMounted;Media e jashtme nuk është e qasshme
 Family;Familja
 Fax;Faks
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;Mënyrë e avancuar
+Feature_FilesCompare;Krahasim skedash
+Feature_More;Vijojnë të tjera
+Feature_SelectView;Zgjidh pamjen e parazgjedhur
+Field;Fusha
 File size;Masa e skedës
 File;Skedë
 File_Append;Bashkangjit te skeda ekzistuese (Kujdes : duhen pasur të njëjtët parametra)
@@ -528,33 +528,33 @@ File_Created_Date;Data e krijimit të skedës
 File_Created_Date_Local;Data e krijimit të skedës (lokale)
 File_Hint;Studio një skedë multimediatike
 File_Modified_Date;Modifikimi i fundit i skedës
-File_Modified_Date_Local;Modifikimi i fundit i skedës
+File_Modified_Date_Local;Modifikimi i fundit i skedës (lokal)
 FileExtension;Sigla e skedës
 FileName;Emri i skedës
-FileNameExtension;
+FileNameExtension;Emri dhe sigla e skedës
 FileSize;Masa e skedës
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
+Fill with a Dummy movie;Mbush me një film fiktiv
+Fill with a realistic movie;Mbush me një film realist
+FirstDisplay_Delay_Frames;Numri i kuadrove para ngjarjes së parë
+FirstDisplay_Type;Lloji i ngjarjes së parë
+FirstFrameOfAction;Kuadri i parë i veprimit
+FlatPanelTv;TV me ekran të sheshtë
+FlowID;ID i fluksit
 Folder (R);Dosje (R)
 Folder (R)_Hint;Studio një dosje (me gjithë dosjet si rekursive)
 Folder (Recursively);Dosje (Rekursive)
 Folder;Dosje
 Folder_Hint;Studio një dosje
 FolderName;Emri i dosjes
-Forced;
+Forced;E detyruar
 Format;Formati
-Format_AdditionalFeatures;
-Format_Commercial;
-Format_Commercial_IfAny;
-Format_Compression;
+Format_AdditionalFeatures;Veçori shtesë
+Format_Commercial;Emri komercial
+Format_Commercial_IfAny;Emri komercial
+Format_Compression;Kompresimi
 Format_Description;Përshkrimi i formatit
 Format_Info;Detajet e formatit
-Format_Level;
+Format_Level;Niveli i formatit
 Format_Profile;Profili i formatit
 Format_Settings;Vendosjet e formatit
 Format_Settings_BVOP;Vendosjet e formatit, BVOP
@@ -565,49 +565,49 @@ Format_Settings_Firm;Vendosjet e formatit, Firm
 Format_Settings_Floor;Vendosjet e formatit, Floor
 Format_Settings_FrameMode;Mënyra e Kuadrit
 Format_Settings_GMC;Vendosjet e formatit, GMC
-Format_Settings_GOP;
+Format_Settings_GOP;Vendosjet e formatit, GOP
 Format_Settings_ITU;Vendosjet e formatit, ITU
 Format_Settings_Law;Vendosjet e formatit, Law
 Format_Settings_Matrix;Vendosjet e formatit, Matrix
 Format_Settings_Matrix_Custom;Me porosi
 Format_Settings_Matrix_Default;Tipike
 Format_Settings_Mode;Mënyra
-Format_Settings_ModeExtension;
+Format_Settings_ModeExtension;Zgjerimi i mënyrës
 Format_Settings_PacketBitStream;Vendosjet e formatit, Packet bitstream
-Format_Settings_PictureStructure;
+Format_Settings_PictureStructure;Vendosjet e formatit, struktura e figurës
 Format_Settings_PS;Vendosjet e formatit, PS
 Format_Settings_Pulldown;Vendosjet e formatit, Pulldown
 Format_Settings_QPel;Vendosjet e formatit, QPel
 Format_Settings_RefFrames;Vendosjet e formatit, RefFrames
 Format_Settings_SBR;Vendosjet e formatit, SBR
 Format_Settings_Sign;Vendosjet e formatit, Sign
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
+Format_Settings_SliceCount;Vendosjet e formatit, numri i slice-ve
+Format_Settings_Wrapping;Vendosjet e formatit, mënyra e mbështjelljes
+Format_Tier;Shkalla (tier) e formatit
 Format_Url;Lidhësi në rrjetë i formatit
 Format_Version;Versioni i formatit
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
+FormatDefinition;Përkufizimi i formatit
+FpaManufacturer;Prodhuesi i FPA
+FpaPass;Kalimi i FPA
+FpaVersion;Versioni i FPA
 FrameCount;Numri i kuadrove
-FrameCount_Source;
+FrameCount_Source;Numri i kuadrove të burimit
 FrameRate;Raporti i kuadrit
-FrameRate_Den;
+FrameRate_Den;Emëruesi i raportit të kuadrit
 FrameRate_Maximum;Raporti maksimal i kuadrit
 FrameRate_Minimum;Raporti minimal i kuadrit
 FrameRate_Mode;Mënyra e raportit të kuadrit
 FrameRate_Mode_CFR;Konstant
 FrameRate_Mode_VFR;Variabël
 FrameRate_Nominal;Raporti nominal i kuadrit
-FrameRate_Num;
+FrameRate_Num;Numëruesi i raportit të kuadrit
 FrameRate_Original;Raporti origjinal i kuadrit
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Real;Raporti real i kuadrit
+FullParsing;Analizë e plotë
+FullParsingTips;Output më i plotë (më i ngadaltë)
+Gallery;Galeria
 General;Përgjithësi
-GeneralCompliance;
+GeneralCompliance;Pajtueshmëria e përgjithshme
 Genre;Zhanri
 Genre_000;Blues
 Genre_001;Classic Rock
@@ -621,7 +621,7 @@ Genre_008;Jazz
 Genre_009;Metal
 Genre_010;New Age
 Genre_011;Oldies
-Genre_012;Other
+Genre_012;Tjetër
 Genre_013;Pop
 Genre_014;R&B
 Genre_015;Rap
@@ -632,21 +632,21 @@ Genre_019;Industrial
 Genre_020;Alternative
 Genre_021;Ska
 Genre_022;Death Metal
-Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_023;Shaka
+Genre_024;Kolonë zanore
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
-Genre_028;Vocal
+Genre_028;Vokale
 Genre_029;Jazz+Funk
 Genre_030;Fusion
 Genre_031;Trance
-Genre_032;Classical
-Genre_033;Instrumental
+Genre_032;Klasike
+Genre_033;Instrumentale
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
-Genre_037;Sound Clip
+Genre_036;Lojë
+Genre_037;Klip zanor
 Genre_038;Gospel
 Genre_039;Noise
 Genre_040;AlternRock
@@ -655,26 +655,26 @@ Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
 Genre_045;Meditative
-Genre_046;Instrumental Pop
-Genre_047;Instrumental Rock
-Genre_048;Ethnic
+Genre_046;Pop instrumental
+Genre_047;Rock instrumental
+Genre_048;Etnike
 Genre_049;Gothic
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronic
+Genre_052;Elektronike
 Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
-Genre_058;Cult
+Genre_057;Komedi
+Genre_058;Kult
 Genre_059;Gangsta
 Genre_060;Top 40
-Genre_061;Christian Rap
+Genre_061;Rap i krishterë
 Genre_062;Pop/Funk
 Genre_063;Jungle
 Genre_064;Native American
-Genre_065;Cabaret
+Genre_065;Kabare
 Genre_066;New Wave
 Genre_067;Psychadelic
 Genre_068;Rave
@@ -686,52 +686,52 @@ Genre_073;Acid Punk
 Genre_074;Acid Jazz
 Genre_075;Polka
 Genre_076;Retro
-Genre_077;Musical
+Genre_077;Muzikal
 Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;Folk kombëtar
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebob
-Genre_086;Latin
+Genre_086;Latine
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;Kelte
 Genre_089;Bluegrass
-Genre_090;Avantgarde
+Genre_090;Avangardë
 Genre_091;Gothic Rock
-Genre_092;Progressive Rock
-Genre_093;Psychedelic Rock
-Genre_094;Symphonic Rock
+Genre_092;Rock progresiv
+Genre_093;Rock psikedelik
+Genre_094;Rock simfonik
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;Kor
 Genre_098;Easy Listening
-Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
+Genre_099;Akustike
+Genre_100;Humor
+Genre_101;Fjalim
 Genre_102;Chanson
-Genre_103;Opera
-Genre_104;Chamber Music
-Genre_105;Sonata
-Genre_106;Symphony
+Genre_103;Operë
+Genre_104;Muzikë dhome
+Genre_105;Sonatë
+Genre_106;Simfoni
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;Satirë
 Genre_111;Slow Jam
 Genre_112;Club
 Genre_113;Tango
 Genre_114;Samba
-Genre_115;Folklore
-Genre_116;Ballad
+Genre_115;Folklor
+Genre_116;Baladë
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
 Genre_120;Duet
 Genre_121;Punk Rock
-Genre_122;Drum Solo
+Genre_122;Solo daulleje
 Genre_123;A capella
 Genre_124;Euro-House
 Genre_125;Dance Hall
@@ -749,17 +749,17 @@ Genre_136;Christian Gangsta Rap
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
-Genre_140;Contemporary Christian
-Genre_141;Christian Rock
+Genre_140;Kristiane bashkëkohore
+Genre_141;Rock i krishterë
 Genre_142;Merengue
 Genre_143;Salsa
 Genre_144;Trash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;
+Genre_148;Abstrakte
 Genre_149;
-Genre_150;
+Genre_150;Barok
 Genre_151;
 Genre_152;
 Genre_153;
@@ -767,13 +767,13 @@ Genre_154;
 Genre_155;
 Genre_156;
 Genre_157;
-Genre_158;
+Genre_158;Eklektike
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;Eksperimentale
 Genre_163;
-Genre_164;
+Genre_164;Globale
 Genre_165;
 Genre_166;
 Genre_167;
@@ -790,10 +790,10 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;Muzikë botërore
+Genre_182;Neoklasike
+Genre_183;Libër audio
+Genre_184;Teatër audio
 Genre_185;
 Genre_186;
 Genre_187;
@@ -801,44 +801,47 @@ Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
+Geolocation_Permission_Title;Qasje në të dhënat e gjeolokacionit
+Geolocation_Permission_Summary;Nevojitet leja për fotot dhe videot që të lexohen metadatat e gjeolokacionit nga skedat multimediatike.
+Geolocation_Permission_Help;Për të aktivizuar leximin e metadatave të gjeolokacionit, ndiq këto hapa në ekranin tjetër:\n\n1. Hap Lejet\n2. Përzgjidh Fotot dhe videot\n3. Zgjidh Lejo.
 Go to WebSite;Shko te trualli në rrjetë
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed;GOP, i hapur/i mbyllur
+Gop_OpenClosed_Closed;I mbyllur
+Gop_OpenClosed_FirstFrame;GOP, i hapur/i mbyllur i kuadrit të parë
+Gop_OpenClosed_Open;I hapur
+Graph;Grafik
+Group;Grupi
+Grouping;Grupimi
+GroupPreset;Paracaktimi i grupit
 h; h
-HDR_Format;
+HDR_Format;Formati HDR
 Header file;Krijo një kokë skede
 Height;Lartësia
-Height_CleanAperture;
-Height_Original;
+Height_CleanAperture;Lartësia e hapjes së pastër
+Height_Original;Lartësia origjinale
 Help;Ndihmë
-HideOthers;
+HideOthers;Fshih të tjerat
 Hint;Këshillë
-HomeTheaterAvr;
+HomeTheaterAvr;AVR i kinemasë shtëpiake
 How many audio streams?;Sa rryma të audios?
 How many chapters streams?;Sa rryma të kapitujve?
 How many text streams?;Sa rryma të tekstit?
 How many video streams?;Sa rryma të videos?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;Fillimi i orës së identifikimit
+IFrameInterval;Intervali i kuadrove I
 Image stream(s);Rrymat e imazhit
 Image;Imazh
 Image_Codec_List;Kodekët e imazhit
 ImageCount;Numri i rrymave të imazhit
-ImmersiveStereo;
+ImmersiveStereo;Stereo imersive
 Info;Info
-Instruments;Instrumenti
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
+Instruments;Instrumentet
+IntegratedLoudness;Fortësia e integruar
+IntegratedLoudness_Level;Fortësia e integruar (me portë niveli)
+IntegratedLoudness_Speech;Fortësia e integruar (me portë të foluri)
+InteractivityEnabled;Ndërveprimi i aktivizuar
 Interlaced_BFF;Më Parë Fusha Poshtë
 Interlaced_Interlaced;Gërshetohet
 Interlaced_PPF;Progresiv
@@ -847,302 +850,302 @@ Interlaced_TFF;Më Parë Fusha Sipër
 Interlacement;Gërshetimi
 Interleave_Duration;Gërshetimi, kohëzgjatja
 Interleave_Preload;Gërshetimi, kohëzgjatja para hapjes
-Interleave_VideoFrames;Gërshetimi, kohëzgjatja
-Interleaved;
-InternetMediaType;
+Interleave_VideoFrames;Gërshetimi, kohëzgjatja në kuadro video
+Interleaved;Gërshetuar
+InternetMediaType;Lloji i medias në internet
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;I transmetueshëm
 Keywords;Fjalët kyçe
 Known codecs;Kodekët e njohur
 Known formats;Formatet e njohura
 Known parameters;Parametrat e njohur
 Label;Etiketa
 Language;Gjuha
-Language_aa;Afar
-Language_ab;Abkhazian
-Language_ae;Avestan
-Language_af;Afrikaans
-Language_ak;Akan
-Language_am;Amharic
-Language_an;Aragonese
+Language_aa;Afarisht
+Language_ab;Abkazisht
+Language_ae;Avestisht
+Language_af;Afrikanisht
+Language_ak;Akanisht
+Language_am;Amarisht
+Language_an;Aragonezisht
 Language_ar;Arabisht
-Language_as;Assamese
-Language_av;Avaric
-Language_ay;Aymara
-Language_az;Azerbaijani
-Language_ba;Bashkir
-Language_be;Belarusian
+Language_as;Asamezisht
+Language_av;Avarisht
+Language_ay;Ajmarisht
+Language_az;Azerbajxhanisht
+Language_ba;Bashkirisht
+Language_be;Bjellorusisht
 Language_bg;Bullgarisht
 Language_bh;Bihari
-Language_bi;Bislama
-Language_bm;Bambara
-Language_bn;Bengali
-Language_bo;Tibetan
-Language_br;Breton
-Language_bs;Bosnian
+Language_bi;Bislamisht
+Language_bm;Bambarisht
+Language_bn;Bengalisht
+Language_bo;Tibetisht
+Language_br;Bretonisht
+Language_bs;Boshnjakisht
 Language_ca;Katalanisht
-Language_ce;Chechen
-Language_ch;Chamorro
-Language_cmn;
-Language_co;Corsican
+Language_ce;Çeçenisht
+Language_ch;Kamoroisht
+Language_cmn;Mandarinisht
+Language_co;Korsikisht
 Language_cr;Cree
 Language_cs;Çekisht
-Language_cu;Sllavisht
-Language_cv;Chuvash
-Language_cy;Welsh
+Language_cu;Sllavisht kishtare
+Language_cv;Çuvashisht
+Language_cy;Uellsisht
 Language_da;Danisht
 Language_de;Gjermanisht
-Language_dv;Divehi
-Language_dz;Dzongkha
-Language_ee;Ewe
+Language_dv;Divehisht
+Language_dz;Xhongaisht
+Language_ee;Eveisht
 Language_el;Greqisht
 Language_en;Anglisht
 Language_en-gb;Anglisht (Britani e Madhe)
 Language_en-us;Anglisht (Shtetet e Bashkuara)
 Language_eo;Esperanto
 Language_es;Spanjisht
-Language_es-419;
-Language_et;Estonian
-Language_eu;Basque
+Language_es-419;Spanjisht (Amerika Latine)
+Language_et;Estonisht
+Language_eu;Baskisht
 Language_fa;Persisht
-Language_ff;Fulah
+Language_ff;Fulaisht
 Language_fi;Finlandisht
-Language_fil;
-Language_fj;Fijian
-Language_fo;Faroese
+Language_fil;Filipinisht
+Language_fj;Fixhianisht
+Language_fo;Faroisht
 Language_fr;Frëngjisht
-Language_fy;Frisian
+Language_fy;Frizianisht
 Language_ga;Irlandisht
-Language_gd;Gaelic
-Language_gl;Galician
-Language_gn;Guarani
-Language_gu;Gujarati
-Language_gv;Manx
-Language_ha;Hausa
+Language_gd;Galisht skoceze
+Language_gl;Galicisht
+Language_gn;Guaranisht
+Language_gu;Guxharatisht
+Language_gv;Manksisht
+Language_ha;Hausisht
 Language_he;Hebraisht
-Language_hi;Hindi
+Language_hi;Hindisht
 Language_ho;Hiri Motu
-Language_hr;Croatian
-Language_ht;Haitian
+Language_hr;Kroatisht
+Language_ht;Haitisht
 Language_hu;Hungarisht
 Language_hy;Armenisht
-Language_hy-az;
-Language_hz;Herero
-Language_ia;Auxiliary Language Association
-Language_id;Indonesian
+Language_hy-az;Armenisht (Azerbajxhan)
+Language_hz;Hereroisht
+Language_ia;Interlingua
+Language_id;Indonezisht
 Language_ie;Interlingue
-Language_ig;Igbo
-Language_ii;Sichuan Yi
-Language_ik;Inupiaq
+Language_ig;Igboisht
+Language_ii;Sishuanisht
+Language_ik;Inupiakisht
 Language_Info;Infot e gjuhës
 Language_io;Ido
 Language_is;Islandisht
 Language_it;Italisht
-Language_iu;Inuktitut
+Language_iu;Inuktitutisht
 Language_ja;Japonisht
-Language_jv;Javanese
-Language_ka;Georgian
-Language_kg;Kongo
-Language_ki;Kikuyu
-Language_kj;Kuanyama
-Language_kk;Kazakh
-Language_kl;Kalaallisut
-Language_km;Khmer
-Language_kn;Kannada
-Language_ko;Korean
-Language_kr;Kanuri
-Language_ks;Kashmiri
-Language_ku;Kurdish
-Language_kv;Komi
-Language_kw;Cornish
-Language_ky;Kirghiz
+Language_jv;Javanisht
+Language_ka;Gjeorgjisht
+Language_kg;Kongoisht
+Language_ki;Kikujuisht
+Language_kj;Kuanjamaisht
+Language_kk;Kazakisht
+Language_kl;Kalalisutisht
+Language_km;Kmerisht
+Language_kn;Kanadisht
+Language_ko;Koreanisht
+Language_kr;Kanurisht
+Language_ks;Kashmirisht
+Language_ku;Kurdisht
+Language_kv;Komisht
+Language_kw;Kornisht
+Language_ky;Kirgizisht
 Language_la;Latinisht
-Language_lb;Luxembourgish
-Language_lg;Ganda
-Language_li;Limburgish
-Language_ln;Lingala
-Language_lo;Lao
+Language_lb;Luksemburgisht
+Language_lg;Gandaisht
+Language_li;Limburgisht
+Language_ln;Lingalisht
+Language_lo;Laosisht
 Language_lt;Lituanisht
-Language_lu;Luba-Katanga
+Language_lu;Luba-katangaisht
 Language_lv;Letonisht
-Language_mg;Malagasy
-Language_mh;Marshallese
-Language_mi;Maori
-Language_mis;
+Language_mg;Malagasisht
+Language_mh;Marshallisht
+Language_mi;Maorisht
+Language_mis;Gjuhë të pakoduara
 Language_mk;Maqedonisht
-Language_ml;Malayalam
-Language_mn;Mongolian
-Language_mn-cn;
+Language_ml;Malajalamisht
+Language_mn;Mongolisht
+Language_mn-cn;Mongolisht (Kinë)
 Language_mo;Moldavisht
 Language_More;Gjuha, më tepër info
-Language_mr;Marathi
-Language_ms;Malay
-Language_ms-bn;
-Language_mt;Maltese
+Language_mr;Maratisht
+Language_ms;Malajisht
+Language_ms-bn;Malajisht (Brunei)
+Language_mt;Maltisht
 Language_mul;Shumë gjuhë
-Language_my;Burmese
-Language_na;Nauru
-Language_nb;Norwegian Bokmal
-Language_nd;Ndebele
-Language_ne;Nepali
-Language_ng;Ndonga
+Language_my;Birmanisht
+Language_na;Nauruisht
+Language_nb;Norvegjisht (Bokmål)
+Language_nd;Ndebelisht veriore
+Language_ne;Nepalisht
+Language_ng;Ndongaisht
 Language_nl;Holandisht
-Language_nl-be;
-Language_nn;Norwegian Nynorsk
+Language_nl-be;Flamandisht
+Language_nn;Norvegjisht (Nynorsk)
 Language_no;Norvegjisht
-Language_nr;Ndebele
-Language_nv;Navaho
-Language_ny;Nyanja
-Language_oc;Occitan
-Language_oj;Ojibwa
-Language_om;Oromo
-Language_or;Oriya
-Language_os;Ossetic
-Language_pa;Panjabi
+Language_nr;Ndebelisht jugore
+Language_nv;Navahoisht
+Language_ny;Nianjisht
+Language_oc;Oksitanisht
+Language_oj;Oxhibuaisht
+Language_om;Oromoisht
+Language_or;Odisht
+Language_os;Osetisht
+Language_pa;Panxhabisht
 Language_pi;Pali
 Language_pl;Polonisht
-Language_ps;Pushto
+Language_ps;Pashtoisht
 Language_pt;Portugalisht
 Language_pt-br;Portugalisht (Brazil)
-Language_qu;Quechua
-Language_rm;Raeto-Romance
-Language_rn;Rundi
+Language_qu;Keçuaisht
+Language_rm;Retoromanisht
+Language_rn;Rundisht
 Language_ro;Rumanisht
 Language_ru;Rusisht
-Language_rw;Kinyarwanda
+Language_rw;Kiniaruandisht
 Language_sa;Sanskritisht
-Language_sc;Sardinian
-Language_sd;Sindhi
-Language_se;Northern Sami
-Language_sg;Sango
-Language_si;Sinhala
+Language_sc;Sardenjisht
+Language_sd;Sindisht
+Language_se;Samisht veriore
+Language_sg;Sangoisht
+Language_si;Sinhalisht
 Language_sk;Sllovakisht
 Language_sl;Sllovenisht
-Language_sm;Samoan
-Language_smi;
-Language_sn;Shona
+Language_sm;Samoanisht
+Language_smi;Samisht
+Language_sn;Shonisht
 Language_so;Somalisht
 Language_sq;Shqip
 Language_sr;Serbisht
-Language_ss;Swati
-Language_st;Sotho
+Language_ss;Suatisht
+Language_st;Sotoisht
 Language_su;Sundanisht
 Language_sv;Suedisht
-Language_sw;Swahili
-Language_ta;Tamil
-Language_te;Telugu
-Language_tg;Tajik
-Language_th;Thai
-Language_ti;Tigrinya
-Language_tk;Turkmen
-Language_tl;Tagalog
-Language_tn;Tswana
-Language_to;Tonga
+Language_sw;Suahilisht
+Language_ta;Tamilisht
+Language_te;Teluguisht
+Language_tg;Taxhikisht
+Language_th;Tajlandisht
+Language_ti;Tigrinjaisht
+Language_tk;Turkmenisht
+Language_tl;Tagalogisht
+Language_tn;Cuanaisht
+Language_to;Tonganisht
 Language_tr;Turqisht
-Language_ts;Tsonga
-Language_tt;Tatar
+Language_ts;Congaisht
+Language_tt;Tatarisht
 Language_tw;Twi
-Language_ty;Tahitian
-Language_ug;Uighur
-Language_uk;Ukrainian
-Language_und;
-Language_ur;Urdu
-Language_uz;Uzbek
-Language_ve;Venda
+Language_ty;Tahitisht
+Language_ug;Ujgurisht
+Language_uk;Ukrainisht
+Language_und;E papërcaktuar
+Language_ur;Urduisht
+Language_uz;Uzbekisht
+Language_ve;Vendaisht
 Language_vi;Vietnamisht
-Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
-Language_xh;Xhosa
-Language_yi;Yiddish
-Language_yo;Yoruba
-Language_yue;
-Language_za;Zhuang
+Language_vo;Volapykisht
+Language_wa;Ualunisht
+Language_wo;Uolofisht
+Language_xh;Xhosaisht
+Language_yi;Jidisht
+Language_yo;Jorubaisht
+Language_yue;Kantonezisht
+Language_za;Zhuangisht
 Language_zh;Kinezisht
-Language_zh-cmn;
-Language_zh-CN;
+Language_zh-cmn;Mandarinisht
+Language_zh-CN;Kinezisht (Kinë)
 Language_zh-cn;Kinezisht (Kinë)
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
+Language_zh-Hans;Kinezisht (e thjeshtuar)
+Language_zh-Hant;Kinezisht (tradicionale)
+Language_zh-TW;Kinezisht (Tajvan)
 Language_zh-tw;Kinezisht (Tajvan)
-Language_zh-yue;
-Language_zu;Zulu
-Language_zxx;
-LanguageChanges;
-Languages;
+Language_zh-yue;Kantonezisht
+Language_zu;Zuluisht
+Language_zxx;Pa përmbajtje gjuhësore ose nuk zbatohet
+LanguageChanges;Ndryshimet hyjnë në fuqi pas rinisjes së aplikimit
+Languages;Gjuhët
 LawRating;Vlerësimi ligjor
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
+LegacyStreamDisplay;Trego informacionin e përputhshmërisë me versionet e mëparshme për rrymat audio HD/HE dhe video 3D/HDR
+LfeAttenuationKnown;Atenuimi i LFE i njohur
+LfeMixGain;Përforcimi i miksimit të LFE
+lfeon;LFE aktiv
 Library;Libraria e muksimit
-Lifetime_Subscribe_Button;
+Lifetime_Subscribe_Button;Abonim i përjetshëm për %PRICE%
 Lightness;Dritësia
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+Lines_Count;Numri i rreshtave
+Lines_MaxCountPerEvent;Numri maksimal i rreshtave për ngjarje
+LineUpStart;Fillimi i line-up
+LinkedTo_Bed_Pos;Numrat e bed-eve
+LinkedTo_ChannelFormat_Pos;Numrat e formateve të kanalit
+LinkedTo_ComplementaryObject_Pos;Numrat e objekteve plotësuese
+LinkedTo_Content_Pos;Numrat e përmbajtjeve
+LinkedTo_Group_Pos;Numrat e grupeve
+LinkedTo_Object_Pos;Numrat e objekteve
+LinkedTo_PackFormat_Pos;Numrat e formateve të paketës
+LinkedTo_SignalGroup_Pos;Numrat e grupeve të sinjalit
+LinkedTo_StreamFormat_Pos;Numrat e formateve të rrymës
+LinkedTo_Substream_Pos;Numrat e nënrrymave
+LinkedTo_TrackFormat_Pos;Numrat e formateve të kolonës
+LinkedTo_TrackUID_Pos;Numrat e UID-ve të kolonës
 List;Lista
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
-Lyricist;Shkrimtari
+LongTermLoudness;Fortësia afatgjatë
+LoRoCenterMixGain;Përforcimi i miksimit të qendrës LoRo
+LoRoSurroundMixGain;Përforcimi i miksimit surround LoRo
+Loudness_Anchor;Fortësia e ankorimit
+Loudness_Anchor_Album;Fortësia e ankorimit (albumi)
+Loudness_Count;Numri i infove të fortësisë
+Loudness_Count_Album;Numri i infove të fortësisë (albumi)
+Loudness_MaximumMomentary;Fortësia maksimale momentale
+Loudness_MaximumMomentary_Album;Fortësia maksimale momentale (albumi)
+Loudness_MaximumOfRange;Maksimumi i diapazonit
+Loudness_MaximumOfRange_Album;Maksimumi i diapazonit (albumi)
+Loudness_MaximumShortTerm;Fortësia maksimale afatshkurtër
+Loudness_MaximumShortTerm_Album;Fortësia maksimale afatshkurtër (albumi)
+Loudness_ProductionMixingLevel;Niveli i miksimit në produksion
+Loudness_ProductionMixingLevel_Album;Niveli i miksimit në produksion (albumi)
+Loudness_Program;Fortësia e programit
+Loudness_Program_Album;Fortësia e programit (albumi)
+Loudness_Range;Diapazoni i fortësisë
+Loudness_Range_Album;Diapazoni i fortësisë (albumi)
+Loudness_RoomType;Lloji i sallës së produksionit
+Loudness_RoomType_Album;Lloji i sallës së produksionit (albumi)
+LtRtCenterMixGain;Përforcimi i miksimit të qendrës LtRt
+LtRtSurroundMixGain;Përforcimi i miksimit surround LtRt
+Lyricist;Autori i tekstit
 Lyrics;Fjalët
-MacCreatedBy;
+MacCreatedBy;Ndërfaqja grafike u krijua nga Max Pozdeev
 Mastered_Date;Data e masterizimit
 MasteredBy;Masterizuar nga
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
+MasteringDisplay_ColorPrimaries;Primarët e ngjyrës të ekranit të masterizimit
+MasteringDisplay_Luminance;Luminanca e ekranit të masterizimit
+Matrix_Channel(s);Kodimi matricor, kanale
+Matrix_ChannelPositions;Kodimi matricor, pozicionet e kanalit
 matrix_coefficients;Koeficientët e matricës
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+matrix_coefficients_Source;Koeficientët e matricës (burimi)
+Matrix_Format;Kodimi matricor, formati
+MaxCLL;Niveli maksimal i dritës së përmbajtjes
+MaxFALL;Niveli maksimal i dritës mesatare të kuadrit
+MaxGain;Përforcimi maksimal
+MaximumMomentaryLoudness;Fortësia maksimale momentale
+MaxTruePeak;Piku i vërtetë maksimal
 MD5;
-MD5_Unencoded;
+MD5_Unencoded;MD5 i përmbajtjes së pakoduar
 MediaInfo_About;Jep informacione shumë të detajuara për\r\nskedat multimediatike:\r\nMatroska, OGG (përfshirë OGM)\r\nMPEG1 (përfshirë VCD)\r\nMPEG2 (përfshirë DVD dhe SVCD)\r\nMPEG4 (përfshirë Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (përfshirë WMV, WMA)\r\nMicrosoft RIFF (përfshirë AVI, WAV)\r\nFormate zanore (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
+MediaInfo_About_About;MediaInfo v%MI_VERSION% me MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;Trualli në rrjetë i MediaInfo
 Menu stream(s);Rrymat e menysë
 Menu;Meny
 Menu_Codec_List;Kodekët e menysë
@@ -1150,19 +1153,19 @@ Menu_Hint;Mundësi të tjera
 Menu_No;Pa meny
 MenuCount;Numri i rrymave të menysë
 MenuID;ID i menysë
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
-Minimize;
-MixType;
+Metadata_Format;Formati i metadatave
+Metadata_Format_Type;Lloji i kuadrit të metadatave
+Metadata_MuxingMode;Mënyra e muksimit të metadatave
+Minimize;Minimizo
+MixType;Lloji i miksit
 mn; min
 Mood;Gjendja shpirtërore
 More;Akoma
 Movie;Emri i filmit
 ms; ms
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
+MultipleStream;Rrymë e shumëfishtë
+MultiView_Count;Numri i pamjeve
 MusicBy;Muzikë nga
 MuxingMode;Mënyra e muksimit
 MuxingMode_MoreInfo;Mënyra e muksimit, më shumë info
@@ -1177,44 +1180,44 @@ NewVersion_Question_Content;Ka dalë një version i ri (v%Version%), do e shkark
 NewVersion_Question_Title;Është lëshuar një version i ri!
 No;Jo
 Not yet;Ende jo
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
+NumberOfChannelFormats;Numri i formateve të kanalit
+NumberOfContents;Numri i përmbajtjeve
+NumberOfDynamicObjects;Numri i objekteve dinamike
+NumberOfElementaryStreams;Numri i rrymave elementare
+NumberOfObjects;Numri i objekteve
+NumberOfPackFormats;Numri i formateve të paketës
+NumberOfPresentations;Numri i prezantimeve
+NumberOfProgrammes;Numri i programeve
+NumberOfStreamFormats;Numri i formateve të rrymës
+NumberOfSubstreams;Numri i nënrrymave
+NumberOfTrackFormats;Numri i formateve të kolonës
+NumberOfTrackUIDs;Numri i UID-ve të kolonës
 NumColors;Numri i ngjyrave
-Object;
-ObjectCount;
+Object;Objekti
+ObjectCount;Numri i objekteve
 OK;OK
 One output file per input file;Një skedë output për skedë input
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;Vetëm fushat me ndryshime
+OnlyIdentical;Vetëm fushat identike
 Open;Hap
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;Gjuha e titrave të hapura
+OpenCaptionsPresent;Titra të hapura të pranishme
+OpenCaptionsType;Lloji i titrave të hapura
+OpenFile;Po hapet skeda %INDEX% nga %COUNT% ...
+OpenFileError;Nuk mund të hapet %FILE%
+OpenRecent;Hap të fundit
 Options;Mundësi
 Options_Hint;Pëlqime
 Original;Origjinal
 OriginalNetworkName;Emri origjinal i rrjetit
 OriginalSourceForm;Forma origjinale e burimit
 OriginalSourceMedium;Mediumi origjinal i burimit
-OriginalSourceMedium_ID;
-Originator;
+OriginalSourceMedium_ID;ID në mediumin origjinal të burimit
+Originator;Origjinuesi
 Other;Tjetër
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;Identifikues tjetër
+OtherIdentifierType;Lloji i identifikuesit tjetër
+OtherViews;Pamje të tjera
 Output format;Formati i outputit
 Output;Outputi
 OverallBitRate;Raporti i plotë i bitit
@@ -1222,335 +1225,343 @@ OverallBitRate_Maximum;Raporti maksimal i plotë i bitit
 OverallBitRate_Minimum;Raporti minimal i plotë i bitit
 OverallBitRate_Mode;Mënyra e raportit të plotë të bitit
 OverallBitRate_Nominal;Raporti nominal i plotë i bitit
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Precision_Max;Saktësia maksimale e raportit të plotë të bitit
+OverallBitRate_Precision_Min;Saktësia minimale e raportit të plotë të bitit
+PackageName;Emri i paketës
+PackFormat;Formati i paketës
 Part;Pjesa
 Part_Count;Numri total
-PartialParsing;
-PartNumber;
-PartTotal;
+PartialParsing;Analizë e pjesshme
+PartNumber;Numri i pjesës
+PartTotal;Totali i pjesëve
 Performer;Interpretuesi
 Period;Periudha
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;Info e filtrit të fazës 90
+Phase90FilterInfo2ch;Info e filtrit të fazës 90, 2 kanale
 Phone;Telefoni
-PictureRatio;
+PictureRatio;Raporti i figurës
 PixelAspectRatio;Raporti i aspektit të pikselit
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;Raporti i aspektit të pikselit i hapjes së pastër
 PixelAspectRatio_Original;Raporti origjinal i aspektit të pikselit
 PlayCounter;Njehsori i lojës
 Played_Count;Herët e Luajtura
 Played_First_Date;Luajtur në Fillim
 Played_Last_Date;Luajtur së Fundmi
 PlayTime;Koha e lojës
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;Kategoria e podcast-it
+PortableHeadphones;Kufje portative
+PortableSpeakers;Altoparlantë portativë
 Position;Pozicioni
-Position_Cartesian;
-Position_Polar;
+Position_Cartesian;Pozicioni (kartezian)
+Position_Polar;Pozicioni (polar)
 Position_Total;Totali
 Preferences;Pëlqime
-PreferredDownmix;
+PreferredDownmix;Downmix-i i preferuar
 Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+Premium_Feature;Veçori Premium e MediaInfo
+Premium_Summary;Veçoritë e abonentëve Premium
+PreselectionLabel;Etiketa e parapërzgjedhjes
+Presentation;Prezantimi
+PresentationConfig;Konfigurimi i prezantimit
+PresentationConfig_ContentClassifier;Konfigurimi i prezantimit nga klasifikuesit e përmbajtjes
+PresentationID;ID i prezantimit
+PresentationLevel;Niveli i prezantimit
+PreviousDownmixType5ch;Lloji i downmix-it të mëparshëm, 5 kanale
+PreviousMixType2ch;Lloji i miksit të mëparshëm, 2 kanale
+PrimaryAudioLanguage;Gjuha kryesore e audios
 Producer;Producenti
 ProductionDesigner;Modeluesi i produksionit
-ProductionNumber;
+ProductionNumber;Numri i produksionit
 ProductionStudio;Studio e produksionit
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;Vendosje produkti
+Program name;Emri i programit
+Programme;Programi
+ProgrammeHasText;Programi ka tekst
+ProgrammeTextLanguage;Gjuha e tekstit të programit
+ProgrammeTitle;Titulli i programit
 Publisher;Publikuesi
 Purchased_Date;Data e blerjes
-PurchaseInformation;
-Quote character;Citimi i personazhit
+PurchaseInformation;Informacion për blerjen brenda aplikimit
+Quote character;Shenja e citimit
 RadioStation;Stacioni i radios
 Rating;Vlerësimi
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;Fortësia e korrigjuar në kohë reale
 Recorded_Date;Data e regjistrimit
 Recorded_Location;Vendndodhja e regjistrimit
-Reel;
+Reel;Bobina
 Released_Date;Data e lëshimit
-RemixedBy;Miksuar nga
-RenderMode;
-Renew;
+RemixedBy;Rimiksuar nga
+RenderMode;Mënyra e renderimit
+Renew;Rinovo
 ReplayGain_Gain;Replay gain
 ReplayGain_Peak;Piku i replay gain
-Report;
-ReportBy;
+Report;Raport
+ReportBy;Raportuar nga
+ReportFontSize;Masa e shkronjave për raportet:
+ReportFontSize_ExtraLarge;Jashtëzakonisht e madhe
+ReportFontSize_ExtraSmall;Jashtëzakonisht e vogël
+ReportFontSize_Large;E madhe
+ReportFontSize_Normal;Normale
+ReportFontSize_Small;E vogël
+ReportFontSize_VeryLarge;Shumë e madhe
+ReportFont_VerySmall;Shumë e vogël
 Resolution;Rezolucioni
-RestoreLifetimeSubscription;
-Retry;
-s;s
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
-SamplingCount;
-SamplingCount_Source;
+RestoreLifetimeSubscription;Rikthe abonimin e përjetshëm
+Retry;Riprovo
+s; s
+Sampled_Height;Lartësia e shëmbëlluar
+Sampled_Width;Gjerësia e shëmbëlluar
+SamplePeakLevel;Niveli i pikut të mostrës
+SamplePeakLevel_Album;Niveli i pikut të mostrës (albumi)
+SamplesPerFrame;Mostra për kuadër
+SamplingCount;Numri i mostrave
+SamplingCount_Source;Numri i mostrave të burimit
 SamplingRate;Raporti i shëmbëllimit
 Save;Ruaj
 ScanOrder;Rendi i skanimit
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
+ScanOrder_Original;Rendi origjinal i skanimit
+ScanOrder_Stored;Rendi i skanimit i ruajtur
+ScanOrder_StoredDisplayedInverted;Rendi i skanimit, rendi i ruajtur/i shfaqur i përmbysur
+ScanOrder_StoreMethod;Rendi i skanimit, metoda e ruajtjes
 ScanType;Lloji i skanimit
-ScanType_Original;
-ScanType_StoreMethod;
-ScreenplayBy;Vënë në ekran nga
-ScreenToCenter;
-ScreenToFront;
+ScanType_Original;Lloji origjinal i skanimit
+ScanType_StoreMethod;Lloji i skanimit, metoda e ruajtjes
+ScreenplayBy;Skenari nga
+ScreenToCenter;Ekrani në qendër
+ScreenToFront;Ekrani në të përparmet
 Season;Sezoni
-SecondaryAudioLanguage;
+SecondaryAudioLanguage;Gjuha dytësore e audios
 see below;shih poshtë
-Select your directory;
-SelectAll;
+Select your directory;Zgjidh dosjen tënde
+SelectAll;Përzgjidh të gjitha
 Send HeaderFile;Ju lutem dërgojeni këtu Kokën e skedës : http://sourceforge.net/projects/mediainfo/ (Seksioni i problemeve)
 Separator_Columns;ndarësi i kolonave
 Separator_Lines;ndarësi i rreshtave
-SeriesTitle;
+SeriesTitle;Titulli i serialit
 ServiceChannel;Numri i kanalit të shërbimit
-ServiceKind;
+ServiceKind;Kategoria e shërbimit
 ServiceName;Emri i shërbimit
 ServiceProvider;Siguruesi i shërbimit
-Services;
+Services;Shërbime
 ServiceType;Lloji i shërbimit
-Set;Vendos
-Set_Count;Vendos numërimin
+Set;Seti
+Set_Count;Numri i seteve
 Setup;Sistemimi
 Sharpness;Mprehtësia
 Sheet (Complete);Fletë (Plot)
 Sheet;Fletë
 Shell extension, folder;Edhe për dosjet
-Shell extension, separate instance;
+Shell extension, separate instance;Hap çdo element në një instancë më vete
 Shell extension;Shto në bazë (kur klikon në Explorer me të djathtën do jepet mundësia Media Info)
 Shell InfoTip;Këshilla Informuese në bazë (në Explorer, kur çon mausin mbi skedë do shfaqen info)
-ShimName;
-ShimVersion;
+ShimName;Emri i shim-it
+ShimVersion;Versioni i shim-it
 Show menu;Trego menynë
 Show toolbar;Trego brezin e mjeteve
-Show;
-ShowAll;
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+Show;Trego:
+ShowAll;Trego të gjitha
+ShowMore;Trego më shumë në output, përfshirë formate të ndryshme të kohës ose kohëzgjatjes
+SignalGroup;Grupi i sinjalit
+SigningPresent;Gjuhë shenjash e pranishme
+SignLanguage;Gjuha e shenjave
 Sort;Radhitur nga
-SoundCategory;
+SoundCategory;Kategoria e zërit
 SoundEngineer;Inxhinieri i zërit
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+Source;Burimi
+Source_Duration;Kohëzgjatja e burimit
+Source_FrameCount;Numri i kuadrove të burimit
+Source_SamplingCount;Numri i mostrave të burimit
+Source_StreamSize;Masa e rrymës së burimit
+Source_StreamSize_Encoded;Masa e rrymës së koduar të burimit
+SpokenSubtitles;Titra të folura
 Standard;Standardi
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;Lartësia e ruajtur
+StoreMethod_InterleavedFields;Fusha të gërshetuara
+StoreMethod_SeparatedFields;Fusha të ndara
+StoreMethod_SeparatedFields_1;Fusha të ndara (1 fushë për bllok)
+StoreMethod_SeparatedFields_2;Fusha të ndara (2 fusha për bllok)
 Stream;Rryma
 Stream_MoreInfo;Më shumë info rreth rrymës
 StreamCount;Numri i rrymave si ky lloj
-StreamFormat;
+StreamFormat;Formati i rrymës
 StreamID;ID i rrymës
-streamIdentifier;
+streamIdentifier;Identifikuesi i rrymës
 StreamKind;Lloji i rrymës
 StreamKindID;Identifikuesi i rrymës
 StreamKindPos;Identifikuesi i rrymës
-StreamOrder;
-Streams;
+StreamOrder;Rendi i rrymës
+Streams;Rryma
 StreamSize;Masa e rrymës
-StreamSize_Demuxed;
-StreamSize_Encoded;
+StreamSize_Demuxed;Masa e rrymës pas demuksimit
+StreamSize_Encoded;Masa e rrymës së koduar
 StreamSize_Proportion;Proporcioni i rrymës
 Subject;Subjekti
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
+Subscribe;Abonohu
+Subscribe_Button;Abonohu (%PRICE% për një vit)
+Subscribe_Failed;Blerja u anulua ose dështoi
+Subscribe_Manage;Menaxho abonimin
+Subscribe_Premium;Abonohu te veçoritë Premium
+Subscribe_Renew;Të rinovohet abonimi?
+Subscribe_Renew_Price;Rinovo abonimin (%PRICE% për një vit)
+Subscribe_Unaviable;Nuk mund të merren detajet e abonimit.
+Subscribe_Waiting;Blerja në pritje të miratimit të prindit
+Subscription_Active;Abonimi aktiv deri më %DATE%
+Subscription_Android;Periudhë prove falas 3-ditore.
+Subscription_Ended;Abonimi yt sapo përfundoi.
+Subscription_Expired;Abonimi ka skaduar që më %DATE%
+Subscription_Lifetime;U zbulua abonim i përjetshëm
+Subscription_Thanks;U zbulua abonimi. Faleminderit për përkrahjen!
+Substream;Nënrryma
 SubTrack;NënKolona
-SubtstreamIdChannel;
+SubtstreamIdChannel;ID i nisjes së nënrrymës & indeksi i kanalit
 Summary;Përmbledhja
-Supported formats;Format e përkrahura
+Supported formats;Formatet e përkrahura
 Supported?;Përkrahet?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
+SupportUs;Na përkrah. Merr temën e errët dhe veçori të tjera që do të vijnë.
+SupportUs2;Na përkrah duke u abonuar dhe merr veçori ekskluzive.
+surmixlev;Niveli i miksimit surround (surmixlev)
+SurroundAttenuationKnown;Atenuimi i surround i njohur
+SwitchGroup;Grupi i ndërrimit
 Synopsis;Konspekti
 SystemId;Id
 Tagged_Application;Aplikimi i etiketimit
 Tagged_Date;Data e etiketimit
-TargetDeviceConfig;
+TargetDeviceConfig;Konfigurimi i pajisjes së synuar
 Technician;Tekniku
 TermsOfUse;Detyrimet e përdorimit
-TertiaryAudioLanguage;
-TestContinuousFileNames;
+TertiaryAudioLanguage;Gjuha tretësore e audios
+TestContinuousFileNames;Zbulo emrat e njëpasnjëshëm të skedave
 Text - Custom;Tekst - Me porosi
 Text (HTML);Tekst (HTML)
 Text stream(s);Rrymat e tekstit
 Text streams;Rrymat e tekstit
 Text;Tekst
 Text_Codec_List;Kodekët e tekstit
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;Formatet e tekstit
+Text_Format_WithHint_List;Formatet e tekstit (me këshilla)
+Text_Language_List;Gjuhët e tekstit
 Text_No;Pa tekst
 Text1;Rryma e parë tekst
 Text2;Rryma e dytë tekst
 Text3;Rryma e tretë tekst
 TextCount;Numri i rrymave të tekstit
-TextlessElementsExist;
+TextlessElementsExist;Ekzistojnë elemente pa tekst
 ThanksTo;Falënderime për
 Thousands separator;Ndarësi i mijësheve
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
-TimeZone;Ora lokale
+TimeCode;Kodi kohor
+TimeCode_FirstFrame;Kodi kohor i kuadrit të parë
+TimeCode_LastFrame;Kodi kohor i kuadrit të fundit
+TimeCode_MaxFrameNumber;Numri maksimal i kuadrit në kodet kohore
+TimeCode_MaxFrameNumber_Theory;Numri maksimal teorik i kuadrit në kodet kohore
+TimeCode_Settings;Vendosjet e kodit kohor
+TimeCode_Source;Burimi i kodit kohor
+TimeCode_Stripped;Kodi kohor, i reduktuar
+TimeStamp;Vula kohore
+TimeZone;Zona kohore
 Title;Titulli
 Title_More;Titulli, më tepër info
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;Katër kanale të sipërme në dy të sipërme
+TopBackToFront;Të sipërmet e pasme në të përparme
+TopBackToSide;Të sipërmet e pasme në anësore
+TopFrontToBack;Të sipërmet e përparme në të pasme
+TopFrontToFront;Të sipërmet e përparme në të përparme
+TopFrontToSide;Të sipërmet e përparme në anësore
 Total;Totali
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TotalNumberOfParts;Numri total i pjesëve
+TotalProgrammeDuration;Kohëzgjatja totale e programit
+TraceLevel0;Niveli i gjurmimit - 0
+TraceLevel5;Niveli i gjurmimit - 5
+TraceLevel9;Niveli i gjurmimit - 9
+TraceLevel10;Niveli i gjurmimit - 10
 Track;Emri i kolonës
-Track_Count;Numri i kolonës
-TrackFormat;
-TrackIndex;
-TrackUID;
+Track_Count;Numri i kolonave
+TrackFormat;Formati i kolonës
+TrackIndex;Indeksi i kolonës
+TrackUID;UID i kolonës
 transfer_characteristics;Karakteristikat e transferimit
-transfer_characteristics_Source;
-Translate_Reports;
+transfer_characteristics_Source;Karakteristikat e transferimit (burimi)
+Translate_Reports;Përkthe raportet
 Translator;Përktheu
-Transport;
+Transport;Transporti
 Tree & Text;Pemë & Tekst
 Tree;Pemë
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
-UniqueID;
-UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+Trim_Center;Trim i qendrës
+Trim_Height;Trim i lartësisë
+Trim_Surround;Trim i surround
+TrimMode;Mënyra e trim-it
+TrimMode0i;Mënyra e trim-it për 2.0
+TrimMode1i;Mënyra e trim-it për 5.1
+TrimMode2i;Mënyra e trim-it për 7.1
+TrimMode3i;Mënyra e trim-it për 2.1.2
+TrimMode4i;Mënyra e trim-it për 5.1.2
+TrimMode5i;Mënyra e trim-it për 7.1.2
+TrimMode6i;Mënyra e trim-it për 2.1.4
+TrimMode7i;Mënyra e trim-it për 5.1.4
+TrimMode8i;Mënyra e trim-it për 7.1.4
+TruePeakLevel;Niveli i pikut të vërtetë
+TruePeakLevel_Album;Niveli i pikut të vërtetë (albumi)
+Type;Lloji
+Type_Composer;Kompozitori
+Type_Conductor;Dirigjenti
+Type_Cover;Cover-i
+Type_Cover_Back;Cover-i (pas)
+Type_Cover_Media;Cover-i (media)
+Type_DuringPerformance;Gjatë interpretimit
+Type_DuringRecording;Gjatë regjistrimit
+Type_FileIcon;Ikona e skedës
+Type_FileIcon_32x32;Ikona e skedës (32x32)
+Type_Illustration;Ilustrim
+Type_LeafletPage;Faqe broshure
+Type_Lyricist;Autori i tekstit
+Type_Performer;Interpretuesi
+Type_Performer_Lead;Interpretuesi (kryesor)
+Type_PerformerLogo;Logoja e interpretuesit
+Type_Picture;Figurë
+Type_PublisherLogo;Logoja e publikuesit
+Type_RecordingLocation;Vendndodhja e regjistrimit
+Type_ScreenCapture;Pamje e ekranit
+Type_Thumbnail;Miniaturë
+TypeDefinition;Përkufizimi i llojit
+UniqueID;ID unik
+UniversalAdID;Ad-ID universal
+UniversalAdID_Registry;Regjistri i Ad-ID universal
+UniversalAdID_Value;Vlera e Ad-ID universal
 Unknown;Nuk e di
 Url;URL
-Value;
+Value;Vlera
 Video stream(s);Rryma(t) e videos
 Video;Video
 Video_Codec_List;Kodekët e videos
 Video_Delay;Vonesa e videos
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Format_List;Formatet e videos
+Video_Format_WithHint_List;Formatet e videos (me këshilla)
+Video_Language_List;Gjuhët e videos
 Video_No;Pa video
 Video0_Delay;Vonesa e videos0
 Video1;Rryma e parë video
-Video2;
-Video3;
-VideoComments;
+Video2;Rryma e dytë video
+Video3;Rryma e tretë video
+VideoComments;Komentet e videos
 VideoCount;Numri i rrymave të videos
 View;Pamje
 View_Hint;Ndrysho mënyrën si paraqitet informacioni
-Views;
+Views;Pamje
 Warning : more streams in the files;Kujdes : në skeda ka më shumë rryma
 Web;Rrjeta
-WebSite;
+WebSite;Trualli në rrjetë
 WebSite_Audio;Shko te trualli në rrjetë i kodekut për audio
 WebSite_Audio_More;Shko te trualli në rrjetë (%Url%) për të gjetur kodekun për audio
 WebSite_General;Shko te trualli në rrjetë i luajtësit për këtë skedë
-WebSite_General_More;Shko te trualli në rrjetë i luajtësit për këtë skedë
+WebSite_General_More;Shko te trualli në rrjetë (%Url%) i luajtësit për këtë skedë
 WebSite_Text;Shko te trualli në rrjetë i kodekut për tekst
 WebSite_Text_More;Shko te trualli në rrjetë (%Url%) për të gjetur kodekun për tekst
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Shko te trualli në rrjetë i kodekut për video
 WebSite_Video_More;Shko te trualli në rrjetë (%Url%) për të gjetur kodekun për video
 Width;Gjerësia
-Width_CleanAperture;
-Width_Original;
-Window;
+Width_CleanAperture;Gjerësia e hapjes së pastër
+Width_Original;Gjerësia origjinale
+Window;Dritare
 WriteMe;Shkruaji autorit
 WriteToTranslator;Shkruaji përkthyesit
 Written_Date;Data e shkrimit
@@ -1558,7 +1569,7 @@ Written_Location;Vendi i shkrimit
 WrittenBy;Shkruar nga
 Yes;Po
 Your system;Sistemi yt
-Your translation;
-Zoom;
+Your translation;Përkthimi yt
+Zoom;Zmadho
 ZZ_Automatic_Percent;60
 ZZ_AutomaticLanguage_Percent;64

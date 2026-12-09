@@ -449,13 +449,13 @@ TRANSLATIONS = ../../../Source/Resource/Translations/ar.ts \
     ../../../Source/Resource/Translations/cs.ts \
     ../../../Source/Resource/Translations/da.ts \
     ../../../Source/Resource/Translations/de.ts \
+    ../../../Source/Resource/Translations/el.ts \
     ../../../Source/Resource/Translations/en.ts \
     ../../../Source/Resource/Translations/es.ts \
     ../../../Source/Resource/Translations/eu.ts \
     ../../../Source/Resource/Translations/fa.ts \
     ../../../Source/Resource/Translations/fr.ts \
     ../../../Source/Resource/Translations/gl.ts \
-    ../../../Source/Resource/Translations/gr.ts \
     ../../../Source/Resource/Translations/hr.ts \
     ../../../Source/Resource/Translations/hu.ts \
     ../../../Source/Resource/Translations/hy.ts \

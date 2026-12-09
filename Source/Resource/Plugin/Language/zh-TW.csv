@@ -41,9 +41,9 @@
  chapters stream2; 個章節串流
  chapters stream3; 個章節串流
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; 字元
+ character2; 字元
+ character3; 字元
  character4;
  day1; 天
  day2; 天
@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -152,9 +152,9 @@
  month2; 個月
  month3; 個月
  month4;
- object1;
- object2;
- object3;
+ object1; 物件
+ object2; 物件
+ object3; 物件
  object4;
  pixel1; 像素
  pixel2; 像素
@@ -164,9 +164,9 @@
  second2; 秒
  second3; 秒
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; 切片/影格
+ slice per frame2; 切片/影格
+ slice per frame3; 切片/影格
  slice per frame4;
  text stream1; 個字幕串流
  text stream2; 個字幕串流
@@ -196,34 +196,34 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;3D 類型
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;EIA-608 轉換模式
 7.1.2ch;
 7.1ch;
 About;關於
 About_Hint;如何聯絡作者以及尋找最新版
-AC3_Metadata;
+AC3_Metadata;AC-3 中繼資料
 Accompaniment;伴奏
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
-ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+acmod;AC-3 模式 (acmod)
+Active_DisplayAspectRatio;有效顯示長寬比例
+Active_Height;有效畫面高度
+Active_Width;有效畫面寬度
+ActiveFormatDescription;有效格式描述
+ActiveFormatDescription_MuxingMode;有效格式描述, 合成模式
 Actor;主演
 Actor_Character;主演角色
-Add creation date to text output;
-Add version to text output;
+Add creation date to text output;在文字輸出中加入建立日期
+Add version to text output;在文字輸出中加入版本
 Added_Date;加入時間
 Address;地址
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Ad-ID 識別字
+ADM: Show ChannelFormats;ADM: 顯示 ChannelFormats
+ADM: Show TrackUIDs;ADM: 顯示 TrackUIDs
+AdmProfile;ADM 設定檔
+Advanced mode -->;進階模式 -->
 Advanced mode;進階模式
 Advanced;進階
 Album;專輯
@@ -233,56 +233,56 @@ Alignment;排列方式
 Alignment_Aligned;對齊交錯訊號
 Alignment_Split;橫越交錯訊號
 All;全部
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
+AllFields;所有欄位
+AlternateGroup;替代群組
+AnalyzeServicesMenu;以 MediaInfo 分析
 App_About;關於 MediaInfo
 App_Hide;隱藏 MediaInfo
 App_Quit;結束 MediaInfo
-Archival_Location;檔案位置
+Archival_Location;典藏位置
 Arranger;編曲
 ArtDirector;藝術指導
 AspectRatio;長寬比例
 AssistantDirector;副導演
-AssociatedVideo_FrameRate;
+AssociatedVideo_FrameRate;關聯視訊影格頻率
 At least one file;(您最少要開啟一個檔案)
 at;於
-Attachments;
+Attachments;附件
 Audio stream(s);音訊串流
 Audio;音訊
-Audio_Channels_Total;
+Audio_Channels_Total;音訊聲道總數
 Audio_Codec_List;音訊編解碼器
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;音訊格式
+Audio_Format_WithHint_List;音訊格式 (含提示)
+Audio_Language_List;音訊語系
 Audio_No;無音訊
 Audio1;第一音訊串流
 Audio2;第二音訊串流
-Audio3;
-AudioComments;
+Audio3;第三音訊串流
+AudioComments;音訊註釋
 AudioCount;音訊串流數
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;口述影像
+AudioDescriptionPresent;含口述影像
+AudioDescriptionType;口述影像類型
+AudioLoudnessStandard;音訊響度標準
+AudioRenderingIndication;音訊渲染指示
+AudioSceneInfoID;音訊場景資訊識別字
+AudioTrackLayout;音軌配置
 Author;作者
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
+Back4ToBack2;4 後置轉 2 後置
+Balance_FrontBackListener;前/後聆聽者平衡
+Balance_FrontBackOverheadFloor;前/後頂部/地面平衡
 BarCode;條碼
 Basic;基本
 Basic_Note;注意: 想知道更多關於此檔案的資訊, 您得選擇不同的視點 (表格, 樹狀圖 ...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;聲床聲道組態
+BedChannelCount;聲床聲道數
+BinauralRenderMode;雙耳渲染模式
+BitDepth;位元深度
+BitDepth_Detected;偵測到的位元深度
+BitDepth_Stored;儲存位元深度
 BitRate;流量
-BitRate_Encoded;
+BitRate_Encoded;編碼後流量
 BitRate_Maximum;最大流量
 BitRate_Minimum;最小流量
 BitRate_Mode;流量模式
@@ -290,32 +290,32 @@ BitRate_Mode_CBR;常數式
 BitRate_Mode_VBR;可變式
 BitRate_Nominal;正常流量
 Bits-(Pixel*Frame);位元/(像素*影格)
-BitstreamLevel;
+BitstreamLevel;位元串流等級
 Bring All to Front;將此程式所有視窗移至最前
-bsid;
-BufferSize;
+bsid;位元串流識別字 (bsid)
+BufferSize;緩衝區大小
 Cancel;取消
-CaptionServiceName;
-CatalogNumber;
+CaptionServiceName;字幕服務名稱
+CatalogNumber;目錄編號
 Channel(s);聲道數
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
+Channel(s)_Original;原始聲道數
+ChannelCoded;聲道編碼
+ChannelConfiguration;聲道組態
+ChannelFormat;聲道格式
+ChannelLayout;聲道配置
+ChannelLayout_Original;原始聲道配置
+ChannelMode;聲道模式
 ChannelPositions;聲道位置
-ChannelPositions_Original;
+ChannelPositions_Original;原始聲道位置
 Chapter(s);章節
 Chapters stream(s);章節串流
 Chapters;章節
 Chapters_Codec_List;章節編解碼器
 Chapters_No;無章節
-Chapters_Pos_Begin;
-Chapters_Pos_End;
+Chapters_Pos_Begin;開始
+Chapters_Pos_End;結束
 ChaptersCount;章節串流數
-CharacterSet;
+CharacterSet;字元集
 CheckNewVersion;檢查新版本
 Choose custom sheet;選擇你要的自訂表格
 Choose custom text;選擇你要的自訂文字
@@ -324,24 +324,24 @@ Choose export format;選擇你要的輸出格式
 Choose file(s);選擇你要開啟的檔案
 Choose filename;選擇你要的檔名
 Choose language;選擇你要的語系
-Choreographer;動作指導
+Choreographer;編舞
 Chroma;彩度
-ChromaSubsampling;
-Classifier;
-ClearList;
+ChromaSubsampling;色度次取樣
+Classifier;內容分類器
+ClearList;清除清單
 Close all before open;開啟前關閉其它檔案
 Close;關閉
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
+CloseAll;關閉所有檔案
+ClosedCaptionsLanguage;隱藏式字幕語系
+ClosedCaptionsPresent;含隱藏式字幕
+ClosedCaptionsType;隱藏式字幕類型
+CloseFile;關閉檔案
 CloseWindow;關閉視窗
-cmixlev;
+cmixlev;中置混音位準 (cmixlev)
 Codec;編解碼器
 Codec_Description;編解碼器描述
 Codec_Info;編解碼器詳細資訊
-Codec_Profile;編解碼器設定
+Codec_Profile;編解碼器設定檔
 Codec_Settings;編解碼器設定
 Codec_Settings_BVOP;編解碼器設定, BVOP
 Codec_Settings_CABAC;編解碼器設定, CABAC
@@ -356,258 +356,258 @@ Codec_Settings_PacketBitStream;編解碼器設定, Packet bitstream
 Codec_Settings_QPel;編解碼器設定, QPel
 Codec_Settings_Sign;編解碼器設定, Sign
 Codec_Url;編解碼器的網址
-CodecConfigurationBox;
+CodecConfigurationBox;編解碼器組態 Box
 CodecID;編解碼器識別字
 CodecID_Description;編解碼器描述
-CoDirector;
+CoDirector;共同導演
 Collection;收藏
 Colorimetry;比色法
-ColorSpace;
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
+ColorSpace;色彩空間
+ColorTheme;主題
+ColorTheme_Dark;深色
+ColorTheme_Light;淺色
+ColorTheme_System;使用系統設定
+colour_description_present;含色彩描述
+colour_description_present_Source;含色彩描述 (來源)
 colour_primaries;色彩原色
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+colour_primaries_Source;色彩原色 (來源)
+colour_range;色彩範圍
+colour_range_Source;色彩範圍 (來源)
 Comment;註釋
 CommissionedBy;委託
-Compare;
-CompareView;
-Compilation;
-ComplementaryObject;
+Compare;比較
+CompareView;比較檢視 (付費功能)
+Compilation;合輯
+ComplementaryObject;互補物件
 CompleteName;完整檔名
-CompletionDate;
-ComplexityIndex;
+CompletionDate;完成日期
+ComplexityIndex;複雜度指數
 Composer;作曲者
-Compression_Mode;
-Compression_Mode_Lossless;
-Compression_Mode_Lossy;
+Compression_Mode;壓縮模式
+Compression_Mode_Lossless;無損
+Compression_Mode_Lossy;有損
 Compression_Ratio;壓縮比
-comprprof;
+comprprof;RF (compr) 設定檔
 Conductor;指揮
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+ConformanceCheck;符合性檢查
+ConformanceErrors;符合性錯誤
+ConformanceInfos;符合性資訊
+ConformanceWarnings;符合性警告
+ContactEmail;聯絡電子信箱
+ContactTelephoneNumber;聯絡電話號碼
 Container and general information;容器格式與一般訊息
-Content;
+Content;內容
 ContentType;內容型態
 CoProducer;製作協力
 Copy;拷貝
 Copyright;著作權
-CopyrightYear;
+CopyrightYear;著作權年份
 CostumeDesigner;服裝設計
-Count;所有種類
+Count;數量
 Country;國家
 Cover;封面
 Cover_Datas;封面資料
 Cover_Description;封面描述
 Cover_Mime;封面 MIME
 Cover_Type;封面類型
-CoverData;
-CreatedOn;
-Cropped;裁切維度
+CoverData;在 HTML, XML 及 JSON 中包含封面圖片
+CreatedOn;建立於
+Cropped;裁切尺寸
 Custom;自訂
-CustomDownmixTargets;
+CustomDownmixTargets;自訂降混目標
 Customize;自訂
-DarkMode;
+DarkMode;深色模式
 Date;日期
 Debug;偵錯
 Decimal point;小數點
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
+Default translation;預設翻譯
+Default;預設
+Default_Setting;系統預設
+DefaultTargetDeviceConfig;預設目標裝置組態
+DefaultView;預設檢視:
 Delay;延遲
-Delay_Source;
-Delay_Source_Container;
-Delay_Source_Stream;
+Delay_Source;延遲, 來源
+Delay_Source_Container;容器
+Delay_Source_Stream;原始串流
 Delete;刪除
 Description;敘述
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
+dialnorm;對白正規化
+dialnorm_Average;對白正規化, 平均
+dialnorm_Count;對白正規化數
+dialnorm_Maximum;對白正規化, 最大
+dialnorm_Minimum;對白正規化, 最小
+DialogueCorrected;對白已校正
+DialogueEnhancement;對白增強
+DialogueNormalization;對白正規化
 Digitized_Date;數位化日期
-Dimensions;維度
+Dimensions;尺寸
 Director;導演
 DirectorOfPhotography;攝影導演
-Disabled;
+Disabled;已停用
 DisplayAspectRatio;顯示長寬比例
-DisplayAspectRatio_CleanAperture;
+DisplayAspectRatio_CleanAperture;淨光圈顯示長寬比例
 DisplayAspectRatio_Original;原始顯示長寬比例
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayCaptions;608/708 串流的處理方式:
+DisplayCaptions_Command;偵測到內容或指令時
+DisplayCaptions_Content;偵測到內容時
+DisplayCaptions_Stream;即使未偵測到內容或指令
 DistributedBy;發布者
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;發行商
+Documents;文件
+Dolby_Atmos_Metadata;Dolby Atmos 中繼資料
 DolbyAtmos;
 Donate;贊助
 DotsPerInch;每吋點數 (DPI)
-DownloadFile;
-DownloadFileError;
-Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+DownloadFile;正在下載檔案 %INDEX% / %COUNT% ...
+DownloadFileError;無法下載 %FILE%
+Downmix;降混
+Downmix_5.1.x;5.1 及 5.1.x 降混
+Downmix_5to2;5.1 至 2.0 降混
+DrcSets_Count;DRC 集合數
+DrcSets_Effects;DRC 效果類型
 Duration;時間長度
 Duration_End;結束時間
-Duration_End_Command;
-Duration_Source;
+Duration_End_Command;結束時間 (指令)
+Duration_Source;時間長度來源
 Duration_Start;開始時間
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_Start_Command;開始時間 (指令)
+Duration_Start2End;可見內容的時間長度
+DynamicObject;動態物件
+DynamicRangeControl;動態範圍控制
+dynrngprof;Line (dynrng) 設定檔
+Eac3DrcProfile;E-AC-3 DRC 設定檔
 Edit;編輯
 EditedBy;編輯者
-EditorialClassification;
-ElementaryStream;
-ElementCount;
+EditorialClassification;編輯分類
+ElementaryStream;基本串流
+ElementCount;元素數
 EMail;電子信箱
-Enable FFmpeg plugin;
+Enable FFmpeg plugin;啟用 FFmpeg 外掛程式
 Encoded_Application;使用編碼程式
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;使用編碼程式名稱
+Encoded_Application_Version;使用編碼程式版本
 Encoded_Date;編碼日期
-Encoded_Hardware;
+Encoded_Hardware;編碼硬體
 Encoded_Library;編碼函式庫
-Encoded_Library_Name;
+Encoded_Library_Name;編碼函式庫名稱
 Encoded_Library_Settings;編碼設定
-Encoded_Library_Version;
+Encoded_Library_Version;編碼函式庫版本
 Encoded_Original;來源
 EncodedBy;編碼者
 EPG_Positions;EPG 電子節目表位置 (內部)
-EpisodeTitleNumber;
-Error;
+EpisodeTitleNumber;單集標題編號
+Error;錯誤
 Error_File;讀取檔案錯誤
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
+Error_File_Write;寫入檔案錯誤
+Error_Open;無法開啟檔案
+Error_Save;無法儲存檔案
+Events_MinDuration;每個事件的最短時間長度
+Events_PaintOn;PaintOn 事件數
+Events_PopOn;PopOn 事件數
+Events_RollUp;RollUp 事件數
+Events_Total;事件數
 ExecutiveProducer;監製
 Exit;離開
 Exit_Hint;退出此程式
 Export;匯出
 Export_Hint;以自訂格式匯出
 Extensions;格式副檔名
-External_Media_NotMounted;
+External_Media_NotMounted;無法存取外部媒體
 Family;族系
 Fax;傳真
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;進階模式
+Feature_FilesCompare;檔案比較
+Feature_More;更多功能即將推出
+Feature_SelectView;選擇預設檢視
+Field;欄位
 File size;檔案大小
 File;檔案
-File_Append;接在現存的檔案之後 (注意: 同參數時要小心)
+File_Append;接在現存的檔案之後 (注意: 請確認使用相同的參數)
 File_Created_Date;建立日期
 File_Created_Date_Local;建立日期 (本地時間)
 File_Hint;選擇要檢視的多媒體檔案
 File_Modified_Date;最後編輯日期
 File_Modified_Date_Local;最後編輯日期 (本地時間)
 FileExtension;副檔名
-FileName;檔案
-FileNameExtension;
+FileName;檔名
+FileNameExtension;檔名與副檔名
 FileSize;檔案大小
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
+Fill with a Dummy movie;以虛構的電影填入
+Fill with a realistic movie;以擬真的電影填入
+FirstDisplay_Delay_Frames;第一個事件前的影格數
+FirstDisplay_Type;第一個事件的類型
+FirstFrameOfAction;正片第一個影格
+FlatPanelTv;平面電視
 FlowID;
 Folder (R);資料夾 (R)
 Folder (R)_Hint;選擇要檢視的資料夾 (遞迴所有資料夾)
 Folder (Recursively);資料夾 (遞迴)
 Folder;資料夾
 Folder_Hint;選擇要檢視的資料夾
-FolderName;資料夾
-Forced;
+FolderName;資料夾名稱
+Forced;強制
 Format;格式
-Format_AdditionalFeatures;
-Format_Commercial;
-Format_Commercial_IfAny;
-Format_Compression;
+Format_AdditionalFeatures;額外功能
+Format_Commercial;商業名稱
+Format_Commercial_IfAny;商業名稱
+Format_Compression;壓縮
 Format_Description;格式敘述
 Format_Info;格式詳細資訊
-Format_Level;
-Format_Profile;格式類型
+Format_Level;格式等級
+Format_Profile;格式設定檔
 Format_Settings;格式設定
 Format_Settings_BVOP;格式設定, BVOP
 Format_Settings_CABAC;格式設定, CABAC
-Format_Settings_Emphasis;
+Format_Settings_Emphasis;預加重
 Format_Settings_Endianness;格式設定, Endianness
 Format_Settings_Firm;格式設定, Firm
 Format_Settings_Floor;格式設定, Floor
-Format_Settings_FrameMode;
+Format_Settings_FrameMode;影格模式
 Format_Settings_GMC;格式設定, GMC
-Format_Settings_GOP;
+Format_Settings_GOP;格式設定, GOP
 Format_Settings_ITU;格式設定, ITU
 Format_Settings_Law;格式設定, Law
 Format_Settings_Matrix;格式設定, Matrix
 Format_Settings_Matrix_Custom;自訂
 Format_Settings_Matrix_Default;預設
-Format_Settings_Mode;
-Format_Settings_ModeExtension;
+Format_Settings_Mode;模式
+Format_Settings_ModeExtension;模式延伸
 Format_Settings_PacketBitStream;格式設定, Packet Bitstream
-Format_Settings_PictureStructure;
+Format_Settings_PictureStructure;格式設定, 圖像結構
 Format_Settings_PS;格式設定, PS
 Format_Settings_Pulldown;格式設定, Pulldown
 Format_Settings_QPel;格式設定, QPel
 Format_Settings_RefFrames;格式設定, RefFrames
 Format_Settings_SBR;格式設定, SBR
 Format_Settings_Sign;格式設定, Sign
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
+Format_Settings_SliceCount;格式設定, 切片數
+Format_Settings_Wrapping;格式設定, 包裝模式
+Format_Tier;格式層級
 Format_Url;該格式的網址
 Format_Version;格式版本
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
+FormatDefinition;格式定義
+FpaManufacturer;FPA 製造商
+FpaPass;FPA 通過
+FpaVersion;FPA 版本
 FrameCount;影格數
-FrameCount_Source;
+FrameCount_Source;來源影格數
 FrameRate;影格頻率
-FrameRate_Den;
+FrameRate_Den;影格頻率分母
 FrameRate_Maximum;最大影格頻率
 FrameRate_Minimum;最小影格頻率
 FrameRate_Mode;影格頻率模式
 FrameRate_Mode_CFR;常數式
 FrameRate_Mode_VFR;可變式
 FrameRate_Nominal;正常影格頻率
-FrameRate_Num;
+FrameRate_Num;影格頻率分子
 FrameRate_Original;原始影格頻率
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Real;實際影格頻率
+FullParsing;完整解析
+FullParsingTips;更完整的輸出 (較慢)
+Gallery;圖庫
 General;一般
-GeneralCompliance;
+GeneralCompliance;一般符合性
 Genre;類型
 Genre_000;藍調 (Blues)
 Genre_001;古典搖滾 (Classic Rock)
@@ -640,7 +640,7 @@ Genre_027;催哈 (Trip-Hop)
 Genre_028;人聲 (Vocal)
 Genre_029;爵士+瘋客 (Jazz+Funk)
 Genre_030;融合 (Fusion)
-Genre_031;玄幻 (Trance)
+Genre_031;出神 (Trance)
 Genre_032;古典樂 (Classical)
 Genre_033;器樂 (Instrumental)
 Genre_034;迷幻 (Acid)
@@ -717,7 +717,7 @@ Genre_104;室內樂 (Chamber Music)
 Genre_105;奏鳴曲 (Sonata)
 Genre_106;交響樂 (Symphony)
 Genre_107;Booty Bass
-Genre_108;主教 (Primus)
+Genre_108;Primus
 Genre_109;情色 (Porn Groove)
 Genre_110;諷刺 (Satire)
 Genre_111;Slow Jam
@@ -744,7 +744,7 @@ Genre_131;獨立製作 (Indie)
 Genre_132;英式搖滾 (Britpop)
 Genre_133;黑人龐克 (Negerpunk)
 Genre_134;波蘭龐克 (Polsk Punk)
-Genre_135;打擊樂 (Beat)
+Genre_135;節拍 (Beat)
 Genre_136;基督幫派饒舌 (Christian Gangsta Rap)
 Genre_137;重金屬 (Heavy Metal)
 Genre_138;黑金屬 (Black Metal)
@@ -757,112 +757,115 @@ Genre_144;敲擊金屬 (Thrash Metal)
 Genre_145;動畫歌曲 (Anime)
 Genre_146;日本流行樂 (JPop)
 Genre_147;新潮電子 (Synthpop)
-Genre_148;
-Genre_149;
-Genre_150;
-Genre_151;
-Genre_152;
-Genre_153;
-Genre_154;
-Genre_155;
+Genre_148;抽象 (Abstract)
+Genre_149;藝術搖滾 (Art Rock)
+Genre_150;巴洛克 (Baroque)
+Genre_151;邦格拉 (Bhangra)
+Genre_152;大節拍 (Big Beat)
+Genre_153;碎拍 (Breakbeat)
+Genre_154;弛放 (Chillout)
+Genre_155;緩拍 (Downtempo)
 Genre_156;
 Genre_157;
-Genre_158;
+Genre_158;折衷 (Eclectic)
 Genre_159;
 Genre_160;
-Genre_161;
-Genre_162;
-Genre_163;
-Genre_164;
+Genre_161;情緒搖滾 (Emo)
+Genre_162;實驗 (Experimental)
+Genre_163;車庫 (Garage)
+Genre_164;全球 (Global)
 Genre_165;
 Genre_166;
-Genre_167;
-Genre_168;
-Genre_169;
+Genre_167;工業歌德 (Industro-Goth)
+Genre_168;即興樂團 (Jam Band)
+Genre_169;泡菜搖滾 (Krautrock)
 Genre_170;
-Genre_171;
-Genre_172;
-Genre_173;
+Genre_171;沙發音樂 (Lounge)
+Genre_172;數學搖滾 (Math Rock)
+Genre_173;新浪漫 (New Romantic)
 Genre_174;
-Genre_175;
-Genre_176;
+Genre_175;後龐克 (Post-Punk)
+Genre_176;後搖滾 (Post-Rock)
 Genre_177;
-Genre_178;
-Genre_179;
-Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
-Genre_185;
+Genre_178;瞪鞋 (Shoegaze)
+Genre_179;太空搖滾 (Space Rock)
+Genre_180;熱帶搖滾 (Trop Rock)
+Genre_181;世界音樂 (World Music)
+Genre_182;新古典 (Neoclassical)
+Genre_183;有聲書 (Audiobook)
+Genre_184;廣播劇 (Audio Theatre)
+Genre_185;德國新浪潮 (Neue Deutsche Welle)
 Genre_186;
-Genre_187;
+Genre_187;獨立搖滾 (Indie Rock)
 Genre_188;
 Genre_189;
-Genre_190;
+Genre_190;車庫搖滾 (Garage Rock)
 Genre_191;
+Geolocation_Permission_Title;地理位置資料存取
+Geolocation_Permission_Summary;需要「相片和影片」權限才能讀取媒體檔案中的地理位置中繼資料。
+Geolocation_Permission_Help;若要啟用地理位置中繼資料的讀取, 請在下一個畫面依照下列步驟操作:\n\n1. 開啟「權限」\n2. 選取「相片和影片」\n3. 選擇「允許」。
 Go to WebSite;前往網站
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
+Gop_OpenClosed;GOP, 開放/封閉
+Gop_OpenClosed_Closed;封閉
+Gop_OpenClosed_FirstFrame;GOP, 第一個影格的開放/封閉
+Gop_OpenClosed_Open;開放
+Graph;圖表
+Group;群組
+Grouping;分組
+GroupPreset;群組預設組
 h;時
-HDR_Format;
+HDR_Format;HDR 格式
 Header file;建立標頭檔案
 Height;畫面高度
-Height_CleanAperture;
-Height_Original;
+Height_CleanAperture;淨光圈畫面高度
+Height_Original;原始畫面高度
 Help;說明
 HideOthers;隱藏其他
 Hint;提示
-HomeTheaterAvr;
+HomeTheaterAvr;家庭劇院 AV 擴大機
 How many audio streams?;有多少音訊串流?
 How many chapters streams?;有多少章節串流?
 How many text streams?;有多少字幕串流?
 How many video streams?;有多少視訊串流?
 HTML;網頁
 ID;識別字
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;識別時鐘開始
+IFrameInterval;I 影格間隔
 Image stream(s);圖片串流
 Image;圖片
 Image_Codec_List;圖片編解碼器
 ImageCount;圖片串流數
-ImmersiveStereo;
+ImmersiveStereo;沉浸式立體聲
 Info;相關資訊
 Instruments;樂器
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
-Interlaced_BFF;後場優先
+IntegratedLoudness;整合響度
+IntegratedLoudness_Level;整合響度 (位準閘控)
+IntegratedLoudness_Speech;整合響度 (語音閘控)
+InteractivityEnabled;已啟用互動
+Interlaced_BFF;下圖場優先
 Interlaced_Interlaced;有交錯
 Interlaced_PPF;漸進式
 Interlaced_Progressive;漸進式
-Interlaced_TFF;前場優先
+Interlaced_TFF;上圖場優先
 Interlacement;交錯
 Interleave_Duration;交錯訊號, 持續時間
 Interleave_Preload;交錯訊號, 預先載入時間
-Interleave_VideoFrames;交錯訊號, 持續時間
-Interleaved;
-InternetMediaType;
+Interleave_VideoFrames;交錯訊號, 持續時間 (視訊影格)
+Interleaved;交錯存放
+InternetMediaType;網際網路媒體類型
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;可串流
 Keywords;關鍵字
 Known codecs;已知編解碼器
 Known formats;已知格式
 Known parameters;已知參數
 Label;標籤
 Language;語系
-Language_aa;伊索匹亞語 (Afar)
+Language_aa;阿法爾語 (Afar)
 Language_ab;阿布哈茲語 (Abkhazian)
-Language_ae;古波斯語 (Avestan)
+Language_ae;阿維斯陀語 (Avestan)
 Language_af;南非語 (Afrikaans)
 Language_ak;阿坎語 (Akan)
 Language_am;阿姆哈拉語 (Amharic)
@@ -885,11 +888,11 @@ Language_bs;波斯尼亞語 (Bosnian)
 Language_ca;加泰隆尼亞語 (Catalan)
 Language_ce;車臣語 (Chechen)
 Language_ch;查莫羅語 (Chamorro)
-Language_cmn;
+Language_cmn;國語 (Mandarin)
 Language_co;科西嘉語 (Corsican)
 Language_cr;克里語 (Cree)
 Language_cs;捷克語 (Czech)
-Language_cu;古教會斯拉夫語 (Slave)
+Language_cu;古教會斯拉夫語 (Church Slavic)
 Language_cv;楚瓦什語 (Chuvash)
 Language_cy;威爾斯語 (Welsh)
 Language_da;丹麥語 (Danish)
@@ -903,21 +906,21 @@ Language_en-gb;英語 (英國) (English, Great Britain)
 Language_en-us;英語 (美國) (English, United States)
 Language_eo;世界語 (Esperanto)
 Language_es;西班牙語 (Spanish)
-Language_es-419;
+Language_es-419;西班牙語 (拉丁美洲) (Spanish, Latin America)
 Language_et;愛沙尼亞語 (Estonian)
 Language_eu;巴斯克語 (Basque)
 Language_fa;波斯語 (Persian)
 Language_ff;富拉赫語 (Fulah)
 Language_fi;芬蘭語 (Finnish)
-Language_fil;
+Language_fil;菲律賓語 (Filipino)
 Language_fj;斐濟語 (Fijian)
 Language_fo;法羅斯語 (Faroese)
 Language_fr;法語 (French)
-Language_fy;弗利然群島語 (Frisian)
+Language_fy;弗里西亞語 (Frisian)
 Language_ga;愛爾蘭語 (Irish)
 Language_gd;蘇格蘭蓋爾語 (Gaelic)
 Language_gl;加里西亞語 (Galician)
-Language_gn;巴拉圭語 (Guarani)
+Language_gn;瓜拉尼語 (Guarani)
 Language_gu;古吉拉特語 (Gujarati)
 Language_gv;曼島語 (Manx)
 Language_ha;豪撒語 (Hausa)
@@ -928,9 +931,9 @@ Language_hr;克羅埃西亞語 (Croatian)
 Language_ht;海地語 (Haitian)
 Language_hu;匈牙利語 (Hungarian)
 Language_hy;亞美尼亞語 (Armenian)
-Language_hy-az;
+Language_hy-az;亞美尼亞語 (亞塞拜然) (Armenian, Azerbaijani)
 Language_hz;赫雷羅語 (Herero)
-Language_ia;國際語 (Auxiliary Language Association)
+Language_ia;國際語 (Interlingua)
 Language_id;印尼語 (Indonesian)
 Language_ie;國際語 (Interlingue)
 Language_ig;伊格博語 (Igbo)
@@ -962,7 +965,7 @@ Language_la;拉丁語 (Latin)
 Language_lb;盧森堡語 (Luxembourgish)
 Language_lg;干達語 (Ganda)
 Language_li;林堡語 (Limburgish)
-Language_ln;班圖語 (Lingala)
+Language_ln;林加拉語 (Lingala)
 Language_lo;寮國語 (Lao)
 Language_lt;立陶宛語 (Lithuanian)
 Language_lu;盧巴卡丹加語 (Luba-Katanga)
@@ -970,16 +973,16 @@ Language_lv;拉脫維亞語 (Latvian)
 Language_mg;馬達加西語 (Malagasy)
 Language_mh;馬紹爾語 (Marshallese)
 Language_mi;毛利語 (Maori)
-Language_mis;
+Language_mis;未編碼語言 (Uncoded languages)
 Language_mk;馬其頓語 (Macedonian)
 Language_ml;馬拉雅拉姆語 (Malayalam)
 Language_mn;蒙古語 (Mongolian)
-Language_mn-cn;
+Language_mn-cn;蒙古語 (中國) (Mongolian, China)
 Language_mo;摩達維亞語 (Moldavian)
 Language_More;語系, 詳細資訊
 Language_mr;馬拉塔語 (Marathi)
 Language_ms;馬來語 (Malay)
-Language_ms-bn;
+Language_ms-bn;馬來語 (汶萊) (Malay, Brunei)
 Language_mt;馬爾他語 (Maltese)
 Language_mul;多重語系
 Language_my;緬甸語 (Burmese)
@@ -989,8 +992,8 @@ Language_nd;北恩德貝勒語 (Ndebele)
 Language_ne;尼泊爾語 (Nepali)
 Language_ng;恩東加語 (Ndonga)
 Language_nl;荷蘭語 (Dutch)
-Language_nl-be;
-Language_nn;新挪威語 (Norwegian Bokmal)
+Language_nl-be;佛拉蒙語 (Flemish)
+Language_nn;新挪威語 (Norwegian Nynorsk)
 Language_no;挪威語 (Norwegian)
 Language_nr;南恩德貝勒語 (Ndebele)
 Language_nv;納瓦霍語 (Navaho)
@@ -1003,25 +1006,25 @@ Language_os;奧塞梯語 (Ossetic)
 Language_pa;旁遮普語 (Panjabi)
 Language_pi;巴利語 (Pali)
 Language_pl;波蘭語 (Polish)
-Language_ps;阿富汗語 (Pushto)
+Language_ps;普什圖語 (Pushto)
 Language_pt;葡萄牙語 (Portuguese)
 Language_pt-br;葡萄牙語 (巴西) (Portuguese, Brazil)
-Language_qu;印加語 (Quechua)
-Language_rm;羅曼語 (Raeto-Romance)
-Language_rn;可蘭地語 (Rundi)
+Language_qu;克丘亞語 (Quechua)
+Language_rm;羅曼什語 (Raeto-Romance)
+Language_rn;隆迪語 (Rundi)
 Language_ro;羅馬尼亞語 (Romanian)
 Language_ru;俄語 (Russian)
 Language_rw;盧安達語 (Kinyarwanda)
 Language_sa;梵語 (Sanskrit)
 Language_sc;薩丁尼亞語 (Sardinian)
 Language_sd;信德語 (Sindhi)
-Language_se;薩米語 (Northern Sami)
+Language_se;北薩米語 (Northern Sami)
 Language_sg;桑戈語 (Sango)
 Language_si;錫蘭語 (Sinhala)
 Language_sk;斯洛伐克語 (Slovak)
 Language_sl;斯洛維尼亞語 (Slovenian)
 Language_sm;薩摩亞語 (Samoan)
-Language_smi;
+Language_smi;薩米語 (Sami)
 Language_sn;紹納語 (Shona)
 Language_so;索馬利語 (Somali)
 Language_sq;阿爾巴尼亞語 (Albanian)
@@ -1035,9 +1038,9 @@ Language_ta;坦米爾語 (Tamil)
 Language_te;泰盧固語 (Telugu)
 Language_tg;塔吉克語 (Tajik)
 Language_th;泰語 (Thai)
-Language_ti;達米亞語 (Tigrinya)
+Language_ti;提格利尼亞語 (Tigrinya)
 Language_tk;土庫曼語 (Turkmen)
-Language_tl;菲律賓語 (Tagalog)
+Language_tl;塔加洛語 (Tagalog)
 Language_tn;茨瓦納語 (Tswana)
 Language_to;東加語 (Tonga)
 Language_tr;土耳其語 (Turkish)
@@ -1047,7 +1050,7 @@ Language_tw;奇族語 (Twi)
 Language_ty;大溪地語 (Tahitian)
 Language_ug;維吾爾語 (Uighur)
 Language_uk;烏克蘭語 (Ukrainian)
-Language_und;
+Language_und;未確定 (Undetermined)
 Language_ur;晤魯都語 (Urdu)
 Language_uz;烏茲別克語 (Uzbek)
 Language_ve;文達語 (Venda)
@@ -1057,92 +1060,92 @@ Language_wa;華隆語 (Walloon)
 Language_wo;沃洛夫語 (Wolof)
 Language_xh;科薩語 (Xhosa)
 Language_yi;意地緒語 (Yiddish)
-Language_yo;庫哇語 (Yoruba)
-Language_yue;
+Language_yo;約魯巴語 (Yoruba)
+Language_yue;粵語 (Cantonese)
 Language_za;壯語 (Zhuang)
 Language_zh;華語 (Chinese)
-Language_zh-cmn;
-Language_zh-CN;
+Language_zh-cmn;國語 (Mandarin)
+Language_zh-CN;華語 (中國) (Chinese, China)
 Language_zh-cn;華語 (中國) (Chinese, China)
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
+Language_zh-Hans;華語 (簡體) (Chinese, Simplified)
+Language_zh-Hant;華語 (繁體) (Chinese, Traditional)
+Language_zh-TW;華語 (台灣) (Chinese, Taiwan)
 Language_zh-tw;華語 (台灣) (Chinese, Taiwan)
-Language_zh-yue;
+Language_zh-yue;粵語 (Cantonese)
 Language_zu;祖魯語 (Zulu)
-Language_zxx;
-LanguageChanges;
-Languages;
+Language_zxx;無語言內容或不適用 (No linguistic content or not applicable)
+LanguageChanges;變更將於重新啟動應用程式後生效
+Languages;語系
 LawRating;分級
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
+LegacyStreamDisplay;顯示 HD/HE 音訊及 3D/HDR 視訊串流的回溯相容資訊
+LfeAttenuationKnown;LFE 衰減已知
+LfeMixGain;LFE 混音增益
+lfeon;LFE 啟用
 Library;合成函式庫
-Lifetime_Subscribe_Button;
+Lifetime_Subscribe_Button;以 %PRICE% 終身訂閱
 Lightness;亮度
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+Lines_Count;行數
+Lines_MaxCountPerEvent;每個事件的最大行數
+LineUpStart;校準訊號開始
+LinkedTo_Bed_Pos;聲床編號
+LinkedTo_ChannelFormat_Pos;聲道格式編號
+LinkedTo_ComplementaryObject_Pos;互補物件編號
+LinkedTo_Content_Pos;內容編號
+LinkedTo_Group_Pos;群組編號
+LinkedTo_Object_Pos;物件編號
+LinkedTo_PackFormat_Pos;Pack 格式編號
+LinkedTo_SignalGroup_Pos;訊號群組編號
+LinkedTo_StreamFormat_Pos;串流格式編號
+LinkedTo_Substream_Pos;子串流編號
+LinkedTo_TrackFormat_Pos;音軌格式編號
+LinkedTo_TrackUID_Pos;音軌 UID 編號
 List;清單
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
+LongTermLoudness;長期響度
+LoRoCenterMixGain;LoRo 中置混音增益
+LoRoSurroundMixGain;LoRo 環繞混音增益
+Loudness_Anchor;錨定響度
+Loudness_Anchor_Album;錨定響度 (專輯)
+Loudness_Count;響度資訊數
+Loudness_Count_Album;響度資訊數 (專輯)
+Loudness_MaximumMomentary;最大瞬時響度
+Loudness_MaximumMomentary_Album;最大瞬時響度 (專輯)
+Loudness_MaximumOfRange;範圍最大值
+Loudness_MaximumOfRange_Album;範圍最大值 (專輯)
+Loudness_MaximumShortTerm;最大短期響度
+Loudness_MaximumShortTerm_Album;最大短期響度 (專輯)
+Loudness_ProductionMixingLevel;製作混音位準
+Loudness_ProductionMixingLevel_Album;製作混音位準 (專輯)
+Loudness_Program;節目響度
+Loudness_Program_Album;節目響度 (專輯)
+Loudness_Range;響度範圍
+Loudness_Range_Album;響度範圍 (專輯)
+Loudness_RoomType;製作室類型
+Loudness_RoomType_Album;製作室類型 (專輯)
+LtRtCenterMixGain;LtRt 中置混音增益
+LtRtSurroundMixGain;LtRt 環繞混音增益
 Lyricist;作詞者
 Lyrics;歌詞
-MacCreatedBy;
+MacCreatedBy;圖形介面作者: Max Pozdeev
 Mastered_Date;後製日期
 MasteredBy;後製者
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
+MasteringDisplay_ColorPrimaries;母帶製作顯示器色彩原色
+MasteringDisplay_Luminance;母帶製作顯示器亮度
+Matrix_Channel(s);矩陣編碼, 聲道數
+Matrix_ChannelPositions;矩陣編碼, 聲道位置
 matrix_coefficients;矩陣係數
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+matrix_coefficients_Source;矩陣係數 (來源)
+Matrix_Format;矩陣編碼, 格式
+MaxCLL;最大內容亮度位準
+MaxFALL;最大影格平均亮度位準
+MaxGain;最大增益
+MaximumMomentaryLoudness;最大瞬時響度
+MaxTruePeak;最大真實尖峰值
 MD5;
-MD5_Unencoded;
-MediaInfo_About;支援非常詳盡的多媒體檔案資訊:\r\nMatroska, OGG (包含 OGM)\r\nMPEG-1 (包含 VCD)\r\nMPEG-2 (包含 DVD, SVCD)\r\nMPEG-4 (包含 iTunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (包含 WMV, WMA)\r\nMicrosoft RIFF (包含 AVI, WAV)\r\n純聲音格式 (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
+MD5_Unencoded;未編碼內容的 MD5
+MediaInfo_About;MediaInfo 可讓您輕鬆取得視訊與音訊檔案的技術資訊及標籤資訊。\r\n除了 Mac App Store 的圖形使用者介面之外, 它是開放原始碼軟體, 這表示使用者可以免費使用, 開發者也可以自由研究, 改進及再散布此程式 (BSD 授權)
+MediaInfo_About_About;MediaInfo v%MI_VERSION%, 使用 MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;MediaInfo 網站
 Menu stream(s);選單串流
 Menu;選單
 Menu_Codec_List;選單編解碼器
@@ -1150,19 +1153,19 @@ Menu_Hint;更多可能
 Menu_No;無選單
 MenuCount;選單串流數
 MenuID;選單ID
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
+Metadata_Format;中繼資料格式
+Metadata_Format_Type;中繼資料訊框類型
+Metadata_MuxingMode;中繼資料合成模式
 Minimize;縮到最小
-MixType;
+MixType;混音類型
 mn;分
 Mood;情緒
 More;更多
 Movie;電影名稱
 ms;毫秒
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
+MultipleStream;多重串流
+MultiView_Count;視角數
 MusicBy;配樂者
 MuxingMode;合成模式
 MuxingMode_MoreInfo;更多有關此合成模式的資訊
@@ -1177,44 +1180,44 @@ NewVersion_Question_Content;有新版本 (v%Version%) 了, 您想下載嗎?
 NewVersion_Question_Title;有新版本發布!
 No;否
 Not yet;還沒好
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
+NumberOfChannelFormats;聲道格式數
+NumberOfContents;內容數
+NumberOfDynamicObjects;動態物件數
+NumberOfElementaryStreams;基本串流數
+NumberOfObjects;物件數
+NumberOfPackFormats;Pack 格式數
+NumberOfPresentations;呈現數
+NumberOfProgrammes;節目數
+NumberOfStreamFormats;串流格式數
+NumberOfSubstreams;子串流數
+NumberOfTrackFormats;音軌格式數
+NumberOfTrackUIDs;音軌 UID 數
 NumColors;色彩數
-Object;
-ObjectCount;
+Object;物件
+ObjectCount;物件數
 OK;確認
 One output file per input file;一個輸入檔對應一個輸出檔
-OnlyDiffer;
-OnlyIdentical;
+OnlyDiffer;僅顯示有差異的欄位
+OnlyIdentical;僅顯示相同的欄位
 Open;開啟
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;開放式字幕語系
+OpenCaptionsPresent;含開放式字幕
+OpenCaptionsType;開放式字幕類型
+OpenFile;正在開啟檔案 %INDEX% / %COUNT% ...
+OpenFileError;無法開啟 %FILE%
+OpenRecent;開啟最近使用的檔案
 Options;選項
 Options_Hint;偏好設定
 Original;來源
 OriginalNetworkName;來源網路名稱
 OriginalSourceForm;來源格式
 OriginalSourceMedium;來源媒介
-OriginalSourceMedium_ID;
-Originator;
+OriginalSourceMedium_ID;來源媒介中的識別字
+Originator;原始製作者
 Other;其它
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;其它識別字
+OtherIdentifierType;其它識別字類型
+OtherViews;其它檢視
 Output format;輸出格式
 Output;輸出
 OverallBitRate;整體流量
@@ -1222,113 +1225,121 @@ OverallBitRate_Maximum;最大整體流量
 OverallBitRate_Minimum;最小整體流量
 OverallBitRate_Mode;整體流量模式
 OverallBitRate_Nominal;正常整體流量
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Precision_Max;最大整體流量精確度
+OverallBitRate_Precision_Min;最小整體流量精確度
+PackageName;套件名稱
+PackFormat;Pack 格式
 Part;部分
 Part_Count;總數
-PartialParsing;
-PartNumber;
-PartTotal;
+PartialParsing;部分解析
+PartNumber;部分編號
+PartTotal;部分總數
 Performer;演出者
 Period;時期
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;90 度相位濾波器資訊
+Phase90FilterInfo2ch;90 度相位濾波器資訊 (2 聲道)
 Phone;電話
-PictureRatio;
+PictureRatio;畫面比例
 PixelAspectRatio;像素長寬比例
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;淨光圈像素長寬比例
 PixelAspectRatio_Original;原始像素長寬比例
 PlayCounter;播放計數器
 Played_Count;已播放數
 Played_First_Date;首次播放
 Played_Last_Date;前次播放
 PlayTime;播放長度
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
+PodcastCategory;Podcast 類別
+PortableHeadphones;可攜式耳機
+PortableSpeakers;可攜式喇叭
 Position;順序
-Position_Cartesian;
-Position_Polar;
+Position_Cartesian;位置 (直角座標)
+Position_Polar;位置 (極座標)
 Position_Total;總數
 Preferences;偏好設定
-PreferredDownmix;
-Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+PreferredDownmix;偏好的降混
+Premium;付費版
+Premium_Feature;MediaInfo 付費功能
+Premium_Summary;付費訂閱者專屬功能
+PreselectionLabel;預選標籤
+Presentation;呈現
+PresentationConfig;呈現組態
+PresentationConfig_ContentClassifier;依內容分類器的呈現組態
+PresentationID;呈現識別字
+PresentationLevel;呈現等級
+PreviousDownmixType5ch;先前降混類型 (5 聲道)
+PreviousMixType2ch;先前混音類型 (2 聲道)
+PrimaryAudioLanguage;主要音訊語系
 Producer;製作
 ProductionDesigner;美術指導
-ProductionNumber;
+ProductionNumber;製作編號
 ProductionStudio;製作中心
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;置入性行銷
+Program name;節目名稱
+Programme;節目
+ProgrammeHasText;節目含文字
+ProgrammeTextLanguage;節目文字語系
+ProgrammeTitle;節目標題
 Publisher;發布者
 Purchased_Date;購買日期
-PurchaseInformation;
+PurchaseInformation;App 內購買相關資訊
 Quote character;引號字元
 RadioStation;電台
 Rating;分級
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;響度已即時校正
 Recorded_Date;錄製日期
 Recorded_Location;錄製地點
-Reel;
+Reel;片卷
 Released_Date;發行日期
 RemixedBy;重混者
-RenderMode;
-Renew;
+RenderMode;渲染模式
+Renew;續訂
 ReplayGain_Gain;播放增益
 ReplayGain_Peak;播放增益尖峰值
-Report;
-ReportBy;
+Report;報告
+ReportBy;回報者
+ReportFontSize;報告的字型大小:
+ReportFontSize_ExtraLarge;超大
+ReportFontSize_ExtraSmall;超小
+ReportFontSize_Large;大
+ReportFontSize_Normal;標準
+ReportFontSize_Small;小
+ReportFontSize_VeryLarge;很大
+ReportFont_VerySmall;很小
 Resolution;顏色深度
-RestoreLifetimeSubscription;
-Retry;
+RestoreLifetimeSubscription;還原終身訂閱
+Retry;重試
 s;秒
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
-SamplingCount;
-SamplingCount_Source;
+Sampled_Height;取樣高度
+Sampled_Width;取樣寬度
+SamplePeakLevel;取樣尖峰位準
+SamplePeakLevel_Album;取樣尖峰位準 (專輯)
+SamplesPerFrame;每影格取樣數
+SamplingCount;取樣數
+SamplingCount_Source;來源取樣數
 SamplingRate;取樣率
 Save;儲存
 ScanOrder;掃描順序
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
+ScanOrder_Original;原始掃描順序
+ScanOrder_Stored;儲存掃描順序
+ScanOrder_StoredDisplayedInverted;掃描順序, 儲存/顯示順序相反
+ScanOrder_StoreMethod;掃描順序, 儲存方式
 ScanType;掃描型態
-ScanType_Original;
-ScanType_StoreMethod;
+ScanType_Original;原始掃描型態
+ScanType_StoreMethod;掃描型態, 儲存方式
 ScreenplayBy;編劇
-ScreenToCenter;
-ScreenToFront;
+ScreenToCenter;螢幕轉中置
+ScreenToFront;螢幕轉前置
 Season;季期
-SecondaryAudioLanguage;
+SecondaryAudioLanguage;次要音訊語系
 see below;詳見下述
-Select your directory;
+Select your directory;選擇您的資料夾
 SelectAll;全選
 Send HeaderFile;請將標頭檔寄到這給我: http://sourceforge.net/projects/mediainfo/ (Bug section)
-Separator_Columns;換列字元
+Separator_Columns;欄位分隔字元
 Separator_Lines;換行字元
-SeriesTitle;
+SeriesTitle;系列標題
 ServiceChannel;服務頻道
-ServiceKind;
+ServiceKind;服務種類
 ServiceName;服務名稱
 ServiceProvider;服務提供者
 Services;服務
@@ -1340,216 +1351,216 @@ Sharpness;銳利度
 Sheet (Complete);表格 (完整)
 Sheet;表格
 Shell extension, folder;也對資料夾使用
-Shell extension, separate instance;
+Shell extension, separate instance;在個別的執行個體中開啟每個項目
 Shell extension;快顯功能表 (在檔案總管裡, 按右鍵會出現 MediaInfo 的選項)
 Shell InfoTip;資訊提示 (在檔案總管裡, 將滑鼠移到檔案上會顯示相關訊息)
-ShimName;
-ShimVersion;
+ShimName;Shim 名稱
+ShimVersion;Shim 版本
 Show menu;顯示選單
 Show toolbar;顯示工具列
-Show;
+Show;顯示:
 ShowAll;顯示全部
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+ShowMore;在輸出中顯示更多資訊, 包含時間或時間長度的不同格式
+SignalGroup;訊號群組
+SigningPresent;含手語
+SignLanguage;手語
 Sort;排序
-SoundCategory;
+SoundCategory;聲音類別
 SoundEngineer;音響工程師
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+Source;來源
+Source_Duration;來源時間長度
+Source_FrameCount;來源影格數
+Source_SamplingCount;來源取樣數
+Source_StreamSize;來源串流大小
+Source_StreamSize_Encoded;來源編碼後串流大小
+SpokenSubtitles;語音字幕
 Standard;標準
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;儲存高度
+StoreMethod_InterleavedFields;交錯圖場
+StoreMethod_SeparatedFields;分離圖場
+StoreMethod_SeparatedFields_1;分離圖場 (每個區塊 1 個圖場)
+StoreMethod_SeparatedFields_2;分離圖場 (每個區塊 2 個圖場)
 Stream;串流
 Stream_MoreInfo;更多有關此串流的資訊
 StreamCount;此串流數量
-StreamFormat;
+StreamFormat;串流格式
 StreamID;串流ID
-streamIdentifier;
+streamIdentifier;串流識別字
 StreamKind;串流類型
 StreamKindID;串流識別字
 StreamKindPos;串流識別字
-StreamOrder;
-Streams;
+StreamOrder;串流順序
+Streams;串流
 StreamSize;串流大小
-StreamSize_Demuxed;
-StreamSize_Encoded;
+StreamSize_Demuxed;分離後的串流大小
+StreamSize_Encoded;編碼後串流大小
 StreamSize_Proportion;此串流的比例
 Subject;主題
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
+Subscribe;訂閱
+Subscribe_Button;訂閱 (一年 %PRICE%)
+Subscribe_Failed;購買已取消或失敗
+Subscribe_Manage;管理訂閱
+Subscribe_Premium;訂閱付費功能
+Subscribe_Renew;要續訂嗎?
+Subscribe_Renew_Price;續訂 (一年 %PRICE%)
+Subscribe_Unaviable;無法取得訂閱詳細資料。
+Subscribe_Waiting;購買正在等待家長核准
+Subscription_Active;訂閱有效至 %DATE%
+Subscription_Android;3 天免費試用期。
+Subscription_Ended;您的訂閱剛剛結束。
+Subscription_Expired;訂閱已於 %DATE% 到期
+Subscription_Lifetime;偵測到終身訂閱
+Subscription_Thanks;偵測到訂閱。感謝您的支持!
+Substream;子串流
 SubTrack;子音軌
-SubtstreamIdChannel;
+SubtstreamIdChannel;子串流起始識別字與聲道索引
 Summary;摘要
 Supported formats;支援格式
 Supported?;是否支援?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
+SupportUs;支持我們。取得深色主題及未來更多功能。
+SupportUs2;訂閱以支持我們, 並取得專屬功能。
+surmixlev;環繞混音位準 (surmixlev)
+SurroundAttenuationKnown;環繞衰減已知
+SwitchGroup;切換群組
 Synopsis;摘要
 SystemId;識別字
 Tagged_Application;標記程式
 Tagged_Date;標記日期
-TargetDeviceConfig;
+TargetDeviceConfig;目標裝置組態
 Technician;技師
 TermsOfUse;使用條款
-TertiaryAudioLanguage;
-TestContinuousFileNames;
+TertiaryAudioLanguage;第三音訊語系
+TestContinuousFileNames;偵測連續檔名
 Text - Custom;文字 - 自訂
 Text (HTML);文字 (網頁)
 Text stream(s);字幕串流
 Text streams;字幕串流
 Text;文字
 Text_Codec_List;字幕編解碼器
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;字幕格式
+Text_Format_WithHint_List;字幕格式 (含提示)
+Text_Language_List;字幕語系
 Text_No;無字幕
 Text1;第一字幕串流
 Text2;第二字幕串流
 Text3;第三字幕串流
 TextCount;字幕串流數
-TextlessElementsExist;
+TextlessElementsExist;含無字幕素材
 ThanksTo;感謝
 Thousands separator;千位分隔符號
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
+TimeCode;時間碼
+TimeCode_FirstFrame;第一個影格的時間碼
+TimeCode_LastFrame;最後一個影格的時間碼
+TimeCode_MaxFrameNumber;時間碼中的最大影格編號
+TimeCode_MaxFrameNumber_Theory;時間碼中的理論最大影格編號
+TimeCode_Settings;時間碼設定
+TimeCode_Source;時間碼來源
+TimeCode_Stripped;時間碼, 已精簡
+TimeStamp;時間戳記
 TimeZone;時區
 Title;標題
 Title_More;標題, 詳細資訊
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;4 頂部轉 2 頂部
+TopBackToFront;頂部後置轉前置
+TopBackToSide;頂部後置轉側置
+TopFrontToBack;頂部前置轉後置
+TopFrontToFront;頂部前置轉前置
+TopFrontToSide;頂部前置轉側置
 Total;總和
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
-Track;音軌
+TotalNumberOfParts;部分總數
+TotalProgrammeDuration;節目總時間長度
+TraceLevel0;追蹤層級 - 0
+TraceLevel5;追蹤層級 - 5
+TraceLevel9;追蹤層級 - 9
+TraceLevel10;追蹤層級 - 10
+Track;音軌名稱
 Track_Count;音軌數
-TrackFormat;
-TrackIndex;
-TrackUID;
+TrackFormat;音軌格式
+TrackIndex;音軌索引
+TrackUID;音軌 UID
 transfer_characteristics;傳輸特性
-transfer_characteristics_Source;
-Translate_Reports;
+transfer_characteristics_Source;傳輸特性 (來源)
+Translate_Reports;翻譯報告
 Translator;翻譯
-Transport;
+Transport;傳輸
 Tree & Text;樹狀圖與文字
 Tree;樹狀圖
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
-UniqueID;
+Trim_Center;中置微調
+Trim_Height;高度微調
+Trim_Surround;環繞微調
+TrimMode;微調模式
+TrimMode0i;2.0 的微調模式
+TrimMode1i;5.1 的微調模式
+TrimMode2i;7.1 的微調模式
+TrimMode3i;2.1.2 的微調模式
+TrimMode4i;5.1.2 的微調模式
+TrimMode5i;7.1.2 的微調模式
+TrimMode6i;2.1.4 的微調模式
+TrimMode7i;5.1.4 的微調模式
+TrimMode8i;7.1.4 的微調模式
+TruePeakLevel;真實尖峰位準
+TruePeakLevel_Album;真實尖峰位準 (專輯)
+Type;類型
+Type_Composer;作曲者
+Type_Conductor;指揮
+Type_Cover;封面
+Type_Cover_Back;封面 (背面)
+Type_Cover_Media;封面 (媒體)
+Type_DuringPerformance;演出中
+Type_DuringRecording;錄製中
+Type_FileIcon;檔案圖示
+Type_FileIcon_32x32;檔案圖示 (32x32)
+Type_Illustration;插圖
+Type_LeafletPage;內頁
+Type_Lyricist;作詞者
+Type_Performer;演出者
+Type_Performer_Lead;演出者 (主要)
+Type_PerformerLogo;演出者標誌
+Type_Picture;圖片
+Type_PublisherLogo;發布者標誌
+Type_RecordingLocation;錄製地點
+Type_ScreenCapture;螢幕擷取畫面
+Type_Thumbnail;縮圖
+TypeDefinition;類型定義
+UniqueID;唯一識別字
 UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID_Registry;Universal Ad ID 登錄機構
+UniversalAdID_Value;Universal Ad ID 值
 Unknown;未知
 Url;相關網址
-Value;
+Value;值
 Video stream(s);視訊串流
 Video;視訊
 Video_Codec_List;視訊編解碼器
-Video_Delay;視訊延遲
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Delay;相對於視訊的延遲
+Video_Format_List;視訊格式
+Video_Format_WithHint_List;視訊格式 (含提示)
+Video_Language_List;視訊語系
 Video_No;無視訊
 Video0_Delay;視訊0延遲
 Video1;第一視訊串流
-Video2;
-Video3;
-VideoComments;
+Video2;第二視訊串流
+Video3;第三視訊串流
+VideoComments;視訊註釋
 VideoCount;視訊串流數
 View;檢視
 View_Hint;改變檢視資訊的方法
-Views;
+Views;檢視
 Warning : more streams in the files;注意: 檔案中還有更多串流
 Web;網頁
-WebSite;
+WebSite;網站
 WebSite_Audio;前往此音訊編解碼器的網站
 WebSite_Audio_More;前往網站 (%Url%) 找尋此音訊編解碼器
 WebSite_General;前往此播放程式的網站
-WebSite_General_More;前往此播放程式的網站
+WebSite_General_More;前往此播放程式的網站 (%Url%)
 WebSite_Text;前往此文字編解碼器的網站
 WebSite_Text_More;前往網站 (%Url%) 找尋此文字編解碼器
 WebSite_Url;http://MediaArea.net/MediaInfo/zh-TW
 WebSite_Video;前往此視訊編解碼器的網站
 WebSite_Video_More;前往網站 (%Url%) 找尋此視訊編解碼器
 Width;畫面寬度
-Width_CleanAperture;
-Width_Original;
+Width_CleanAperture;淨光圈畫面寬度
+Width_Original;原始畫面寬度
 Window;視窗
 WriteMe;寫信給作者
 WriteToTranslator;寫信給譯者
@@ -1558,7 +1569,7 @@ Written_Location;撰寫地點
 WrittenBy;撰寫人
 Yes;是
 Your system;您的系統
-Your translation;
+Your translation;您的翻譯
 Zoom;縮放
 ZZ_Automatic_Percent;60
 ZZ_AutomaticLanguage_Percent;64

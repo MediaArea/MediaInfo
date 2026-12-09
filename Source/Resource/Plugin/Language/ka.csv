@@ -23,8 +23,8 @@
  bit2; ბიტი
  bit3; ბიტი
  bit4;
- Bps; Bps
- bps; bps
+ Bps; ბაიტ/წმ
+ bps; ბიტ/წმ
  Byte1; ბაიტი
  Byte2; ბაიტი
  Byte3; ბაიტი
@@ -41,15 +41,15 @@
  chapters stream2; სექციების ნაკადი
  chapters stream3; სექციების ნაკადი
  chapters stream4;
- character1;
- character2;
- character3;
+ character1; სიმბოლო
+ character2; სიმბოლო
+ character3; სიმბოლო
  character4;
  day1; დღე
  day2; დღე
  day3; დღე
  day4;
- dB0;
+ dB0;0 დბ
  dB1; დბ
  dB2; დბ
  dB3; დბ
@@ -66,16 +66,16 @@
  frame3; კადრი
  frame4;
  GB; გბ
- Gb; გბ
- GBps; გიგაბაიტ/წმ
- Gbps; გიგაბიტ/წმ
+ Gb; გბიტ
+ GBps; გბაიტ/წმ
+ Gbps; გბიტ/წმ
  GHz; გჰც
- GiB; გბაიტი
+ GiB; გიბ
  GibiByte1; გიბიბაიტი
  GibiByte2; გიბიბაიტი
  GibiByte3; გიბიბაიტი
  GibiByte4;
- GiBps; გბაიტ/წმ
+ GiBps; გიბ/წმ
  GigaBit1; გიგაბიტი
  GigaBit2; გიგაბიტი
  GigaBit3; გიგაბიტი
@@ -94,11 +94,11 @@
  image stream3; სურათის ნაკადი
  image stream4;
  KB; კბ
- Kb; კბ
+ Kb; კბიტ
  KBps; კბაიტ/წმ
  Kbps; კბიტ/წმ
  KHz; კჰც
- KiB; კბაიტი
+ KiB; კიბ
  KibiBit1; კიბიბიტი
  KibiBit2; კიბიბიტი
  KibiBit3; კიბიბიტი
@@ -107,7 +107,7 @@
  KibiByte2; კიბიბაიტი
  KibiByte3; კიბიბაიტი
  KibiByte4;
- KiBps; კბაიტ/წმ
+ KiBps; კიბ/წმ
  KiloBit1; კილობიტი
  KiloBit2; კილობიტი
  KiloBit3; კილობიტი
@@ -117,7 +117,7 @@
  KiloByte3; კილობაიტი
  KiloByte4;
  MB; მბ
- Mb; მბ
+ Mb; მბიტ
  MBps; მბაიტ/წმ
  Mbps; მბიტ/წმ
  MebiBit1; მებიბიტი
@@ -137,9 +137,9 @@
  MegaByte3; მეგაბაიტი
  MegaByte4;
  MHz; მჰც
- MiB; მბაიტი
- Mib; მიბ
- MiBps; მბაიტ/წმ
+ MiB; მიბ
+ Mib; მიბიტ
+ MiBps; მიბ/წმ
  millisecond1; მილიწამი
  millisecond2; მილიწამი
  millisecond3; მილიწამი
@@ -152,9 +152,9 @@
  month2; თვე
  month3; თვე
  month4;
- object1;
- object2;
- object3;
+ object1; ობიექტი
+ object2; ობიექტი
+ object3; ობიექტი
  object4;
  pixel1; პიქსელი
  pixel2; პიქსელი
@@ -164,9 +164,9 @@
  second2; წამი
  second3; წამი
  second4;
- slice per frame1;
- slice per frame2;
- slice per frame3;
+ slice per frame1; სლაისი კადრში
+ slice per frame2; სლაისი კადრში
+ slice per frame3; სლაისი კადრში
  slice per frame4;
  text stream1; ტექსტ ნაკადი
  text stream2; ტექსტ ნაკადი
@@ -196,148 +196,148 @@
 , ;, 
 : ;: 
 3D;
-3DType;
+3DType;3D ტიპი
 5.1.2ch;
 5.1.4ch;
 5.1ch;
-608_Mode;
+608_Mode;EIA-608 გარდაქმნის რეჟიმი
 7.1.2ch;
 7.1ch;
 About; ამის შესახებ
 About_Hint;როგორ დამიკავშირდეთ მე და ვიპოვოთ უახლესი ვერსია
-AC3_Metadata;
-Accompaniment;უზრუნველყოფა
-acmod;
-Active_DisplayAspectRatio;
-Active_Height;
-Active_Width;
-ActiveFormatDescription;
-ActiveFormatDescription_MuxingMode;
+AC3_Metadata;AC-3 მეტამონაცემები
+Accompaniment;აკომპანემენტი
+acmod;AC-3 რეჟიმი (acmod)
+Active_DisplayAspectRatio;გამოსახულების აქტიური ასპექტ რატიო
+Active_Height;აქტიური სიმაღლე
+Active_Width;აქტიური სიგანე
+ActiveFormatDescription;აქტიური ფორმატის აღწერა
+ActiveFormatDescription_MuxingMode;აქტიური ფორმატის აღწერა, მულტიპლექსირების რეჟიმი
 Actor;შემსრულებელი
 Actor_Character;როლი
-Add creation date to text output;
-Add version to text output;
+Add creation date to text output;შექმნის თარიღის დამატება ტექსტურ გამავალში
+Add version to text output;ვერსიის დამატება ტექსტურ გამავალში
 Added_Date;დამატების თარიღი
 Address;მისამართი
-AdID;
-ADM: Show ChannelFormats;
-ADM: Show TrackUIDs;
-AdmProfile;
-Advanced mode -->;
+AdID;Ad-ID იდენტიფიკატორი
+ADM: Show ChannelFormats;ADM: ChannelFormats-ის ჩვენება
+ADM: Show TrackUIDs;ADM: TrackUIDs-ის ჩვენება
+AdmProfile;ADM პროფილი
+Advanced mode -->;დამატებითი რეჟიმი -->
 Advanced mode;დამატებითი რეჟიმი
 Advanced;დამატებით
 Album;ალბომი
 Album_ReplayGain_Gain;ალბომში ხმის დამარეგულირებელი
-Album_ReplayGain_Peak;Album replay gain peak
-Alignment;Alignment
-Alignment_Aligned;Aligned on interleaves
-Alignment_Split;Split accross interleaves
+Album_ReplayGain_Peak;ალბომის Replay gain-ის პიკი
+Alignment;სწორება
+Alignment_Aligned;მონაცვლეობებზე გასწორებული
+Alignment_Split;მონაცვლეობებზე გაყოფილი
 All;ყველა
-AllFields;
-AlternateGroup;
-AnalyzeServicesMenu;
-App_About;
-App_Hide;
-App_Quit;
-Archival_Location;Archival location
-Arranger;Arranger
-ArtDirector;ArtDirector
+AllFields;ყველა ველი
+AlternateGroup;ალტერნატიული ჯგუფი
+AnalyzeServicesMenu;MediaInfo-თი ანალიზი
+App_About;MediaInfo-ს შესახებ
+App_Hide;MediaInfo-ს დამალვა
+App_Quit;MediaInfo-დან გასვლა
+Archival_Location;არქივის ადგილმდებარეობა
+Arranger;არანჟირების ავტორი
+ArtDirector;მხატვარ-დამდგმელი
 AspectRatio;ასპექტის რატიო
-AssistantDirector;AssistantDirector
-AssociatedVideo_FrameRate;
+AssistantDirector;რეჟისორის ასისტენტი
+AssociatedVideo_FrameRate;დაკავშირებული ვიდეოს კადრების სიხშირე
 At least one file;(შენ უნდა გახსნა სულ ცოტა ერთი ფაილი)
 at;at
-Attachments;
+Attachments;დანართები
 Audio stream(s);აუდიო ნაკადები
 Audio;აუდიო
-Audio_Channels_Total;
+Audio_Channels_Total;აუდიო არხების საერთო რაოდენობა
 Audio_Codec_List;აუდიო კოდეკები
-Audio_Format_List;
-Audio_Format_WithHint_List;
-Audio_Language_List;
+Audio_Format_List;აუდიო ფორმატები
+Audio_Format_WithHint_List;აუდიო ფორმატები (მინიშნებებით)
+Audio_Language_List;აუდიოს ენები
 Audio_No;არ არის აუდიო
 Audio1;პირველი აუდიო ნაკადი
-Audio2;მეორე აუდიიო ნაკადი
-Audio3;
-AudioComments;
+Audio2;მეორე აუდიო ნაკადი
+Audio3;მესამე აუდიო ნაკადი
+AudioComments;აუდიოს კომენტარები
 AudioCount;აუდიო ნაკადების რაოდენობა
-AudioDescription;
-AudioDescriptionPresent;
-AudioDescriptionType;
-AudioLoudnessStandard;
-AudioRenderingIndication;
-AudioSceneInfoID;
-AudioTrackLayout;
+AudioDescription;აუდიოაღწერა
+AudioDescriptionPresent;აუდიოაღწერა არსებობს
+AudioDescriptionType;აუდიოაღწერის ტიპი
+AudioLoudnessStandard;აუდიოს ხმამაღლობის სტანდარტი
+AudioRenderingIndication;აუდიოს რენდერინგის მითითება
+AudioSceneInfoID;აუდიოსცენის ინფორმაციის ID
+AudioTrackLayout;აუდიო ტრეკების განლაგება
 Author;ავტორი
-Back4ToBack2;
-Balance_FrontBackListener;
-Balance_FrontBackOverheadFloor;
-BarCode;BarCode
+Back4ToBack2;ოთხი უკანა არხი ორ უკანაზე
+Balance_FrontBackListener;წინა/უკანა ბალანსი, მსმენელი
+Balance_FrontBackOverheadFloor;წინა/უკანა ბალანსი, ზედა/იატაკის არხები
+BarCode;შტრიხკოდი
 Basic;ძირითადი
 Basic_Note;შენიშვნა : ამ ფაილის მეტი ინფორმაციის გასაგებად თქვენ უნდა აირჩიოთ განსხვავებული ხედვის ტიპი (Sheet, Tree...)
-BedChannelConfiguration;
-BedChannelCount;
-BinauralRenderMode;
-BitDepth;Bit depth
-BitDepth_Detected;
-BitDepth_Stored;
+BedChannelConfiguration;Bed არხების კონფიგურაცია
+BedChannelCount;Bed არხების რაოდენობა
+BinauralRenderMode;ბინაურალური რენდერინგის რეჟიმი
+BitDepth;ბიტური სიღრმე
+BitDepth_Detected;აღმოჩენილი ბიტური სიღრმე
+BitDepth_Stored;შენახული ბიტური სიღრმე
 BitRate;ბიტ რეიტი
-BitRate_Encoded;
+BitRate_Encoded;ენკოდირებული ბიტ რეიტი
 BitRate_Maximum;მაქსიმალური ბიტ რეიტი
-BitRate_Minimum;მინიმალური ბიტ  რეიტი
+BitRate_Minimum;მინიმალური ბიტ რეიტი
 BitRate_Mode;ბიტ რეიტის რეჟიმი
-BitRate_Mode_CBR;Constant
-BitRate_Mode_VBR;Variable
-BitRate_Nominal;Nominal bit rate
-Bits-(Pixel*Frame);Bits/(Pixel*Frame)
-BitstreamLevel;
-Bring All to Front;
-bsid;
+BitRate_Mode_CBR;მუდმივი
+BitRate_Mode_VBR;ცვლადი
+BitRate_Nominal;ნომინალური ბიტ რეიტი
+Bits-(Pixel*Frame);ბიტი/(პიქსელი*კადრი)
+BitstreamLevel;ბიტური ნაკადის დონე
+Bring All to Front;ყველას წინ გამოტანა
+bsid;ბიტური ნაკადის ID (bsid)
 BufferSize;ბუფერის ზომა
-Cancel;გაჩერება
-CaptionServiceName;
-CatalogNumber;
+Cancel;გაუქმება
+CaptionServiceName;სუბტიტრების სერვისის სახელი
+CatalogNumber;კატალოგის ნომერი
 Channel(s);არხი(ები)
-Channel(s)_Original;
-ChannelCoded;
-ChannelConfiguration;
-ChannelFormat;
-ChannelLayout;
-ChannelLayout_Original;
-ChannelMode;
-ChannelPositions;Channel positions
-ChannelPositions_Original;
+Channel(s)_Original;ორიგინალი არხი(ები)
+ChannelCoded;კოდირებული არხები
+ChannelConfiguration;არხების კონფიგურაცია
+ChannelFormat;არხის ფორმატი
+ChannelLayout;არხების განლაგება
+ChannelLayout_Original;არხების ორიგინალი განლაგება
+ChannelMode;არხების რეჟიმი
+ChannelPositions;არხების პოზიციები
+ChannelPositions_Original;არხების ორიგინალი პოზიციები
 Chapter(s);სექცია(ები)
 Chapters stream(s);სექციების ნაკადი(ები)
 Chapters;სექციები
 Chapters_Codec_List;სექციების კოდეკები
-Chapters_No;სექცია არ არუს
-Chapters_Pos_Begin;
-Chapters_Pos_End;
-ChaptersCount;ნაკადების სექციების რაოდენობა
-CharacterSet;
+Chapters_No;სექცია არ არის
+Chapters_Pos_Begin;დასაწყისი
+Chapters_Pos_End;დასასრული
+ChaptersCount;სექციების ნაკადების რაოდენობა
+CharacterSet;სიმბოლოთა ნაკრები
 CheckNewVersion;ახალი ვერსიის შემოწმება
-Choose custom sheet;Choose your desired custom sheet
-Choose custom text;Choose your desired custom text
+Choose custom sheet;აირჩიეთ თქვენი სასურველი მორგებული ცხრილი
+Choose custom text;აირჩიეთ თქვენი სასურველი მორგებული ტექსტი
 Choose custom;არჩევა
-Choose export format;Choose your desired export format
+Choose export format;აირჩიეთ გატანის სასურველი ფორმატი
 Choose file(s);გახსნითვის აირჩიეთ ფაილები
-Choose filename;Choose your desired filename
+Choose filename;აირჩიეთ ფაილის სასურველი სახელი
 Choose language;აირჩიეთ თქვენი სასურველი ენა
-Choreographer;Choreographer
-Chroma;Chroma
-ChromaSubsampling;Chroma subsampling
-Classifier;
-ClearList;
+Choreographer;ქორეოგრაფი
+Chroma;ფერადობა
+ChromaSubsampling;ფერადობის ქვედისკრეტიზაცია
+Classifier;კონტენტის კლასიფიკატორი
+ClearList;სიის გასუფთავება
 Close all before open;დახურე ყველა გახსნამდე
 Close;დახურვა
-CloseAll;
-ClosedCaptionsLanguage;
-ClosedCaptionsPresent;
-ClosedCaptionsType;
-CloseFile;
-CloseWindow;
-cmixlev;
+CloseAll;ყველა ფაილის დახურვა
+ClosedCaptionsLanguage;დახურული სუბტიტრების ენა
+ClosedCaptionsPresent;დახურული სუბტიტრები არსებობს
+ClosedCaptionsType;დახურული სუბტიტრების ტიპი
+CloseFile;ფაილის დახურვა
+CloseWindow;ფანჯრის დახურვა
+cmixlev;ცენტრის მიქსის დონე (cmixlev)
 Codec;კოდეკი
 Codec_Description;კოდეკის აღწერა
 Codec_Info;კოდეკების დეტალები
@@ -356,210 +356,210 @@ Codec_Settings_PacketBitStream;კოდეკის პარამეტრე
 Codec_Settings_QPel;კოდეკის პარამეტრები, QPel
 Codec_Settings_Sign;კოდეკის პარამეტრები, Sign
 Codec_Url;კოდეკების ვებმისამართი
-CodecConfigurationBox;
+CodecConfigurationBox;კოდეკის კონფიგურაციის ბოქსი
 CodecID;კოდეკის ID
 CodecID_Description;კოდეკის აღწერა
-CoDirector;
+CoDirector;თანარეჟისორი
 Collection;კოლექცია
-Colorimetry;Colorimetry
-ColorSpace;Color space
-ColorTheme;
-ColorTheme_Dark;
-ColorTheme_Light;
-ColorTheme_System;
-colour_description_present;
-colour_description_present_Source;
-colour_primaries;Color primaries
-colour_primaries_Source;
-colour_range;
-colour_range_Source;
+Colorimetry;კოლორიმეტრია
+ColorSpace;ფერთა სივრცე
+ColorTheme;თემა
+ColorTheme_Dark;მუქი
+ColorTheme_Light;ღია
+ColorTheme_System;სისტემის პარამეტრის გამოყენება
+colour_description_present;ფერის აღწერა არსებობს
+colour_description_present_Source;ფერის აღწერა არსებობს (წყარო)
+colour_primaries;ძირითადი ფერები
+colour_primaries_Source;ძირითადი ფერები (წყარო)
+colour_range;ფერთა დიაპაზონი
+colour_range_Source;ფერთა დიაპაზონი (წყარო)
 Comment;კომენტარი
-CommissionedBy;Commissioned by
-Compare;
-CompareView;
-Compilation;Compilation
-ComplementaryObject;
+CommissionedBy;დამკვეთი
+Compare;შედარება
+CompareView;შედარების ხედი (პრემიუმ ფუნქცია)
+Compilation;კრებული
+ComplementaryObject;დამატებითი ობიექტი
 CompleteName;სრული სახელი
-CompletionDate;
-ComplexityIndex;
-Composer;Composer
+CompletionDate;დასრულების თარიღი
+ComplexityIndex;სირთულის ინდექსი
+Composer;კომპოზიტორი
 Compression_Mode;შეკუმშვის რეჟიმი
-Compression_Mode_Lossless;Lossless
-Compression_Mode_Lossy;Lossy
+Compression_Mode_Lossless;დანაკარგების გარეშე
+Compression_Mode_Lossy;დანაკარგებით
 Compression_Ratio;შეკუმშვის რატიო
-comprprof;
-Conductor;Conductor
-ConformanceCheck;
-ConformanceErrors;
-ConformanceInfos;
-ConformanceWarnings;
-ContactEmail;
-ContactTelephoneNumber;
+comprprof;RF (compr) პროფილი
+Conductor;დირიჟორი
+ConformanceCheck;შესაბამისობის შემოწმება
+ConformanceErrors;შესაბამისობის შეცდომები
+ConformanceInfos;შესაბამისობის ინფორმაცია
+ConformanceWarnings;შესაბამისობის გაფრთხილებები
+ContactEmail;საკონტაქტო ელ-ფოსტა
+ContactTelephoneNumber;საკონტაქტო ტელეფონის ნომერი
 Container and general information;კონტეინერი და მთავარი ინფორმაცია
-Content;
+Content;კონტენტი
 ContentType;კონტენტის ტიპი
-CoProducer;Coproducer
-Copy;
-Copyright;ყველა უფლება დაცულია
-CopyrightYear;
-CostumeDesigner;Costume designer
-Count;ანგარიში
+CoProducer;თანაპროდუსერი
+Copy;კოპირება
+Copyright;საავტორო უფლება
+CopyrightYear;საავტორო უფლების წელი
+CostumeDesigner;კოსტიუმების მხატვარი
+Count;რაოდენობა
 Country;ქვეყანა
-Cover;Cover
-Cover_Datas;Cover datas
-Cover_Description;Cover description
-Cover_Mime;Cover MIME
-Cover_Type;Cover type
-CoverData;
-CreatedOn;
-Cropped;Crop dimensions
-Custom;სტანდარტული
-CustomDownmixTargets;
+Cover;ყდა
+Cover_Datas;ყდის მონაცემები
+Cover_Description;ყდის აღწერა
+Cover_Mime;ყდის MIME
+Cover_Type;ყდის ტიპი
+CoverData;ყდის სურათების ჩართვა HTML, XML და JSON-ში
+CreatedOn;შექმნის თარიღი
+Cropped;ჩამოჭრის ზომები
+Custom;მორგებული
+CustomDownmixTargets;მორგებული დაუნმიქსის სამიზნეები
 Customize;მორგება
-DarkMode;
-Date;თარიგი
+DarkMode;მუქი რეჟიმი
+Date;თარიღი
 Debug;გამართვა
-Decimal point;Decimal point
-Default translation;
-Default;
-Default_Setting;
-DefaultTargetDeviceConfig;
-DefaultView;
-Delay;Delay
-Delay_Source;Delay, origin
-Delay_Source_Container;Container
-Delay_Source_Stream;Raw stream
+Decimal point;ათწილადის გამყოფი
+Default translation;ნაგულისხმევი თარგმანი
+Default;ნაგულისხმევი
+Default_Setting;სისტემის ნაგულისხმევი
+DefaultTargetDeviceConfig;სამიზნე მოწყობილობის ნაგულისხმევი კონფიგურაცია
+DefaultView;ნაგულისხმევი ხედი:
+Delay;დაყოვნება
+Delay_Source;დაყოვნება, წყარო
+Delay_Source_Container;კონტეინერი
+Delay_Source_Stream;დაუმუშავებელი ნაკადი
 Delete;წაშლა
 Description;აღწერა
 Details;
-dialnorm;
-dialnorm_Average;
-dialnorm_Count;
-dialnorm_Maximum;
-dialnorm_Minimum;
-DialogueCorrected;
-DialogueEnhancement;
-DialogueNormalization;
-Digitized_Date;Digitized date
-Dimensions;Dimensions
-Director;დირექტორი
-DirectorOfPhotography;Director of photography
-Disabled;
+dialnorm;დიალოგის ნორმალიზაცია
+dialnorm_Average;დიალოგის ნორმალიზაცია, საშუალო
+dialnorm_Count;დიალოგის ნორმალიზაციის რაოდენობა
+dialnorm_Maximum;დიალოგის ნორმალიზაცია, მაქსიმუმი
+dialnorm_Minimum;დიალოგის ნორმალიზაცია, მინიმუმი
+DialogueCorrected;დიალოგი კორექტირებულია
+DialogueEnhancement;დიალოგის გაუმჯობესება
+DialogueNormalization;დიალოგის ნორმალიზაცია
+Digitized_Date;გაციფრულების თარიღი
+Dimensions;ზომები
+Director;რეჟისორი
+DirectorOfPhotography;ოპერატორ-დამდგმელი
+Disabled;გამორთული
 DisplayAspectRatio;გამოსახულების ასპექტ რატიო
-DisplayAspectRatio_CleanAperture;
-DisplayAspectRatio_Original;Original display aspect ratio
-DisplayCaptions;
-DisplayCaptions_Command;
-DisplayCaptions_Content;
-DisplayCaptions_Stream;
+DisplayAspectRatio_CleanAperture;გამოსახულების ასპექტ რატიო, სუფთა აპერტურა
+DisplayAspectRatio_Original;გამოსახულების ორიგინალი ასპექტ რატიო
+DisplayCaptions;608/708 ნაკადების დამუშავება:
+DisplayCaptions_Command;როცა აღმოჩენილია კონტენტი ან ბრძანება
+DisplayCaptions_Content;როცა აღმოჩენილია კონტენტი
+DisplayCaptions_Stream;მაშინაც, როცა კონტენტი ან ბრძანება არ არის აღმოჩენილი
 DistributedBy;გავრცელების ავტორი
-Distributor;
-Documents;
-Dolby_Atmos_Metadata;
+Distributor;დისტრიბუტორი
+Documents;დოკუმენტები
+Dolby_Atmos_Metadata;Dolby Atmos მეტამონაცემები
 DolbyAtmos;
 Donate;შემოწირულობა
-DotsPerInch;Dots per inch
-DownloadFile;
-DownloadFileError;
-Downmix;
-Downmix_5.1.x;
-Downmix_5to2;
-DrcSets_Count;
-DrcSets_Effects;
+DotsPerInch;წერტილი დუიმზე
+DownloadFile;ფაილ(ებ)ის ჩამოტვირთვა: %INDEX% / %COUNT% ...
+DownloadFileError;%FILE% ვერ ჩამოიტვირთა
+Downmix;დაუნმიქსი
+Downmix_5.1.x;5.1 და 5.1.x დაუნმიქსი
+Downmix_5to2;დაუნმიქსი 5.1-დან 2.0-ზე
+DrcSets_Count;DRC ნაკრებების რაოდენობა
+DrcSets_Effects;DRC ეფექტის ტიპ(ებ)ი
 Duration;ხანგრძლივობა
-Duration_End;დასასწრულის დრო
-Duration_End_Command;
-Duration_Source;
+Duration_End;დასასრულის დრო
+Duration_End_Command;დასასრულის დრო (ბრძანებები)
+Duration_Source;ხანგრძლივობის წყარო
 Duration_Start;დაწყების დრო
-Duration_Start_Command;
-Duration_Start2End;
-DynamicObject;
-DynamicRangeControl;
-dynrngprof;
-Eac3DrcProfile;
+Duration_Start_Command;დაწყების დრო (ბრძანებები)
+Duration_Start2End;ხილული კონტენტის ხანგრძლივობა
+DynamicObject;დინამიკური ობიექტი
+DynamicRangeControl;დინამიკური დიაპაზონის მართვა
+dynrngprof;Line (dynrng) პროფილი
+Eac3DrcProfile;E-AC-3 DRC პროფილი
 Edit;რედაქტირება
 EditedBy;რედაქტირების ავტორი
-EditorialClassification;
-ElementaryStream;
-ElementCount;
+EditorialClassification;სარედაქციო კლასიფიკაცია
+ElementaryStream;ელემენტარული ნაკადი
+ElementCount;ელემენტების რაოდენობა
 EMail;ელ-ფოსტა
-Enable FFmpeg plugin;
+Enable FFmpeg plugin;FFmpeg მოდულის ჩართვა
 Encoded_Application;დამწერი აპლიკაცია
-Encoded_Application_Name;
-Encoded_Application_Version;
+Encoded_Application_Name;დამწერი აპლიკაციის სახელი
+Encoded_Application_Version;დამწერი აპლიკაციის ვერსია
 Encoded_Date;ენკოდირების თარიღი
-Encoded_Hardware;
-Encoded_Library;დაწერილია
-Encoded_Library_Name;
+Encoded_Hardware;დამწერი მოწყობილობა
+Encoded_Library;დამწერი ბიბლიოთეკა
+Encoded_Library_Name;დამწერი ბიბლიოთეკის სახელი
 Encoded_Library_Settings;ენკოდირების პარამეტრები
-Encoded_Library_Version;
-Encoded_Original;Original support
+Encoded_Library_Version;დამწერი ბიბლიოთეკის ვერსია
+Encoded_Original;ორიგინალი მატარებელი
 EncodedBy;ენკოდირების ავტორი
-EPG_Positions;EPG positions (internal)
-EpisodeTitleNumber;
-Error;
-Error_File;ფაილის წაკითვის დროს აღმოჩენილია შეცდომა
-Error_File_Write;
-Error_Open;
-Error_Save;
-Events_MinDuration;
-Events_PaintOn;
-Events_PopOn;
-Events_RollUp;
-Events_Total;
-ExecutiveProducer;Executive producer
+EPG_Positions;EPG პოზიციები (შიდა)
+EpisodeTitleNumber;ეპიზოდის სათაურის ნომერი
+Error;შეცდომა
+Error_File;ფაილის წაკითხვის დროს აღმოჩენილია შეცდომა
+Error_File_Write;ფაილის ჩაწერის დროს მოხდა შეცდომა
+Error_Open;ფაილ(ებ)ის გახსნა ვერ ხერხდება
+Error_Save;ფაილის შენახვა ვერ ხერხდება
+Events_MinDuration;ერთი მოვლენის მინიმალური ხანგრძლივობა
+Events_PaintOn;PaintOn მოვლენების რაოდენობა
+Events_PopOn;PopOn მოვლენების რაოდენობა
+Events_RollUp;RollUp მოვლენების რაოდენობა
+Events_Total;მოვლენების რაოდენობა
+ExecutiveProducer;აღმასრულებელი პროდუსერი
 Exit;გასვლა
 Exit_Hint;პროგრამის დატოვება
 Export;გატანა
-Export_Hint;Export in a customized format
-Extensions;Extensions usually used
-External_Media_NotMounted;
+Export_Hint;მორგებულ ფორმატში გატანა
+Extensions;ჩვეულებრივ გამოყენებული გაფართოებები
+External_Media_NotMounted;გარე მეხსიერება მიუწვდომელია
 Family;გვარი
 Fax;ფაქსი
-Feature_AdvancedMode;
-Feature_FilesCompare;
-Feature_More;
-Feature_SelectView;
-Field;
+Feature_AdvancedMode;დამატებითი რეჟიმი
+Feature_FilesCompare;ფაილების შედარება
+Feature_More;მალე მეტი იქნება
+Feature_SelectView;ნაგულისხმევი ხედის არჩევა
+Field;ველი
 File size;ფაილის ზომა
 File;ფაილი
-File_Append;Append to the existing file (Warning : be careful to have the same parameters)
+File_Append;არსებულ ფაილში დამატება (გაფრთხილება : პარამეტრები იგივე უნდა იყოს)
 File_Created_Date;ფაილის შექმნის თარიღი
 File_Created_Date_Local;ფაილის შექმნის თარიღი (ლოკალური)
-File_Hint;Select a multimedia file to examine
+File_Hint;განხილვისთვის აირჩიეთ მულტიმედია ფაილი
 File_Modified_Date;ფაილის ბოლო მოდიფიკაციის თარიღი
-File_Modified_Date_Local;File last modification date (local)
-FileExtension;File extension
+File_Modified_Date_Local;ფაილის ბოლო მოდიფიკაციის თარიღი (ლოკალური)
+FileExtension;ფაილის გაფართოება
 FileName;ფაილის სახელი
-FileNameExtension;
+FileNameExtension;ფაილის სახელი და გაფართოება
 FileSize;ფაილის ზომა
-Fill with a Dummy movie;
-Fill with a realistic movie;
-FirstDisplay_Delay_Frames;
-FirstDisplay_Type;
-FirstFrameOfAction;
-FlatPanelTv;
-FlowID;
-Folder (R);ფოლდერ (R)
-Folder (R)_Hint;Select a folder to examine (with all folders recursively)
-Folder (Recursively);Folder (Recursively)
+Fill with a Dummy movie;საცდელი ფილმით შევსება
+Fill with a realistic movie;რეალისტური ფილმით შევსება
+FirstDisplay_Delay_Frames;კადრების რაოდენობა პირველ მოვლენამდე
+FirstDisplay_Type;პირველი მოვლენის ტიპი
+FirstFrameOfAction;მოქმედების პირველი კადრი
+FlatPanelTv;ბრტყელეკრანიანი ტელევიზორი
+FlowID;ნაკადის (Flow) ID
+Folder (R);ფოლდერი (R)
+Folder (R)_Hint;განხილვისთვის აირჩიეთ ფოლდერი (ყველა ქვეფოლდერთან ერთად)
+Folder (Recursively);ფოლდერი (რეკურსიულად)
 Folder;ფოლდერი
 Folder_Hint;განხილვისთვის აირჩიეთ ფოლდერი
 FolderName;ფოლდერის სახელი
-Forced;
+Forced;იძულებითი
 Format;ფორმატი
-Format_AdditionalFeatures;
-Format_Commercial;Commercial name
-Format_Commercial_IfAny;
-Format_Compression;
+Format_AdditionalFeatures;დამატებითი შესაძლებლობები
+Format_Commercial;კომერციული სახელი
+Format_Commercial_IfAny;კომერციული სახელი
+Format_Compression;შეკუმშვა
 Format_Description;ფორმატის აღწერა
 Format_Info;ფორმატის დეტალები
-Format_Level;
+Format_Level;ფორმატის დონე
 Format_Profile;ფორმატის პროფილი
 Format_Settings;ფორმატის პარამეტრები
 Format_Settings_BVOP;ფორმატის პარამეტრები, BVOP
 Format_Settings_CABAC;ფორმატის პარამეტრები, CABAC
-Format_Settings_Emphasis;Emphasis
+Format_Settings_Emphasis;ემფაზისი
 Format_Settings_Endianness;ფორმატის პარამეტრები, Endianness
 Format_Settings_Firm;ფორმატის პარამეტრები, Firm
 Format_Settings_Floor;ფორმატის პარამეტრები, Floor
@@ -569,50 +569,50 @@ Format_Settings_GOP;ფორმატის პარამეტრები, 
 Format_Settings_ITU;ფორმატის პარამეტრები, ITU
 Format_Settings_Law;ფორმატის პარამეტრები, Law
 Format_Settings_Matrix;ფორმატის პარამეტრები, Matrix
-Format_Settings_Matrix_Custom;Custom
-Format_Settings_Matrix_Default;Default
+Format_Settings_Matrix_Custom;მორგებული
+Format_Settings_Matrix_Default;ნაგულისხმევი
 Format_Settings_Mode;რეჟიმი
-Format_Settings_ModeExtension;Mode extension
+Format_Settings_ModeExtension;რეჟიმის გაფართოება
 Format_Settings_PacketBitStream;ფორმატის პარამეტრები, Packet bitstream
-Format_Settings_PictureStructure;
+Format_Settings_PictureStructure;ფორმატის პარამეტრები, გამოსახულების სტრუქტურა
 Format_Settings_PS;ფორმატის პარამეტრები, PS
 Format_Settings_Pulldown;ფორმატის პარამეტრები, Pulldown
 Format_Settings_QPel;ფორმატის პარამეტრები, QPel
 Format_Settings_RefFrames;ფორმატის პარამეტრები, RefFrames
 Format_Settings_SBR;ფორმატის პარამეტრები, SBR
 Format_Settings_Sign;ფორმატის პარამეტრები, Sign
-Format_Settings_SliceCount;
-Format_Settings_Wrapping;
-Format_Tier;
-Format_Url;ვებ-გვერდის ფორმატი
-Format_Version;ფორნატის ვერსია
-FormatDefinition;
-FpaManufacturer;
-FpaPass;
-FpaVersion;
-FrameCount;Frame count
-FrameCount_Source;
+Format_Settings_SliceCount;ფორმატის პარამეტრები, სლაისების რაოდენობა
+Format_Settings_Wrapping;ფორმატის პარამეტრები, შეფუთვის რეჟიმი
+Format_Tier;ფორმატის იარუსი
+Format_Url;ფორმატის ვებმისამართი
+Format_Version;ფორმატის ვერსია
+FormatDefinition;ფორმატის განსაზღვრება
+FpaManufacturer;FPA მწარმოებელი
+FpaPass;FPA გავლა
+FpaVersion;FPA ვერსია
+FrameCount;კადრების რაოდენობა
+FrameCount_Source;წყაროს კადრების რაოდენობა
 FrameRate;კადრების სიხშირე
-FrameRate_Den;
+FrameRate_Den;კადრების სიხშირის მნიშვნელი
 FrameRate_Maximum;კადრების სიხშირის მაქსიმუმი
 FrameRate_Minimum;კადრების სიხშირის მინიმუმი
 FrameRate_Mode;კადრების სიხშირის რეჟიმი
 FrameRate_Mode_CFR;მუდმივი
-FrameRate_Mode_VFR;Variable
-FrameRate_Nominal;კადრების სიხშირის ნომინალური
-FrameRate_Num;
+FrameRate_Mode_VFR;ცვლადი
+FrameRate_Nominal;კადრების ნომინალური სიხშირე
+FrameRate_Num;კადრების სიხშირის მრიცხველი
 FrameRate_Original;კადრების ორიგინალი სიხშირე
-FrameRate_Real;
-FullParsing;
-FullParsingTips;
-Gallery;
+FrameRate_Real;კადრების რეალური სიხშირე
+FullParsing;სრული ანალიზი
+FullParsingTips;უფრო სრული შედეგი (ნელი)
+Gallery;გალერეა
 General;მთავარი
-GeneralCompliance;
+GeneralCompliance;საერთო შესაბამისობა
 Genre;ჟანრი
 Genre_000;Blues
 Genre_001;Classic Rock
 Genre_002;Country
-Genre_003;Dance
+Genre_003;საცეკვაო
 Genre_004;Disco
 Genre_005;Funk
 Genre_006;Grunge
@@ -621,7 +621,7 @@ Genre_008;Jazz
 Genre_009;Metal
 Genre_010;New Age
 Genre_011;Oldies
-Genre_012;Other
+Genre_012;სხვა
 Genre_013;Pop
 Genre_014;R&B
 Genre_015;Rap
@@ -629,23 +629,23 @@ Genre_016;Reggae
 Genre_017;Rock
 Genre_018;Techno
 Genre_019;Industrial
-Genre_020;Alternative
+Genre_020;ალტერნატიული
 Genre_021;Ska
 Genre_022;Death Metal
 Genre_023;Pranks
-Genre_024;Soundtrack
+Genre_024;საუნდტრეკი
 Genre_025;Euro-Techno
 Genre_026;Ambient
 Genre_027;Trip-Hop
-Genre_028;Vocal
+Genre_028;ვოკალური
 Genre_029;Jazz+Funk
 Genre_030;Fusion
 Genre_031;Trance
-Genre_032;Classical
-Genre_033;Instrumental
+Genre_032;კლასიკური
+Genre_033;ინსტრუმენტული
 Genre_034;Acid
 Genre_035;House
-Genre_036;Game
+Genre_036;თამაში
 Genre_037;Sound Clip
 Genre_038;Gospel
 Genre_039;Noise
@@ -654,19 +654,19 @@ Genre_041;Bass
 Genre_042;Soul
 Genre_043;Punk
 Genre_044;Space
-Genre_045;Meditative
+Genre_045;მედიტაციური
 Genre_046;Instrumental Pop
 Genre_047;Instrumental Rock
-Genre_048;Ethnic
+Genre_048;ეთნიკური
 Genre_049;Gothic
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronic
+Genre_052;ელექტრონული
 Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
-Genre_057;Comedy
+Genre_057;კომედია
 Genre_058;Cult
 Genre_059;Gangsta
 Genre_060;Top 40
@@ -674,62 +674,62 @@ Genre_061;Christian Rap
 Genre_062;Pop/Funk
 Genre_063;Jungle
 Genre_064;Native American
-Genre_065;Cabaret
+Genre_065;კაბარე
 Genre_066;New Wave
 Genre_067;Psychadelic
 Genre_068;Rave
 Genre_069;Showtunes
-Genre_070;Trailer
+Genre_070;ტრეილერი
 Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid Jazz
-Genre_075;Polka
-Genre_076;Retro
-Genre_077;Musical
+Genre_075;პოლკა
+Genre_076;რეტრო
+Genre_077;მიუზიკლი
 Genre_078;Rock & Roll
 Genre_079;Hard Rock
 Genre_080;Folk
 Genre_081;Folk-Rock
-Genre_082;National Folk
+Genre_082;ეროვნული ფოლკლორი
 Genre_083;Swing
 Genre_084;Fast Fusion
 Genre_085;Bebob
-Genre_086;Latin
+Genre_086;ლათინური
 Genre_087;Revival
-Genre_088;Celtic
+Genre_088;კელტური
 Genre_089;Bluegrass
-Genre_090;Avantgarde
+Genre_090;ავანგარდი
 Genre_091;Gothic Rock
 Genre_092;Progressive Rock
 Genre_093;Psychedelic Rock
 Genre_094;Symphonic Rock
 Genre_095;Slow Rock
 Genre_096;Big Band
-Genre_097;Chorus
+Genre_097;გუნდი
 Genre_098;Easy Listening
-Genre_099;Acoustic
-Genre_100;Humour
-Genre_101;Speech
-Genre_102;Chanson
-Genre_103;Opera
-Genre_104;Chamber Music
-Genre_105;Sonata
-Genre_106;Symphony
+Genre_099;აკუსტიკური
+Genre_100;იუმორი
+Genre_101;მეტყველება
+Genre_102;შანსონი
+Genre_103;ოპერა
+Genre_104;კამერული მუსიკა
+Genre_105;სონატა
+Genre_106;სიმფონია
 Genre_107;Booty Bass
 Genre_108;Primus
 Genre_109;Porn Groove
-Genre_110;Satire
+Genre_110;სატირა
 Genre_111;Slow Jam
 Genre_112;Club
-Genre_113;Tango
-Genre_114;Samba
-Genre_115;Folklore
-Genre_116;Ballad
+Genre_113;ტანგო
+Genre_114;სამბა
+Genre_115;ფოლკლორი
+Genre_116;ბალადა
 Genre_117;Power Ballad
 Genre_118;Rhythmic Soul
 Genre_119;Freestyle
-Genre_120;Duet
+Genre_120;დუეტი
 Genre_121;Punk Rock
 Genre_122;Drum Solo
 Genre_123;A capella
@@ -751,15 +751,15 @@ Genre_138;Black Metal
 Genre_139;Crossover
 Genre_140;Contemporary Christian
 Genre_141;Christian Rock
-Genre_142;Merengue
-Genre_143;Salsa
+Genre_142;მერენგე
+Genre_143;სალსა
 Genre_144;Trash Metal
-Genre_145;Anime
+Genre_145;ანიმე
 Genre_146;JPop
 Genre_147;Synthpop
-Genre_148;
+Genre_148;აბსტრაქტული
 Genre_149;
-Genre_150;
+Genre_150;ბაროკო
 Genre_151;
 Genre_152;
 Genre_153;
@@ -767,11 +767,11 @@ Genre_154;
 Genre_155;
 Genre_156;
 Genre_157;
-Genre_158;
+Genre_158;ეკლექტიკა
 Genre_159;
 Genre_160;
 Genre_161;
-Genre_162;
+Genre_162;ექსპერიმენტული
 Genre_163;
 Genre_164;
 Genre_165;
@@ -790,767 +790,778 @@ Genre_177;
 Genre_178;
 Genre_179;
 Genre_180;
-Genre_181;
-Genre_182;
-Genre_183;
-Genre_184;
+Genre_181;მსოფლიო მუსიკა
+Genre_182;ნეოკლასიკა
+Genre_183;აუდიოწიგნი
+Genre_184;რადიოთეატრი
 Genre_185;
-Genre_186;
+Genre_186;პოდკასტი
 Genre_187;
 Genre_188;
 Genre_189;
 Genre_190;
 Genre_191;
-Go to WebSite;გადადით ვებ-გვერდძე
-Gop_OpenClosed;
-Gop_OpenClosed_Closed;
-Gop_OpenClosed_FirstFrame;
-Gop_OpenClosed_Open;
-Graph;
-Group;
-Grouping;
-GroupPreset;
-h; h
-HDR_Format;
+Geolocation_Permission_Title;გეოლოკაციის მონაცემებზე წვდომა
+Geolocation_Permission_Summary;მედია ფაილებიდან გეოლოკაციის მეტამონაცემების წასაკითხად საჭიროა ფოტოებსა და ვიდეოებზე წვდომის ნებართვა.
+Geolocation_Permission_Help;გეოლოკაციის მეტამონაცემების წაკითხვის ჩასართავად შემდეგ ეკრანზე შეასრულეთ ეს ნაბიჯები:\n\n1. გახსენით ნებართვები\n2. აირჩიეთ ფოტოები და ვიდეოები\n3. აირჩიეთ დაშვება.
+Go to WebSite;გადადით ვებ-გვერდზე
+Gop_OpenClosed;GOP, ღია/დახურული
+Gop_OpenClosed_Closed;დახურული
+Gop_OpenClosed_FirstFrame;GOP, პირველი კადრის ღია/დახურული
+Gop_OpenClosed_Open;ღია
+Graph;გრაფიკი
+Group;ჯგუფი
+Grouping;დაჯგუფება
+GroupPreset;ჯგუფის პრესეტი
+h; სთ
+HDR_Format;HDR ფორმატი
 Header file;ჰედერის ფაილის შექმნა
 Height;სიმაღლე
-Height_CleanAperture;
+Height_CleanAperture;სუფთა აპერტურის სიმაღლე
 Height_Original;ორიგინალი სიმაღლე
 Help;დახმარება
-HideOthers;
-Hint;Hint
-HomeTheaterAvr;
+HideOthers;დანარჩენების დამალვა
+Hint;მინიშნება
+HomeTheaterAvr;საშინაო კინოთეატრის AV რესივერი
 How many audio streams?;რამდენი აუდიო ნაკადია?
-How many chapters streams?;რამდენი პუნქტია?
-How many text streams?;რამდენი ტესტის ნაკადია?
+How many chapters streams?;რამდენი სექციების ნაკადია?
+How many text streams?;რამდენი ტექსტის ნაკადია?
 How many video streams?;რამდენი ვიდეოს ნაკადია?
 HTML;HTML
 ID;ID
-IdentClockStart;
-IFrameInterval;
+IdentClockStart;საიდენტიფიკაციო საათის დასაწყისი
+IFrameInterval;I-კადრების ინტერვალი
 Image stream(s);სურათის ნაკადი
 Image;სურათი
 Image_Codec_List;სურათის კოდეკები
-ImageCount;Count of image streams
-ImmersiveStereo;
+ImageCount;სურათის ნაკადების რაოდენობა
+ImmersiveStereo;იმერსიული სტერეო
 Info;ინფორმაცია
 Instruments;ინსტრუმენტები
-IntegratedLoudness;
-IntegratedLoudness_Level;
-IntegratedLoudness_Speech;
-InteractivityEnabled;
-Interlaced_BFF;Bottom Field First
-Interlaced_Interlaced;Interlaced
-Interlaced_PPF;Progressive
-Interlaced_Progressive;Progressive
-Interlaced_TFF;Top Field First
-Interlacement;Interlacement
-Interleave_Duration;Interleave, duration
-Interleave_Preload;Interleave, preload duration
-Interleave_VideoFrames;Interleave, duration
-Interleaved;Interleaved
-InternetMediaType;Internet media type
+IntegratedLoudness;ინტეგრირებული ხმამაღლობა
+IntegratedLoudness_Level;ინტეგრირებული ხმამაღლობა (დონის მიხედვით გეითირებული)
+IntegratedLoudness_Speech;ინტეგრირებული ხმამაღლობა (მეტყველების მიხედვით გეითირებული)
+InteractivityEnabled;ინტერაქტიულობა ჩართულია
+Interlaced_BFF;ჯერ ქვედა ველი
+Interlaced_Interlaced;ხაზგამოტოვებითი
+Interlaced_PPF;პროგრესული
+Interlaced_Progressive;პროგრესული
+Interlaced_TFF;ჯერ ზედა ველი
+Interlacement;ხაზგამოტოვება
+Interleave_Duration;მონაცვლეობა, ხანგრძლივობა
+Interleave_Preload;მონაცვლეობა, წინასწარი ჩატვირთვის ხანგრძლივობა
+Interleave_VideoFrames;მონაცვლეობა, ხანგრძლივობა (ვიდეო კადრებში)
+Interleaved;მონაცვლეობით
+InternetMediaType;ინტერნეტ მედიის ტიპი
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
-IsStreamable;
+IsStreamable;სტრიმინგისთვის ვარგისია
 Keywords;საკვანძო სიტყვები
 Known codecs;ცნობილი კოდეკები
 Known formats;ცნობილი ფორმატები
 Known parameters;ცნობილი პარამეტრები
-Label;Label
-Language;ინტერფეისის ენა
-Language_aa;Afar
-Language_ab;Abkhazian
-Language_ae;Avestan
-Language_af;Afrikaans
-Language_ak;Akan
-Language_am;Amharic
-Language_an;Aragonese
-Language_ar;Arabic
-Language_as;Assamese
-Language_av;Avaric
-Language_ay;Aymara
-Language_az;Azerbaijani
-Language_ba;Bashkir
-Language_be;Belarusian
-Language_bg;Bulgarian
-Language_bh;Bihari
-Language_bi;Bislama
-Language_bm;Bambara
-Language_bn;Bengali
-Language_bo;Tibetan
-Language_br;Breton
-Language_bs;Bosnian
-Language_ca;Catalan
-Language_ce;Chechen
-Language_ch;Chamorro
-Language_cmn;
-Language_co;Corsican
-Language_cr;Cree
-Language_cs;Czech
-Language_cu;Slave
-Language_cv;Chuvash
-Language_cy;Welsh
-Language_da;Danish
-Language_de;German
-Language_dv;Divehi
-Language_dz;Dzongkha
-Language_ee;Ewe
-Language_el;Greek
-Language_en;English
-Language_en-gb;English (Great Britain)
-Language_en-us;English (United States)
-Language_eo;Esperanto
-Language_es;Spanish
-Language_es-419;
-Language_et;Estonian
-Language_eu;Basque
-Language_fa;Persian
-Language_ff;Fulah
-Language_fi;Finnish
-Language_fil;
-Language_fj;Fijian
-Language_fo;Faroese
-Language_fr;French
-Language_fy;Frisian
-Language_ga;Irish
-Language_gd;Gaelic
-Language_gl;Galician
-Language_gn;Guarani
-Language_gu;Gujarati
-Language_gv;Manx
-Language_ha;Hausa
-Language_he;Hebrew
-Language_hi;Hindi
-Language_ho;Hiri Motu
-Language_hr;Croatian
-Language_ht;Haitian
-Language_hu;Hungarian
-Language_hy;Armenian
-Language_hy-az;
-Language_hz;Herero
-Language_ia;Auxiliary Language Association
-Language_id;Indonesian
-Language_ie;Interlingue
-Language_ig;Igbo
-Language_ii;Sichuan Yi
-Language_ik;Inupiaq
+Label;ლეიბლი
+Language;ენა
+Language_aa;აფარი
+Language_ab;აფხაზური
+Language_ae;ავესტური
+Language_af;აფრიკაანსი
+Language_ak;აკანი
+Language_am;ამჰარული
+Language_an;არაგონული
+Language_ar;არაბული
+Language_as;ასამური
+Language_av;ხუნძური
+Language_ay;აიმარა
+Language_az;აზერბაიჯანული
+Language_ba;ბაშკირული
+Language_be;ბელორუსული
+Language_bg;ბულგარული
+Language_bh;ბიჰარი
+Language_bi;ბისლამა
+Language_bm;ბამბარა
+Language_bn;ბენგალური
+Language_bo;ტიბეტური
+Language_br;ბრეტონული
+Language_bs;ბოსნიური
+Language_ca;კატალანური
+Language_ce;ჩეჩნური
+Language_ch;ჩამორო
+Language_cmn;მანდარინი
+Language_co;კორსიკული
+Language_cr;კრი
+Language_cs;ჩეხური
+Language_cu;საეკლესიო სლავური
+Language_cv;ჩუვაშური
+Language_cy;უელსური
+Language_da;დანიური
+Language_de;გერმანული
+Language_dv;დივეჰი
+Language_dz;ძონგკხა
+Language_ee;ევე
+Language_el;ბერძნული
+Language_en;ინგლისური
+Language_en-gb;ინგლისური (დიდი ბრიტანეთი)
+Language_en-us;ინგლისური (აშშ)
+Language_eo;ესპერანტო
+Language_es;ესპანური
+Language_es-419;ესპანური (ლათინური ამერიკა)
+Language_et;ესტონური
+Language_eu;ბასკური
+Language_fa;სპარსული
+Language_ff;ფულა
+Language_fi;ფინური
+Language_fil;ფილიპინური
+Language_fj;ფიჯიური
+Language_fo;ფარერული
+Language_fr;ფრანგული
+Language_fy;ფრიზიული
+Language_ga;ირლანდიური
+Language_gd;გელური
+Language_gl;გალისიური
+Language_gn;გუარანი
+Language_gu;გუჯარათი
+Language_gv;მენური
+Language_ha;ჰაუსა
+Language_he;ებრაული
+Language_hi;ჰინდი
+Language_ho;ჰირი-მოტუ
+Language_hr;ხორვატული
+Language_ht;ჰაიტიური
+Language_hu;უნგრული
+Language_hy;სომხური
+Language_hy-az;სომხური (აზერბაიჯანი)
+Language_hz;ჰერერო
+Language_ia;ინტერლინგუა
+Language_id;ინდონეზიური
+Language_ie;ინტერლინგვე
+Language_ig;იგბო
+Language_ii;სიჩუანის ი
+Language_ik;ინუპიაკი
 Language_Info;ინფორმაცია ენაზე
-Language_io;Ido
-Language_is;Icelandic
-Language_it;Italian
-Language_iu;Inuktitut
-Language_ja;Japanese
-Language_jv;Javanese
-Language_ka;Georgian
-Language_kg;Kongo
-Language_ki;Kikuyu
-Language_kj;Kuanyama
-Language_kk;Kazakh
-Language_kl;Kalaallisut
-Language_km;Khmer
-Language_kn;Kannada
-Language_ko;Korean
-Language_kr;Kanuri
-Language_ks;Kashmiri
-Language_ku;Kurdish
-Language_kv;Komi
-Language_kw;Cornish
-Language_ky;Kirghiz
-Language_la;Latin
-Language_lb;Luxembourgish
-Language_lg;Ganda
-Language_li;Limburgish
-Language_ln;Lingala
-Language_lo;Lao
-Language_lt;Lithuanian
-Language_lu;Luba-Katanga
-Language_lv;Latvian
-Language_mg;Malagasy
-Language_mh;Marshallese
-Language_mi;Maori
-Language_mis;
-Language_mk;Macedonian
-Language_ml;Malayalam
-Language_mn;Mongolian
-Language_mn-cn;
-Language_mo;Moldavian
+Language_io;იდო
+Language_is;ისლანდიური
+Language_it;იტალიური
+Language_iu;ინუკტიტუტი
+Language_ja;იაპონური
+Language_jv;იავური
+Language_ka;ქართული
+Language_kg;კონგო
+Language_ki;კიკუიუ
+Language_kj;კუნიამა
+Language_kk;ყაზახური
+Language_kl;გრენლანდიური
+Language_km;ქმერული
+Language_kn;კანადა
+Language_ko;კორეული
+Language_kr;კანური
+Language_ks;ქაშმირული
+Language_ku;ქურთული
+Language_kv;კომი
+Language_kw;კორნული
+Language_ky;ყირგიზული
+Language_la;ლათინური
+Language_lb;ლუქსემბურგული
+Language_lg;განდა
+Language_li;ლიმბურგული
+Language_ln;ლინგალა
+Language_lo;ლაოსური
+Language_lt;ლიეტუვური
+Language_lu;ლუბა-კატანგა
+Language_lv;ლატვიური
+Language_mg;მალაგასიური
+Language_mh;მარშალური
+Language_mi;მაორი
+Language_mis;კოდის გარეშე ენები
+Language_mk;მაკედონური
+Language_ml;მალაიალამური
+Language_mn;მონღოლური
+Language_mn-cn;მონღოლური (ჩინეთი)
+Language_mo;მოლდავური
 Language_More;მეტი ინფორმაცია ენებზე
-Language_mr;Marathi
-Language_ms;Malay
-Language_ms-bn;
-Language_mt;Maltese
-Language_mul;Multiple languages
-Language_my;Burmese
-Language_na;Nauru
-Language_nb;Norwegian Bokmal
-Language_nd;Ndebele
-Language_ne;Nepali
-Language_ng;Ndonga
-Language_nl;Dutch
-Language_nl-be;
-Language_nn;Norwegian Nynorsk
-Language_no;Norwegian
-Language_nr;Ndebele
-Language_nv;Navaho
-Language_ny;Nyanja
-Language_oc;Occitan
-Language_oj;Ojibwa
-Language_om;Oromo
-Language_or;Oriya
-Language_os;Ossetic
-Language_pa;Panjabi
-Language_pi;Pali
-Language_pl;Polish
-Language_ps;Pushto
-Language_pt;Portuguese
-Language_pt-br;Portuguese (Brazil)
-Language_qu;Quechua
-Language_rm;Raeto-Romance
-Language_rn;Rundi
-Language_ro;Romanian
-Language_ru;Russian
-Language_rw;Kinyarwanda
-Language_sa;Sanskrit
-Language_sc;Sardinian
-Language_sd;Sindhi
-Language_se;Northern Sami
-Language_sg;Sango
-Language_si;Sinhala
-Language_sk;Slovak
-Language_sl;Slovenian
-Language_sm;Samoan
-Language_smi;
-Language_sn;Shona
-Language_so;Somali
-Language_sq;Albanian
-Language_sr;Serbian
-Language_ss;Swati
-Language_st;Sotho
-Language_su;Sundanese
-Language_sv;Swedish
-Language_sw;Swahili
-Language_ta;Tamil
-Language_te;Telugu
-Language_tg;Tajik
-Language_th;Thai
-Language_ti;Tigrinya
-Language_tk;Turkmen
-Language_tl;Tagalog
-Language_tn;Tswana
-Language_to;Tonga
-Language_tr;Turkish
-Language_ts;Tsonga
-Language_tt;Tatar
-Language_tw;Twi
-Language_ty;Tahitian
-Language_ug;Uighur
-Language_uk;Ukrainian
-Language_und;
-Language_ur;Urdu
-Language_uz;Uzbek
-Language_ve;Venda
-Language_vi;Vietnamese
-Language_vo;Volapuk
-Language_wa;Walloon
-Language_wo;Wolof
-Language_xh;Xhosa
-Language_yi;Yiddish
-Language_yo;Yoruba
-Language_yue;
-Language_za;Zhuang
-Language_zh;Chinese
-Language_zh-cmn;
-Language_zh-CN;
-Language_zh-cn;Chinese (China)
-Language_zh-Hans;
-Language_zh-Hant;
-Language_zh-TW;
-Language_zh-tw;Chinese (Taiwan)
-Language_zh-yue;
-Language_zu;Zulu
-Language_zxx;
-LanguageChanges;
-Languages;
-LawRating;Law rating
+Language_mr;მარათჰი
+Language_ms;მალაიური
+Language_ms-bn;მალაიური (ბრუნეი)
+Language_mt;მალტური
+Language_mul;რამდენიმე ენა
+Language_my;ბირმული
+Language_na;ნაურუ
+Language_nb;ნორვეგიული ბუკმოლი
+Language_nd;ჩრდილოეთ ნდებელე
+Language_ne;ნეპალური
+Language_ng;ნდონგა
+Language_nl;ნიდერლანდური
+Language_nl-be;ფლამანდიური
+Language_nn;ნორვეგიული ნიუნორსკი
+Language_no;ნორვეგიული
+Language_nr;სამხრეთ ნდებელე
+Language_nv;ნავახო
+Language_ny;ნიანჯა
+Language_oc;ოქსიტანური
+Language_oj;ოჯიბვე
+Language_om;ორომო
+Language_or;ორია
+Language_os;ოსური
+Language_pa;პენჯაბური
+Language_pi;პალი
+Language_pl;პოლონური
+Language_ps;პუშტუ
+Language_pt;პორტუგალიური
+Language_pt-br;პორტუგალიური (ბრაზილია)
+Language_qu;კეჩუა
+Language_rm;რეტორომანული
+Language_rn;რუნდი
+Language_ro;რუმინული
+Language_ru;რუსული
+Language_rw;კინიარუანდა
+Language_sa;სანსკრიტი
+Language_sc;სარდინიული
+Language_sd;სინდჰური
+Language_se;ჩრდილოეთ საამური
+Language_sg;სანგო
+Language_si;სინჰალური
+Language_sk;სლოვაკური
+Language_sl;სლოვენური
+Language_sm;სამოური
+Language_smi;საამური
+Language_sn;შონა
+Language_so;სომალიური
+Language_sq;ალბანური
+Language_sr;სერბული
+Language_ss;სვატი
+Language_st;სოთო
+Language_su;სუნდური
+Language_sv;შვედური
+Language_sw;სუაჰილი
+Language_ta;ტამილური
+Language_te;ტელუგუ
+Language_tg;ტაჯიკური
+Language_th;ტაილანდური
+Language_ti;ტიგრინია
+Language_tk;თურქმენული
+Language_tl;ტაგალური
+Language_tn;ტსვანა
+Language_to;ტონგანური
+Language_tr;თურქული
+Language_ts;ტსონგა
+Language_tt;თათრული
+Language_tw;თუი
+Language_ty;ტაიტური
+Language_ug;უიღურული
+Language_uk;უკრაინული
+Language_und;განუსაზღვრელი
+Language_ur;ურდუ
+Language_uz;უზბეკური
+Language_ve;ვენდა
+Language_vi;ვიეტნამური
+Language_vo;ვოლაპუკი
+Language_wa;ვალონური
+Language_wo;ვოლოფური
+Language_xh;ქჰოსა
+Language_yi;იდიში
+Language_yo;იორუბა
+Language_yue;კანტონური
+Language_za;ჟუანი
+Language_zh;ჩინური
+Language_zh-cmn;მანდარინი
+Language_zh-CN;ჩინური (ჩინეთი)
+Language_zh-cn;ჩინური (ჩინეთი)
+Language_zh-Hans;ჩინური (გამარტივებული)
+Language_zh-Hant;ჩინური (ტრადიციული)
+Language_zh-TW;ჩინური (ტაივანი)
+Language_zh-tw;ჩინური (ტაივანი)
+Language_zh-yue;კანტონური
+Language_zu;ზულუ
+Language_zxx;ლინგვისტური შიგთავსი არ არის ან არ გამოიყენება
+LanguageChanges;ცვლილებები ძალაში შევა აპლიკაციის ხელახლა გაშვების შემდეგ
+Languages;ენები
+LawRating;ასაკობრივი რეიტინგი
 LCCN;LCCN
-LegacyStreamDisplay;
-LfeAttenuationKnown;
-LfeMixGain;
-lfeon;
-Library;Muxing library
-Lifetime_Subscribe_Button;
-Lightness;Lightness
-Lines_Count;
-Lines_MaxCountPerEvent;
-LineUpStart;
-LinkedTo_Bed_Pos;
-LinkedTo_ChannelFormat_Pos;
-LinkedTo_ComplementaryObject_Pos;
-LinkedTo_Content_Pos;
-LinkedTo_Group_Pos;
-LinkedTo_Object_Pos;
-LinkedTo_PackFormat_Pos;
-LinkedTo_SignalGroup_Pos;
-LinkedTo_StreamFormat_Pos;
-LinkedTo_Substream_Pos;
-LinkedTo_TrackFormat_Pos;
-LinkedTo_TrackUID_Pos;
+LegacyStreamDisplay;უკუთავსებადობის ინფორმაციის ჩვენება HD/HE აუდიო და 3D/HDR ვიდეო ნაკადებისთვის
+LfeAttenuationKnown;LFE-ის შესუსტება ცნობილია
+LfeMixGain;LFE მიქსის გაძლიერება
+lfeon;LFE ჩართულია
+Library;მულტიპლექსირების ბიბლიოთეკა
+Lifetime_Subscribe_Button;უვადო გამოწერა %PRICE%-ად
+Lightness;სინათლე
+Lines_Count;ხაზების რაოდენობა
+Lines_MaxCountPerEvent;ხაზების მაქსიმალური რაოდენობა ერთ მოვლენაში
+LineUpStart;საკალიბრო სიგნალის დასაწყისი
+LinkedTo_Bed_Pos;Bed-ების №
+LinkedTo_ChannelFormat_Pos;არხის ფორმატების №
+LinkedTo_ComplementaryObject_Pos;დამატებითი ობიექტების №
+LinkedTo_Content_Pos;კონტენტების №
+LinkedTo_Group_Pos;ჯგუფების №
+LinkedTo_Object_Pos;ობიექტების №
+LinkedTo_PackFormat_Pos;პაკეტის ფორმატების №
+LinkedTo_SignalGroup_Pos;სიგნალების ჯგუფების №
+LinkedTo_StreamFormat_Pos;ნაკადის ფორმატების №
+LinkedTo_Substream_Pos;ქვენაკადების №
+LinkedTo_TrackFormat_Pos;ტრეკის ფორმატების №
+LinkedTo_TrackUID_Pos;ტრეკის UID-ების №
 List;სია
-LongTermLoudness;
-LoRoCenterMixGain;
-LoRoSurroundMixGain;
-Loudness_Anchor;
-Loudness_Anchor_Album;
-Loudness_Count;
-Loudness_Count_Album;
-Loudness_MaximumMomentary;
-Loudness_MaximumMomentary_Album;
-Loudness_MaximumOfRange;
-Loudness_MaximumOfRange_Album;
-Loudness_MaximumShortTerm;
-Loudness_MaximumShortTerm_Album;
-Loudness_ProductionMixingLevel;
-Loudness_ProductionMixingLevel_Album;
-Loudness_Program;
-Loudness_Program_Album;
-Loudness_Range;
-Loudness_Range_Album;
-Loudness_RoomType;
-Loudness_RoomType_Album;
-LtRtCenterMixGain;
-LtRtSurroundMixGain;
-Lyricist;Lyricist
-Lyrics;Lyrics
-MacCreatedBy;
-Mastered_Date;Mastered date
-MasteredBy;Mastered by
-MasteringDisplay_ColorPrimaries;
-MasteringDisplay_Luminance;
-Matrix_Channel(s);
-Matrix_ChannelPositions;
-matrix_coefficients;Matrix coefficients
-matrix_coefficients_Source;
-Matrix_Format;
-MaxCLL;
-MaxFALL;
-MaxGain;
-MaximumMomentaryLoudness;
-MaxTruePeak;
+LongTermLoudness;გრძელვადიანი ხმამაღლობა
+LoRoCenterMixGain;LoRo ცენტრის მიქსის გაძლიერება
+LoRoSurroundMixGain;LoRo სერაუნდის მიქსის გაძლიერება
+Loudness_Anchor;საყრდენი ხმამაღლობა
+Loudness_Anchor_Album;საყრდენი ხმამაღლობა (ალბომი)
+Loudness_Count;ხმამაღლობის ინფორმაციის რაოდენობა
+Loudness_Count_Album;ხმამაღლობის ინფორმაციის რაოდენობა (ალბომი)
+Loudness_MaximumMomentary;მაქსიმალური მომენტალური ხმამაღლობა
+Loudness_MaximumMomentary_Album;მაქსიმალური მომენტალური ხმამაღლობა (ალბომი)
+Loudness_MaximumOfRange;დიაპაზონის მაქსიმუმი
+Loudness_MaximumOfRange_Album;დიაპაზონის მაქსიმუმი (ალბომი)
+Loudness_MaximumShortTerm;მაქსიმალური მოკლევადიანი ხმამაღლობა
+Loudness_MaximumShortTerm_Album;მაქსიმალური მოკლევადიანი ხმამაღლობა (ალბომი)
+Loudness_ProductionMixingLevel;წარმოების მიქსის დონე
+Loudness_ProductionMixingLevel_Album;წარმოების მიქსის დონე (ალბომი)
+Loudness_Program;პროგრამის ხმამაღლობა
+Loudness_Program_Album;პროგრამის ხმამაღლობა (ალბომი)
+Loudness_Range;ხმამაღლობის დიაპაზონი
+Loudness_Range_Album;ხმამაღლობის დიაპაზონი (ალბომი)
+Loudness_RoomType;საწარმოო ოთახის ტიპი
+Loudness_RoomType_Album;საწარმოო ოთახის ტიპი (ალბომი)
+LtRtCenterMixGain;LtRt ცენტრის მიქსის გაძლიერება
+LtRtSurroundMixGain;LtRt სერაუნდის მიქსის გაძლიერება
+Lyricist;ტექსტის ავტორი
+Lyrics;სიმღერის ტექსტი
+MacCreatedBy;გრაფიკული ინტერფეისის ავტორი: Max Pozdeev
+Mastered_Date;მასტერინგის თარიღი
+MasteredBy;მასტერინგის ავტორი
+MasteringDisplay_ColorPrimaries;მასტერინგის დისპლეის ძირითადი ფერები
+MasteringDisplay_Luminance;მასტერინგის დისპლეის სიკაშკაშე
+Matrix_Channel(s);მატრიცული კოდირება, არხი(ები)
+Matrix_ChannelPositions;მატრიცული კოდირება, არხების პოზიციები
+matrix_coefficients;მატრიცის კოეფიციენტები
+matrix_coefficients_Source;მატრიცის კოეფიციენტები (წყარო)
+Matrix_Format;მატრიცული კოდირება, ფორმატი
+MaxCLL;კონტენტის სინათლის მაქსიმალური დონე
+MaxFALL;კადრის სინათლის მაქსიმალური საშუალო დონე
+MaxGain;მაქსიმალური გაძლიერება
+MaximumMomentaryLoudness;მაქსიმალური მომენტალური ხმამაღლობა
+MaxTruePeak;მაქსიმალური ჭეშმარიტი პიკი
 MD5;
-MD5_Unencoded;
-MediaInfo_About;Supply very detailled information\r\nabout a multimedia file:\r\nMatroska, OGG (including OGM)\r\nMPEG1 (including VCD)\r\nMPEG2 (including DVD and SVCD)\r\nMPEG4 (including Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (including WMV, WMA)\r\nMicrosoft RIFF (including AVI, WAV)\r\nSound-only formats (AC3, DTS, AAC, AU, AIFF...)
-MediaInfo_About_About;
-MediaInfo_WebSite;
-Menu stream(s);ნაკადების მენიუ
+MD5_Unencoded;არაენკოდირებული კონტენტის MD5
+MediaInfo_About;MediaInfo უზრუნველყოფს მარტივ წვდომას ვიდეო და აუდიო ფაილების ტექნიკურ და თეგების ინფორმაციაზე.\r\nMac App Store-ის გრაფიკული ინტერფეისის გარდა, ეს არის ღია კოდის პროგრამა, რაც ნიშნავს, რომ ის უფასოა მომხმარებლისთვის, ხოლო დეველოპერებს აქვთ პროგრამის შესწავლის, გაუმჯობესებისა და გავრცელების თავისუფლება (BSD ლიცენზია)
+MediaInfo_About_About;MediaInfo v%MI_VERSION%, იყენებს MediaInfoLib v%MIL_VERSION%
+MediaInfo_WebSite;MediaInfo-ს ვებ-გვერდი
+Menu stream(s);მენიუს ნაკადები
 Menu;მენიუ
-Menu_Codec_List;კოდეკების მენიუ
+Menu_Codec_List;მენიუს კოდეკები
 Menu_Hint;უფრო მეტი შესაძლებლობები
 Menu_No;არ არის მენიუ
-MenuCount;ნაკადების მენიუს რაოდენობა
+MenuCount;მენიუს ნაკადების რაოდენობა
 MenuID;მენიუს ID
-Metadata_Format;
-Metadata_Format_Type;
-Metadata_MuxingMode;
-Minimize;
-MixType;
-mn;მნ
+Metadata_Format;მეტამონაცემების ფორმატი
+Metadata_Format_Type;მეტამონაცემების კადრის ტიპი
+Metadata_MuxingMode;მეტამონაცემების მულტიპლექსირების რეჟიმი
+Minimize;ჩაკეცვა
+MixType;მიქსის ტიპი
+mn; წთ
 Mood;ხასიათი
 More;მეტი
 Movie;ფილმის სახელი
-ms;ms
+ms; მწმ
 MSDI;MSDI
-MultipleStream;
-MultiView_Count;
+MultipleStream;მრავალნაკადიანი
+MultiView_Count;ხედების რაოდენობა
 MusicBy;კომპოზიტორი
-MuxingMode;Muxing mode
-MuxingMode_MoreInfo;Muxing mode, more info
-MuxingMode_PackedBitstream;Packed bitstream
+MuxingMode;მულტიპლექსირების რეჟიმი
+MuxingMode_MoreInfo;მულტიპლექსირების რეჟიმი, მეტი ინფორმაცია
+MuxingMode_PackedBitstream;შეფუთული ბიტური ნაკადი
 Name;სახელი
-Nationality;Nationality
-NetworkName;Network name
-New;ახალიმოითხოვსინტერნეტს
-Newest version;ჩეამოწმე განახლება ( )
+Nationality;ეროვნება
+NetworkName;ქსელის სახელი
+New;ახალი
+Newest version;ახალი ვერსიების შემოწმება (მოითხოვს ინტერნეტს)
 NewVersion_Menu;პროგრამის ახალი ვერსია ხელმისაწვდომია
 NewVersion_Question_Content;ახალი ვერსია(v%Version%) უკვე ხელმისაწვდომია, გადმოწერა გსურს?
 NewVersion_Question_Title;პროგრამის ახალი ვერსია გამოვიდა!
 No;არა
 Not yet;ჯერ არა
-NumberOfChannelFormats;
-NumberOfContents;
-NumberOfDynamicObjects;
-NumberOfElementaryStreams;
-NumberOfObjects;
-NumberOfPackFormats;
-NumberOfPresentations;
-NumberOfProgrammes;
-NumberOfStreamFormats;
-NumberOfSubstreams;
-NumberOfTrackFormats;
-NumberOfTrackUIDs;
+NumberOfChannelFormats;არხის ფორმატების რაოდენობა
+NumberOfContents;კონტენტების რაოდენობა
+NumberOfDynamicObjects;დინამიკური ობიექტების რაოდენობა
+NumberOfElementaryStreams;ელემენტარული ნაკადების რაოდენობა
+NumberOfObjects;ობიექტების რაოდენობა
+NumberOfPackFormats;პაკეტის ფორმატების რაოდენობა
+NumberOfPresentations;პრეზენტაციების რაოდენობა
+NumberOfProgrammes;პროგრამების რაოდენობა
+NumberOfStreamFormats;ნაკადის ფორმატების რაოდენობა
+NumberOfSubstreams;ქვენაკადების რაოდენობა
+NumberOfTrackFormats;ტრეკის ფორმატების რაოდენობა
+NumberOfTrackUIDs;ტრეკის UID-ების რაოდენობა
 NumColors;ფერების რიცხვი
-Object;
-ObjectCount;
+Object;ობიექტი
+ObjectCount;ობიექტების რაოდენობა
 OK;კარგი
-One output file per input file;One output file per input file
-OnlyDiffer;
-OnlyIdentical;
+One output file per input file;თითო გამავალი ფაილი თითო შემავალ ფაილზე
+OnlyDiffer;მხოლოდ განსხვავებული ველები
+OnlyIdentical;მხოლოდ იდენტური ველები
 Open;გახსნა
-OpenCaptionsLanguage;
-OpenCaptionsPresent;
-OpenCaptionsType;
-OpenFile;
-OpenFileError;
-OpenRecent;
+OpenCaptionsLanguage;ღია სუბტიტრების ენა
+OpenCaptionsPresent;ღია სუბტიტრები არსებობს
+OpenCaptionsType;ღია სუბტიტრების ტიპი
+OpenFile;ფაილ(ებ)ის გახსნა: %INDEX% / %COUNT% ...
+OpenFileError;%FILE% ვერ გაიხსნა
+OpenRecent;ბოლოს გახსნილები
 Options;ოპციები
 Options_Hint;პარამეტრები
 Original;ორიგინალი
-OriginalNetworkName;Original network name
-OriginalSourceForm;Original source form
-OriginalSourceMedium;Original source medium
-OriginalSourceMedium_ID;
-Originator;
+OriginalNetworkName;ქსელის ორიგინალი სახელი
+OriginalSourceForm;ორიგინალი წყაროს ფორმა
+OriginalSourceMedium;ორიგინალი წყაროს მატარებელი
+OriginalSourceMedium_ID;ID ორიგინალი წყაროს მატარებელში
+Originator;შემქმნელი
 Other;სხვა
-OtherIdentifier;
-OtherIdentifierType;
-OtherViews;
+OtherIdentifier;სხვა იდენტიფიკატორი
+OtherIdentifierType;სხვა იდენტიფიკატორის ტიპი
+OtherViews;სხვა ხედები
 Output format;გამავალის ფორმატი
 Output;გამავალი
 OverallBitRate;საერთო ბიტ რეიტი
-OverallBitRate_Maximum;მაქსიმალური ბიტ რეიტის მთლიანობა 
+OverallBitRate_Maximum;მაქსიმალური ბიტ რეიტის მთლიანობა
 OverallBitRate_Minimum;მინიმალური ბიტ რეიტის მთლიანობა
 OverallBitRate_Mode;ბიტ რეიტის რეჟიმი მთლიანობაში
-OverallBitRate_Nominal;Nominal Overall bit rate
-OverallBitRate_Precision_Max;
-OverallBitRate_Precision_Min;
-PackageName;
-PackFormat;
+OverallBitRate_Nominal;ნომინალური საერთო ბიტ რეიტი
+OverallBitRate_Precision_Max;საერთო ბიტ რეიტის მაქსიმალური სიზუსტე
+OverallBitRate_Precision_Min;საერთო ბიტ რეიტის მინიმალური სიზუსტე
+PackageName;პაკეტის სახელი
+PackFormat;პაკეტის ფორმატი
 Part;ნაწილი
 Part_Count;სულ ჯამში
-PartialParsing;
-PartNumber;
-PartTotal;
-Performer;Performer
+PartialParsing;ნაწილობრივი ანალიზი
+PartNumber;ნაწილის ნომერი
+PartTotal;ნაწილების რაოდენობა
+Performer;შემსრულებელი
 Period;პერიოდი
-Phase90FilterInfo;
-Phase90FilterInfo2ch;
+Phase90FilterInfo;90° ფაზის ფილტრის ინფორმაცია
+Phase90FilterInfo2ch;90° ფაზის ფილტრის ინფორმაცია, 2 არხი
 Phone;ტელეფონი
-PictureRatio;
+PictureRatio;გამოსახულების თანაფარდობა
 PixelAspectRatio;პიქსელის ასპექტ რატიო
-PixelAspectRatio_CleanAperture;
+PixelAspectRatio_CleanAperture;პიქსელის ასპექტ რატიო, სუფთა აპერტურა
 PixelAspectRatio_Original;პიქსელის ორიგინალი ასპექტ რატიო
-PlayCounter;PlayCounter
-Played_Count;Times played
+PlayCounter;დაკვრების მთვლელი
+Played_Count;დაკვრების რაოდენობა
 Played_First_Date;პირველად ჩართული
 Played_Last_Date;ბოლოს ჩართული
 PlayTime;ხანგრძლივობა
-PodcastCategory;
-PortableHeadphones;
-PortableSpeakers;
-Position;Position
-Position_Cartesian;
-Position_Polar;
+PodcastCategory;პოდკასტის კატეგორია
+PortableHeadphones;პორტატული ყურსასმენები
+PortableSpeakers;პორტატული დინამიკები
+Position;პოზიცია
+Position_Cartesian;პოზიცია (დეკარტული)
+Position_Polar;პოზიცია (პოლარული)
 Position_Total;ჯამში
 Preferences;პარამეტრები
-PreferredDownmix;
-Premium;
-Premium_Feature;
-Premium_Summary;
-PreselectionLabel;
-Presentation;
-PresentationConfig;
-PresentationConfig_ContentClassifier;
-PresentationID;
-PresentationLevel;
-PreviousDownmixType5ch;
-PreviousMixType2ch;
-PrimaryAudioLanguage;
+PreferredDownmix;სასურველი დაუნმიქსი
+Premium;პრემიუმ
+Premium_Feature;MediaInfo-ს პრემიუმ ფუნქცია
+Premium_Summary;პრემიუმ გამომწერების ფუნქციები
+PreselectionLabel;წინასწარი არჩევანის წარწერა
+Presentation;პრეზენტაცია
+PresentationConfig;პრეზენტაციის კონფიგურაცია
+PresentationConfig_ContentClassifier;პრეზენტაციის კონფიგურაცია კონტენტის კლასიფიკატორებიდან
+PresentationID;პრეზენტაციის ID
+PresentationLevel;პრეზენტაციის დონე
+PreviousDownmixType5ch;წინა დაუნმიქსის ტიპი, 5 არხი
+PreviousMixType2ch;წინა მიქსის ტიპი, 2 არხი
+PrimaryAudioLanguage;აუდიოს ძირითადი ენა
 Producer;პროდუსერი
-ProductionDesigner;პროდუქცის დიზაინერი
-ProductionNumber;
+ProductionDesigner;პროდუქციის დიზაინერი
+ProductionNumber;წარმოების ნომერი
 ProductionStudio;პროდუქციის სტუდიო
-ProductPlacement;
-Program name;
-Programme;
-ProgrammeHasText;
-ProgrammeTextLanguage;
-ProgrammeTitle;
+ProductPlacement;პროდუქტის განთავსება
+Program name;პროგრამის სახელი
+Programme;პროგრამა
+ProgrammeHasText;პროგრამა შეიცავს ტექსტს
+ProgrammeTextLanguage;პროგრამის ტექსტის ენა
+ProgrammeTitle;პროგრამის სათაური
 Publisher;გამომცემელი
-Purchased_Date;
-PurchaseInformation;
-Quote character;Quote character
+Purchased_Date;შეძენის თარიღი
+PurchaseInformation;ინფორმაცია აპლიკაციის შიდა შენაძენის შესახებ
+Quote character;ბრჭყალის სიმბოლო
 RadioStation;რადიო სადგური
 Rating;რეიტინგი
-RealtimeLoudnessCorrected;
+RealtimeLoudnessCorrected;ხმამაღლობა კორექტირებულია რეალურ დროში
 Recorded_Date;ჩაწერის თარიღი
 Recorded_Location;ჩაწერის ადგილი
-Reel;
+Reel;რული
 Released_Date;გამოშვების თარიღი
 RemixedBy;რემიქსის ავტორი
-RenderMode;
-Renew;
+RenderMode;რენდერინგის რეჟიმი
+Renew;განახლება
 ReplayGain_Gain;Replay gain
-ReplayGain_Peak;Replay gain peak
-Report;
-ReportBy;
-Resolution;გაფართოება
-RestoreLifetimeSubscription;
-Retry;
-s;s
-Sampled_Height;
-Sampled_Width;
-SamplePeakLevel;
-SamplePeakLevel_Album;
-SamplesPerFrame;
+ReplayGain_Peak;Replay gain-ის პიკი
+Report;ანგარიში
+ReportBy;შეტყობინების ავტორი
+ReportFontSize;ანგარიშების შრიფტის ზომა:
+ReportFontSize_ExtraLarge;ზედმეტად დიდი
+ReportFontSize_ExtraSmall;ზედმეტად პატარა
+ReportFontSize_Large;დიდი
+ReportFontSize_Normal;ჩვეულებრივი
+ReportFontSize_Small;პატარა
+ReportFontSize_VeryLarge;ძალიან დიდი
+ReportFont_VerySmall;ძალიან პატარა
+Resolution;გარჩევადობა
+RestoreLifetimeSubscription;უვადო გამოწერის აღდგენა
+Retry;ხელახლა ცდა
+s; წმ
+Sampled_Height;დისკრეტიზებული სიმაღლე
+Sampled_Width;დისკრეტიზებული სიგანე
+SamplePeakLevel;ნიმუშის პიკური დონე
+SamplePeakLevel_Album;ნიმუშის პიკური დონე (ალბომი)
+SamplesPerFrame;ნიმუშები კადრში
 SamplingCount;ნიმუშების რაოდენობა
-SamplingCount_Source;
-SamplingRate;Sampling rate
+SamplingCount_Source;წყაროს ნიმუშების რაოდენობა
+SamplingRate;დისკრეტიზაციის სიხშირე
 Save;დამახსოვრება
-ScanOrder;Scan order
-ScanOrder_Original;
-ScanOrder_Stored;
-ScanOrder_StoredDisplayedInverted;
-ScanOrder_StoreMethod;
+ScanOrder;სკანირების რიგი
+ScanOrder_Original;სკანირების ორიგინალი რიგი
+ScanOrder_Stored;სკანირების შენახული რიგი
+ScanOrder_StoredDisplayedInverted;სკანირების რიგი, შენახვის/ჩვენების რიგი შებრუნებულია
+ScanOrder_StoreMethod;სკანირების რიგი, შენახვის მეთოდი
 ScanType;სკანირების ტიპი
-ScanType_Original;
-ScanType_StoreMethod;
-ScreenplayBy;Screenplay by
-ScreenToCenter;
-ScreenToFront;
+ScanType_Original;სკანირების ორიგინალი ტიპი
+ScanType_StoreMethod;სკანირების ტიპი, შენახვის მეთოდი
+ScreenplayBy;სცენარის ავტორი
+ScreenToCenter;ეკრანი ცენტრზე
+ScreenToFront;ეკრანი წინაზე
 Season;სეზონი
-SecondaryAudioLanguage;
-see below;see below
-Select your directory;
-SelectAll;
-Send HeaderFile;Please send me the Header file here : http://sourceforge.net/projects/mediainfo/ (Bug section)
-Separator_Columns;columns separator
-Separator_Lines;lines separator
-SeriesTitle;
-ServiceChannel;სერვისის არხების რაოდენობა
-ServiceKind;
+SecondaryAudioLanguage;აუდიოს მეორე ენა
+see below;იხილეთ ქვემოთ
+Select your directory;აირჩიეთ თქვენი ფოლდერი
+SelectAll;ყველას მონიშვნა
+Send HeaderFile;გთხოვთ, გამომიგზავნოთ ჰედერის ფაილი აქ : http://sourceforge.net/projects/mediainfo/ (განყოფილება Bug)
+Separator_Columns;სვეტების გამყოფი
+Separator_Lines;ხაზების გამყოფი
+SeriesTitle;სერიალის სათაური
+ServiceChannel;სერვისის არხის ნომერი
+ServiceKind;სერვისის სახეობა
 ServiceName;სერვისის სახელი
 ServiceProvider;სერვის პროვაიდერი
-Services;
-ServiceType;Service type
-Set;Set
-Set_Count;Set count
-Setup;ინსტლაცია
-Sharpness;Sharpness
-Sheet (Complete);ცხირილი (სრული)
+Services;სერვისები
+ServiceType;სერვისის ტიპი
+Set;ნაკრები
+Set_Count;ნაკრებების რაოდენობა
+Setup;ინსტალაცია
+Sharpness;სიმკვეთრე
+Sheet (Complete);ცხრილი (სრული)
 Sheet;ცხრილი
-Shell extension, folder;For folders too
-Shell extension, separate instance;
-Shell extension;Explorer extension (in Windows Explorer, right click on a file, there will be a MediaInfo option)
-Shell InfoTip;Explorer Tooltip (in Windows Explorer, move the mouse over the file, info will be displayed)
-ShimName;
-ShimVersion;
+Shell extension, folder;ფოლდერებისთვისაც
+Shell extension, separate instance;თითოეული ელემენტის ცალკე ფანჯარაში გახსნა
+Shell extension;Explorer-ის გაფართოება (Windows Explorer-ში ფაილზე მარჯვენა ღილაკით დაწკაპუნებისას გამოჩნდება MediaInfo-ს პუნქტი)
+Shell InfoTip;Explorer-ის მინიშნება (Windows Explorer-ში მაუსის ფაილზე მიტანისას გამოჩნდება ინფორმაცია)
+ShimName;Shim-ის სახელი
+ShimVersion;Shim-ის ვერსია
 Show menu;მაჩვენე მენიუ
 Show toolbar;მაჩვენე პანელი
-Show;
-ShowAll;
-ShowMore;
-SignalGroup;
-SigningPresent;
-SignLanguage;
+Show;ჩვენება:
+ShowAll;ყველას ჩვენება
+ShowMore;გამავალში მეტის ჩვენება, მათ შორის დროის ან ხანგრძლივობის სხვადასხვა ფორმატის
+SignalGroup;სიგნალების ჯგუფი
+SigningPresent;ჟესტური თარგმანი არსებობს
+SignLanguage;ჟესტების ენა
 Sort;დალაგების შესაბამისობა
-SoundCategory;
-SoundEngineer;ხნის ინჟინერი
-Source;
-Source_Duration;
-Source_FrameCount;
-Source_SamplingCount;
-Source_StreamSize;
-Source_StreamSize_Encoded;
-SpokenSubtitles;
+SoundCategory;ხმის კატეგორია
+SoundEngineer;ხმის ინჟინერი
+Source;წყარო
+Source_Duration;წყაროს ხანგრძლივობა
+Source_FrameCount;წყაროს კადრების რაოდენობა
+Source_SamplingCount;წყაროს ნიმუშების რაოდენობა
+Source_StreamSize;წყაროს ნაკადის ზომა
+Source_StreamSize_Encoded;წყაროს ენკოდირებული ნაკადის ზომა
+SpokenSubtitles;გახმოვანებული სუბტიტრები
 Standard;სტანდარტი
-Stored_Height;
-StoreMethod_InterleavedFields;
-StoreMethod_SeparatedFields;
-StoreMethod_SeparatedFields_1;
-StoreMethod_SeparatedFields_2;
+Stored_Height;შენახული სიმაღლე
+StoreMethod_InterleavedFields;მონაცვლე ველები
+StoreMethod_SeparatedFields;განცალკევებული ველები
+StoreMethod_SeparatedFields_1;განცალკევებული ველები (1 ველი ბლოკში)
+StoreMethod_SeparatedFields_2;განცალკევებული ველები (2 ველი ბლოკში)
 Stream;ნაკადი
 Stream_MoreInfo;უფრო მეტი ინფორმაცია ნაკადზე
 StreamCount;ამ ნაკადის სახეობის რაოდენობა
-StreamFormat;
+StreamFormat;ნაკადის ფორმატი
 StreamID;ნაკადის ID
-streamIdentifier;
+streamIdentifier;ნაკადის იდენტიფიკატორი
 StreamKind;ნაკადების სახეობები
-StreamKindID;Stream identifier
-StreamKindPos;Stream identifier
-StreamOrder;
-Streams;
-StreamSize;ნაკადი ზომა
-StreamSize_Demuxed;
-StreamSize_Encoded;
-StreamSize_Proportion;Proportion of this stream
-Subject;Subject
-Subscribe;
-Subscribe_Button;
-Subscribe_Failed;
-Subscribe_Manage;
-Subscribe_Premium;
-Subscribe_Renew;
-Subscribe_Renew_Price;
-Subscribe_Unaviable;
-Subscribe_Waiting;
-Subscription_Active;
-Subscription_Android;
-Subscription_Ended;
-Subscription_Expired;
-Subscription_Lifetime;
-Subscription_Thanks;
-Substream;
-SubTrack;SubTrack
-SubtstreamIdChannel;
-Summary;Summary
-Supported formats;Supported formats
+StreamKindID;ნაკადის იდენტიფიკატორი
+StreamKindPos;ნაკადის იდენტიფიკატორი
+StreamOrder;ნაკადების რიგი
+Streams;ნაკადები
+StreamSize;ნაკადის ზომა
+StreamSize_Demuxed;ნაკადის ზომა დემულტიპლექსირების შემდეგ
+StreamSize_Encoded;ენკოდირებული ნაკადის ზომა
+StreamSize_Proportion;ამ ნაკადის წილი
+Subject;თემა
+Subscribe;გამოწერა
+Subscribe_Button;გამოწერა (%PRICE% ერთი წლით)
+Subscribe_Failed;შეძენა გაუქმდა ან ვერ შესრულდა
+Subscribe_Manage;გამოწერის მართვა
+Subscribe_Premium;პრემიუმ ფუნქციების გამოწერა
+Subscribe_Renew;განვაახლოთ გამოწერა?
+Subscribe_Renew_Price;გამოწერის განახლება (%PRICE% ერთი წლით)
+Subscribe_Unaviable;გამოწერის დეტალების მიღება ვერ მოხერხდა.
+Subscribe_Waiting;შეძენა მშობლის თანხმობას ელოდება
+Subscription_Active;გამოწერა აქტიურია %DATE%-მდე
+Subscription_Android;უფასო 3-დღიანი საცდელი პერიოდი.
+Subscription_Ended;თქვენი გამოწერა ახლახან დასრულდა.
+Subscription_Expired;გამოწერას ვადა გაუვიდა %DATE%-დან
+Subscription_Lifetime;აღმოჩენილია უვადო გამოწერა
+Subscription_Thanks;აღმოჩენილია გამოწერა. მადლობა მხარდაჭერისთვის!
+Substream;ქვენაკადი
+SubTrack;ქვეტრეკი
+SubtstreamIdChannel;ქვენაკადის საწყისი ID და არხის ინდექსი
+Summary;მოკლე შინაარსი
+Supported formats;მხარდაჭერილი ფორმატები
 Supported?;მხარდაჭერა?
-SupportUs;
-SupportUs2;
-surmixlev;
-SurroundAttenuationKnown;
-SwitchGroup;
-Synopsis;Synopsis
+SupportUs;მხარი დაგვიჭირეთ. მიიღეთ მუქი თემა და მომავალი ახალი ფუნქციები.
+SupportUs2;მხარი დაგვიჭირეთ გამოწერით და მიიღეთ ექსკლუზიური ფუნქციები.
+surmixlev;სერაუნდის მიქსის დონე (surmixlev)
+SurroundAttenuationKnown;სერაუნდის შესუსტება ცნობილია
+SwitchGroup;გადართვის ჯგუფი
+Synopsis;სინოფსისი
 SystemId;Id
-Tagged_Application;Tagging application
-Tagged_Date;Tagged date
-TargetDeviceConfig;
-Technician;ტექნიკური
-TermsOfUse;Terms of use
-TertiaryAudioLanguage;
-TestContinuousFileNames;
-Text - Custom;ტექსტი - სტანდარტული
+Tagged_Application;თეგების დამწერი აპლიკაცია
+Tagged_Date;თეგების ჩაწერის თარიღი
+TargetDeviceConfig;სამიზნე მოწყობილობის კონფიგურაცია
+Technician;ტექნიკოსი
+TermsOfUse;გამოყენების პირობები
+TertiaryAudioLanguage;აუდიოს მესამე ენა
+TestContinuousFileNames;ფაილების თანმიმდევრული სახელების აღმოჩენა
+Text - Custom;ტექსტი - მორგებული
 Text (HTML);ტექსტი (HTML)
 Text stream(s);ტექსტის ნაკადები
 Text streams;ტექსტის ნაკადები
 Text;ტექსტი
 Text_Codec_List;ტექსტის კოდეკები
-Text_Format_List;
-Text_Format_WithHint_List;
-Text_Language_List;
+Text_Format_List;ტექსტის ფორმატები
+Text_Format_WithHint_List;ტექსტის ფორმატები (მინიშნებებით)
+Text_Language_List;ტექსტის ენები
 Text_No;ტექსტი არაა
 Text1;1-ლი ტექსტის ნაკადი
-Text2;2-ლი ტექსტის ნაკადი
+Text2;მე-2 ტექსტის ნაკადი
 Text3;მე-3 ტექსტის ნაკადი
 TextCount;ტექსტის ნაკადების რაოდენობა
-TextlessElementsExist;
+TextlessElementsExist;უტექსტო ელემენტები არსებობს
 ThanksTo;მადლობას ვუხდით
-Thousands separator;Thousands separator
-TimeCode;
-TimeCode_FirstFrame;
-TimeCode_LastFrame;
-TimeCode_MaxFrameNumber;
-TimeCode_MaxFrameNumber_Theory;
-TimeCode_Settings;
-TimeCode_Source;
-TimeCode_Stripped;
-TimeStamp;
-TimeZone;Timezone
+Thousands separator;ათასეულების გამყოფი
+TimeCode;ტაიმკოდი
+TimeCode_FirstFrame;პირველი კადრის ტაიმკოდი
+TimeCode_LastFrame;ბოლო კადრის ტაიმკოდი
+TimeCode_MaxFrameNumber;კადრის მაქსიმალური ნომერი ტაიმკოდებში
+TimeCode_MaxFrameNumber_Theory;კადრის თეორიული მაქსიმალური ნომერი ტაიმკოდებში
+TimeCode_Settings;ტაიმკოდის პარამეტრები
+TimeCode_Source;ტაიმკოდის წყარო
+TimeCode_Stripped;ტაიმკოდი, ამოჭრილი
+TimeStamp;დროის ნიშნული
+TimeZone;სასაათო სარტყელი
 Title;სათაური
 Title_More;სათაურზე მეტი ინფორმაცია
-Top4ToTop2;
-TopBackToFront;
-TopBackToSide;
-TopFrontToBack;
-TopFrontToFront;
-TopFrontToSide;
+Top4ToTop2;ოთხი ზედა არხი ორ ზედაზე
+TopBackToFront;ზედა უკანა არხები წინაზე
+TopBackToSide;ზედა უკანა არხები გვერდითაზე
+TopFrontToBack;ზედა წინა არხები უკანაზე
+TopFrontToFront;ზედა წინა არხები წინაზე
+TopFrontToSide;ზედა წინა არხები გვერდითაზე
 Total;ჯამში
-TotalNumberOfParts;
-TotalProgrammeDuration;
-TraceLevel0;
-TraceLevel5;
-TraceLevel9;
-TraceLevel10;
+TotalNumberOfParts;ნაწილების საერთო რაოდენობა
+TotalProgrammeDuration;პროგრამის საერთო ხანგრძლივობა
+TraceLevel0;ტრასირების დონე - 0
+TraceLevel5;ტრასირების დონე - 5
+TraceLevel9;ტრასირების დონე - 9
+TraceLevel10;ტრასირების დონე - 10
 Track;ტრეკის სახელი
-Track_Count;Track count
-TrackFormat;
-TrackIndex;
-TrackUID;
-transfer_characteristics;Transfer characteristics
-transfer_characteristics_Source;
-Translate_Reports;
+Track_Count;ტრეკების რაოდენობა
+TrackFormat;ტრეკის ფორმატი
+TrackIndex;ტრეკის ინდექსი
+TrackUID;ტრეკის UID
+transfer_characteristics;გადაცემის მახასიათებლები
+transfer_characteristics_Source;გადაცემის მახასიათებლები (წყარო)
+Translate_Reports;ანგარიშების თარგმნა
 Translator;მთარგმნელი
-Transport;
-Tree & Text;სვეტი & ტექსტი
-Tree;სვეტი
-Trim_Center;
-Trim_Height;
-Trim_Surround;
-TrimMode;
-TrimMode0i;
-TrimMode1i;
-TrimMode2i;
-TrimMode3i;
-TrimMode4i;
-TrimMode5i;
-TrimMode6i;
-TrimMode7i;
-TrimMode8i;
-TruePeakLevel;
-TruePeakLevel_Album;
-Type;
-Type_Composer;
-Type_Conductor;
-Type_Cover;
-Type_Cover_Back;
-Type_Cover_Media;
-Type_DuringPerformance;
-Type_DuringRecording;
-Type_FileIcon;
-Type_FileIcon_32x32;
-Type_Illustration;
-Type_LeafletPage;
-Type_Lyricist;
-Type_Performer;
-Type_Performer_Lead;
-Type_PerformerLogo;
-Type_Picture;
-Type_PublisherLogo;
-Type_RecordingLocation;
-Type_ScreenCapture;
-Type_Thumbnail;
-TypeDefinition;
+Transport;ტრანსპორტი
+Tree & Text;ხე & ტექსტი
+Tree;ხე
+Trim_Center;ცენტრის ტრიმი
+Trim_Height;სიმაღლის ტრიმი
+Trim_Surround;სერაუნდის ტრიმი
+TrimMode;ტრიმის რეჟიმი
+TrimMode0i;ტრიმის რეჟიმი 2.0-სთვის
+TrimMode1i;ტრიმის რეჟიმი 5.1-სთვის
+TrimMode2i;ტრიმის რეჟიმი 7.1-სთვის
+TrimMode3i;ტრიმის რეჟიმი 2.1.2-სთვის
+TrimMode4i;ტრიმის რეჟიმი 5.1.2-სთვის
+TrimMode5i;ტრიმის რეჟიმი 7.1.2-სთვის
+TrimMode6i;ტრიმის რეჟიმი 2.1.4-სთვის
+TrimMode7i;ტრიმის რეჟიმი 5.1.4-სთვის
+TrimMode8i;ტრიმის რეჟიმი 7.1.4-სთვის
+TruePeakLevel;ჭეშმარიტი პიკის დონე
+TruePeakLevel_Album;ჭეშმარიტი პიკის დონე (ალბომი)
+Type;ტიპი
+Type_Composer;კომპოზიტორი
+Type_Conductor;დირიჟორი
+Type_Cover;ყდა
+Type_Cover_Back;ყდა (უკანა)
+Type_Cover_Media;ყდა (მატარებელი)
+Type_DuringPerformance;შესრულების დროს
+Type_DuringRecording;ჩაწერის დროს
+Type_FileIcon;ფაილის ხატულა
+Type_FileIcon_32x32;ფაილის ხატულა (32x32)
+Type_Illustration;ილუსტრაცია
+Type_LeafletPage;ბუკლეტის გვერდი
+Type_Lyricist;ტექსტის ავტორი
+Type_Performer;შემსრულებელი
+Type_Performer_Lead;შემსრულებელი (წამყვანი)
+Type_PerformerLogo;შემსრულებლის ლოგო
+Type_Picture;სურათი
+Type_PublisherLogo;გამომცემლის ლოგო
+Type_RecordingLocation;ჩაწერის ადგილი
+Type_ScreenCapture;ეკრანის ანაბეჭდი
+Type_Thumbnail;ესკიზი
+TypeDefinition;ტიპის განსაზღვრება
 UniqueID;უნიკალური ID
-UniversalAdID;
-UniversalAdID_Registry;
-UniversalAdID_Value;
+UniversalAdID;უნივერსალური Ad-ID
+UniversalAdID_Registry;უნივერსალური Ad-ID-ის რეესტრი
+UniversalAdID_Value;უნივერსალური Ad-ID-ის მნიშვნელობა
 Unknown;უცნობია
 Url;Url
-Value;
+Value;მნიშვნელობა
 Video stream(s);ვიდეო ნაკადი(ები)
 Video;ვიდეო
 Video_Codec_List;ვიდეოს კოდეკები
-Video_Delay;Delay relative to video
-Video_Format_List;
-Video_Format_WithHint_List;
-Video_Language_List;
+Video_Delay;დაყოვნება ვიდეოსთან მიმართებით
+Video_Format_List;ვიდეო ფორმატები
+Video_Format_WithHint_List;ვიდეო ფორმატები (მინიშნებებით)
+Video_Language_List;ვიდეოს ენები
 Video_No;არ არის ვიდეო
-Video0_Delay;Video0 delay
+Video0_Delay;Video0 დაყოვნება
 Video1;1-ლი ვიდეო ნაკადი
-Video2;
-Video3;
-VideoComments;
-VideoCount;ვიდეო ნაკადების ანგარიში
+Video2;მე-2 ვიდეო ნაკადი
+Video3;მე-3 ვიდეო ნაკადი
+VideoComments;ვიდეოს კომენტარები
+VideoCount;ვიდეო ნაკადების რაოდენობა
 View;ჩვენება
-View_Hint;ხედვის ტიპის შეცლა
-Views;
+View_Hint;ხედვის ტიპის შეცვლა
+Views;ხედები
 Warning : more streams in the files;გაფრთხილება : ფაილში ბევრი ნაკადებია
 Web;ვებ-გვერდი
-WebSite;
+WebSite;ვებ-გვერდი
 WebSite_Audio;შედი ამ აუდიოს კოდეკის ვებ-გვერდზე
 WebSite_Audio_More;შედი ამ ვებ-გვერდზე (%Url%) ,რომ იპოვო ამ აუდიოს კოდეკი
 WebSite_General;ამ ფაილის ფლეიერის ვებ-გვერდზე გადასვლა
-WebSite_General_More;ამ ფაილის ფლეიერის ვებ-გვერდზე გადასვლა
+WebSite_General_More;ამ ფაილის ფლეიერის ვებ-გვერდზე (%Url%) გადასვლა
 WebSite_Text;შედი ამ ტექსტის კოდეკის ვებ-გვერდზე
 WebSite_Text_More;შედი ამ ვებ-გვერდზე (%Url%) ,რომ იპოვო ამ ტექსტის კოდეკი
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;შედი ამ ვიდეო კოდეკის ვებ-გვერდზე
 WebSite_Video_More;შედი ამ ვებ-გვერდზე (%Url%) ,რომ იპოვო ამ ვიდეოს კოდეკი
 Width;სიგანე
-Width_CleanAperture;
+Width_CleanAperture;სუფთა აპერტურის სიგანე
 Width_Original;ორიგინალი სიგანე
-Window;
+Window;ფანჯარა
 WriteMe;მიწერეთ ავტორს
 WriteToTranslator;მიწერეთ მთარგმნელს
 Written_Date;დაწერის თარიღი
@@ -1558,7 +1569,7 @@ Written_Location;დაწერის ადგილი
 WrittenBy;დაწერილია
 Yes;დიახ
 Your system;თქვენი სისტემა
-Your translation;
-Zoom;
+Your translation;თქვენი თარგმანი
+Zoom;მასშტაბი
 ZZ_Automatic_Percent;61
 ZZ_AutomaticLanguage_Percent;65

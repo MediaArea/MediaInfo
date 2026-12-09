@@ -30,9 +30,7 @@ update_strings() {
 for source in ../../../Resource/Plugin/Language/*.csv; do
    locale=$(basename -s ".csv" "$source")
 
-    if [ "$locale" == "gr" ] ; then
-        locale="el"
-    elif [ "$locale" == "zh-CN" ] ; then
+    if [ "$locale" == "zh-CN" ] ; then
         locale="zh-Hans"
     elif [ "$locale" == "zh-TW" ] ; then
         locale="zh-Hant"

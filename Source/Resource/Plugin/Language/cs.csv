@@ -724,7 +724,7 @@ Genre_111;Slow Jam
 Genre_112;Klubová hudba
 Genre_113;Tango
 Genre_114;Samba
-Genre_115;Folklore
+Genre_115;Folklor
 Genre_116;Balada
 Genre_117;Power Ballad
 Genre_118;Rytmický soul
@@ -1269,7 +1269,7 @@ PresentationLevel;Úroveň prezentace
 PreviousDownmixType5ch;Předchozí typ downmixu, 5 kanálů
 PreviousMixType2ch;Předchozí typ mixu, 2 kanály
 PrimaryAudioLanguage;Primární jazyk zvuku
-Producer;Producer
+Producer;Producent
 ProductionDesigner;Filmový architekt
 ProductionNumber;Číslo produkce
 ProductionStudio;Produkční studio
@@ -1297,6 +1297,14 @@ ReplayGain_Gain;Zisk ReplayGain
 ReplayGain_Peak;Špička ReplayGain
 Report;Výpis
 ReportBy;Nahlásil
+ReportFontSize;Velikost písma ve výpisech:
+ReportFontSize_ExtraLarge;Extra velké
+ReportFontSize_ExtraSmall;Extra malé
+ReportFontSize_Large;Velké
+ReportFontSize_Normal;Normální
+ReportFontSize_Small;Malé
+ReportFontSize_VeryLarge;Velmi velké
+ReportFont_VerySmall;Velmi malé
 Resolution;Rozlišení
 RestoreLifetimeSubscription;Obnovit doživotní předplatné
 Retry;Opakovat
@@ -1452,7 +1460,7 @@ TimeStamp;Časová značka
 TimeZone;Časové pásmo
 Title;Název
 Title_More;Název, další informace
-Top4ToTop2;Čtyři přední kanály do dvou předních
+Top4ToTop2;Čtyři horní kanály na dva horní kanály
 TopBackToFront;Horní zadní kanály dopředu
 TopBackToSide;Horní zadní kanály do stran
 TopFrontToBack;Horní přední kanály dozadu
@@ -1544,7 +1552,7 @@ WebSite;Web
 WebSite_Audio;Přejít na web tohoto zvukového kodeku
 WebSite_Audio_More;Přejít na web (%Url%) s informacemi o tomto zvukovém kodeku
 WebSite_General;Přejít na web přehrávače tohoto souboru
-WebSite_General_More;Přejít na web přehrávače tohoto souboru
+WebSite_General_More;Přejít na web (%Url%) přehrávače tohoto souboru
 WebSite_Text;Přejít na web tohoto textového kodeku
 WebSite_Text_More;Přejít na web (%Url%) s informacemi o tomto textovém kodeku
 WebSite_Url;http://MediaArea.net/MediaInfo

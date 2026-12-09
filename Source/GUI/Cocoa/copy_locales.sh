@@ -53,8 +53,6 @@ for source in ../../Resource/Plugin/Language/*.csv; do
 
     if [ "$locale" == "en" ] ; then
         locale="English"
-    elif [ "$locale" == "gr" ] ; then
-        locale="el"
     elif [ "$locale" == "pt" ] ; then
         locale="pt-PT"
     elif [ "$locale" == "zh-CN" ] ; then
