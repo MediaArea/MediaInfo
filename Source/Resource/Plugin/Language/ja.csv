@@ -1,4 +1,11 @@
   Language_ISO639;ja
+  Config_Text_PluralRules;1
+  Config_Text_PluralRule.zero;
+  Config_Text_PluralRule.one;
+  Config_Text_PluralRule.two;
+  Config_Text_PluralRule.few;
+  Config_Text_PluralRule.many;
+  Config_Text_PluralLegacy;one=1,other=2
   Author_Email;
   Author_Name;だい(barlog), maboroshin(pc.genkaku.in)
   Author_OldNames;だい(barlog http://barca.daa.jp nihongoka@gmail.com), maboroshin(genkaku.in)
@@ -11,29 +18,37 @@
  audio stream1;本の音声ストリーム
  audio stream2;本の音声ストリーム
  audio stream3;本の音声ストリーム
+ audio stream4;
  bit1;ビット
  bit2;ビット
  bit3;ビット
+ bit4;
  Bps; B/s
  bps; b/s
  Byte1;バイト
  Byte2;バイト
  Byte3;バイト
+ Byte4;
  channel1;チャンネル
  channel2;チャンネル
  channel3;チャンネル
+ channel4;
  chapter1;チャプター
  chapter2;チャプター
  chapter3;チャプター
+ chapter4;
  chapters stream1;本のチャプターストリーム
  chapters stream2;本のチャプターストリーム
  chapters stream3;本のチャプターストリーム
+ chapters stream4;
  character1;文字
  character2;文字
  character3;文字
+ character4;
  day1;日
  day2;日
  day3;日
+ day4;
  dB0;0 dB
  dB1; dB
  dB2; dB
@@ -41,12 +56,15 @@
  file1;ファイル
  file2;ファイル
  file3;ファイル
+ file4;
  fps1; fps
  fps2; fps
  fps3; fps
+ fps4;
  frame1;フレーム
  frame2;フレーム
  frame3;フレーム
+ frame4;
  GB; GB
  Gb; Gb
  GBps; GB/s
@@ -56,20 +74,25 @@
  GibiByte1;ギビバイト
  GibiByte2;ギビバイト
  GibiByte3;ギビバイト
+ GibiByte4;
  GiBps; GiB/s
  GigaBit1;ギガビット
  GigaBit2;ギガビット
  GigaBit3;ギガビット
+ GigaBit4;
  GigaByte1;ギガバイト
  GigaByte2;ギガバイト
  GigaByte3;ギガバイト
+ GigaByte4;
  hour1;時間
  hour2;時間
  hour3;時間
+ hour4;
  Hz; Hz
  image stream1;本の画像ストリーム
  image stream2;本の画像ストリーム
  image stream3;本の画像ストリーム
+ image stream4;
  KB; kB
  Kb; kb
  KBps; kB/s
@@ -79,16 +102,20 @@
  KibiBit1;キビビット
  KibiBit2;キビビット
  KibiBit3;キビビット
+ KibiBit4;
  KibiByte1;キビバイト
  KibiByte2;キビバイト
  KibiByte3;キビバイト
+ KibiByte4;
  KiBps; KiB/s
  KiloBit1;キロビット
  KiloBit2;キロビット
  KiloBit3;キロビット
+ KiloBit4;
  KiloByte1;キロバイト
  KiloByte2;キロバイト
  KiloByte3;キロバイト
+ KiloByte4;
  MB; MB
  Mb; Mb
  MBps; MB/s
@@ -96,15 +123,19 @@
  MebiBit1;メビビット
  MebiBit2;メビビット
  MebiBit3;メビビット
+ MebiBit4;
  MebiByte1;メビバイト
  MebiByte2;メビバイト
  MebiByte3;メビバイト
+ MebiByte4;
  MegaBit1;メガビット
  MegaBit2;メガビット
  MegaBit3;メガビット
+ MegaBit4;
  MegaByte1;メガバイト
  MegaByte2;メガバイト
  MegaByte3;メガバイト
+ MegaByte4;
  MHz; MHz
  MiB; MiB
  Mib; Mib
@@ -112,43 +143,56 @@
  millisecond1;ミリ秒
  millisecond2;ミリ秒
  millisecond3;ミリ秒
+ millisecond4;
  minute1;分
  minute2;分
  minute3;分
+ minute4;
  month1;か月
  month2;か月
  month3;か月
+ month4;
  object1;オブジェクト
  object2;オブジェクト
  object3;オブジェクト
+ object4;
  pixel1;ピクセル
  pixel2;ピクセル
  pixel3;ピクセル
+ pixel4;
  second1;秒
  second2;秒
  second3;秒
+ second4;
  slice per frame1;スライス（フレームあたり）
  slice per frame2;スライス（フレームあたり）
  slice per frame3;スライス（フレームあたり）
+ slice per frame4;
  text stream1;本の字幕ストリーム
  text stream2;本の字幕ストリーム
  text stream3;本の字幕ストリーム
+ text stream4;
  video frames1;映像フレーム
  video frames2;映像フレーム
  video frames3;映像フレーム
+ video frames4;
  video stream1;本の映像ストリーム
  video stream2;本の映像ストリーム
  video stream3;本の映像ストリーム
+ video stream4;
  warppoint0;ワープポイントなし
  warppoint1;ワープポイント
  warppoint2;ワープポイント
  warppoint3;ワープポイント
+ warppoint4;
  week1;週間
  week2;週間
  week3;週間
+ week4;
  year1;年
  year2;年
  year3;年
+ year4;
 , ;, 
 : ;: 
 3D;3D
