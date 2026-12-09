@@ -6,7 +6,7 @@
   Config_Text_PluralRule.few;f == 0 && i % 10 >= 2 && i % 10 <= 4 && (i % 100 < 12 || i % 100 > 14)
   Config_Text_PluralRule.many;f == 0
   Config_Text_PluralLegacy;one=1,few=2,many=3,other=4
-  Author_Email;dzmitry.zubialevich@gmail.comt
+  Author_Email;dzmitry.zubialevich@gmail.com
   Author_Name;Dzmitry Zubialevich
   Author_OldNames;Micтэр mister-sh@users.sourceforge.net
   Language_Name;Беларуская

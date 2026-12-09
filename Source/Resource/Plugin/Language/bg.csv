@@ -11,10 +11,10 @@
   Author_OldNames;превод на Български
   Language_Name;Български
   Config_Text_ColumnSize;40
-  Config_Text_Separator;:
-  Config_Text_NumberTag;#
+  Config_Text_Separator; : 
+  Config_Text_NumberTag; #
   Config_Text_FloatSeparator;.
-  Config_Text_ThousandsSeparator;
+  Config_Text_ThousandsSeparator; 
  audio stream1; аудио поток
  audio stream2; аудио потока
  audio stream3; аудио потока

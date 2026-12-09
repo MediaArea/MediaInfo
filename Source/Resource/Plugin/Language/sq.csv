@@ -11,7 +11,7 @@
   Author_OldNames;Përkthyesi i parë
   Language_Name;Shqip
   Config_Text_ColumnSize;40
-  Config_Text_Separator; :
+  Config_Text_Separator; : 
   Config_Text_NumberTag; #
   Config_Text_FloatSeparator;.
   Config_Text_ThousandsSeparator; 
