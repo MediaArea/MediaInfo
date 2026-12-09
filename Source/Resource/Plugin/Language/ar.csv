@@ -28,8 +28,8 @@
  bit2; بت
  bit3; بت
  bit4;
- Bps;بت/الثانية
- bps;بت/الثانية
+ Bps; بايت/الثانية
+ bps; بت/الثانية
  Byte1; بايت
  Byte2; بايت
  Byte3; بايت
@@ -72,10 +72,10 @@
  day.few;{count} أيام
  day.many;{count} يومًا
  day.other;{count} يوم
- dB0;0 ديسيبل
+ dB0;0 dB
  dB1; dB
- dB2; ديسيبل
- dB3; ديسيبل
+ dB2; dB
+ dB3; dB
  file1; ملف
  file2; ملفات
  file3; ملفات
@@ -97,17 +97,17 @@
  frame.two;لقطتان
  frame.few;{count} لقطات
  frame.other;{count} لقطة
- GB;غيغابايت
- Gb;غيغابت
- GBps;جيغا بايت في الثانية
- Gbps;جيغا بت في الثانية
+ GB; غيغابايت
+ Gb; غيغابت
+ GBps; جيغا بايت في الثانية
+ Gbps; جيغا بت في الثانية
  GHz; غيغاهرتز
  GiB; جيغي بايت
  GibiByte1; جيغي بايت
  GibiByte2; جيغي بايت
  GibiByte3; جيغي بايت
  GibiByte4;
- GiBps;جيغي بايت في الثانية
+ GiBps; جيغي بايت في الثانية
  GigaBit1; جيغا بت
  GigaBit2; جيغا بت
  GigaBit3; جيغا بت
@@ -124,7 +124,7 @@
  hour.two;ساعتان
  hour.few;{count} ساعات
  hour.other;{count} ساعة
- Hz;هرتز
+ Hz; هرتز
  image stream1; دفق صور
  image stream2; دفقات صور
  image stream3; دفقات صور
@@ -135,9 +135,9 @@
  image stream.other;{count} دفق صور
  KB; كيلوبايت
  Kb; كيلوبت
- KBps;كيلوبايت في الثانية
- Kbps;كيلوبت في الثانية
- KHz;كيلوهرتز
+ KBps; كيلوبايت في الثانية
+ Kbps; كيلوبت في الثانية
+ KHz; كيلوهرتز
  KiB; كيبي بايت
  KibiBit1; كيبي بت
  KibiBit2; كيبي بت
@@ -147,7 +147,7 @@
  KibiByte2; كيبي بايت
  KibiByte3; كيبي بايت
  KibiByte4;
- KiBps;كيبي بايت في الثانية
+ KiBps; كيبي بايت في الثانية
  KiloBit1; كيلوبت
  KiloBit2; كيلوبت
  KiloBit3; كيلوبت
@@ -156,10 +156,10 @@
  KiloByte2; كيلوبايت
  KiloByte3; كيلوبايت
  KiloByte4;
- MB;ميغابايت
- Mb;ميغابت
- MBps;ميغابايت في الثانية
- Mbps;ميغابت في الثانية
+ MB; ميغابايت
+ Mb; ميغابت
+ MBps; ميغابايت في الثانية
+ Mbps; ميغابت في الثانية
  MebiBit1; ميبي بت
  MebiBit2; ميبي بت
  MebiBit3; ميبي بت
@@ -176,10 +176,10 @@
  MegaByte2; ميغا بايت
  MegaByte3; ميغا بايت
  MegaByte4;
- MHz;ميغاهيرتز
- MiB;ميلي بايت
- Mib;ميلي بت
- MiBps;ميلي بايت في الثانية
+ MHz; ميغاهرتز
+ MiB; ميبي بايت
+ Mib; ميبي بت
+ MiBps; ميبي بايت في الثانية
  millisecond1; ميلي ثانية
  millisecond2; ميلي ثانية
  millisecond3; ميلي ثانية
@@ -318,7 +318,7 @@ Archival_Location;الأرشيف
 Arranger;منظم
 ArtDirector;المدير الفني
 AspectRatio;حجم الشاشة
-AssistantDirector;مساعد المدير
+AssistantDirector;مساعد المخرج
 AssociatedVideo_FrameRate;عدد الصور في الثانية للفيديو المرتبط
 At least one file;(يجب على الأقل فتح ملف واحد)
 at;عند
@@ -343,13 +343,13 @@ AudioLoudnessStandard;معيار جهارة الصوت
 AudioRenderingIndication;مؤشر تصيير الصوت
 AudioSceneInfoID;معرف معلومات المشهد الصوتي
 AudioTrackLayout;تخطيط المسارات الصوتية
-Author;الكاتب /  المؤلف
+Author;الكاتب / المؤلف
 Back4ToBack2;أربع قنوات خلفية إلى قناتين خلفيتين
 Balance_FrontBackListener;توازن الأمام/الخلف (المستمع)
 Balance_FrontBackOverheadFloor;توازن الأمام/الخلف (العلوي/الأرضي)
 BarCode;باركود
 Basic;أساسي
-Basic_Note;ملاحظة : لمزيد من المعلومات حول هذا الملف ، يجب استخدام وجهة نظر مختلفة (جدول ، شجرة...)
+Basic_Note;ملاحظة : لمزيد من المعلومات حول هذا الملف ، يجب استخدام طريقة عرض مختلفة (جدول ، شجرة...)
 BedChannelConfiguration;تهيئة قنوات الـBed
 BedChannelCount;عدد قنوات الـBed
 BinauralRenderMode;نمط التصيير ثنائي الأذن
@@ -395,8 +395,8 @@ CheckNewVersion;التحقق من وجود نسخة جديدة
 Choose custom sheet;اختيار الجدول مخصص
 Choose custom text;اختيار نص مخصص
 Choose custom;اختر مخصص
-Choose export format;اختيار صيغة تصدير الماف
-Choose file(s);اختيار الماف
+Choose export format;اختيار صيغة تصدير الملف
+Choose file(s);اختيار الملفات
 Choose filename;اختر اسم الملف
 Choose language;اختر اللغة التي تريدها
 Choreographer;المسؤول عن الكوريغرافيا
@@ -404,8 +404,8 @@ Chroma;شروما
 ChromaSubsampling;الاختزال الشروما
 Classifier;مصنف المحتوى
 ClearList;مسح القائمة
-Close all before open;إغلاق كافة قبل الفتح
-Close;غادر
+Close all before open;إغلاق الكل قبل الفتح
+Close;إغلاق
 CloseAll;إغلاق كل الملفات
 ClosedCaptionsLanguage;لغة التسميات التوضيحية المغلقة
 ClosedCaptionsPresent;وجود التسميات التوضيحية المغلقة
@@ -413,7 +413,7 @@ ClosedCaptionsType;نوع التسميات التوضيحية المغلقة
 CloseFile;إغلاق الملف
 CloseWindow;إغلاق النافذة
 cmixlev;مستوى مزج القناة الوسطى (cmixlev)
-Codec;الترميز (ِِCodec)
+Codec;الترميز (Codec)
 Codec_Description;وصف الترميز
 Codec_Info;تفاصيل عن الترميز
 Codec_Profile;بروفايل الترميز
@@ -437,7 +437,7 @@ CodecID_Description;وصف الترميز
 CoDirector;مخرج مشارك
 Collection;مجموعة
 Colorimetry;قياس الألوان
-ColorSpace;لون الفضاء
+ColorSpace;الفضاء اللوني
 ColorTheme;السمة
 ColorTheme_Dark;داكن
 ColorTheme_Light;فاتح
@@ -449,7 +449,7 @@ colour_primaries_Source;إحداثيات اللونية (المصدر)
 colour_range;نطاق الألوان
 colour_range_Source;نطاق الألوان (المصدر)
 Comment;تعليق
-CommissionedBy;مصاند من طرف
+CommissionedBy;بتكليف من
 Compare;مقارنة
 CompareView;عرض المقارنة (ميزة بريميوم)
 Compilation;تجميعة
@@ -484,10 +484,10 @@ Cover;غلاف
 Cover_Datas;معلومات عن الغلاف
 Cover_Description;وصف الغلاف
 Cover_Mime;غلاف MIME
-Cover_Type;الغلاف الأصلي
+Cover_Type;نوع الغلاف
 CoverData;تضمين صور الغلاف في HTML و XML و JSON
 CreatedOn;أنشئ في
-Cropped;أبعاد ريسيزينج
+Cropped;أبعاد الاقتصاص
 Custom;معدل
 CustomDownmixTargets;أهداف المزج التنازلي المخصصة
 Customize;تعديل
@@ -515,10 +515,10 @@ dialnorm_Minimum;تسوية الحوار، الحد الأدنى
 DialogueCorrected;الحوار مصحح
 DialogueEnhancement;تحسين الحوار
 DialogueNormalization;تسوية الحوار
-Digitized_Date;تاريخ الرقمية
+Digitized_Date;تاريخ الرقمنة
 Dimensions;الأبعاد
-Director;المدير الفني
-DirectorOfPhotography;محرر الصور
+Director;المخرج
+DirectorOfPhotography;مدير التصوير
 Disabled;معطل
 DisplayAspectRatio;عرض حجم الشاشة
 DisplayAspectRatio_CleanAperture;عرض حجم الشاشة، Clean aperture
@@ -587,7 +587,7 @@ Exit;خروج
 Exit_Hint;إنهاء البرنامج
 Export;تصدير
 Export_Hint;التصدير في شكل مخصص
-Extensions;التمديدات المستخدمة عادة
+Extensions;الامتدادات المستخدمة عادة
 External_Media_NotMounted;تعذر الوصول إلى الوسائط الخارجية
 Family;عائلة
 Fax;فاكس
@@ -628,9 +628,9 @@ Format_Commercial;الاسم التجاري
 Format_Commercial_IfAny;الاسم التجاري
 Format_Compression;الضغط
 Format_Description;وصف الشكل
-Format_Info;تفاصيل عن شكل
+Format_Info;تفاصيل عن الشكل
 Format_Level;مستوى الشكل
-Format_Profile;لبروفايل الشكل
+Format_Profile;بروفايل الشكل
 Format_Settings;إعدادات الشكل
 Format_Settings_BVOP;إعدادات الشكل، BVOP
 Format_Settings_CABAC;إعدادات الشكل، CABAC
@@ -640,7 +640,7 @@ Format_Settings_Firm;إعدادات الشكل، Firm
 Format_Settings_Floor;إعدادات الشكل، Floor
 Format_Settings_FrameMode;إعدادات الشكل، Frame mode
 Format_Settings_GMC;إعدادات الشكل، GMC
-Format_Settings_GOP;إعدادات الشكل، Format settings, GOP
+Format_Settings_GOP;إعدادات الشكل، GOP
 Format_Settings_ITU;إعدادات الشكل، ITU
 Format_Settings_Law;إعدادات الشكل، Law
 Format_Settings_Matrix;إعدادات الشكل، Matrix
@@ -659,7 +659,7 @@ Format_Settings_Sign;إعدادات الشكل، Sign
 Format_Settings_SliceCount;إعدادات الشكل، عدد الشرائح
 Format_Settings_Wrapping;إعدادات الشكل، نمط التغليف
 Format_Tier;فئة الشكل
-Format_Url;وصلة على شكل
+Format_Url;وصلة الشكل
 Format_Version;نسخة الشكل
 FormatDefinition;تعريف الشكل
 FpaManufacturer;الشركة المصنعة لـFPA
@@ -674,7 +674,7 @@ FrameRate_Minimum;أدنى معدل الصور/ثانية
 FrameRate_Mode;نمط الصور/ثانية
 FrameRate_Mode_CFR;ثابت
 FrameRate_Mode_VFR;متغير
-FrameRate_Nominal;معدل الاسمي لصور/ثانية
+FrameRate_Nominal;المعدل الاسمي للصور/ثانية
 FrameRate_Num;بسط عدد الصور في الثانية
 FrameRate_Original;معدل الصور/ثانية الأصلي
 FrameRate_Real;عدد الصور في الثانية الحقيقي
@@ -689,7 +689,7 @@ Genre_001;كلاسيك روك Classic Rock
 Genre_002;الريفي Country
 Genre_003;رقص Dance
 Genre_004;ديسكو Disco
-Genre_005;دغر Funk
+Genre_005;الفانك Funk
 Genre_006;الجرونج Grunge
 Genre_007;الهيب هوب Hip-Hop
 Genre_008;الجاز Jazz
@@ -742,7 +742,7 @@ Genre_054;Eurodance
 Genre_055;Dream
 Genre_056;Southern Rock
 Genre_057;كوميديا Comedy
-Genre_058;عبادة Cult
+Genre_058;Cult
 Genre_059;Gangsta
 Genre_060;Top 40
 Genre_061;Christian Rap
@@ -893,8 +893,8 @@ HDR_Format;شكل HDR
 Header file;إنشاء ملف header
 Height;ارتفاع
 Height_CleanAperture;الارتفاع، Clean aperture
-Height_Original;ارتفاع الأصلي
-Help;ساعدة
+Height_Original;الارتفاع الأصلي
+Help;مساعدة
 HideOthers;إخفاء الأخرى
 Hint;اقتراح
 HomeTheaterAvr;مستقبل AVR للمسرح المنزلي
@@ -909,7 +909,7 @@ IFrameInterval;الفاصل بين صور I
 Image stream(s);مقطع الصور
 Image;صورة
 Image_Codec_List;ترميز الصورة
-ImageCount;عدد من المسارات الصور
+ImageCount;عدد أدفاق الصور
 ImmersiveStereo;ستيريو غامر
 Info;معلومات
 Instruments;الالة الموسيقية
@@ -925,7 +925,7 @@ Interlaced_TFF;البداية من السطر الأول
 Interlacement;التشابك
 Interleave_Duration;تداخل ، المدة
 Interleave_Preload;تداخل ، مدة التحميل المسبق
-Interleave_VideoFrames;تداخل ، المدة
+Interleave_VideoFrames;تداخل، صور الفيديو
 Interleaved;متداخل
 InternetMediaType;نوع وسائط الإنترنت
 IRCA;IRCA
@@ -934,12 +934,12 @@ ISRC;ISRC
 IsStreamable;قابل للبث
 Keywords;الكلمات الرئيسية
 Known codecs;الترميزات المعروفة
-Known formats;الامتدلدات المعروفة
+Known formats;الامتدادات المعروفة
 Known parameters;الاعدادات المعروفة
 Label;صنف
 Language;لغة
 Language_aa;العفارية
-Language_ab;Аҧсны / Apsny
+Language_ab;Аҧсуа
 Language_ae;الأفستية
 Language_af;الأفريقانية
 Language_ak;الأكانية
@@ -967,7 +967,7 @@ Language_cmn;الماندرين
 Language_co;Corsu
 Language_cr;Nēhiyawēwin
 Language_cs;Čeština
-Language_cu;Slave
+Language_cu;السلافية الكنسية
 Language_cv;Чӑвашла
 Language_cy;Cymraeg
 Language_da;dansk
@@ -984,7 +984,7 @@ Language_es;Español
 Language_es-419;الإسبانية (أمريكا اللاتينية)
 Language_et;eesti keel
 Language_eu;Euskara
-Language_fa;فارس
+Language_fa;فارسی
 Language_ff;Fulfulde
 Language_fi;suomi
 Language_fil;الفلبينية
@@ -1008,10 +1008,10 @@ Language_hu;Magyar
 Language_hy;Հայերէն
 Language_hy-az;الأرمنية (أذربيجان)
 Language_hz;الهيريرو
-Language_ia;Auxiliary Language Association
-Language_id;Bahasa
+Language_ia;Interlingua
+Language_id;Bahasa Indonesia
 Language_ie;الإنترلينغ
-Language_ig;Asụsụ
+Language_ig;Igbo
 Language_ii;ꆈꌠ꒿
 Language_ik;Inupiatun
 Language_Info;معلومات عن اللغة
@@ -1025,7 +1025,7 @@ Language_ka;ქართული
 Language_kg;Kikongo
 Language_ki;Gĩkũyũ
 Language_kj;الكيونياما
-Language_kk; قازاق تىلى‎
+Language_kk;قازاق تىلى
 Language_kl;الكالاليست
 Language_km;ភាសាខ្មែរ
 Language_kn;الكانادا
@@ -1062,13 +1062,13 @@ Language_mt;Malti
 Language_mul;لغات متعددة
 Language_my;البورمية
 Language_na;Ekaiairũ Naoero
-Language_nb;norsk
+Language_nb;norsk bokmål
 Language_nd;النديبيلي الشمالية
 Language_ne;नेपाली
 Language_ng;الندونجا
 Language_nl;الهولندية
 Language_nl-be;الفلمنكية
-Language_nn;norsk
+Language_nn;norsk nynorsk
 Language_no;النرويجية
 Language_nr;النديبيلي الجنوبية
 Language_nv;Diné bizaad
@@ -1109,11 +1109,11 @@ Language_st;Sesotho
 Language_su;السوندانية
 Language_sv;svenska
 Language_sw;السواحيلية
-Language_ta;Kiswahili
+Language_ta;தமிழ்
 Language_te;తెలుగు
 Language_tg;тоҷикӣ
 Language_th;التايلاندية
-Language_ti;ภาษาไทย
+Language_ti;ትግርኛ
 Language_tk;تورکمن ﺗﻴﻠی
 Language_tl;التاغالوغية
 Language_tn;Setswana
@@ -1123,7 +1123,7 @@ Language_ts;السونغا
 Language_tt;татарча
 Language_tw;التوي
 Language_ty;Reo Tahiti
-Language_ug;ئۇيغۇرچە‎
+Language_ug;ئۇيغۇرچە
 Language_uk;українська
 Language_und;غير محددة
 Language_ur;اردو
@@ -1157,7 +1157,7 @@ LegacyStreamDisplay;عرض معلومات التوافق مع الإصدارات
 LfeAttenuationKnown;توهين LFE معروف
 LfeMixGain;كسب مزج LFE
 lfeon;قناة LFE مفعلة
-Library;المكتبة المستخامة
+Library;مكتبة الـmuxing
 Lifetime_Subscribe_Button;اشتراك مدى الحياة مقابل %PRICE%
 Lightness;إضاءة
 Lines_Count;عدد الأسطر
@@ -1221,12 +1221,12 @@ MD5_Unencoded;MD5 للمحتوى غير المرمز
 MediaInfo_About;تقديم معلومات مفصلة\r\nحول ملف الوسائط المتعددة :\r\nMatroska، OGG (including OGM)\r\nMPEG1 (بما في ذلك VCD)\r\nMPEG2 (بما في ذلك DVD و SVCD)\r\nMPEG4 (بما في ذلك Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia ((بما في ذلك WMV، WMA)\r\nMicrosoft RIFF ((بما في ذلك AVI, WAV)\r\nامتدادات الصوت فقط (AC3، DTS، AAC، AU، AIFF...)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% باستخدام MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;موقع MediaInfo
-Menu stream(s);قائمة الدفق
+Menu stream(s);دفق القوائم
 Menu;القائمة
-Menu_Codec_List;قائمة الترميز
+Menu_Codec_List;ترميز القائمة
 Menu_Hint;مزيد من الإمكانيات
 Menu_No;لا توجد أي قائمة
-MenuCount;عدد قوائم الدفق
+MenuCount;عدد أدفاق القوائم
 MenuID;معرف القائمة
 Metadata_Format;شكل البيانات الوصفية
 Metadata_Format_Type;نوع إطار البيانات الوصفية
@@ -1251,7 +1251,7 @@ NetworkName;اسم الشبكة
 New;جديد
 Newest version;تحقق من الإصدارات الجديدة (يتطلب اتصال إنترنت)
 NewVersion_Menu;نسخة جديدة متاحة
-NewVersion_Question_Content;نسخة جديدة (v%Version%) متاحة،هل ترغب في تحميلها؟
+NewVersion_Question_Content;نسخة جديدة (v%Version%) متاحة، هل ترغب في تحميلها؟
 NewVersion_Question_Title;تم إصدار نسخة جديدة!
 No;لا
 Not yet;ليس بعد
@@ -1271,7 +1271,7 @@ NumColors;عدد الألوان
 Object;كائن
 ObjectCount;عدد الكائنات
 OK;موافق
-One output file per input file;خطأ عند قراءة الملف
+One output file per input file;ملف مخرج واحد لكل ملف مدخل
 OnlyDiffer;الحقول المختلفة فقط
 OnlyIdentical;الحقول المتطابقة فقط
 Open;فتح
@@ -1395,13 +1395,13 @@ SamplingRate;أخذ العينات
 Save;حفظ
 ScanOrder;ترتيب التفحص
 ScanOrder_Original;ترتيب التفحص الأصلي
-ScanOrder_Stored;Ordre stocké de balayage
-ScanOrder_StoredDisplayedInverted;Ordre de balayage invversé entre affiché/stocké
+ScanOrder_Stored;ترتيب التفحص المخزن
+ScanOrder_StoredDisplayedInverted;ترتيب التفحص، ترتيب التخزين/العرض معكوس
 ScanOrder_StoreMethod;ترتيب التفحص، طريقة التخزين
-ScanType;تفحص نوع
+ScanType;نوع التفحص
 ScanType_Original;نوع التفحص الأصلي
 ScanType_StoreMethod;نوع التفحص، طريقة التخزين
-ScreenplayBy;سيناري
+ScreenplayBy;سيناريو
 ScreenToCenter;الشاشة إلى الوسط
 ScreenToFront;الشاشة إلى الأمام
 Season;الموسم
@@ -1428,7 +1428,7 @@ Sheet;الجدول
 Shell extension, folder;للمجلدات أيضا
 Shell extension, separate instance;فتح كل عنصر في مثيل مستقل
 Shell extension;ملحق Shell (اضافة قائمة 'MediaInfo ' عند النقر الأيمن على الملف)
-Shell InfoTip;ماحق InfoTip ( عرض مزيد من التفاصيل عند  تحريك الماوس فوق الملف)
+Shell InfoTip;ملحق InfoTip (عرض مزيد من التفاصيل عند تحريك الماوس فوق الملف)
 ShimName;اسم الـShim
 ShimVersion;نسخة الـShim
 Show menu;اظهار القائمة
@@ -1508,8 +1508,8 @@ TertiaryAudioLanguage;لغة الصوت الثالثة
 TestContinuousFileNames;اكتشاف أسماء الملفات المتتالية
 Text - Custom;النص
 Text (HTML);نص (HTML)
-Text stream(s); دفق النص
-Text streams; دفق النص
+Text stream(s);دفق النص
+Text streams;دفق النص
 Text;نص
 Text_Codec_List;ترميز النص
 Text_Format_List;أشكال النص
@@ -1518,7 +1518,7 @@ Text_Language_List;لغات النص
 Text_No;لا يوجد نص
 Text1;أول دفق نص
 Text2;ثاني دفق نص
-Text3;ثالت دفق نص
+Text3;ثالث دفق نص
 TextCount;عدد دفق النص
 TextlessElementsExist;وجود عناصر بدون نص
 ThanksTo;شكرا لـ
@@ -1532,10 +1532,10 @@ TimeCode_Settings;إعدادات الرمز الزمني
 TimeCode_Source;مصدر الرمز الزمني
 TimeCode_Stripped;الرمز الزمني، مختزل
 TimeStamp;الطابع الزمني
-TimeZone;خط الزمن
+TimeZone;المنطقة الزمنية
 Title;عنوان
 Title_More;عنوان ,مزيد من المعلومات
-Top4ToTop2;Four fronts to two fronts
+Top4ToTop2;أربع قنوات علوية إلى قناتين علويتين
 TopBackToFront;العلوية الخلفية إلى الأمام
 TopBackToSide;العلوية الخلفية إلى الجانب
 TopFrontToBack;العلوية الأمامية إلى الخلف
@@ -1606,12 +1606,12 @@ Url;رابط
 Value;قيمة
 Video stream(s);دفق الفيديو
 Video;فيديو
-Video_Codec_List;ترميزالفيديو
+Video_Codec_List;ترميز الفيديو
 Video_Delay;تأخير الفيديو
 Video_Format_List;أشكال الفيديو
 Video_Format_WithHint_List;أشكال الفيديو (مع تلميحات)
 Video_Language_List;لغات الفيديو
-Video_No;لا توجد أي فيديو
+Video_No;لا يوجد أي فيديو
 Video0_Delay;تأخير بالنسبة للفيديو
 Video1;أول دفق فيديو
 Video2;ثاني دفق فيديو
@@ -1621,18 +1621,18 @@ VideoCount;عدد دفق الفيديو
 View;رؤية
 View_Hint;تغيير وسيلة عرض المعلومات
 Views;طرق العرض
-Warning : more streams in the files;تحذير : هناك المزيد من التيارات في الملفات
+Warning : more streams in the files;تحذير : هناك المزيد من الأدفاق في الملفات
 Web;النت
 WebSite;الموقع الإلكتروني
 WebSite_Audio;انتقل إلى موقع ترميز الصوت
-WebSite_Audio_More;انتقل إلى موقع (%Url%)العثور على ترميز الصوت
+WebSite_Audio_More;انتقل إلى الموقع (%Url%) للعثور على ترميز الصوت
 WebSite_General;انتقل إلى موقع على شبكة الإنترنت لقارئ لهذا الملف
 WebSite_General_More;انتقل إلى موقع على شبكة الإنترنت لقارئ لهذا الملف
 WebSite_Text;انتقل إلى موقع ترميز النص
-WebSite_Text_More;انتقل إلى موقع (%Url%)العثور على ترميز النص
+WebSite_Text_More;انتقل إلى الموقع (%Url%) للعثور على ترميز النص
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;انتقل إلى موقع ترميز الفيديو
-WebSite_Video_More;انتقل إلى موقع (%Url%)العثور على ترميز  الفيديو
+WebSite_Video_More;انتقل إلى الموقع (%Url%) للعثور على ترميز الفيديو
 Width;العرض
 Width_CleanAperture;العرض، Clean aperture
 Width_Original;العرض الأصلي

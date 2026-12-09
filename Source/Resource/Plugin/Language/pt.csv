@@ -97,7 +97,7 @@
  Kb; Kb
  KBps; KB/s
  Kbps; Kb/s
- KHz; KHz
+ KHz; kHz
  KiB; KiB
  KibiBit1; KibiBit
  KibiBit2; KibiBits
@@ -296,7 +296,7 @@ bsid;ID do bitstream (bsid)
 BufferSize;Tamanho do buffer
 Cancel;Cancelar
 CaptionServiceName;Nome do serviço de legendas
-CatalogNumber;Número de catálogo 
+CatalogNumber;Número de catálogo
 Channel(s);Canal(ais)
 Channel(s)_Original;Canal(ais) original(ais)
 ChannelCoded;Canal codificado
@@ -803,7 +803,7 @@ Genre_190;Rock de garagem
 Genre_191;Psybient
 Geolocation_Permission_Title;Acesso aos dados de geolocalização
 Geolocation_Permission_Summary;É necessária a permissão de fotos e vídeos para ler os metadados de geolocalização dos ficheiros multimédia.
-Geolocation_Permission_Help;Para ativar a leitura dos metadados de geolocalização, siga estes passos no ecrã seguinte:\n\n1. Abra Permissões\n2. Selecione Fotos e vídeos\n3. Escolha Permitir.
+Geolocation_Permission_Help;Para ativar a leitura dos metadados de geolocalização, segue estes passos no ecrã seguinte:\n\n1. Abre Permissões\n2. Seleciona Fotos e vídeos\n3. Escolhe Permitir.
 Go to WebSite;Ir para o site
 Gop_OpenClosed;GOP, aberto/fechado
 Gop_OpenClosed_Closed;Fechado
@@ -1137,7 +1137,7 @@ matrix_coefficients;Coeficientes de matriz
 matrix_coefficients_Source;Coeficientes de matriz (fonte)
 Matrix_Format;Formato de codificação matricial
 MaxCLL;Nível máximo de luminosidade (MaxCLL)
-MaxFALL;Nível máximo de luminosidade (MaxCLL)
+MaxFALL;Nível máximo de luminosidade média por fotograma (MaxFALL)
 MaxGain;Ganho máximo
 MaximumMomentaryLoudness;Loudness momentâneo máximo
 MaxTruePeak;Pico verdadeiro máximo
@@ -1216,7 +1216,7 @@ OriginalSourceMedium_ID;ID no suporte de origem original
 Originator;Originador
 Other;Outro
 OtherIdentifier;Outro identificador
-OtherIdentifierType;Outro tipo de identificador
+OtherIdentifierType;Tipo de outro identificador
 OtherViews;Outras vistas
 Output format;Formato de saída
 Output;Saída
@@ -1374,7 +1374,7 @@ Source_SamplingCount;Número de amostras da fonte
 Source_StreamSize;Tamanho do fluxo de origem
 Source_StreamSize_Encoded;Tamanho do fluxo codificado de origem
 SpokenSubtitles;Legendas faladas
-Standard;Normal
+Standard;Norma
 Stored_Height;Altura armazenada
 StoreMethod_InterleavedFields;Campos intercalados
 StoreMethod_SeparatedFields;Campos separados
@@ -1394,7 +1394,7 @@ Streams;Fluxos
 StreamSize;Tamanho do fluxo
 StreamSize_Demuxed;Tamanho do fluxo demuxado
 StreamSize_Encoded;Tamanho do fluxo codificado
-StreamSize_Proportion;Relação de aspeto deste fluxo
+StreamSize_Proportion;Proporção deste fluxo
 Subject;Assunto
 Subscribe;Subscrever
 Subscribe_Button;Subscrever (%PRICE% por um ano)
@@ -1460,7 +1460,7 @@ TimeStamp;Carimbo de data/hora
 TimeZone;Fuso horário
 Title;Título
 Title_More;Título, mais info
-Top4ToTop2;Quatro frontais para dois frontais
+Top4ToTop2;Quatro superiores para dois superiores
 TopBackToFront;Traseiros superiores para frontais
 TopBackToSide;Traseiros superiores para laterais
 TopFrontToBack;Frontais superiores para traseiros

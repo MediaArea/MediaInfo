@@ -93,7 +93,7 @@
  image stream2; képadat
  image stream3; képadat
  image stream4;
- KB; kb/s
+ KB; kB
  Kb; kb
  KBps; kB/s
  Kbps; kb/s
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBájt
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBit
@@ -239,7 +239,7 @@ AnalyzeServicesMenu;Elemzés a MediaInfoval
 App_About;A MediaInfo névjegye
 App_Hide;MediaInfo elrejtése
 App_Quit;Kilépés a MediaInfoból
-Archival_Location;Arhiválás helye
+Archival_Location;Archiválás helye
 Arranger;Szerkesztő
 ArtDirector;Művészeti vezető
 AspectRatio;Képarány
@@ -398,7 +398,7 @@ ContactTelephoneNumber;Kapcsolattartó telefonszáma
 Container and general information;Gyűjtő és általános adatok
 Content;Tartalom
 ContentType;Tartalom típusa
-CoProducer;Gyártó
+CoProducer;Társproducer
 Copy;Másolás
 Copyright;Jogok
 CopyrightYear;Szerzői jog éve
@@ -412,7 +412,7 @@ Cover_Mime;Borító MIME
 Cover_Type;Borító típusa
 CoverData;Borítóképek beágyazása a HTML, XML és JSON kimenetbe
 CreatedOn;Létrehozva
-Cropped;Méretek
+Cropped;Vágási méretek
 Custom;Egyedi
 CustomDownmixTargets;Egyedi lekeverési célok
 Customize;Testreszabás
@@ -507,7 +507,7 @@ Events_PaintOn;PaintOn események száma
 Events_PopOn;PopOn események száma
 Events_RollUp;RollUp események száma
 Events_Total;Események száma
-ExecutiveProducer;Gyártó
+ExecutiveProducer;Vezető producer
 Exit;Kilépés
 Exit_Hint;Kilépés a programból
 Export;Exportálás
@@ -526,7 +526,7 @@ File;Fájl
 File_Append;Meglévő fájlhoz hozzáfűzés (Figyelem: ügyeljünk az azonos paraméterekre)
 File_Created_Date;Fájl létrehozásának dátuma
 File_Created_Date_Local;Fájl létrehozásának dátuma (helyi)
-File_Hint;Adja meg a vizsgálandó fájt
+File_Hint;Adja meg a vizsgálandó fájlt
 File_Modified_Date;Fájl módosításának dátuma
 File_Modified_Date_Local;Fájl módosításának dátuma (helyi)
 FileExtension;Fájl kiterjesztés
@@ -553,7 +553,7 @@ Format_Commercial;Kereskedelmi név
 Format_Commercial_IfAny;Kereskedelmi név
 Format_Compression;Tömörítés
 Format_Description;Formátum leírás
-Format_Info;A kódek részletei
+Format_Info;A formátum részletei
 Format_Level;Formátum szint
 Format_Profile;Formátum profil
 Format_Settings;Formátum beállítások
@@ -676,7 +676,7 @@ Genre_063;jungle
 Genre_064;amerikai bennszülött
 Genre_065;kabaré
 Genre_066;újhullám
-Genre_067;psychadelic
+Genre_067;psychedelic
 Genre_068;rave
 Genre_069;showtunes
 Genre_070;trailer
@@ -694,7 +694,7 @@ Genre_081;folk-rock
 Genre_082;nemzeti népzene
 Genre_083;swing
 Genre_084;fast fusion
-Genre_085;bebob
+Genre_085;bebop
 Genre_086;latin
 Genre_087;revival
 Genre_088;kelta
@@ -703,7 +703,7 @@ Genre_090;avantgarde
 Genre_091;gothic rock
 Genre_092;progressive rock
 Genre_093;psychedelic rock
-Genre_094;szimfónikus rock
+Genre_094;szimfonikus rock
 Genre_095;slow rock
 Genre_096;big band
 Genre_097;chorus
@@ -742,7 +742,7 @@ Genre_129;hardcore
 Genre_130;terror
 Genre_131;indie
 Genre_132;britpop
-Genre_133;negerpunk
+Genre_133;afro-punk
 Genre_134;polsk punk
 Genre_135;beat
 Genre_136;keresztény gengszter rap
@@ -753,7 +753,7 @@ Genre_140;modern keresztény
 Genre_141;keresztény rock
 Genre_142;merengue
 Genre_143;salsa
-Genre_144;trash metal
+Genre_144;thrash metal
 Genre_145;anime
 Genre_146;jpop
 Genre_147;synthpop
@@ -848,9 +848,9 @@ Interlaced_PPF;folytonos
 Interlaced_Progressive;folytonos
 Interlaced_TFF;felső mezővel kezdődő
 Interlacement;Sorváltás
-Interleave_Duration;Átfedés hossza
-Interleave_Preload;Átfedés előolvasási hossz
-Interleave_VideoFrames;Átfedés képkockák
+Interleave_Duration;Összefésülés hossza
+Interleave_Preload;Összefésülés előolvasási hossza
+Interleave_VideoFrames;Összefésülés, képkockák
 Interleaved;Összefésült
 InternetMediaType;Internetes médiatípus
 IRCA;IRCA
@@ -868,7 +868,7 @@ Language_ab;abház
 Language_ae;avesztán
 Language_af;afrikaans
 Language_ak;akan
-Language_am;amharai
+Language_am;amhara
 Language_an;aragonéz
 Language_ar;arab
 Language_as;asszámi
@@ -892,9 +892,9 @@ Language_cmn;mandarin
 Language_co;korzikai
 Language_cr;krí
 Language_cs;cseh
-Language_cu;szláv
+Language_cu;egyházi szláv
 Language_cv;csuvas
-Language_cy;wales-i
+Language_cy;walesi
 Language_da;dán
 Language_de;német
 Language_dv;divehi
@@ -919,8 +919,8 @@ Language_fr;francia
 Language_fy;fríz
 Language_ga;ír
 Language_gd;skót gael
-Language_gl;gall
-Language_gn;galíciai
+Language_gl;galíciai
+Language_gn;guarani
 Language_gu;gudzsarati
 Language_gv;man-szigeti
 Language_ha;hausza
@@ -935,7 +935,7 @@ Language_hy-az;örmény (Azerbajdzsán)
 Language_hz;herero
 Language_ia;interlingua
 Language_id;indonéz
-Language_ie;interlinga
+Language_ie;interlingue
 Language_ig;igbó
 Language_ii;szecsuán ji
 Language_ik;inupiak
@@ -953,12 +953,12 @@ Language_kj;kuanyama
 Language_kk;kazah
 Language_kl;grönlandi
 Language_km;kmer
-Language_kn;kanadai
+Language_kn;kannada
 Language_ko;koreai
 Language_kr;kanuri
 Language_ks;kasmír
 Language_ku;kurd
-Language_kv; komi
+Language_kv;komi
 Language_kw;korni
 Language_ky;kirgiz
 Language_la;latin
@@ -972,10 +972,10 @@ Language_lu;luba-katanga
 Language_lv;lett
 Language_mg;malgas
 Language_mh;marshalli
-Language_mi;maori 
+Language_mi;maori
 Language_mis;nem kódolt nyelvek
 Language_mk;macedón
-Language_ml;malajziai
+Language_ml;malajálam
 Language_mn;mongol
 Language_mn-cn;mongol (Kína)
 Language_mo;moldáv
@@ -993,7 +993,7 @@ Language_ne;nepáli
 Language_ng;ndonga
 Language_nl;holland
 Language_nl-be;flamand
-Language_nn;norvég bokmál
+Language_nn;norvég nynorsk
 Language_no;norvég
 Language_nr;déli ndebele
 Language_nv;navaho
@@ -1036,7 +1036,7 @@ Language_sv;svéd
 Language_sw;szuahéli
 Language_ta;tamil
 Language_te;telugu
-Language_tg;tadzsik 
+Language_tg;tadzsik
 Language_th;thai
 Language_ti;tigriniai
 Language_tk;türkmén
@@ -1048,7 +1048,7 @@ Language_ts;conga
 Language_tt;tatár
 Language_tw;tvi
 Language_ty;tahiti
-Language_ug;vigér
+Language_ug;ujgur
 Language_uk;ukrán
 Language_und;meghatározatlan
 Language_ur;urdu
@@ -1146,11 +1146,11 @@ MD5_Unencoded;A kódolatlan tartalom MD5 értéke
 MediaInfo_About;Igen részletes adatok az alábbi\r\nmultimédia fájlokról:\r\nMatroska, OGG (OGM is)\r\nMPEG1 (VCD is)\r\nMPEG2 (DVD és SVCD is)\r\nMPEG4 (Itunes M4A is)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (WMV, WMA is)\r\nMicrosoft RIFF (AVI, WAV is)\r\nCsak hangot tartalmazó fájlok (AC3, DTS, AAC, AU, AIFF...)
 MediaInfo_About_About;MediaInfo v%MI_VERSION%, MediaInfoLib v%MIL_VERSION% használatával
 MediaInfo_WebSite;A MediaInfo weblapja
-Menu stream(s);Menüsáv
+Menu stream(s);Menüsávok
 Menu;Menü
 Menu_Codec_List;Menükódek lista
 Menu_Hint;További lehetőségek
-Menu_No;Menüszám
+Menu_No;Nincs menü
 MenuCount;Menüsávok száma
 MenuID;Menü azonosító
 Metadata_Format;Metaadat-formátum
@@ -1159,10 +1159,10 @@ Metadata_MuxingMode;Metaadatok keverési módja
 Minimize;Kis méretűvé tesz
 MixType;Keverés típusa
 mn; perc
-Mood;Hangnem
+Mood;Hangulat
 More;Több
 Movie;Film
-ms;emp
+ms; ms
 MSDI;MSDI
 MultipleStream;Többsávos
 MultiView_Count;Nézetek száma
@@ -1221,10 +1221,10 @@ OtherViews;Egyéb nézetek
 Output format;Kimeneti formátum
 Output;Kimenet
 OverallBitRate;Teljes adatsebesség
-OverallBitRate_Maximum;Legnagyobb adatsebesség
-OverallBitRate_Minimum;Legkisebb adatsebesség
-OverallBitRate_Mode;Teljes adatsebesség
-OverallBitRate_Nominal;Névleges adatsebesség
+OverallBitRate_Maximum;Legnagyobb teljes adatsebesség
+OverallBitRate_Minimum;Legkisebb teljes adatsebesség
+OverallBitRate_Mode;Teljes adatsebesség mód
+OverallBitRate_Nominal;Névleges teljes adatsebesség
 OverallBitRate_Precision_Max;Teljes adatsebesség legnagyobb pontossága
 OverallBitRate_Precision_Min;Teljes adatsebesség legkisebb pontossága
 PackageName;Csomagnév
@@ -1242,7 +1242,7 @@ Phone;Telefon
 PictureRatio;Képarány
 PixelAspectRatio;Képpont arány
 PixelAspectRatio_CleanAperture;Tiszta apertúra képpont aránya
-PixelAspectRatio_Original;Képpont arány
+PixelAspectRatio_Original;Eredeti képpont arány
 PlayCounter;Lejátszás számláló
 Played_Count;Lejátszások száma
 Played_First_Date;Első lejátszás dátuma
@@ -1334,7 +1334,7 @@ SecondaryAudioLanguage;A hang másodlagos nyelve
 see below;lásd alant
 Select your directory;Válassza ki a mappát
 SelectAll;Az összes kijelölése
-Send HeaderFile;Kérem, küdje el a fejléc fájlt ide: http://sourceforge.net/projects/mediainfo/ (Bug section)
+Send HeaderFile;Kérem, küldje el a fejléc fájlt ide: http://sourceforge.net/projects/mediainfo/ (Bug section)
 Separator_Columns;Oszlop elválasztó
 Separator_Lines;Sor elválasztó
 SeriesTitle;Sorozat címe
@@ -1353,7 +1353,7 @@ Sheet;Táblázat
 Shell extension, folder;Mappákhoz is
 Shell extension, separate instance;Minden elem megnyitása külön példányban
 Shell extension;Rendszerhéj-kiterjesztés (az Intézőben a helyzetérzékeny menüben Media Info menüpont...)
-Shell InfoTip;Rendszerhéj tipp (ha az egérmutató az Intézőben a fájl fölé visszük, adatokat láthatunk)
+Shell InfoTip;Rendszerhéj tipp (ha az egérmutatót az Intézőben a fájl fölé visszük, adatokat láthatunk)
 ShimName;Shim neve
 ShimVersion;Shim változata
 Show menu;Menü mutatása
@@ -1394,7 +1394,7 @@ Streams;Sávok
 StreamSize;Adatfolyam mérete
 StreamSize_Demuxed;Adatfolyam mérete szétválasztva
 StreamSize_Encoded;Kódolt adatfolyam mérete
-StreamSize_Proportion;Adatofolyam aránya
+StreamSize_Proportion;Adatfolyam aránya
 Subject;Tárgy
 Subscribe;Előfizetés
 Subscribe_Button;Előfizetés (%PRICE% egy évre)

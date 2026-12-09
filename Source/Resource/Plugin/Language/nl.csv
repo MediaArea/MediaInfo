@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -89,9 +89,9 @@
  hour3; uren
  hour4;
  Hz; Hz
- image stream1; videostroom
- image stream2; videostromen
- image stream3; videostromen
+ image stream1; afbeeldingsstroom
+ image stream2; afbeeldingsstromen
+ image stream3; afbeeldingsstromen
  image stream4;
  KB; kB
  Kb; kb
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -152,7 +152,7 @@
  month2; maanden
  month3; maanden
  month4;
- object1;
+ object1; object
  object2; objecten
  object3; objecten
  object4;
@@ -172,7 +172,7 @@
  text stream2; tekststromen
  text stream3; tekststromen
  text stream4;
- video frames1; videoframes
+ video frames1; videoframe
  video frames2; videoframes
  video frames3; videoframes
  video frames4;
@@ -217,7 +217,7 @@ Actor;Acteur
 Actor_Character;Personage
 Add creation date to text output;Aanmaakdatum toevoegen aan tekstuitvoer
 Add version to text output;Versie toevoegen aan tekstuitvoer
-Added_Date; Toegevoegde datum
+Added_Date;Toegevoegde datum
 Address;Adres
 AdID;Ad-ID-identifier
 ADM: Show ChannelFormats;ADM: ChannelFormats tonen
@@ -229,7 +229,7 @@ Advanced;Geavanceerd
 Album;Album
 Album_ReplayGain_Gain;Album replay gain
 Album_ReplayGain_Peak;Album replay gain piek
-Alignment; Uitlijning
+Alignment;Uitlijning
 Alignment_Aligned;Uitgelijnd op interleaves
 Alignment_Split;Gesplitst over interleaves
 All;Alles
@@ -243,7 +243,7 @@ Archival_Location;Archieflocatie
 Arranger;Arrangeur
 ArtDirector;Artdirector
 AspectRatio;Beeldverhouding
-AssistantDirector;Assistant-regisseur
+AssistantDirector;Assistent-regisseur
 AssociatedVideo_FrameRate;Framerate van bijbehorende video
 At least one file;(U moet tenminste één bestand openen)
 at;met
@@ -316,7 +316,7 @@ Chapters_Pos_Begin;
 Chapters_Pos_End;Einde
 ChaptersCount;Telling van hoofdstukkenstromen
 CharacterSet;Tekenset
-CheckNewVersion;Controleer op versie
+CheckNewVersion;Controleer op nieuwe versie
 Choose custom sheet;Kies uw gewenste aangepaste blad
 Choose custom text;Kies uw gewenste aangepaste tekst
 Choose custom;Kies aangepast
@@ -358,10 +358,10 @@ Codec_Settings_Sign;Codec-instellingen, Sign
 Codec_Url;Weblink voor codec
 CodecConfigurationBox;Codecconfiguratiebox
 CodecID;Codec-ID
-CodecID_Description; Beschrijving van de codec
+CodecID_Description;Beschrijving van de codec
 CoDirector;Coregisseur
 Collection;Collectie
-Colorimetry; Colorimetrie
+Colorimetry;Colorimetrie
 ColorSpace;Kleurruimte
 ColorTheme;Thema
 ColorTheme_Dark;Donker
@@ -523,7 +523,7 @@ Feature_SelectView;Standaardweergave kiezen
 Field;Veld
 File size;Bestandsgrootte
 File;Bestand
-File_Append;Toevoegen aan bestaande bestand (Waarschuwing : gebruik dezelfde parameters)
+File_Append;Toevoegen aan bestaand bestand (Waarschuwing : gebruik dezelfde parameters)
 File_Created_Date;Aanmaakdatum bestand
 File_Created_Date_Local;Aanmaakdatum bestand (lokaal)
 File_Hint;Kies een te onderzoeken multimediabestand
@@ -594,12 +594,12 @@ FrameCount;Framecount
 FrameCount_Source;Framecount van bron
 FrameRate;Framerate
 FrameRate_Den;Noemer framerate
-FrameRate_Maximum;Maximale framrate
-FrameRate_Minimum;Minimale framrate
+FrameRate_Maximum;Maximale framerate
+FrameRate_Minimum;Minimale framerate
 FrameRate_Mode;Frameratemodus
 FrameRate_Mode_CFR;Constant
 FrameRate_Mode_VFR;Variabel
-FrameRate_Nominal;Nominale framrate
+FrameRate_Nominal;Nominale framerate
 FrameRate_Num;Teller framerate
 FrameRate_Original;Originele framerate
 FrameRate_Real;Werkelijke framerate
@@ -661,7 +661,7 @@ Genre_048;Etnisch
 Genre_049;Gothic
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronisch
+Genre_052;Elektronisch
 Genre_053;Popfolk
 Genre_054;Eurodance
 Genre_055;Dream
@@ -694,7 +694,7 @@ Genre_081;Folkrock
 Genre_082;National Folk
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
 Genre_088;Keltisch
@@ -703,7 +703,7 @@ Genre_090;Avant-garde
 Genre_091;Gothic Rock
 Genre_092;Progressive Rock
 Genre_093;Psychedelische Rock
-Genre_094;Symphonische Rock
+Genre_094;Symfonische Rock
 Genre_095;Slow Rock
 Genre_096;Bigband
 Genre_097;Koor
@@ -742,7 +742,7 @@ Genre_129;Hardcore
 Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
-Genre_133;Negerpunk
+Genre_133;Afropunk
 Genre_134;Polsk Punk
 Genre_135;Beat
 Genre_136;Christian Gangsta Rap
@@ -753,7 +753,7 @@ Genre_140;Gospelrock
 Genre_141;Christelijke Rock
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
+Genre_144;Thrash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
@@ -807,7 +807,7 @@ Geolocation_Permission_Help;Volg op het volgende scherm deze stappen om het leze
 Go to WebSite;Ga naar website
 Gop_OpenClosed;GOP, open/gesloten
 Gop_OpenClosed_Closed;Gesloten
-Gop_OpenClosed_FirstFrame;Grouping
+Gop_OpenClosed_FirstFrame;GOP, open/gesloten van eerste frame
 Gop_OpenClosed_Open;
 Graph;Grafiek
 Group;Groep
@@ -831,10 +831,10 @@ HTML;HTML
 ID;ID
 IdentClockStart;Start identklok
 IFrameInterval;I-frame-interval
-Image stream(s);Videostromen
-Image;Video
-Image_Codec_List;Videocodecs
-ImageCount;Telling van videostromen
+Image stream(s);Afbeeldingsstromen
+Image;Afbeelding
+Image_Codec_List;Afbeeldingscodecs
+ImageCount;Telling van afbeeldingsstromen
 ImmersiveStereo;Immersieve stereo
 Info;Info
 Instruments;Instrumenten
@@ -850,7 +850,7 @@ Interlaced_TFF;Bovenste Veld Eerst
 Interlacement;Interlacement
 Interleave_Duration;Interleave, duur
 Interleave_Preload;Interleave, preloadduur
-Interleave_VideoFrames;Interleave, duur
+Interleave_VideoFrames;Interleave, duur in videoframes
 Interleaved;
 InternetMediaType;Internetmediatype
 IRCA;IRCA
@@ -871,7 +871,7 @@ Language_ak;Akan
 Language_am;Amhaars
 Language_an;Aragonees
 Language_ar;Arabisch
-Language_as;Assamitisch
+Language_as;Assamees
 Language_av;Avarisch
 Language_ay;Aymara
 Language_az;Azerbeidzjaans
@@ -892,7 +892,7 @@ Language_cmn;Mandarijn
 Language_co;Corsicaans
 Language_cr;Cree
 Language_cs;Tsjechisch
-Language_cu;Slave
+Language_cu;Kerkslavisch
 Language_cv;Tsjoevasjisch
 Language_cy;Welsh
 Language_da;Deens
@@ -914,7 +914,7 @@ Language_ff;Fulah
 Language_fi;Fins
 Language_fil;Filipijns
 Language_fj;Fijisch
-Language_fo;Faeroërs
+Language_fo;Faeröers
 Language_fr;Frans
 Language_fy;Fries
 Language_ga;Iers
@@ -947,7 +947,7 @@ Language_iu;Inuktitut
 Language_ja;Japans
 Language_jv;Javaans
 Language_ka;Georgisch
-Language_kg;Congolees
+Language_kg;Kongo
 Language_ki;Kikuyu
 Language_kj;Kuanyama
 Language_kk;Kazachs
@@ -987,13 +987,13 @@ Language_mt;Maltees
 Language_mul;Meerdere talen
 Language_my;Burmees
 Language_na;Nauruaans
-Language_nb;Noors Bokmal
+Language_nb;Noors Bokmål
 Language_nd;Noord-Ndebele
 Language_ne;Nepalees
 Language_ng;Ndonga
 Language_nl;Nederlands
 Language_nl-be;Vlaams
-Language_nn;Noors Bokmal
+Language_nn;Noors Nynorsk
 Language_no;Noors
 Language_nr;Zuid-Ndebele
 Language_nv;Navajo
@@ -1018,7 +1018,7 @@ Language_rw;Kinyarwanda
 Language_sa;Sanskriet
 Language_sc;Sardijns
 Language_sd;Sindhi
-Language_se;Laps
+Language_se;Noord-Samisch
 Language_sg;Sango
 Language_si;Singalees
 Language_sk;Slowaaks
@@ -1128,7 +1128,7 @@ Lyricist;Tekstschrijver
 Lyrics;Tekst
 MacCreatedBy;GUI gemaakt door Max Pozdeev
 Mastered_Date;Datum van master
-MasteredBy;Gemastered door
+MasteredBy;Gemasterd door
 MasteringDisplay_ColorPrimaries;Primaire kleuren mastering-display
 MasteringDisplay_Luminance;Luminantie mastering-display
 Matrix_Channel(s);Matrixcodering, kanaal(en)
@@ -1211,7 +1211,7 @@ Options_Hint;Voorkeuren
 Original;Origineel
 OriginalNetworkName;Originele netwerknaam
 OriginalSourceForm;Originele bronvorm
-OriginalSourceMedium;Originele bronmedium
+OriginalSourceMedium;Origineel bronmedium
 OriginalSourceMedium_ID;ID in het originele bronmedium
 Originator;
 Other;Ander
@@ -1244,7 +1244,7 @@ PixelAspectRatio;Pixelverhouding
 PixelAspectRatio_CleanAperture;Pixelverhouding clean aperture
 PixelAspectRatio_Original;Originele pixelverhouding
 PlayCounter;Teller
-Played_Count; Keren gespeeld
+Played_Count;Keren gespeeld
 Played_First_Date;Eerst gespeeld
 Played_Last_Date;Laatst gespeeld
 PlayTime;Speeltijd
@@ -1290,7 +1290,7 @@ Recorded_Date;Opnamedatum
 Recorded_Location;Opnamelocatie
 Reel;
 Released_Date;Releasedatum
-RemixedBy;Geremixed door
+RemixedBy;Geremixt door
 RenderMode;Rendermodus
 Renew;Verlengen
 ReplayGain_Gain;Replay gain
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Zeer klein
 Resolution;Resolutie
 RestoreLifetimeSubscription;Levenslang abonnement herstellen
 Retry;Opnieuw proberen
-s;s
+s; s
 Sampled_Height;Gesamplede hoogte
 Sampled_Width;Gesamplede breedte
 SamplePeakLevel;Samplepiekniveau
@@ -1442,7 +1442,7 @@ Text_Format_WithHint_List;Tekstformaten (met hints)
 Text_Language_List;Teksttalen
 Text_No;Geen tekst
 Text1;Eerste tekststroom
-Text2;Tweede teksstroom
+Text2;Tweede tekststroom
 Text3;Derde tekststroom
 TextCount;Telling van tekststromen
 TextlessElementsExist;Tekstloze elementen aanwezig

@@ -88,7 +88,7 @@
  hour2; ժամ.
  hour3; ժամ.
  hour4;
- Hz; Գհ
+ Hz; Հց
  image stream1; պատկերի հոսքը
  image stream2; պատկերի հոսքերը
  image stream3; պատկերի հոսքերը
@@ -97,7 +97,7 @@
  Kb; Կբ
  KBps; Կբայթ/վայր.
  Kbps; Կբիթ/վայր.
- KHz; ԿԳհ
+ KHz; ԿՀց
  KiB; Կբայթ
  KibiBit1; Կիբիբիթ
  KibiBit2; Կիբիբիթ
@@ -136,7 +136,7 @@
  MegaByte2; Մեգաբայթ
  MegaByte3; Մեգաբայթ
  MegaByte4;
- MHz; ՄԳհ
+ MHz; ՄՀց
  MiB; Մբայթ
  Mib; Միբ
  MiBps; Մբայթ/վայր.
@@ -230,8 +230,8 @@ Album;Ալբոմը
 Album_ReplayGain_Gain;Ալբոմի ձայնի կարգավորիչ
 Album_ReplayGain_Peak;Ալբոմի ձայնի կարգավորիչի գագաթը
 Alignment;Հավասարեցումը
-Alignment_Aligned;Միացում դադարներով
-Alignment_Split;Բաժանում դադարներով
+Alignment_Aligned;Հավասարեցված ըստ միահյուսման
+Alignment_Split;Բաժանված միահյուսումների միջև
 All;Բոլորը
 AllFields;Բոլոր դաշտերը
 AlternateGroup;Այլընտրանքային խումբը
@@ -240,7 +240,7 @@ App_About;MediaInfo-ի մասին
 App_Hide;Թաքցնել MediaInfo-ն
 App_Quit;Ելք MediaInfo-ից
 Archival_Location;Տեղադրությունը
-Arranger;Կազմակերպիչը
+Arranger;Գործիքավորողը
 ArtDirector;Գեղարվեստական ղեկավարը
 AspectRatio;Հարաբերակցությունը
 AssistantDirector;Ռեժիսորի օգնականը
@@ -266,13 +266,13 @@ AudioDescriptionPresent;Աուդիոնկարագրությունն առկա է
 AudioDescriptionType;Աուդիոնկարագրության տեսակը
 AudioLoudnessStandard;Ձայնի բարձրաձայնության ստանդարտը
 AudioRenderingIndication;Ձայնի ռենդերինգի ցուցումը
-AudioSceneInfoID;Ձայնային տեսարանի տեղեկության ID-ին
+AudioSceneInfoID;Ձայնային տեսարանի տեղեկության ID-ն
 AudioTrackLayout;Ձայնային շավիղների դասավորությունը
 Author;Հեղինակը
 Back4ToBack2;Չորս հետևի ալիքից երկու հետևի ալիք
 Balance_FrontBackListener;Առջև/հետև հաշվեկշիռը (ունկնդիր)
 Balance_FrontBackOverheadFloor;Առջև/հետև հաշվեկշիռը (վերև/հատակ)
-BarCode;Կոդը
+BarCode;Շտրիխ կոդը
 Basic;Կարճ
 Basic_Note;Ուշադր. լրացուցիչ տեղեկությունների համար ընտրեք այլ տարբերակ (աղյուսակ, ծառի տեսքով,...)
 BedChannelConfiguration;Bed ալիքների կազմաձևումը
@@ -292,7 +292,7 @@ BitRate_Nominal;Նոմինալ բիթրեյթը
 Bits-(Pixel*Frame);Բիթ/(Փիքսել*Կադր)
 BitstreamLevel;Բիթային հոսքի մակարդակը
 Bring All to Front;Բոլորը բերել առջև
-bsid;Բիթային հոսքի ID-ին (bsid)
+bsid;Բիթային հոսքի ID-ն (bsid)
 BufferSize;Պահոցի չափը
 Cancel;Մերժել
 CaptionServiceName;Ենթագրերի ծառայության անունը
@@ -307,9 +307,9 @@ ChannelLayout_Original;Ալիքների դասավորությունը օրիգ�
 ChannelMode;Ալիքների եղանակը
 ChannelPositions;Դիրքը
 ChannelPositions_Original;Ալիքների դիրքը օրիգինալում
-Chapter(s);Հոսքերը
+Chapter(s);Բաժին(ներ)
 Chapters stream(s);Բաժինների հոսքերը
-Chapters;Հոսքերը
+Chapters;Բաժինները
 Chapters_Codec_List;Բաժինների կոդ-ները
 Chapters_No;Չկան բաժիններ
 Chapters_Pos_Begin;Սկիզբ
@@ -326,7 +326,7 @@ Choose filename;Ընտրեք ֆայլի անունը
 Choose language;Ընտրեք լեզուն
 Choreographer;Պարարվեստը
 Chroma;Գույնայնությունը
-ChromaSubsampling;Գույների ընտրություն
+ChromaSubsampling;Գունային ենթանմուշառում
 Classifier;Բովանդակության դասակարգիչը
 ClearList;Մաքրել ցանկը
 Close all before open;Բացելուց առաջ փակել բոլորը
@@ -357,7 +357,7 @@ Codec_Settings_QPel;QPel կոդավորիչի ցուցիչը
 Codec_Settings_Sign;Sign կոդավորիչի ցուցիչը
 Codec_Url;Կոդավորիչի հղումը
 CodecConfigurationBox;Կոդավորիչի կազմաձևման բլոկը
-CodecID;Կոդավորիչի ID-ին
+CodecID;Կոդավորիչի ID-ն
 CodecID_Description;Կոդավորիչի նկարագրությունը
 CoDirector;Համառեժիսորը
 Collection;Հավաքածուն
@@ -374,7 +374,7 @@ colour_primaries_Source;Հիմնական գույները (աղբյուր)
 colour_range;Գույների միջակայքը
 colour_range_Source;Գույների միջակայքը (աղբյուր)
 Comment;Մեկնաբանություն
-CommissionedBy;Երաշխավորող
+CommissionedBy;Պատվիրատուն
 Compare;Համեմատել
 CompareView;Համեմատման տեսք (պրեմիում հնարավորություն)
 Compilation;Ժողովածու
@@ -398,7 +398,7 @@ ContactTelephoneNumber;Կապի հեռախոսահամարը
 Container and general information;Ընդհանուր տեղեկությունը
 Content;Բովանդակությունը
 ContentType;Պարունակության տեսակը
-CoProducer;Համառեժիսոր
+CoProducer;Համապրոդյուսերը
 Copy;Պատճենել
 Copyright;Հեղ. իրավունքը
 CopyrightYear;Հեղ. իրավունքի տարին
@@ -418,7 +418,7 @@ CustomDownmixTargets;Ընտրովի downmix-ի թիրախները
 Customize;Կարգավորում
 DarkMode;Մուգ եղանակ
 Date;Ամսաթիվը
-Debug;Փոխադրիչ
+Debug;Վրիպազերծում
 Decimal point;Տասնորդական կետ
 Default translation;Լռելյայն թարգմանությունը
 Default;Լռելյայն
@@ -426,9 +426,9 @@ Default_Setting;Համակարգի լռելյայնը
 DefaultTargetDeviceConfig;Լռելյայն թիրախային սարքի կազմաձևը
 DefaultView;Լռելյայն տեսքը՝
 Delay;Հապաղում
-Delay_Source;Հապաղում օրիգինալում
-Delay_Source_Container;Փաթեթը
-Delay_Source_Stream;'Աղբյուր' հոսքը
+Delay_Source;Հապաղման աղբյուրը
+Delay_Source_Container;Կոնտեյները
+Delay_Source_Stream;Չմշակված հոսքը
 Delete;Ջնջել
 Description;Նկարագրությունը
 Details;
@@ -491,7 +491,7 @@ Encoded_Date;Կոդավորման ամսաթիվը
 Encoded_Hardware;Կոդավորող սարքը
 Encoded_Library;Կոդավորման շտեմարանը
 Encoded_Library_Name;Կոդավորման շտեմարանի անունը
-Encoded_Library_Settings;Ծրագրի կարգավորումները
+Encoded_Library_Settings;Կոդավորման կարգավորումները
 Encoded_Library_Version;Կոդավորման շտեմարանի տարբերակը
 Encoded_Original;Օրիգինալի աղբյուրը
 EncodedBy;Կոդավորիչը
@@ -507,7 +507,7 @@ Events_PaintOn;PaintOn իրադարձությունների քանակը
 Events_PopOn;PopOn իրադարձությունների քանակը
 Events_RollUp;RollUp իրադարձությունների քանակը
 Events_Total;Իրադարձությունների քանակը
-ExecutiveProducer;Ռեժիսորի օգնականը
+ExecutiveProducer;Գործադիր պրոդյուսերը
 Exit;Ելք
 Exit_Hint;Ելք ծրագրից
 Export;Արտածել
@@ -529,7 +529,7 @@ File_Created_Date_Local;Ֆայլի ամսաթիվը (տեղային)
 File_Hint;Գործողություններ ֆայլի հետ
 File_Modified_Date;Ֆայլի փոփոխման ամսաթիվը
 File_Modified_Date_Local;Ֆայլի փոփոխման ամսաթիվը (տեղային)
-FileExtension;Տեսակը
+FileExtension;Ֆայլի ընդլայնումը
 FileName;Ֆայլի անունը
 FileNameExtension;Ֆայլի անունը և ընդլայնումը
 FileSize;Ֆայլի չափը
@@ -539,10 +539,10 @@ FirstDisplay_Delay_Frames;Կադրերի քանակը մինչև առաջին ի
 FirstDisplay_Type;Առաջին իրադարձության տեսակը
 FirstFrameOfAction;Գործողության առաջին կադրը
 FlatPanelTv;Հարթ էկրանով հեռուստացույց
-FlowID;Հոսքի (flow) ID-ին
+FlowID;Հոսքի (flow) ID-ն
 Folder (R);Թղթապանակը (R)
 Folder (R)_Hint;Ընտրեք թղթապանակը (բոլոր ենթաթղթապանակներով)
-Folder (Recursively);Թղթապանակը (նվազմամբ)...
+Folder (Recursively);Թղթապանակը (ռեկուրսիվ)
 Folder;Թղթապանակը
 Folder_Hint;Գործողություն թղթ-երի հետ
 FolderName;Թղթապանակի անունը
@@ -561,7 +561,7 @@ Format_Settings_BVOP;BVOP տեսակի ցուցիչները
 Format_Settings_CABAC;CABAC տեսակի ցուցիչները
 Format_Settings_Emphasis;Ակցենտը
 Format_Settings_Endianness;Endianness տեսակի ցուցիչները
-Format_Settings_Firm;irm տեսակի ցուցիչները
+Format_Settings_Firm;Firm տեսակի ցուցիչները
 Format_Settings_Floor;Floor տեսակի ցուցիչները
 Format_Settings_FrameMode;Կադրի եղանակը
 Format_Settings_GMC;GMC տեսակի ցուցիչները
@@ -576,7 +576,7 @@ Format_Settings_ModeExtension;Ընդլայնված եղանակը
 Format_Settings_PacketBitStream;Տեսակի տվյալների փաթեթային հոսքի ցուցիչներ
 Format_Settings_PictureStructure;Տեսակի կարգավորումները, պատկերի կառուցվածքը
 Format_Settings_PS;PS տեսակի ցուցիչները
-Format_Settings_Pulldown;Ընտրել տեսակի կարգավորումը
+Format_Settings_Pulldown;Տեսակի կարգավորումները, Pulldown
 Format_Settings_QPel;QPel տեսակի ցուցիչները
 Format_Settings_RefFrames;RefFrames տեսակի ցուցիչները
 Format_Settings_SBR;SBR տեսակի ցուցիչները
@@ -590,7 +590,7 @@ FormatDefinition;Ձևաչափի սահմանումը
 FpaManufacturer;FPA արտադրողը
 FpaPass;FPA ստուգման անցումը
 FpaVersion;FPA տարբերակը
-FrameCount;Կադրերի հաշվիչ
+FrameCount;Կադրերի քանակը
 FrameCount_Source;Աղբյուրի կադրերի քանակը
 FrameRate;Կադրերի հաճախականությունը
 FrameRate_Den;Կադրերի հաճախականության հայտարարը
@@ -828,7 +828,7 @@ How many chapters streams?;Մասերի հոսքերի քանակը.
 How many text streams?;Տեքստային հոսքերի քանակը.
 How many video streams?;Տեսանյութերի հոսքերի քանակը.
 HTML;HTML
-ID;ID-ին
+ID;ID-ն
 IdentClockStart;Նույնականացման ժամացույցի սկիզբը
 IFrameInterval;I-կադրերի միջակայքը
 Image stream(s);Պատկերների հոսքերը
@@ -842,15 +842,15 @@ IntegratedLoudness;Ինտեգրալ բարձրաձայնությունը
 IntegratedLoudness_Level;Ինտեգրալ բարձրաձայնությունը (գեյթավորում ըստ մակարդակի)
 IntegratedLoudness_Speech;Ինտեգրալ բարձրաձայնությունը (գեյթավորում ըստ խոսքի)
 InteractivityEnabled;Ինտերակտիվությունը միացված է
-Interlaced_BFF;Առաջինը ներքին դաշտը
+Interlaced_BFF;Առաջինը ստորին դաշտը
 Interlaced_Interlaced;Միահյուսված
-Interlaced_PPF;Առաջադեմ
-Interlaced_Progressive;Առաջադեմ
+Interlaced_PPF;Պրոգրեսիվ
+Interlaced_Progressive;Պրոգրեսիվ
 Interlaced_TFF;Առաջինը վերին դաշտը
 Interlacement;Միահյուսում
 Interleave_Duration;Միահյուսման տևողությունը
-Interleave_Preload;Միահյուսման ժամանակը
-Interleave_VideoFrames;Միահյուսման շարունակականությունը
+Interleave_Preload;Միահյուսման նախաբեռնման տևողությունը
+Interleave_VideoFrames;Միահյուսման տևողությունը (տեսակադրեր)
 Interleaved;Միահյուսվող
 InternetMediaType;Կրիչի ինտերնետային տեսակ
 IRCA;IRCA
@@ -861,7 +861,7 @@ Keywords;Հիմնաբառերը
 Known codecs;Հայտնի կոդավորիչները
 Known formats;Հայտնի տեսակները
 Known parameters;Հայտնի ցուցիչները
-Label;Նիշը
+Label;Լեյբլը
 Language;Լեզուն
 Language_aa;Աֆարերեն
 Language_ab;Աբխազերեն
@@ -892,7 +892,7 @@ Language_cmn;Մանդարին
 Language_co;Կորսիկերեն
 Language_cr;Կրի
 Language_cs;Չեխերեն
-Language_cu;Slave
+Language_cu;Եկեղեցական սլավոներեն
 Language_cv;Չուվաշերեն
 Language_cy;Ուելսերեն
 Language_da;Դանիերեն
@@ -933,7 +933,7 @@ Language_hu;Հունգարերեն
 Language_hy;Հայերեն
 Language_hy-az;Հայերեն (Ադրբեջան)
 Language_hz;Հերերո
-Language_ia;Auxiliary Language Association
+Language_ia;Ինտերլինգուա
 Language_id;Ինդոնեզերեն
 Language_ie;Ինտերլինգուե
 Language_ig;Իգբո
@@ -1076,7 +1076,7 @@ Language_zu;Զուլուերեն
 Language_zxx;Առանց լեզվական բովանդակության կամ կիրառելի չէ
 LanguageChanges;Փոփոխություններն ուժի մեջ կմտնեն ծրագիրը վերագործարկելուց հետո
 Languages;Լեզուներ
-LawRating;Իրավունքների սահ-ում
+LawRating;Տարիքային սահմանափակումը
 LCCN;LCCN
 LegacyStreamDisplay;Ցուցադրել հետադարձ համատեղելիության տեղեկությունները HD/HE ձայնի և 3D/HDR տեսահոսքերի համար
 LfeAttenuationKnown;LFE-ի թուլացումը հայտնի է
@@ -1124,11 +1124,11 @@ Loudness_RoomType;Արտադրական սենյակի տեսակը
 Loudness_RoomType_Album;Արտադրական սենյակի տեսակը (ալբոմ)
 LtRtCenterMixGain;LtRt կենտրոնի միքսի ուժեղացումը
 LtRtSurroundMixGain;LtRt շրջապատող ալիքների միքսի ուժեղացումը
-Lyricist;Երգի տեքստը
+Lyricist;Խոսքերի հեղինակը
 Lyrics;Երգերի տեքստը
 MacCreatedBy;Գրաֆիկական միջերեսի հեղինակ՝ Max Pozdeev
-Mastered_Date;Օրիգինալի ամսաթիվը
-MasteredBy;Օրիգինալը՝
+Mastered_Date;Մաստերինգի ամսաթիվը
+MasteredBy;Մաստերինգը՝
 MasteringDisplay_ColorPrimaries;Մաստերինգի էկրանի հիմնական գույները
 MasteringDisplay_Luminance;Մաստերինգի էկրանի լուսապայծառությունը
 Matrix_Channel(s);Մատրիցային կոդավորում, ալիք(ներ)
@@ -1152,14 +1152,14 @@ Menu_Codec_List;Կոդավորիչների ընտրացանկը
 Menu_Hint;Լրացուցիչ հնարավորություններ
 Menu_No;Չկա Ընտրացանկ
 MenuCount;Ընտրացանկի հոսքերի ք-ը
-MenuID;Ընտրացանկի ID-ին
+MenuID;Ընտրացանկի ID-ն
 Metadata_Format;Մետատվյալների տեսակը
 Metadata_Format_Type;Մետատվյալների կադրի տեսակը
 Metadata_MuxingMode;Մետատվյալների խառման եղանակը
 Minimize;Փոքրացնել
 MixType;Միքսի տեսակը
 mn; ր.
-Mood;Կարգավորված
+Mood;Տրամադրությունը
 More;Ավելին
 Movie;Ֆիլմի անունը
 ms; մվ.
@@ -1169,7 +1169,7 @@ MultiView_Count;Տեսանկյունների քանակը
 MusicBy;Երգահանը
 MuxingMode;Խառման եղանակը
 MuxingMode_MoreInfo;Խառման եղանակը, լր. տեղեկություն
-MuxingMode_PackedBitstream;Սեղմված բիթային հոսք
+MuxingMode_PackedBitstream;Փաթեթավորված բիթային հոսք
 Name;Անունը
 Nationality;Ազգությունը
 NetworkName;Ցանցի անունը
@@ -1212,7 +1212,7 @@ Original;Բնօրինակը
 OriginalNetworkName;Ցանցի հիմնական անունը
 OriginalSourceForm;Օրիգինալի ֆայլը
 OriginalSourceMedium;Օրիգինալի կրիչը
-OriginalSourceMedium_ID;ID-ին օրիգինալի կրիչում
+OriginalSourceMedium_ID;ID-ն օրիգինալի կրիչում
 Originator;Ստեղծողը
 Other;Այլ
 OtherIdentifier;Այլ նույնացուցիչ
@@ -1220,17 +1220,17 @@ OtherIdentifierType;Այլ նույնացուցիչի տեսակը
 OtherViews;Այլ տեսքեր
 Output format;Արտածման տեսակը
 Output;Արտածում
-OverallBitRate;Ընդհանուր հոսքը
+OverallBitRate;Ընդհանուր բիթրեյթը
 OverallBitRate_Maximum;Առավելագույն ընդ. բիթրեյթը
 OverallBitRate_Minimum;Նվազագույն ընդ. բիթրեյթը
 OverallBitRate_Mode;Բիթրեյթի ընդ. եղանակը
-OverallBitRate_Nominal;Բիթրեյթի պայմ. եղանակը
+OverallBitRate_Nominal;Նոմինալ ընդ. բիթրեյթը
 OverallBitRate_Precision_Max;Ընդ. բիթրեյթի առավելագույն ճշգրտությունը
 OverallBitRate_Precision_Min;Ընդ. բիթրեյթի նվազագույն ճշգրտությունը
 PackageName;Փաթեթի անունը
 PackFormat;Փաթեթի ձևաչափը
 Part;Մաս
-Part_Count;Ժամերի ք-ը.
+Part_Count;Ընդհանուր ք-ը
 PartialParsing;Մասնակի վերլուծություն
 PartNumber;Մասի համարը
 PartTotal;Մասերի ընդհանուր քանակը
@@ -1244,7 +1244,7 @@ PixelAspectRatio;Փիքսելների համամասնությունը
 PixelAspectRatio_CleanAperture;Մաքուր ապերտուրայի փիքսելների համամասնությունը
 PixelAspectRatio_Original;Փիքսելների հարաբեր-ը օրիգինալում
 PlayCounter;Վերարտադրման հաշվիչ
-Played_Count;Վերարտադրվել է մեկ անգամ
+Played_Count;Վերարտադրումների քանակը
 Played_First_Date;Առաջին վերարտադրումը
 Played_Last_Date;Վերջին վերարտադրումը
 PlayTime;Տևողությունը
@@ -1264,7 +1264,7 @@ PreselectionLabel;Նախընտրության պիտակը
 Presentation;Ներկայացում
 PresentationConfig;Ներկայացման կազմաձևը
 PresentationConfig_ContentClassifier;Ներկայացման կազմաձևը ըստ բովանդակության դասակարգիչների
-PresentationID;Ներկայացման ID-ին
+PresentationID;Ներկայացման ID-ն
 PresentationLevel;Ներկայացման մակարդակը
 PreviousDownmixType5ch;Նախորդ downmix-ի տեսակը (5 ալիք)
 PreviousMixType2ch;Նախորդ միքսի տեսակը (2 ալիք)
@@ -1272,7 +1272,7 @@ PrimaryAudioLanguage;Ձայնի հիմնական լեզուն
 Producer;Պրոդյուսերը
 ProductionDesigner;Դիզայնի մշակողը
 ProductionNumber;Արտադրության համարը
-ProductionStudio;Դիզայնի ստուդիան
+ProductionStudio;Արտադրող ստուդիան
 ProductPlacement;Ապրանքի տեղադրում (product placement)
 Program name;Հաղորդման անունը
 Programme;Հաղորդում
@@ -1318,18 +1318,18 @@ SamplingCount;Նմուշների քանակը
 SamplingCount_Source;Աղբյուրի նմուշների քանակը
 SamplingRate;Հաճախականությունը
 Save;Պահպանել
-ScanOrder;Ստուգման հերթը
-ScanOrder_Original;Ստուգման հերթը օրիգինալում
-ScanOrder_Stored;Պահված ստուգման հերթը
-ScanOrder_StoredDisplayedInverted;Ստուգման հերթը, պահման/ցուցադրման հերթը շրջված է
-ScanOrder_StoreMethod;Ստուգման հերթը, պահման եղանակը
-ScanType;Ստուգման տեսակը
-ScanType_Original;Ստուգման տեսակը օրիգինալում
-ScanType_StoreMethod;Ստուգման տեսակը, պահման եղանակը
+ScanOrder;Փռման հերթը
+ScanOrder_Original;Փռման հերթը օրիգինալում
+ScanOrder_Stored;Պահված փռման հերթը
+ScanOrder_StoredDisplayedInverted;Փռման հերթը, պահման/ցուցադրման հերթը շրջված է
+ScanOrder_StoreMethod;Փռման հերթը, պահման եղանակը
+ScanType;Փռման տեսակը
+ScanType_Original;Փռման տեսակը օրիգինալում
+ScanType_StoreMethod;Փռման տեսակը, պահման եղանակը
 ScreenplayBy;Սցենարը՝
 ScreenToCenter;Էկրանից կենտրոն
 ScreenToFront;Էկրանից առջև
-Season;Խաղաշրջանը
+Season;Եթերաշրջանը
 SecondaryAudioLanguage;Ձայնի երկրորդ լեզուն
 see below;նայեք ներքև
 Select your directory;Ընտրեք թղթապանակը
@@ -1344,8 +1344,8 @@ ServiceName;Ծառայության անունը
 ServiceProvider;Ծառայության մատակարարը
 Services;Ծառայություններ
 ServiceType;Ծառայության տեսակը
-Set;Տեղակայում
-Set_Count;Տեղակայումների ք-ը
+Set;Կոմպլեկտը
+Set_Count;Կոմպլեկտների ք-ը
 Setup;Կարգավորում
 Sharpness;Սրությունը
 Sheet (Complete);Աղյուսակը (ամբողջական)
@@ -1384,11 +1384,11 @@ Stream;Հոսքը
 Stream_MoreInfo;Լր. տեղեկություններ հոսքի մասին
 StreamCount;Այս տեսակի հոսքերի ք-ը
 StreamFormat;Հոսքի ձևաչափը
-StreamID;Հոսքի ID-ին
+StreamID;Հոսքի ID-ն
 streamIdentifier;Հոսքի նույնացուցիչը
 StreamKind;Հոսքի տեսակը
-StreamKindID;Հոսքի տեսակ ID-ին
-StreamKindPos;Հոսքի տեսակ ID-ի դիրքը
+StreamKindID;Հոսքի տեսակի ID-ն
+StreamKindPos;Հոսքի տեսակի ID-ի դիրքը
 StreamOrder;Հոսքի հերթականությունը
 Streams;Հոսքեր
 StreamSize;Հոսքի չափը
@@ -1413,7 +1413,7 @@ Subscription_Lifetime;Հայտնաբերվել է անժամկետ բաժանո�
 Subscription_Thanks;Հայտնաբերվել է բաժանորդագրություն։ Շնորհակալություն աջակցության համար։
 Substream;Ենթահոսք
 SubTrack;Ենթահոսքը
-SubtstreamIdChannel;Ենթահոսքի սկզբնական ID-ին և ալիքի ինդեքսը
+SubtstreamIdChannel;Ենթահոսքի սկզբնական ID-ն և ալիքի ինդեքսը
 Summary;Համառոտ
 Supported formats;Աջակցվող տեսակները
 Supported?;Աջակցվու՞մ է
@@ -1423,7 +1423,7 @@ surmixlev;Շրջապատող ալիքների միքսի մակարդակը (sur
 SurroundAttenuationKnown;Շրջապատող ալիքների թուլացումը հայտնի է
 SwitchGroup;Փոխարկման խումբ
 Synopsis;Համառոտ
-SystemId;ID-ին
+SystemId;ID-ն
 Tagged_Application;Նշված ծրագիրը
 Tagged_Date;Նշման ամսաթիվը
 TargetDeviceConfig;Թիրախային սարքի կազմաձևը
@@ -1444,7 +1444,7 @@ Text_No;Չկա տեքստ
 Text1;Առաջին տեքստային հոսքը
 Text2;Երկրորդ տեքստային հոսքը
 Text3;Երրորդ տեքստային հոսքը
-TextCount;Տեքստային հոսքը ք-ը
+TextCount;Տեքստային հոսքերի ք-ը
 TextlessElementsExist;Առկա են առանց տեքստի տարրեր
 ThanksTo;Շնորհակալ ենք
 Thousands separator;Հազարյակի բաժանիչը
@@ -1522,7 +1522,7 @@ Type_RecordingLocation;Գրելու տեղը
 Type_ScreenCapture;Էկրանի նկար
 Type_Thumbnail;Մանրապատկեր
 TypeDefinition;Տեսակի սահմանումը
-UniqueID;Բացառիկ ID-ին
+UniqueID;Եզակի ID-ն
 UniversalAdID;
 UniversalAdID_Registry;Universal Ad ID ռեգիստրը
 UniversalAdID_Value;Universal Ad ID արժեքը
@@ -1532,12 +1532,12 @@ Value;Արժեքը
 Video stream(s);Տեսահոսքը
 Video;Տեսանյութը
 Video_Codec_List;Տեսակոդավորիչները
-Video_Delay;Տեսանյութի դադարը
+Video_Delay;Հապաղումը տեսանյութի նկատմամբ
 Video_Format_List;Տեսանյութի տեսակները
 Video_Format_WithHint_List;Տեսանյութի տեսակները (հուշումներով)
 Video_Language_List;Տեսանյութի լեզուները
 Video_No;Չկա տեսանյութ
-Video0_Delay;Տեսանյութի դադարը
+Video0_Delay;Տեսանյութի հապաղումը
 Video1;Առաջին տեսահոսքը
 Video2;Երկրորդ տեսահոսքը
 Video3;Երրորդ տեսահոսքը

@@ -1478,8 +1478,8 @@ Track_Count;トラック数
 TrackFormat;トラックフォーマット
 TrackIndex;トラックインデックス
 TrackUID;トラックUID
-transfer_characteristics;転送特性
-transfer_characteristics_Source;転送特性（取得元）
+transfer_characteristics;伝達特性
+transfer_characteristics_Source;伝達特性（取得元）
 Translate_Reports;レポートを翻訳する
 Translator;翻訳者
 Transport;トランスポート

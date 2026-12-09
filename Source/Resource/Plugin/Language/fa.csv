@@ -71,7 +71,7 @@
  Gbps; گیگابیت بر ثانیه
  GHz; گیگاهرتز
  GiB; گیبی بایت
- GibiByte1; GibiBytes
+ GibiByte1; گیبی بایت
  GibiByte2; گیبی بایت
  GibiByte3; گیبی بایت
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; مگابایت
  Mb; مگابیت
- MBps; MebiBytes
+ MBps; مگابایت بر ثانیه
  Mbps; مگابیت بر ثانیه
  MebiBit1; مبی بیت
  MebiBit2; مبی بیت
@@ -214,7 +214,7 @@ Active_Width;عرض فعال
 ActiveFormatDescription;توصیف فرمت فعال
 ActiveFormatDescription_MuxingMode;توصیف فرمت فعال, حالت تسهیم کننده
 Actor;بازیگر
-Actor_Character;بازی کاراکتر
+Actor_Character;نقش ایفا شده
 Add creation date to text output;افزودن تاریخ ایجاد به خروجی متنی
 Add version to text output;افزودن نسخه به خروجی متنی
 Added_Date;تاریخ اضافه شده
@@ -240,7 +240,7 @@ App_About;درباره MediaInfo
 App_Hide;پنهان کردن MediaInfo
 App_Quit;خروج از MediaInfo
 Archival_Location;مسیر بایگانی
-Arranger;مرتب کننده
+Arranger;تنظیم کننده
 ArtDirector;کارگردان هنری
 AspectRatio;نسبت تصوير
 AssistantDirector;دستیار کارگردان
@@ -257,7 +257,7 @@ Audio_Format_WithHint_List;فرمت های صوت (با توضیح)
 Audio_Language_List;زبان های صوت
 Audio_No;صوتی موجود نیست
 Audio1;اولین استریم صوت
-Audio2;دومبن استریم صوت
+Audio2;دومین استریم صوت
 Audio3;سومین استریم صوت
 AudioComments;توضیحات صوت
 AudioCount;تعداد استریم صوت
@@ -287,9 +287,9 @@ BitRate_Maximum;بیشترین نرخ بيت
 BitRate_Minimum;کمترین نرخ بيت
 BitRate_Mode;حالت نرخ بيت
 BitRate_Mode_CBR;پايدار
-BitRate_Mode_VBR;متغییر
-BitRate_Nominal;نرخ بيت غیرواقعی 
-Bits-(Pixel*Frame);بیتها /(Pixel*Frame)
+BitRate_Mode_VBR;متغیر
+BitRate_Nominal;نرخ بیت اسمی
+Bits-(Pixel*Frame);بیت/(پیکسل*فریم)
 BitstreamLevel;سطح بیت استریم
 Bring All to Front;آوردن همه به جلو
 bsid;شناسه بیت استریم (bsid)
@@ -323,8 +323,8 @@ Choose custom;انتخاب دیگر
 Choose export format;فرمت خروجی را انتخاب کنید
 Choose file(s);فایل را برای باز کردن انتخاب کنید
 Choose filename;نام فایل موردنظر را انتخاب کنید
-Choose language;زمان موردنظر را انتخاب کنید
-Choreographer;رقاص
+Choose language;زبان موردنظر را انتخاب کنید
+Choreographer;طراح رقص
 Chroma;رنگينى
 ChromaSubsampling;زیرنمونه برداری رنگ
 Classifier;طبقه بندی کننده محتوا
@@ -352,15 +352,15 @@ Codec_Settings_GMC;تنظیمات کدک, GMC
 Codec_Settings_ITU;تنظیمات کدک, ITU
 Codec_Settings_Law;تنظیمات کدک, Law
 Codec_Settings_Matrix;تنظیمات کدک, Matrix
-Codec_Settings_PacketBitStream;تنظیمات کدک  Packet bitstream
+Codec_Settings_PacketBitStream;تنظیمات کدک, Packet bitstream
 Codec_Settings_QPel;تنظیمات کدک, QPel
 Codec_Settings_Sign;تنظیمات کدک, Sign
 Codec_Url;لینک کدک
 CodecConfigurationBox;باکس پیکربندی کدک
-CodecID;هویت کدک
+CodecID;شناسه کدک
 CodecID_Description;شرح کدک
 CoDirector;کارگردان همکار
-Collection;جمع اورى
+Collection;مجموعه
 Colorimetry;سنجش رنگ
 ColorSpace;فضای رنگ
 ColorTheme;پوسته
@@ -374,7 +374,7 @@ colour_primaries_Source;رنگ های اولیه (منبع)
 colour_range;محدوده رنگ
 colour_range_Source;محدوده رنگ (منبع)
 Comment;توضيح
-CommissionedBy;مجاز توسط
+CommissionedBy;به سفارش
 Compare;مقایسه
 CompareView;نمای مقایسه (قابلیت ویژه)
 Compilation;گلچین
@@ -382,13 +382,13 @@ ComplementaryObject;شیء مکمل
 CompleteName;نام کامل
 CompletionDate;تاریخ تکمیل
 ComplexityIndex;شاخص پیچیدگی
-Composer;سراينده
+Composer;آهنگساز
 Compression_Mode;حالت فشرده سازی
 Compression_Mode_Lossless;بدون اتلاف
 Compression_Mode_Lossy;با اتلاف
 Compression_Ratio;نرخ فشردگی
 comprprof;پروفایل RF (compr)
-Conductor;رهبر اکسترر
+Conductor;رهبر ارکستر
 ConformanceCheck;بررسی انطباق
 ConformanceErrors;خطاهای انطباق
 ConformanceInfos;اطلاعات انطباق
@@ -398,18 +398,18 @@ ContactTelephoneNumber;شماره تلفن تماس
 Container and general information;محتوی و اطلاعات کلی
 Content;محتوا
 ContentType;نوع محتوا
-CoProducer;تهیه کننده
+CoProducer;تهیه کننده همکار
 Copy;کپی
 Copyright;کپی رایت
 CopyrightYear;سال کپی رایت
 CostumeDesigner;طراح لباس
 Count;شمارش
 Country;کشور
-Cover;روکش
-Cover_Datas;داده روکش ها
-Cover_Description;شرح روکش
-Cover_Mime;روکش MIME
-Cover_Type;نوع روکش
+Cover;جلد
+Cover_Datas;داده های جلد
+Cover_Description;شرح جلد
+Cover_Mime;MIME جلد
+Cover_Type;نوع جلد
 CoverData;گنجاندن تصاویر جلد در HTML, XML و JSON
 CreatedOn;ایجاد شده در
 Cropped;بریدن اندازه
@@ -440,14 +440,14 @@ dialnorm_Minimum;نرمال سازی دیالوگ, کمترین
 DialogueCorrected;دیالوگ اصلاح شده
 DialogueEnhancement;بهبود دیالوگ
 DialogueNormalization;نرمال سازی دیالوگ
-Digitized_Date;تاریخ رقمى
-Dimensions;اندازه گرفتن
+Digitized_Date;تاریخ دیجیتالی شدن
+Dimensions;ابعاد
 Director;کارگردان
-DirectorOfPhotography;کارگردان عکسبرداری
+DirectorOfPhotography;مدیر فیلمبرداری
 Disabled;غیرفعال
-DisplayAspectRatio;نمایش نسبت تصوير
+DisplayAspectRatio;نسبت تصویر نمایش
 DisplayAspectRatio_CleanAperture;نسبت تصویر نمایش Clean Aperture
-DisplayAspectRatio_Original;نمایش نسبت تصوير اصلی
+DisplayAspectRatio_Original;نسبت تصویر نمایش اصلی
 DisplayCaptions;نحوه برخورد با استریم های 608/708:
 DisplayCaptions_Command;هنگامی که محتوا یا فرمانی تشخیص داده شود
 DisplayCaptions_Content;هنگامی که محتوا تشخیص داده شود
@@ -478,7 +478,7 @@ DynamicRangeControl;کنترل دامنه دینامیکی
 dynrngprof;پروفایل Line (dynrng)
 Eac3DrcProfile;پروفایل DRC برای E-AC-3
 Edit;ویرایش
-EditedBy;ویرایش شده توست
+EditedBy;ویرایش شده توسط
 EditorialClassification;طبقه بندی تحریریه
 ElementaryStream;استریم پایه
 ElementCount;تعداد عناصر
@@ -487,15 +487,15 @@ Enable FFmpeg plugin;فعال کردن افزونه FFmpeg
 Encoded_Application;برنامه نوشتاری
 Encoded_Application_Name;نام برنامه نوشتاری
 Encoded_Application_Version;نسخه برنامه نوشتاری
-Encoded_Date;تاریخ رمزى شده
+Encoded_Date;تاریخ کدگذاری
 Encoded_Hardware;سخت افزار نوشتاری
-Encoded_Library;کتابخان نوشتاری
+Encoded_Library;کتابخانه نوشتاری
 Encoded_Library_Name;نام کتابخانه نوشتاری
-Encoded_Library_Settings;تنظینات رمزى شده
+Encoded_Library_Settings;تنظیمات کدگذاری
 Encoded_Library_Version;نسخه کتابخانه نوشتاری
-Encoded_Original;حمایت اصلی
-EncodedBy;رمزى شده توسط
-EPG_Positions;EPG موقعیت (internal)
+Encoded_Original;رسانه اصلی
+EncodedBy;کدگذاری شده توسط
+EPG_Positions;موقعیت های EPG (داخلی)
 EpisodeTitleNumber;شماره عنوان قسمت
 Error;خطا
 Error_File;خطا هنگام خواندن فایل
@@ -514,7 +514,7 @@ Export;خارج سازی
 Export_Hint;خارج سازی به فرمت...
 Extensions;پسوند معمولا استفاده شده است
 External_Media_NotMounted;رسانه خارجی در دسترس نیست
-Family;خانوادگی
+Family;خانواده
 Fax;فکس
 Feature_AdvancedMode;حالت پیشرفته
 Feature_FilesCompare;مقایسه فایل ها
@@ -523,12 +523,12 @@ Feature_SelectView;انتخاب نمای پیش فرض
 Field;فیلد
 File size;اندازه فایل
 File;فایل
-File_Append;هشدار : از پارامترهای یکسان استفاده نکنید
+File_Append;افزودن به فایل موجود (هشدار : مراقب باشید پارامترها یکسان باشند)
 File_Created_Date;تاریخ ایجاد فایل
-File_Created_Date_Local;تاریخ ایجاد فایل (local)
+File_Created_Date_Local;تاریخ ایجاد فایل (محلی)
 File_Hint;انتخاب فایل مولتی مدیا
 File_Modified_Date;آخرین تاریخ اصلاح فایل
-File_Modified_Date_Local;آخرین تاریخ اصلاح فایل (local)
+File_Modified_Date_Local;آخرین تاریخ اصلاح فایل (محلی)
 FileExtension;پسوند فایل
 FileName;نام فایل
 FileNameExtension;نام و پسوند فایل
@@ -541,8 +541,8 @@ FirstFrameOfAction;اولین فریم صحنه
 FlatPanelTv;تلویزیون صفحه تخت
 FlowID;شناسه جریان
 Folder (R);پوشه (R)
-Folder (R)_Hint;انتخاب پوشه (with all folders recursively)
-Folder (Recursively);پوشه (Recursively)
+Folder (R)_Hint;انتخاب پوشه (همراه با همه زیرپوشه ها)
+Folder (Recursively);پوشه (همراه با زیرپوشه ها)
 Folder;پوشه
 Folder_Hint;انتخاب پوشه
 FolderName;نام پوشه
@@ -578,7 +578,7 @@ Format_Settings_PictureStructure;تنظیمات فرمت, ساختار تصوی�
 Format_Settings_PS;تنظیمات فرمت, PS
 Format_Settings_Pulldown;تنظیمات فرمت, Pulldown
 Format_Settings_QPel;تنظیمات فرمت, QPel
-Format_Settings_RefFrames;تنظیمات فرمت, RefFrames
+Format_Settings_RefFrames;تنظیمات فرمت, فریم های مرجع
 Format_Settings_SBR;تنظیمات فرمت, SBR
 Format_Settings_Sign;تنظیمات فرمت, Sign
 Format_Settings_SliceCount;تنظیمات فرمت, تعداد اسلایس
@@ -590,18 +590,18 @@ FormatDefinition;تعریف فرمت
 FpaManufacturer;سازنده FPA
 FpaPass;قبولی FPA
 FpaVersion;نسخه FPA
-FrameCount;تعداد فرمت
+FrameCount;تعداد فریم
 FrameCount_Source;تعداد فریم منبع
-FrameRate;نرخ فرمت
+FrameRate;نرخ فریم
 FrameRate_Den;مخرج نرخ فریم
-FrameRate_Maximum;بیشترین نرخ فرمت
-FrameRate_Minimum;کمترین نرخ فرمت
-FrameRate_Mode;حالت نرخ فرمت
+FrameRate_Maximum;بیشترین نرخ فریم
+FrameRate_Minimum;کمترین نرخ فریم
+FrameRate_Mode;حالت نرخ فریم
 FrameRate_Mode_CFR;پایدار
-FrameRate_Mode_VFR;متغییر
-FrameRate_Nominal;نرخ فرمت غیر واقعی
+FrameRate_Mode_VFR;متغیر
+FrameRate_Nominal;نرخ فریم اسمی
 FrameRate_Num;صورت نرخ فریم
-FrameRate_Original;نرخ فرمت اصلی
+FrameRate_Original;نرخ فریم اصلی
 FrameRate_Real;نرخ فریم واقعی
 FullParsing;تجزیه کامل
 FullParsingTips;خروجی کامل تر (کندتر)
@@ -804,7 +804,7 @@ Genre_191;
 Geolocation_Permission_Title;دسترسی به داده های موقعیت جغرافیایی
 Geolocation_Permission_Summary;برای خواندن فراداده موقعیت جغرافیایی از فایل های رسانه ای, مجوز عکس ها و ویدیوها لازم است.
 Geolocation_Permission_Help;برای فعال کردن خواندن فراداده موقعیت جغرافیایی, در صفحه بعد این مراحل را انجام دهید:\n\n1. مجوزها را باز کنید\n2. عکس ها و ویدیوها را انتخاب کنید\n3. اجازه دادن را انتخاب کنید.
-Go to WebSite;وب سایت
+Go to WebSite;رفتن به وب سایت
 Gop_OpenClosed;GOP, باز/بسته
 Gop_OpenClosed_Closed;بسته
 Gop_OpenClosed_FirstFrame;GOP, باز/بسته بودن اولین فریم
@@ -844,13 +844,13 @@ IntegratedLoudness_Speech;بلندی صدای یکپارچه (گیت گفتار)
 InteractivityEnabled;تعامل فعال است
 Interlaced_BFF;فیلد پایین در اول
 Interlaced_Interlaced;درهم بافته
-Interlaced_PPF;تصاعدى
-Interlaced_Progressive;تصاعدى
+Interlaced_PPF;پروگرسیو
+Interlaced_Progressive;پروگرسیو
 Interlaced_TFF;فیلد بالا در اول
 Interlacement;بهم پيچيدگى
 Interleave_Duration;جاگذارى, مدت
 Interleave_Preload;جاگذارى, مدت بارگذاری
-Interleave_VideoFrames;جاگذارى, مدت
+Interleave_VideoFrames;جاگذارى, مدت (فریم ویدیو)
 Interleaved;درهم تنیده
 InternetMediaType;نوع رسانه اینترنتی
 IRCA;IRCA
@@ -863,7 +863,7 @@ Known formats;فرمت مشخص
 Known parameters;پارامتر مشخص
 Label;برچسب
 Language;زبان
-Language_aa;بعد
+Language_aa;آفاری
 Language_ab;آبخازی
 Language_ae;اوستایی
 Language_af;آفریکانس
@@ -892,7 +892,7 @@ Language_cmn;ماندارین
 Language_co;کورسی
 Language_cr;کریایی
 Language_cs;چکی
-Language_cu;Slave
+Language_cu;اسلاوی کلیسایی
 Language_cv;چوواشی
 Language_cy;ولزی
 Language_da;دانمارکی
@@ -933,7 +933,7 @@ Language_hu;مجاری
 Language_hy;ارمنی
 Language_hy-az;ارمنی (آذربایجان)
 Language_hz;هریرویی
-Language_ia;Auxiliary Language Association
+Language_ia;اینترلینگوا (انجمن بین المللی زبان کمکی)
 Language_id;اندونزیایی
 Language_ie;اینترلینگوه
 Language_ig;ایگبویی
@@ -1124,7 +1124,7 @@ Loudness_RoomType;نوع اتاق تولید
 Loudness_RoomType_Album;نوع اتاق تولید (آلبوم)
 LtRtCenterMixGain;بهره میکس مرکز LtRt
 LtRtSurroundMixGain;بهره میکس ساراند LtRt
-Lyricist;لایرسکسیست
+Lyricist;ترانه سرا
 Lyrics;متن آهنگ
 MacCreatedBy;رابط گرافیکی ساخته شده توسط Max Pozdeev
 Mastered_Date;تاریخ مستر
@@ -1143,7 +1143,7 @@ MaximumMomentaryLoudness;بیشترین بلندی صدای لحظه ای
 MaxTruePeak;بیشترین پیک واقعی
 MD5;
 MD5_Unencoded;MD5 محتوای کدگذاری نشده
-MediaInfo_About;اطلاعات جزیی\r\nدرباره فایل مولتی مدیا:\r\nMatroska, OGG (including OGM)\r\nMPEG1 (including VCD)\r\nMPEG2 (including DVD and SVCD)\r\nMPEG4 (including Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (including WMV, WMA)\r\nMicrosoft RIFF (including AVI, WAV)\r\nSound-only formats (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo دسترسی آسان به اطلاعات فنی و تگ های فایل های ویدیویی و صوتی را فراهم می کند.\r\nبه جز رابط کاربری گرافیکی Mac App Store, این برنامه نرم افزاری متن باز است, یعنی برای کاربر نهایی رایگان است و توسعه دهندگان آزادند برنامه را مطالعه کنند, بهبود دهند و بازتوزیع کنند (مجوز BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% با استفاده از MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;وب سایت MediaInfo
 Menu stream(s);استریم منو
@@ -1152,7 +1152,7 @@ Menu_Codec_List;کدک منو
 Menu_Hint;احتمالات بیشتر
 Menu_No;منویی وجود ندارد
 MenuCount;تعداد استریم منو
-MenuID;هویت منو
+MenuID;شناسه منو
 Metadata_Format;فرمت فراداده
 Metadata_Format_Type;نوع فریم فراداده
 Metadata_MuxingMode;حالت تسهیم کننده فراداده
@@ -1195,8 +1195,8 @@ NumberOfTrackUIDs;تعداد UIDهای ترک
 NumColors;تعداد رنگ ها
 Object;شیء
 ObjectCount;تعداد اشیاء
-OK;موافق
-One output file per input file;یک فایل خروجی بر فابل ورودی
+OK;تأیید
+One output file per input file;یک فایل خروجی به ازای هر فایل ورودی
 OnlyDiffer;فقط فیلدهای متفاوت
 OnlyIdentical;فقط فیلدهای یکسان
 Open;باز کن
@@ -1224,7 +1224,7 @@ OverallBitRate;نرخ بیت کل
 OverallBitRate_Maximum;بیشترین نرخ بیت کل
 OverallBitRate_Minimum;کمترین نرخ بیت کل
 OverallBitRate_Mode;حالت نرخ بیت کل
-OverallBitRate_Nominal;نرخ بیت کل غیرواقعی
+OverallBitRate_Nominal;نرخ بیت کل اسمی
 OverallBitRate_Precision_Max;بیشترین دقت نرخ بیت کل
 OverallBitRate_Precision_Min;کمترین دقت نرخ بیت کل
 PackageName;نام بسته
@@ -1234,15 +1234,15 @@ Part_Count;کل تعداد
 PartialParsing;تجزیه جزئی
 PartNumber;شماره قسمت
 PartTotal;تعداد کل قسمت ها
-Performer;مجرى
+Performer;اجراکننده
 Period;دوره
 Phase90FilterInfo;اطلاعات فیلتر فاز 90
 Phase90FilterInfo2ch;اطلاعات فیلتر فاز 90 دو کاناله
 Phone;تلفن
 PictureRatio;نسبت تصویر
-PixelAspectRatio;پیکسل نسبت تصوير
+PixelAspectRatio;نسبت تصویر پیکسل
 PixelAspectRatio_CleanAperture;نسبت تصویر پیکسل Clean Aperture
-PixelAspectRatio_Original;پیکسل نسبت تصوير اصلی
+PixelAspectRatio_Original;نسبت تصویر پیکسل اصلی
 PlayCounter;شمارش پخش
 Played_Count;تعداد پخش شده
 Played_First_Date;اولین پخش
@@ -1270,9 +1270,9 @@ PreviousDownmixType5ch;نوع دان میکس قبلی 5 کاناله
 PreviousMixType2ch;نوع میکس قبلی 2 کاناله
 PrimaryAudioLanguage;زبان صوت اصلی
 Producer;تهیه کننده
-ProductionDesigner;طراح محصول
+ProductionDesigner;طراح صحنه
 ProductionNumber;شماره تولید
-ProductionStudio;استودیو محصول
+ProductionStudio;استودیوی تولید
 ProductPlacement;جایگذاری محصول
 Program name;نام برنامه
 Programme;برنامه
@@ -1282,7 +1282,7 @@ ProgrammeTitle;عنوان برنامه
 Publisher;ناشر
 Purchased_Date;تاریخ خرید
 PurchaseInformation;اطلاعات خرید درون برنامه ای
-Quote character;کاراکتر اعلام
+Quote character;کاراکتر نقل قول
 RadioStation;ایستگاه رادیو
 Rating;رتبه
 RealtimeLoudnessCorrected;بلندی صدا به صورت بی درنگ اصلاح شده
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;خیلی کوچک
 Resolution;وضوح
 RestoreLifetimeSubscription;بازیابی اشتراک مادام العمر
 Retry;تلاش مجدد
-s;s
+s; s
 Sampled_Height;بلندی نمونه برداری شده
 Sampled_Width;عرض نمونه برداری شده
 SamplePeakLevel;سطح پیک نمونه
@@ -1318,7 +1318,7 @@ SamplingCount;تعداد نمونه ها
 SamplingCount_Source;تعداد نمونه منبع
 SamplingRate;نرخ نمونه
 Save;ذخیره
-ScanOrder;دستور اسکن
+ScanOrder;ترتیب اسکن
 ScanOrder_Original;ترتیب اسکن اصلی
 ScanOrder_Stored;ترتیب اسکن ذخیره شده
 ScanOrder_StoredDisplayedInverted;ترتیب اسکن, ترتیب ذخیره/نمایش معکوس
@@ -1326,7 +1326,7 @@ ScanOrder_StoreMethod;ترتیب اسکن, روش ذخیره
 ScanType;نوع اسکن
 ScanType_Original;نوع اسکن اصلی
 ScanType_StoreMethod;نوع اسکن, روش ذخیره
-ScreenplayBy;نمايشنامه توسط
+ScreenplayBy;فیلمنامه توسط
 ScreenToCenter;صفحه به مرکز
 ScreenToFront;صفحه به جلو
 Season;فصل
@@ -1344,16 +1344,16 @@ ServiceName;نام سرویس
 ServiceProvider;مهيا کننده سرویس
 Services;سرویس ها
 ServiceType;نوع سرویس
-Set;آماده کردن
-Set_Count;آماده کردن تعداد
+Set;مجموعه
+Set_Count;تعداد مجموعه
 Setup;نصب
 Sharpness;تیزی
 Sheet (Complete);ورقه کامل
 Sheet;ورقه
 Shell extension, folder;برای پوشه ها هم همینطور
 Shell extension, separate instance;باز کردن هر مورد در یک نمونه جداگانه از برنامه
-Shell extension;Shell extension (in Explorer, right click there will be a MediaInfo option)
-Shell InfoTip;Shell InfoTip (in Explorer, move the mouse over the file, info will be displayed)
+Shell extension;افزونه Explorer (در Windows Explorer روی فایل راست کلیک کنید, گزینه MediaInfo نمایش داده می شود)
+Shell InfoTip;راهنمای ابزار Explorer (در Windows Explorer نشانگر ماوس را روی فایل ببرید, اطلاعات نمایش داده می شود)
 ShimName;نام Shim
 ShimVersion;نسخه Shim
 Show menu;نمایش منو
@@ -1384,7 +1384,7 @@ Stream;استریم
 Stream_MoreInfo;اطلاعات بیشتر درمورد استریم
 StreamCount;تعداد این نوع استریم
 StreamFormat;فرمت استریم
-StreamID;هویت استریم
+StreamID;شناسه استریم
 streamIdentifier;شناسه استریم
 StreamKind;نوع استریم
 StreamKindID;معرف استریم
@@ -1431,11 +1431,11 @@ Technician;تکنيسين
 TermsOfUse;شرایط استفاده
 TertiaryAudioLanguage;زبان صوت سوم
 TestContinuousFileNames;تشخیص نام فایل های پیوسته
-Text - Custom;متن - Custom
+Text - Custom;متن - سفارشی
 Text (HTML);متن (HTML)
 Text stream(s);استریم متن
 Text streams;استریم متن
-Text;استریم متن
+Text;متن
 Text_Codec_List;کدک متن
 Text_Format_List;فرمت های متن
 Text_Format_WithHint_List;فرمت های متن (با توضیح)
@@ -1447,7 +1447,7 @@ Text3;سومین استریم متن
 TextCount;تعداد استریم متن
 TextlessElementsExist;عناصر بدون متن موجود است
 ThanksTo;تشکر از
-Thousands separator;هزاران جداکننده
+Thousands separator;جداکننده هزارگان
 TimeCode;تایم کد
 TimeCode_FirstFrame;تایم کد اولین فریم
 TimeCode_LastFrame;تایم کد آخرین فریم
@@ -1532,7 +1532,7 @@ Value;مقدار
 Video stream(s);استریم ویدیو
 Video;ویدیو
 Video_Codec_List;کدک ویدیو
-Video_Delay;مکث ویدیو
+Video_Delay;مکث نسبت به ویدیو
 Video_Format_List;فرمت های ویدیو
 Video_Format_WithHint_List;فرمت های ویدیو (با توضیح)
 Video_Language_List;زبان های ویدیو

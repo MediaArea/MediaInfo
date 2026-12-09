@@ -16,8 +16,8 @@
   Config_Text_FloatSeparator;.
   Config_Text_ThousandsSeparator; 
  audio stream1; fluxo de áudio
- audio stream2; fluxo de áudio
- audio stream3; fluxo de áudio
+ audio stream2; fluxos de áudio
+ audio stream3; fluxos de áudio
  audio stream4;
  bit1; bit
  bit2; bits
@@ -37,9 +37,9 @@
  chapter2; capítulos
  chapter3; capítulos
  chapter4;
- chapters stream1; fluxo de capítulo
- chapters stream2; fluxo de capítulos
- chapters stream3; fluxo de capítulos
+ chapters stream1; fluxo de capítulos
+ chapters stream2; fluxos de capítulos
+ chapters stream3; fluxos de capítulos
  chapters stream4;
  character1; personagem
  character2; personagens
@@ -55,7 +55,7 @@
  dB3; dB
  file1; arquivo
  file2; arquivos
- file3; arquivo
+ file3; arquivos
  file4;
  fps1; FPS
  fps2; FPS
@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -90,8 +90,8 @@
  hour4;
  Hz; Hz
  image stream1; fluxo de imagem
- image stream2; fluxo de imagens
- image stream3; fluxo de imagens
+ image stream2; fluxos de imagem
+ image stream3; fluxos de imagem
  image stream4;
  KB; kB
  Kb; kb
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -139,7 +139,7 @@
  MHz; MHz
  MiB; MiB
  Mib; Mib
- MiBps; MiBps
+ MiBps; MiB/s
  millisecond1; milissegundo
  millisecond2; milissegundos
  millisecond3; milissegundos
@@ -169,16 +169,16 @@
  slice per frame3; fatias por quadro
  slice per frame4;
  text stream1; fluxo de texto
- text stream2; fluxo de texto
- text stream3; fluxo de texto
+ text stream2; fluxos de texto
+ text stream3; fluxos de texto
  text stream4;
  video frames1; quadro de vídeo
  video frames2; quadros de vídeo
  video frames3; quadros de vídeo
  video frames4;
  video stream1; fluxo de vídeo
- video stream2; fluxo de vídeo
- video stream3; fluxo de vídeo
+ video stream2; fluxos de vídeo
+ video stream3; fluxos de vídeo
  video stream4;
  warppoint0;Sem warppoints
  warppoint1; warppoint
@@ -242,7 +242,7 @@ App_Quit;Encerrar MediaInfo
 Archival_Location;Local de arquivamento
 Arranger;Arranjador
 ArtDirector;Diretor de Arte
-AspectRatio;Proporção de pixels
+AspectRatio;Proporção de aspecto
 AssistantDirector;Diretor assistente
 AssociatedVideo_FrameRate;Taxa de quadros de vídeo associada
 At least one file;(Você deve abrir ao menos um arquivo)
@@ -274,7 +274,7 @@ Balance_FrontBackListener;Balanço frontal/traseiro para o ouvinte
 Balance_FrontBackOverheadFloor;Balanço frontal/traseiro entre can. super. e infer.
 BarCode;Código de barras
 Basic;Básico
-Basic_Note;Nota : para mais informações do arquivo, selecione um modo de exibição diferente (Formulário, raiz...)
+Basic_Note;Nota : para mais informações do arquivo, selecione um modo de exibição diferente (Formulário, Árvore...)
 BedChannelConfiguration;Configuração dos canais bed
 BedChannelCount;Contagem de canais bed
 BinauralRenderMode;Modo de renderização binaural
@@ -319,18 +319,18 @@ CharacterSet;Conjunto de caracteres
 CheckNewVersion;Procurar nova versão
 Choose custom sheet;Personalize o modo formulário
 Choose custom text;Personalize o modo texto
-Choose custom;Verificar nova versão
+Choose custom;Escolher personalizado
 Choose export format;Escolha o formato de exportação
 Choose file(s);Escolha os arquivos para abrir
 Choose filename;Escolha o nome do arquivo
 Choose language;Escolha o idioma
 Choreographer;Coreógrafo
-Chroma;Saturação
+Chroma;Croma
 ChromaSubsampling;Subamostragem de croma
 Classifier;Classificador de conteúdo
 ClearList;Limpar lista
 Close all before open;Fechar tudo antes de abrir
-Close;Fechar 
+Close;Fechar
 CloseAll;Fechar todos os arquivos
 ClosedCaptionsLanguage;Idioma das legendas ocultas
 ClosedCaptionsPresent;Legendas ocultas disponíveis
@@ -354,7 +354,7 @@ Codec_Settings_Law;Conf. do codec, Law
 Codec_Settings_Matrix;Conf. do codec, Matriz
 Codec_Settings_PacketBitStream;Conf. codec, Pacote do Fluxo de Bits
 Codec_Settings_QPel;Conf. do codec, QPel
-Codec_Settings_Sign;Conf. do codec, Sing
+Codec_Settings_Sign;Conf. do codec, Sinal
 Codec_Url;Link para o codec
 CodecConfigurationBox;Caixa de configuração do codec
 CodecID;ID do Codec
@@ -374,7 +374,7 @@ colour_primaries_Source;Cores primárias (fonte)
 colour_range;Gama de cores
 colour_range_Source;Gama de cores (fonte)
 Comment;Comentário
-CommissionedBy;Representado por
+CommissionedBy;Encomendado por
 Compare;Comparar
 CompareView;Comparar Visualização (recurso Premium)
 Compilation;Compilação
@@ -495,7 +495,7 @@ Encoded_Library_Settings;Configurações de codificação
 Encoded_Library_Version;Versão da biblioteca de gravação
 Encoded_Original;Original
 EncodedBy;Codificado por
-EPG_Positions;Porções EGP (interno)
+EPG_Positions;Posições EPG (interno)
 EpisodeTitleNumber;Número do título do episódio
 Error;Erro
 Error_File;Erro na leitura do arquivo
@@ -553,7 +553,7 @@ Format_Commercial;Nome Comercial
 Format_Commercial_IfAny;Nome Comercial
 Format_Compression;Compressão
 Format_Description;Descrição do Formato
-Format_Info;Detalhes do codec
+Format_Info;Detalhes do formato
 Format_Level;Nível do Formato
 Format_Profile;Perfil do Formato
 Format_Settings;Conf. do Formato
@@ -580,7 +580,7 @@ Format_Settings_Pulldown;Conf do Formato, Pulldown
 Format_Settings_QPel;Conf do Formato, QPel
 Format_Settings_RefFrames;Conf do Formato, Quadros de Ref.
 Format_Settings_SBR;Conf do Formato, SBR
-Format_Settings_Sign;Conf do Formato, Assinatura
+Format_Settings_Sign;Conf do Formato, Sinal
 Format_Settings_SliceCount;Conf do Formato, Contagem de fatias
 Format_Settings_Wrapping;Conf do Formato, Modo de Embrulho
 Format_Tier;Nível do Formato
@@ -842,15 +842,15 @@ IntegratedLoudness;Loudness integrada
 IntegratedLoudness_Level;Loudness integrada (com porta de nível)
 IntegratedLoudness_Speech;Loudness integrada (com porta de fala)
 InteractivityEnabled;Interatividade ativada
-Interlaced_BFF;Primeiro a área inferior
+Interlaced_BFF;Campo inferior primeiro
 Interlaced_Interlaced;Entrelaçado
 Interlaced_PPF;Progressivo
 Interlaced_Progressive;Progressivo
-Interlaced_TFF;Primeiro a área superior
+Interlaced_TFF;Campo superior primeiro
 Interlacement;Entrelaçamento
-Interleave_Duration;Intervalo, duração
-Interleave_Preload;Intervalo, duração do pré-carregamento
-Interleave_VideoFrames;Intervalo, duração
+Interleave_Duration;Intercalação, duração
+Interleave_Preload;Intercalação, duração do pré-carregamento
+Interleave_VideoFrames;Intercalação, duração em quadros de vídeo
 Interleaved;Intercalado
 InternetMediaType;Tipo de mídia da Internet
 IRCA;IRCA
@@ -866,7 +866,7 @@ Language;Idioma
 Language_aa;Afar
 Language_ab;Abcasiano
 Language_ae;Avéstico
-Language_af;Africano
+Language_af;Africâner
 Language_ak;Akan
 Language_am;Amárico
 Language_an;Aragonês
@@ -892,7 +892,7 @@ Language_cmn;Mandarim
 Language_co;Corso
 Language_cr;Cree
 Language_cs;Tcheco
-Language_cu;Slave
+Language_cu;Eslavo eclesiástico
 Language_cv;Tchuvache
 Language_cy;Galês
 Language_da;Dinamarquês
@@ -916,7 +916,7 @@ Language_fil;Filipino
 Language_fj;Fijiano
 Language_fo;Feroês
 Language_fr;Francês
-Language_fy;Frísia
+Language_fy;Frísio
 Language_ga;Irlandês
 Language_gd;Gaélico
 Language_gl;Galego
@@ -924,7 +924,7 @@ Language_gn;Guarani
 Language_gu;Guzerate
 Language_gv;Manx
 Language_ha;Hauçá
-Language_he;Hebreu
+Language_he;Hebraico
 Language_hi;Híndi
 Language_ho;Hiri Motu
 Language_hr;Croata
@@ -933,7 +933,7 @@ Language_hu;Húngaro
 Language_hy;Armênio
 Language_hy-az;Armênio (azerbaijano)
 Language_hz;Herero
-Language_ia;Associação Auxiliar de Idioma
+Language_ia;Interlíngua
 Language_id;Indonésio
 Language_ie;Interlíngue
 Language_ig;Ibo
@@ -960,7 +960,7 @@ Language_ks;Caxemira
 Language_ku;Curdo
 Language_kv;Komi
 Language_kw;Córnico
-Language_ky;Quirguistanês
+Language_ky;Quirguiz
 Language_la;Latim
 Language_lb;Luxemburguês
 Language_lg;Luganda
@@ -974,7 +974,7 @@ Language_mg;Malgaxe
 Language_mh;Marshalês
 Language_mi;Maori
 Language_mis;Idiomas não codificados
-Language_mk;Macedônico
+Language_mk;Macedônio
 Language_ml;Malaiala
 Language_mn;Mongol
 Language_mn-cn;Mongol (China)
@@ -987,7 +987,7 @@ Language_mt;Maltês
 Language_mul;Múltiplos Idiomas
 Language_my;Birmanês
 Language_na;Nauruano
-Language_nb;Norueguês
+Language_nb;Norueguês Bokmål
 Language_nd;Ndebele do Norte
 Language_ne;Nepalês
 Language_ng;Dongo
@@ -1008,7 +1008,7 @@ Language_pi;Páli
 Language_pl;Polonês
 Language_ps;Pachto
 Language_pt;Português
-Language_pt-br;Português (Brazil)
+Language_pt-br;Português (Brasil)
 Language_qu;Quíchua
 Language_rm;Reto-Romance
 Language_rn;Rundi
@@ -1061,7 +1061,7 @@ Language_wo;Uolofe
 Language_xh;Xhosa
 Language_yi;Iídiche
 Language_yo;Iorubá
-Language_yue;Yue
+Language_yue;Cantonês
 Language_za;Zhuang
 Language_zh;Chinês
 Language_zh-cmn;Mandarim (China)
@@ -1084,11 +1084,11 @@ LfeMixGain;Ganho de mixagem LFE
 lfeon;LFE ligado
 Library;Biblioteca de multiplexação
 Lifetime_Subscribe_Button;Assinatura vitalícia por %PRICE%
-Lightness;Iluminação
+Lightness;Luminosidade
 Lines_Count;Número de linhas
 Lines_MaxCountPerEvent;Número máximo de linhas por evento
 LineUpStart;Início da linha
-LinkedTo_Bed_Pos;N.º de bed #s
+LinkedTo_Bed_Pos;Bed #s
 LinkedTo_ChannelFormat_Pos;Formato de canal #s
 LinkedTo_ComplementaryObject_Pos;Objeto complementar #s
 LinkedTo_Content_Pos;Conteúdo #s
@@ -1124,13 +1124,13 @@ Loudness_RoomType;Tipo de sala de produção
 Loudness_RoomType_Album;Tipo de sala de produção (álbum)
 LtRtCenterMixGain;Ganho de mixagem central LtRt
 LtRtSurroundMixGain;Ganho de mixagem surround LtRt
-Lyricist;Compositor
+Lyricist;Letrista
 Lyrics;Letra
 MacCreatedBy;GUI criada por Max Pozdeev
-Mastered_Date;Data de criação
-MasteredBy;Criado por
-MasteringDisplay_ColorPrimaries;Masterizando cores primárias de exibição
-MasteringDisplay_Luminance;Masterizando luminância de exibição
+Mastered_Date;Data de masterização
+MasteredBy;Masterizado por
+MasteringDisplay_ColorPrimaries;Cores primárias do monitor de masterização
+MasteringDisplay_Luminance;Luminância do monitor de masterização
 Matrix_Channel(s);Codificação matricial, Canal(is)
 Matrix_ChannelPositions;Codificação matricial, posições de canal
 matrix_coefficients;Coeficientes matriciais
@@ -1146,7 +1146,7 @@ MD5_Unencoded;MD5 do conteúdo não codificado
 MediaInfo_About;Proporciona informações detalhadas\r\nsobre um arquivo multimídia:\r\nMatroska, OGG (incluindo OGM)\r\nMPEG1 (incluindo VCD)\r\nMPEG2 (incluindo DVD e SVCD)\r\nMPEG4 (incluindo iTunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindows Media (incluindo WMV, WMA)\r\nMicrosoft RIFF (incluindo AVI, WAV)\r\nArquivos de som (AC3, DTS, AAC, AU, AIFF...)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% usando MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Site do MediaInfo
-Menu stream(s);Fluxos(s) de menu
+Menu stream(s);Fluxos de menu
 Menu;Menu
 Menu_Codec_List;Codecs de menu
 Menu_Hint;Mais possibilidades
@@ -1159,7 +1159,7 @@ Metadata_MuxingMode;Modo de multiplexação de metadados
 Minimize;Minimizar
 MixType;Tipo de mixagem
 mn; min
-Mood;Descrição
+Mood;Humor
 More;Mais
 Movie;Nome do Vídeo
 ms; ms
@@ -1176,7 +1176,7 @@ NetworkName;Nome da rede
 New;Novo
 Newest version;Procurar novas versões (requer conexão com a Internet)
 NewVersion_Menu;Uma nova versão está disponível
-NewVersion_Question_Content;Uma nova verão (v%Version%) está disponível, gostaria de atualizar?
+NewVersion_Question_Content;Uma nova versão (v%Version%) está disponível, gostaria de atualizar?
 NewVersion_Question_Title;Uma nova versão foi lançada!
 No;Não
 Not yet;Ainda não
@@ -1273,7 +1273,7 @@ Producer;Produtor
 ProductionDesigner;Designer de Produção
 ProductionNumber;Número de produção
 ProductionStudio;Estúdio de Produção
-ProductPlacement;Colocação em produção
+ProductPlacement;Inserção de produto
 Program name;Nome do programa
 Programme;Programa
 ProgrammeHasText;Programa contém texto
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Muito pequeno
 Resolution;Resolução
 RestoreLifetimeSubscription;Restaurar assinatura vitalícia
 Retry;Tentar de novo
-s;s
+s; s
 Sampled_Height;Altura amostrada
 Sampled_Width;Largura amostrada
 SamplePeakLevel;Nível de pico da amostra
@@ -1372,7 +1372,7 @@ Source_Duration;Duração da fonte
 Source_FrameCount;Contagem de quadros de origem
 Source_SamplingCount;Contagem de amostras de origem
 Source_StreamSize;Tamanho do fluxo de origem
-Source_StreamSize_Encoded;Codificado
+Source_StreamSize_Encoded;Tamanho do fluxo de origem codificado
 SpokenSubtitles;Legendas faladas
 Standard;Norma
 Stored_Height;Altura armazenada
@@ -1421,10 +1421,10 @@ SupportUs;Apoie-nos. Obtenha o tema escuro e mais recursos que estão por vir.
 SupportUs2;Apoie-nos assinando e obtenha recursos exclusivos.
 surmixlev;Nível de mixagem surround (surmixlev)
 SurroundAttenuationKnown;Atenuação surround conhecida
-SwitchGroup;Alternar grupo
+SwitchGroup;Grupo de alternância
 Synopsis;Sinopse
 SystemId;Id
-Tagged_Application;Programa Alvo
+Tagged_Application;Programa de marcação
 Tagged_Date;Data rotulada
 TargetDeviceConfig;Configuração do dispositivo de destino
 Technician;Técnico
@@ -1442,11 +1442,11 @@ Text_Format_WithHint_List;Formatos de texto (aux.)
 Text_Language_List;Idiomas de texto
 Text_No;Sem texto
 Text1;Primeiro fluxo de texto
-Text2;Segunda
-Text3;Terceira
+Text2;Segundo fluxo de texto
+Text3;Terceiro fluxo de texto
 TextCount;Número de fluxos de texto
 TextlessElementsExist;Existem elementos sem texto
-ThanksTo;Obrigado à
+ThanksTo;Obrigado a
 Thousands separator;Separador de milhar
 TimeCode;Código de Tempo
 TimeCode_FirstFrame;Código de Tempo do primeiro quadro
@@ -1457,10 +1457,10 @@ TimeCode_Settings;Configurações de código de tempo
 TimeCode_Source;Fonte do código de tempo
 TimeCode_Stripped;Código de tempo, sem formatação
 TimeStamp;Carimbo de data e hora
-TimeZone;Hora local
+TimeZone;Fuso horário
 Title;Título
 Title_More;Título, mais info.
-Top4ToTop2;4 frontais para 2
+Top4ToTop2;4 canais superiores para 2
 TopBackToFront;Superiores traseiros para frontal
 TopBackToSide;Superiores traseiros para lateral
 TopFrontToBack;Superiores frontais para traseiro
@@ -1480,11 +1480,11 @@ TrackIndex;Índice de faixas
 TrackUID;UID da faixa
 transfer_characteristics;Características de transferência
 transfer_characteristics_Source;Características de transferência (fonte)
-Translate_Reports;Relatórios de tradução
+Translate_Reports;Traduzir relatórios
 Translator;Tradutor
 Transport;Transporte
-Tree & Text;Raiz e Texto
-Tree;Raiz
+Tree & Text;Árvore e Texto
+Tree;Árvore
 Trim_Center;Ajuste do canal central
 Trim_Height;Ajuste dos canais de altura
 Trim_Surround;Ajuste dos canais surround
@@ -1502,7 +1502,7 @@ TruePeakLevel;Nível de pico verdadeiro
 TruePeakLevel_Album;Nível de pico verdadeiro (álbum)
 Type;Tipo
 Type_Composer;Compositor
-Type_Conductor;Condutor
+Type_Conductor;Regente
 Type_Cover;Capa
 Type_Cover_Back;Contracapa
 Type_Cover_Media;Capa (mídia)
@@ -1546,7 +1546,7 @@ VideoCount;Número de fluxos de vídeo
 View;Exibir
 View_Hint;Mudar o modo de exibição das informações
 Views;Visualizações
-Warning : more streams in the files;Aviso : mais de um fluxo nos arquivos
+Warning : more streams in the files;Aviso : há mais fluxos nos arquivos
 Web;Web
 WebSite;Site
 WebSite_Audio;Ir até o site deste codec de áudio

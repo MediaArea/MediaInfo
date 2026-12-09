@@ -42,28 +42,28 @@
  chapters stream3; bölüm akışı
  chapters stream4;
  character1; karakter
- character2; karakterler
- character3; karakterler
+ character2; karakter
+ character3; karakter
  character4;
  day1; gün
- day2; günler
- day3; günler
+ day2; gün
+ day3; gün
  day4;
  dB0;0 dB
  dB1; dB
  dB2; dB
  dB3; dB
  file1; dosya
- file2; dosyalar
- file3; dosyalar
+ file2; dosya
+ file3; dosya
  file4;
  fps1; FPS
  fps2; FPS
  fps3; FPS
  fps4;
  frame1; kare
- frame2; kareler
- frame3; kareler
+ frame2; kare
+ frame3; kare
  frame4;
  GB; GB
  Gb; Gb
@@ -72,21 +72,21 @@
  GHz; GHz
  GiB; GiB
  GibiByte1; GibiBayt
- GibiByte2; GibiBaytlar
- GibiByte3; GibiBaytlar
+ GibiByte2; GibiBayt
+ GibiByte3; GibiBayt
  GibiByte4;
  GiBps; GiB/s
  GigaBit1; GigaBit
- GigaBit2; GigaBitler
- GigaBit3; GigaBitler
+ GigaBit2; GigaBit
+ GigaBit3; GigaBit
  GigaBit4;
  GigaByte1; GigaBayt
- GigaByte2; GigaBaytlar
- GigaByte3; GigaBaytlar
+ GigaByte2; GigaBayt
+ GigaByte3; GigaBayt
  GigaByte4;
  hour1; saat
- hour2; saatler
- hour3; saatler
+ hour2; saat
+ hour3; saat
  hour4;
  Hz; Hz
  image stream1; resim akışı
@@ -100,12 +100,12 @@
  KHz; kHz
  KiB; KiB
  KibiBit1; KibiBit
- KibiBit2; KibiBitlar
- KibiBit3; KibiBitlar
+ KibiBit2; KibiBit
+ KibiBit3; KibiBit
  KibiBit4;
  KibiByte1; KibiBayt
- KibiByte2; KibiBaytlar
- KibiByte3; KibiBaytlar
+ KibiByte2; KibiBayt
+ KibiByte3; KibiBayt
  KibiByte4;
  KiBps; KiB/s
  KiloBit1; KiloBit
@@ -113,60 +113,60 @@
  KiloBit3; KiloBit
  KiloBit4;
  KiloByte1; KiloBayt
- KiloByte2; KiloBaytlar
- KiloByte3; KiloBaytlar
+ KiloByte2; KiloBayt
+ KiloByte3; KiloBayt
  KiloByte4;
  MB; MB
  Mb; Mb
  MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
- MebiBit2; MebiBitlar
- MebiBit3; MebiBitlar
+ MebiBit2; MebiBit
+ MebiBit3; MebiBit
  MebiBit4;
  MebiByte1; MebiBayt
- MebiByte2; MebiBaytlar
- MebiByte3; MebiBaytlar
+ MebiByte2; MebiBayt
+ MebiByte3; MebiBayt
  MebiByte4;
  MegaBit1; MegaBit
- MegaBit2; MegaBitler
- MegaBit3; MegaBitler
+ MegaBit2; MegaBit
+ MegaBit3; MegaBit
  MegaBit4;
  MegaByte1; MegaBayt
- MegaByte2; MegaBaytlar
- MegaByte3; MegaBaytlar
+ MegaByte2; MegaBayt
+ MegaByte3; MegaBayt
  MegaByte4;
  MHz; MHz
  MiB; MiB
  Mib; Mib
  MiBps; MiB/s
  millisecond1; milisaniye
- millisecond2; milisaniyeler
- millisecond3; milisaniyeler
+ millisecond2; milisaniye
+ millisecond3; milisaniye
  millisecond4;
  minute1; dakika
- minute2; dakikalar
- minute3; dakikalar
+ minute2; dakika
+ minute3; dakika
  minute4;
  month1; ay
- month2; aylar
- month3; aylar
+ month2; ay
+ month3; ay
  month4;
  object1; nesne
- object2; nesneler
- object3; nesneler
+ object2; nesne
+ object3; nesne
  object4;
  pixel1; piksel
- pixel2; pikseller
- pixel3; pikseller
+ pixel2; piksel
+ pixel3; piksel
  pixel4;
  second1; saniye
- second2; saniyeler
- second3; saniyeler
+ second2; saniye
+ second3; saniye
  second4;
  slice per frame1; kare başına dilim
- slice per frame2; kare başına dilimler
- slice per frame3; kare başına dilimler
+ slice per frame2; kare başına dilim
+ slice per frame3; kare başına dilim
  slice per frame4;
  text stream1; yazı akışı
  text stream2; yazı akışı
@@ -186,12 +186,12 @@
  warppoint3; sapma noktası
  warppoint4;
  week1; hafta
- week2; haftalar
- week3; haftalar
+ week2; hafta
+ week3; hafta
  week4;
  year1; yıl
- year2; yıllar
- year3; yıllar
+ year2; yıl
+ year3; yıl
  year4;
 , ;, 
 : ;: 
@@ -207,14 +207,14 @@ About;Hakkında
 About_Hint;Bana nasıl ulaşacak ve son sürümü nasıl bulacaksınız
 AC3_Metadata;AC3 Üst Verisi
 Accompaniment;Eşlik eden
-acmod;AC modu
+acmod;AC-3 modu (acmod)
 Active_DisplayAspectRatio;Etkin Görüntü En-Boy Oranı
 Active_Height;Etkin Yükseklik
 Active_Width;Etkin Genişlik
 ActiveFormatDescription;Etkin Biçim Açıklaması
 ActiveFormatDescription_MuxingMode;Etkin Biçim Açıklaması, Çoklama modu
 Actor;Oyuncu
-Actor_Character;Oynayan karakter
+Actor_Character;Canlandırılan karakter
 Add creation date to text output;Metin çıktısına oluşturma tarihini ekle
 Add version to text output;Metin çıktısına sürümü ekle
 Added_Date;Eklenme tarihi
@@ -237,7 +237,7 @@ AllFields;Tüm Alanlar
 AlternateGroup;Dönüşümlü grup
 AnalyzeServicesMenu;MediaInfo ile analiz et
 App_About;MediaInfo hakkında
-App_Hide;MediaInfo’i Gizle
+App_Hide;MediaInfo’yu Gizle
 App_Quit;MediaInfo’dan Çık
 Archival_Location;Arşiv konumu
 Arranger;Düzenleyici
@@ -271,7 +271,7 @@ AudioTrackLayout;Ses İzi Düzeni
 Author;Hazırlayan
 Back4ToBack2;Arka4'ten Arka2'ye
 Balance_FrontBackListener;Dinleyici Ön-Arka Dengesi
-Balance_FrontBackOverheadFloor;Ön-Arka-Yer Dengesi
+Balance_FrontBackOverheadFloor;Ön-Arka Tavan/Zemin Dengesi
 BarCode;BarKod
 Basic;Temel
 Basic_Note;Not: Bu dosya hakkında daha fazla bilgi için farklı görünüm seçmek zorundasınız (Sayfa, Ağaç...)
@@ -325,8 +325,8 @@ Choose file(s);Açmak için dosya seçin
 Choose filename;İstediğiniz dosya adını seçin
 Choose language;İstediğiniz dili seçin
 Choreographer;Koreograf
-Chroma;Krom
-ChromaSubsampling;Krom altörnekleme
+Chroma;Kroma
+ChromaSubsampling;Kroma altörnekleme
 Classifier;Sınıflandırıcı
 ClearList;Listeyi Temizle
 Close all before open;Açmadan önce tümünü kapat
@@ -359,7 +359,7 @@ Codec_Url;Kodek için web bağlantısı
 CodecConfigurationBox;Kodek yapılandırma kutusu
 CodecID;Kodek Kimliği
 CodecID_Description;Kodek açıklaması
-CoDirector;Yardımcı Yönetmen
+CoDirector;Ortak Yönetmen
 Collection;Koleksiyon
 Colorimetry;Renkölçüm
 ColorSpace;Renk alanı
@@ -398,7 +398,7 @@ ContactTelephoneNumber;İletişim Telefon Numarası
 Container and general information;Kapsayıcı ve genel bilgiler
 Content;İçerik
 ContentType;İçerik Türü
-CoProducer;Yardımcı yapımcı
+CoProducer;Ortak yapımcı
 Copy;Kopyala
 Copyright;Telif Hakkı
 CopyrightYear;Telif Hakkı Yılı
@@ -410,7 +410,7 @@ Cover_Datas;Kapak verileri
 Cover_Description;Kapak açıklaması
 Cover_Mime;Kapak MIME
 Cover_Type;Kapak türü
-CoverData;Kapak Verisi
+CoverData;Kapak resimlerini HTML, XML ve JSON çıktısına dahil et
 CreatedOn;Oluşturulma Tarihi
 Cropped;Kırpma boyutları
 Custom;Özel
@@ -424,7 +424,7 @@ Default translation;Varsayılan çeviri
 Default;Varsayılan
 Default_Setting;Varsayılan Ayar
 DefaultTargetDeviceConfig;Varsayılan Hedef Cihaz Yapılandırması
-DefaultView;Varsayılan Görünüm
+DefaultView;Varsayılan görünüm:
 Delay;Gecikme
 Delay_Source;Gecikme, kaynağı
 Delay_Source_Container;Kapsayıcı
@@ -443,12 +443,12 @@ DialogueNormalization;Diyalog Normalleştirme
 Digitized_Date;Sayısallaştırılmış tarih
 Dimensions;Boyutlar
 Director;Yönetmen
-DirectorOfPhotography;Fotoğrafçılık yönetmeni
+DirectorOfPhotography;Görüntü yönetmeni
 Disabled;Devre Dışı
 DisplayAspectRatio;Görüntü en-boy oranı
 DisplayAspectRatio_CleanAperture;Temiz Diyafram Görüntü En-Boy Oranı
 DisplayAspectRatio_Original;Orijinal görüntü en-boy oranı
-DisplayCaptions;Altyazıları Göster
+DisplayCaptions;608/708 akışlarının işlenmesi:
 DisplayCaptions_Command;İçerik veya komut algılandığında
 DisplayCaptions_Content;İçerik algılandığında
 DisplayCaptions_Stream;İçerik veya komut algılanmasa bile
@@ -468,10 +468,10 @@ DrcSets_Count;DRC Kümeleri Sayısı
 DrcSets_Effects;DRC Kümeleri Efektleri
 Duration;Süre
 Duration_End;Bitiş zamanı
-Duration_End_Command;Bitiş Zamanı Komutu
+Duration_End_Command;Bitiş zamanı (komutlar)
 Duration_Source;Süre Kaynağı
 Duration_Start;Başlangıç zamanı
-Duration_Start_Command;Başlangıç Zamanı Komutu
+Duration_Start_Command;Başlangıç zamanı (komutlar)
 Duration_Start2End;Başlangıçtan Bitişe Süre
 DynamicObject;Dinamik Nesne
 DynamicRangeControl;Dinamik Aralık Kontrolü
@@ -502,10 +502,10 @@ Error_File;Dosya okunurken hata
 Error_File_Write;Dosya Yazma Hatası
 Error_Open;Açma Hatası
 Error_Save;Kaydetme Hatası
-Events_MinDuration;Olaylar, En Az Süre
-Events_PaintOn;Olaylar, Boyama
-Events_PopOn;Olaylar, Açılır
-Events_RollUp;Olaylar, Kaydırma
+Events_MinDuration;Olay başına en az süre
+Events_PaintOn;PaintOn olay sayısı
+Events_PopOn;PopOn olay sayısı
+Events_RollUp;RollUp olay sayısı
 Events_Total;Toplam Olay
 ExecutiveProducer;İdari yapımcı
 Exit;Çıkış
@@ -673,7 +673,7 @@ Genre_060;Top 40
 Genre_061;Hristiyan Rap
 Genre_062;Pop/Funk
 Genre_063;Jungle
-Genre_064;Kızılderili
+Genre_064;Amerikan Yerlisi
 Genre_065;Kabare
 Genre_066;Yeni Dalga
 Genre_067;Psikedelik
@@ -807,7 +807,7 @@ Geolocation_Permission_Help;Konum üst verisi okumayı etkinleştirmek için bir
 Go to WebSite;Web sitesine git
 Gop_OpenClosed;GOP, Açık/Kapalı
 Gop_OpenClosed_Closed;Kapalı
-Gop_OpenClosed_FirstFrame;GOP, Açık/İlk karede kapalı
+Gop_OpenClosed_FirstFrame;GOP, ilk karenin Açık/Kapalı durumu
 Gop_OpenClosed_Open;Açık
 Graph;Grafik
 Group;Grup
@@ -835,24 +835,24 @@ Image stream(s);Resim akış(lar)ı
 Image;Resim
 Image_Codec_List;Resim kodekleri
 ImageCount;Resim akışı sayısı
-ImmersiveStereo;Sarmal Stereo
+ImmersiveStereo;Sürükleyici Stereo
 Info;Bilgi
 Instruments;Enstrüman
 IntegratedLoudness;Entegre Ses Yüksekliği
 IntegratedLoudness_Level;Entegre Ses Yüksekliği Seviyesi
 IntegratedLoudness_Speech;Entegre Ses Yüksekliği, Konuşma
 InteractivityEnabled;Etkileşim Etkin
-Interlaced_BFF;En Alt Alanın İlki
+Interlaced_BFF;Önce Alt Alan
 Interlaced_Interlaced;Geçmeli
 Interlaced_PPF;Aşamalı
 Interlaced_Progressive;Aşamalı
-Interlaced_TFF;En Üst Alanın İlki
+Interlaced_TFF;Önce Üst Alan
 Interlacement;Tarama biçimi
 Interleave_Duration;Araya Yerleştirme, Süre
 Interleave_Preload;Araya Yerleştirme, Ön Yükleme
 Interleave_VideoFrames;Araya Yerleştirme, Görüntü Kareleri
 Interleaved;Araya Yerleştirilmiş
-InternetMediaType;Internet medya türü
+InternetMediaType;İnternet medya türü
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
@@ -1074,7 +1074,7 @@ Language_zh-tw;Çince (Tayvan)
 Language_zh-yue;Çince (Kantonca)
 Language_zu;Zuluca
 Language_zxx;Dil İçeriği Yok
-LanguageChanges;Dil Değişiklikleri
+LanguageChanges;Değişiklikler uygulama yeniden başlatıldıktan sonra etkinleşir
 Languages;Diller
 LawRating;Yasal Derecelendirme
 LCCN;LCCN
@@ -1126,11 +1126,11 @@ LtRtCenterMixGain;LtRt Merkez Karışım Kazancı
 LtRtSurroundMixGain;LtRt Surround Karışım Kazancı
 Lyricist;Söz yazarı
 Lyrics;Şarkı Sözleri
-MacCreatedBy;Mac Tarafından Oluşturuldu
-Mastered_Date;Elden geçirildiği tarihi
+MacCreatedBy;Arayüzü oluşturan: Max Pozdeev
+Mastered_Date;Elden geçirildiği tarih
 MasteredBy;Elden geçiren
-MasteringDisplay_ColorPrimaries;Ekran renk önceliklerini elden geçirme
-MasteringDisplay_Luminance;Ekran parlaklığını elden geçirme
+MasteringDisplay_ColorPrimaries;Mastering ekranı ana renkleri
+MasteringDisplay_Luminance;Mastering ekranı parlaklığı
 Matrix_Channel(s);Matriks kodlama, Kanal
 Matrix_ChannelPositions;Matriks kodlama, kanal konumları
 matrix_coefficients;Matriks katsayısı
@@ -1143,7 +1143,7 @@ MaximumMomentaryLoudness;Maksimum Anlık Ses Yüksekliği
 MaxTruePeak;Maksimum Gerçek Tepe
 MD5;MD5
 MD5_Unencoded;Kodlanmamış içeriğin MD5'i
-MediaInfo_About;MediaInfo, görüntü ve ses dosyaları hakkında teknik ve etiket bilgilerine kolay erişim sağlar.\r\nMac App Store grafik kullanıcı arayüzü dışında, açık kaynak kodlu yazılımdır, bu da çalışma özgürlüğüne sahip, geliştirmek ve programı yeniden dağıtmak için (BSD lisansı) son kullanıcıya ve geliştiricilere ücretsiz olduğu anlamına gelir.
+MediaInfo_About;MediaInfo, görüntü ve ses dosyaları hakkında teknik ve etiket bilgilerine kolay erişim sağlar.\r\nMac App Store grafik kullanıcı arayüzü dışında açık kaynaklı bir yazılımdır, yani son kullanıcı için ücretsizdir ve geliştiriciler programı incelemekte, geliştirmekte ve yeniden dağıtmakta özgürdür (BSD lisansı)
 MediaInfo_About_About;MediaInfo v%MI_VERSION%, MediaInfoLib v%MIL_VERSION% kullanıyor
 MediaInfo_WebSite;MediaInfo Web Sitesi
 Menu stream(s);Menü akışları
@@ -1174,15 +1174,15 @@ Name;Adı
 Nationality;Uyruk
 NetworkName;Ağ adı
 New;Yeni
-Newest version;Yeni sürümleri denetle (Internet bağlantısı gerekir)
+Newest version;Yeni sürümleri denetle (İnternet bağlantısı gerekir)
 NewVersion_Menu;Yeni bir sürüm mevcut
-NewVersion_Question_Content;Yeni sürüm (s%Version%) mevcut, indirmek ister misiniz?
+NewVersion_Question_Content;Yeni sürüm (v%Version%) mevcut, indirmek ister misiniz?
 NewVersion_Question_Title;Yeni bir sürüm yayımlandı!
 No;Hayır
 Not yet;Henüz yok
 NumberOfChannelFormats;Kanal Biçimleri Sayısı
 NumberOfContents;İçerik Sayısı
-NumberOfDynamicObjects;Değişken nesneler sayısı
+NumberOfDynamicObjects;Dinamik Nesne Sayısı
 NumberOfElementaryStreams;Temel Akış Sayısı
 NumberOfObjects;Nesne Sayısı
 NumberOfPackFormats;Paket Biçimleri Sayısı
@@ -1282,7 +1282,7 @@ ProgrammeTitle;Program Başlığı
 Publisher;Yayıncı
 Purchased_Date;satın alma tarihi
 PurchaseInformation;Satın Alma Bilgisi
-Quote character;Alıntı bölümü
+Quote character;Tırnak karakteri
 RadioStation;Radyo istasyonu
 Rating;Derecelendirme
 RealtimeLoudnessCorrected;Gerçek Zamanlı Ses Yüksekliği Düzeltildi
@@ -1344,27 +1344,27 @@ ServiceName;Hizmet adı
 ServiceProvider;Hizmet sağlayıcısı
 Services;Hizmetler
 ServiceType;Hizmet türü
-Set;Ayar
-Set_Count;Ayar sayısı
+Set;Set
+Set_Count;Set sayısı
 Setup;Ayar
 Sharpness;Keskinlik
 Sheet (Complete);Sayfa (Tam)
 Sheet;Sayfa
 Shell extension, folder;Klasörler için de
-Shell extension, separate instance;Gezgin uzantısı, ayrı örnek
+Shell extension, separate instance;Her öğeyi ayrı bir örnekte aç
 Shell extension;Gezgin uzantısı (Windows Gezgini'nde, bir dosyaya sağ tuşla tıklamada, MediaInfo seçeneği olacaktır)
 Shell InfoTip;Gezgin Araç İpucu (Windows Gezgini'nde, fare dosya üzerine hareket ettirildiğinde, bilgi görüntülenecektir)
 ShimName;Dolgu Adı
 ShimVersion;Dolgu Sürümü
 Show menu;Menüyü göster
 Show toolbar;Araç çubuğunu göster
-Show;Göster
+Show;Göster:
 ShowAll;Tümünü göster
 ShowMore;Zaman veya sürenin farklı biçimleri dahil olmak üzere çıktıda daha fazlasını göster
 SignalGroup;Sinyal Grubu
 SigningPresent;İşaret Dili Mevcut
 SignLanguage;İşaret Dili
-Sort;Sıralayan
+Sort;Sıralama ölçütü
 SoundCategory;Ses Kategorisi
 SoundEngineer;Ses teknisyeni
 Source;Kaynak
@@ -1382,7 +1382,7 @@ StoreMethod_SeparatedFields_1;Ayrı alanlar (blok başına 1 alan)
 StoreMethod_SeparatedFields_2;Ayrı alanlar (blok başına 2 alan)
 Stream;Akış
 Stream_MoreInfo;Akış hakkında daha fazla bilgi
-StreamCount;Bu çeşidin akış sayısı
+StreamCount;Bu çeşit akışların sayısı
 StreamFormat;Akış Biçimi
 StreamID;Akış ID
 streamIdentifier;Akış Tanımlayıcı
@@ -1401,13 +1401,13 @@ Subscribe_Button;Abone ol (bir yıl için %PRICE%)
 Subscribe_Failed;Satın alma iptal edildi veya başarısız oldu
 Subscribe_Manage;Aboneliği Yönet
 Subscribe_Premium;Premium Abone Ol
-Subscribe_Renew;Aboneliği Yenile
+Subscribe_Renew;Abonelik yenilensin mi?
 Subscribe_Renew_Price;Aboneliği yenile (bir yıl için %PRICE%)
 Subscribe_Unaviable;Abonelik ayrıntıları alınamıyor.
 Subscribe_Waiting;Satın alma ebeveyn onayı bekliyor
 Subscription_Active;Abonelik %DATE% tarihine kadar etkin
 Subscription_Android;3 günlük ücretsiz deneme süresi.
-Subscription_Ended;Abonelik Sona Erdi
+Subscription_Ended;Aboneliğiniz az önce sona erdi.
 Subscription_Expired;Aboneliğin süresi %DATE% tarihinde doldu
 Subscription_Lifetime;Ömür boyu abonelik algılandı
 Subscription_Thanks;Abonelik algılandı. Desteğiniz için teşekkürler!
@@ -1421,7 +1421,7 @@ SupportUs;Bizi destekleyin. Karanlık temaya ve yakında eklenecek diğer özell
 SupportUs2;Abone olarak bizi destekleyin ve özel özelliklere erişin.
 surmixlev;surmixlev
 SurroundAttenuationKnown;Surround Zayıflaması Biliniyor
-SwitchGroup;Grup Değiştir
+SwitchGroup;Geçiş grubu
 Synopsis;Özet
 SystemId;Id
 Tagged_Application;Etiketleme uygulaması
@@ -1460,7 +1460,7 @@ TimeStamp;Zaman damgası
 TimeZone;Saat dilimi
 Title;Başlık
 Title_More;Başlık, daha fazla bilgi
-Top4ToTop2;Dört ön kanaldan iki ön kanala
+Top4ToTop2;Dört üst kanaldan iki üst kanala
 TopBackToFront;Üst Arka'dan Ön'e
 TopBackToSide;Üst Arka'dan Yan'a
 TopFrontToBack;Üst Ön'den Arka'ya
@@ -1489,38 +1489,38 @@ Trim_Center;Kırpma, Merkez
 Trim_Height;Kırpma, Yükseklik
 Trim_Surround;Kırpma, Surround
 TrimMode;Kırpma Modu
-TrimMode0i;Kırpma Modu 0i
-TrimMode1i;Kırpma Modu 1i
-TrimMode2i;Kırpma Modu 2i
-TrimMode3i;Kırpma Modu 3i
-TrimMode4i;Kırpma Modu 4i
-TrimMode5i;Kırpma Modu 5i
-TrimMode6i;Kırpma Modu 6i
-TrimMode7i;Kırpma Modu 7i
-TrimMode8i;Kırpma Modu 8i
+TrimMode0i;2.0 için kırpma modu
+TrimMode1i;5.1 için kırpma modu
+TrimMode2i;7.1 için kırpma modu
+TrimMode3i;2.1.2 için kırpma modu
+TrimMode4i;5.1.2 için kırpma modu
+TrimMode5i;7.1.2 için kırpma modu
+TrimMode6i;2.1.4 için kırpma modu
+TrimMode7i;5.1.4 için kırpma modu
+TrimMode8i;7.1.4 için kırpma modu
 TruePeakLevel;Gerçek Tepe Seviyesi
 TruePeakLevel_Album;Gerçek Tepe Seviyesi, Albüm
 Type;Tür
-Type_Composer;Tür, Besteci
-Type_Conductor;Tür, Orkestra Şefi
-Type_Cover;Tür, Kapak
-Type_Cover_Back;Tür, Kapak Arkası
-Type_Cover_Media;Tür, Kapak Medyası
-Type_DuringPerformance;Tür, Performans Sırasında
-Type_DuringRecording;Tür, Kayıt Sırasında
-Type_FileIcon;Tür, Dosya Simgesi
-Type_FileIcon_32x32;Tür, Dosya Simgesi 32x32
-Type_Illustration;Tür, Çizim
-Type_LeafletPage;Tür, Broşür Sayfası
-Type_Lyricist;Tür, Söz Yazarı
-Type_Performer;Tür, Sanatçı
-Type_Performer_Lead;Tür, Baş Sanatçı
-Type_PerformerLogo;Tür, Sanatçı Logosu
-Type_Picture;Tür, Resim
-Type_PublisherLogo;Tür, Yayıncı Logosu
-Type_RecordingLocation;Tür, Kayıt Yeri
-Type_ScreenCapture;Tür, Ekran Görüntüsü
-Type_Thumbnail;Tür, Küçük Resim
+Type_Composer;Besteci
+Type_Conductor;Orkestra şefi
+Type_Cover;Kapak
+Type_Cover_Back;Kapak (arka)
+Type_Cover_Media;Kapak (medya)
+Type_DuringPerformance;Performans sırasında
+Type_DuringRecording;Kayıt sırasında
+Type_FileIcon;Dosya simgesi
+Type_FileIcon_32x32;Dosya simgesi (32x32)
+Type_Illustration;Çizim
+Type_LeafletPage;Broşür sayfası
+Type_Lyricist;Söz yazarı
+Type_Performer;Sanatçı
+Type_Performer_Lead;Sanatçı (baş)
+Type_PerformerLogo;Sanatçı logosu
+Type_Picture;Resim
+Type_PublisherLogo;Yayıncı logosu
+Type_RecordingLocation;Kayıt yeri
+Type_ScreenCapture;Ekran görüntüsü
+Type_Thumbnail;Küçük resim
 TypeDefinition;Tür Tanımı
 UniqueID;Benzersiz ID
 UniversalAdID;Evrensel Reklam Kimliği
@@ -1544,7 +1544,7 @@ Video3;Üçüncü görüntü akışı
 VideoComments;Görüntü Açıklamaları
 VideoCount;Görüntü akışı sayısı
 View;Görünüm
-View_Hint;Görünüm bilgilerinin anlamını değiştirir
+View_Hint;Bilgileri görüntüleme yöntemini değiştirir
 Views;Görünümler
 Warning : more streams in the files;Uyarı: Dosyalarda fazla akış var
 Web;Web

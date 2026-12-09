@@ -41,10 +41,10 @@
  chapters stream2; потоки розділів
  chapters stream3; потоків розділів
  chapters stream4; потоку розділів
- character1; герой
- character2; герої
- character3; героїв
- character4; героя
+ character1; символ
+ character2; символи
+ character3; символів
+ character4; символа
  day1; дн.
  day2; дн.
  day3; дн.
@@ -118,7 +118,7 @@
  KiloByte4; Кілобайта
  MB; МБ
  Mb; Мбіт
- MBps; МіБ/сек
+ MBps; МБ/сек
  Mbps; Мбіт/сек
  MebiBit1; Мебібіт
  MebiBit2; Мебібіти
@@ -209,7 +209,7 @@ AC3_Metadata;Метадані AC-3
 Accompaniment;Супровід
 acmod;Режим AC-3 (acmod)
 Active_DisplayAspectRatio;Актуальне співвідношення сторін дисплея
-Active_Height;Актальна висота
+Active_Height;Актуальна висота
 Active_Width;Актуальна ширина
 ActiveFormatDescription;Опис актуального формату
 ActiveFormatDescription_MuxingMode;Опис актуального формату, режим мультиплексування
@@ -230,8 +230,8 @@ Album;Альбом
 Album_ReplayGain_Gain;Вирівнювання гучності альбому
 Album_ReplayGain_Peak;Пік вирівнювання гучності альбому
 Alignment;Вирівнювання
-Alignment_Aligned;Вирівнювання по проміжкам
-Alignment_Split;Розділення по проміжкам
+Alignment_Aligned;Вирівнювання по проміжках
+Alignment_Split;Розділення по проміжках
 All;Все
 AllFields;Усі поля
 AlternateGroup;Альтернативна група
@@ -240,8 +240,8 @@ App_About;Про MediaInfo
 App_Hide;Сховати MediaInfo
 App_Quit;Завершити MediaInfo
 Archival_Location;Розміщення архіву
-Arranger;Розміщено
-ArtDirector;Режисер
+Arranger;Аранжувальник
+ArtDirector;Художній керівник
 AspectRatio;Співвідношення сторін
 AssistantDirector;Помічник режисера
 AssociatedVideo_FrameRate;Відповідна частота кадрів відео
@@ -295,7 +295,7 @@ Bring All to Front;Всі наперед
 bsid;Ідентифікатор бітового потоку (bsid)
 BufferSize;Розмір буфера
 Cancel;Відміна
-CaptionServiceName;Підпис з ім'ям служби
+CaptionServiceName;Назва служби субтитрів
 CatalogNumber;Номер за каталогом
 Channel(s);Канал(-и)
 Channel(s)_Original;Канал(-и) оригіналу
@@ -308,7 +308,7 @@ ChannelMode;Режим каналів
 ChannelPositions;Позиції каналів
 ChannelPositions_Original;Позиції каналів оригіналу
 Chapter(s);Розділ(-и)
-Chapters stream(s);Поток(-и) розділів
+Chapters stream(s);Потік(-оки) розділів
 Chapters;Розділи
 Chapters_Codec_List;Кодеки розділів
 Chapters_No;Немає розділів
@@ -359,7 +359,7 @@ Codec_Url;Інтернет-адреса кодеку
 CodecConfigurationBox;Поле конфігурації кодеку
 CodecID;Ідентифікатор кодеку
 CodecID_Description;Опис кодеку
-CoDirector;Содиректор
+CoDirector;Співрежисер
 Collection;Колекція
 Colorimetry;Колориметрія
 ColorSpace;Простір кольору
@@ -374,7 +374,7 @@ colour_primaries_Source;Основні кольори (джерело)
 colour_range;Діапазон кольору
 colour_range_Source;Діапазон кольору (джерело)
 Comment;Примітка
-CommissionedBy;Поручитель
+CommissionedBy;Замовник
 Compare;Порівняти
 CompareView;Вигляд порівняння (преміум-функція)
 Compilation;Компіляція
@@ -390,7 +390,7 @@ Compression_Ratio;Ступінь стиснення
 comprprof;Профіль RF (compr)
 Conductor;Диригент
 ConformanceCheck;Перевірка відповідності
-ConformanceErrors;Ошибки відповідності
+ConformanceErrors;Помилки відповідності
 ConformanceInfos;Інформація про відповідність
 ConformanceWarnings;Попередження про відповідність
 ContactEmail;Контактна поштова адреса
@@ -482,7 +482,7 @@ EditedBy;Змінено
 EditorialClassification;Рубрикація
 ElementaryStream;Елементарний потік
 ElementCount;Кількість елементів
-EMail;Е-mail
+EMail;E-mail
 Enable FFmpeg plugin;Увімкнути плагін FFmpeg
 Encoded_Application;Програма кодування
 Encoded_Application_Name;Назва програми кодування
@@ -569,10 +569,10 @@ Format_Settings_GOP;Налаштування формату, GOP
 Format_Settings_ITU;Налаштування формату, ITU
 Format_Settings_Law;Налаштування формату, Law
 Format_Settings_Matrix;Налаштування формату, Matrix
-Format_Settings_Matrix_Custom;За замовчуванням
+Format_Settings_Matrix_Custom;Користувацька
 Format_Settings_Matrix_Default;За замовчуванням
 Format_Settings_Mode;Режим
-Format_Settings_ModeExtension;Профіль
+Format_Settings_ModeExtension;Розширення режиму
 Format_Settings_PacketBitStream;Налаштування формату, Packet bitstream
 Format_Settings_PictureStructure;Параметр структури зображення формату
 Format_Settings_PS;Налаштування формату, PS
@@ -715,7 +715,7 @@ Genre_102;Шансон
 Genre_103;Опера
 Genre_104;Камерна музика
 Genre_105;Соната
-Genre_106;Cімфонічна
+Genre_106;Симфонічна
 Genre_107;Буті бас
 Genre_108;Примус
 Genre_109;Порн-грув
@@ -743,7 +743,7 @@ Genre_130;Агресивна
 Genre_131;Інді
 Genre_132;Брит-поп
 Genre_133;Афро-панк
-Genre_134;Полськ-панк
+Genre_134;Польський панк
 Genre_135;Біт
 Genre_136;Християнський гангста-реп
 Genre_137;Хеві метал
@@ -807,7 +807,7 @@ Geolocation_Permission_Help;Щоб увімкнути читання метад�
 Go to WebSite;Перейти до сайту
 Gop_OpenClosed;GOP, відкрито/закрито
 Gop_OpenClosed_Closed;Закрито
-Gop_OpenClosed_FirstFrame;GOP, відкрито/закрито на першому кадрі
+Gop_OpenClosed_FirstFrame;GOP, відкрито/закрито для першого кадру
 Gop_OpenClosed_Open;Відкрито
 Graph;Графік
 Group;Група
@@ -850,7 +850,7 @@ Interlaced_TFF;Непарні - перші
 Interlacement;Черезрядковість
 Interleave_Duration;Чергування, тривалість
 Interleave_Preload;Чергування, тривалість перед.завантаження
-Interleave_VideoFrames;Чергування, тривалість
+Interleave_VideoFrames;Чергування, відеокадри
 Interleaved;З чергуванням
 InternetMediaType;MIME-тип
 IRCA;IRCA
@@ -881,10 +881,10 @@ Language_bg;Болгарська
 Language_bh;Біхарі
 Language_bi;Біслама
 Language_bm;Бамбара
-Language_bn;Бенгальска
+Language_bn;Бенгальська
 Language_bo;Тибетська
 Language_br;Бретонська
-Language_bs;Боснийська
+Language_bs;Боснійська
 Language_ca;Каталанська
 Language_ce;Чеченська
 Language_ch;Чаморро
@@ -892,7 +892,7 @@ Language_cmn;Мандаринська
 Language_co;Корсиканська
 Language_cr;Крі
 Language_cs;Чеська
-Language_cu;Праслов'янська
+Language_cu;Церковнослов'янська
 Language_cv;Чуваська
 Language_cy;Валлійська
 Language_da;Данська
@@ -993,12 +993,12 @@ Language_ne;Непальська
 Language_ng;Ндонга
 Language_nl;Нідерландська
 Language_nl-be;Фламандська
-Language_nn;Норвезька (ню́ношк)
+Language_nn;Норвезька (нюношк)
 Language_no;Норвезька
 Language_nr;Ндебеле
 Language_nv;Навахо
 Language_ny;Ньянджа
-Language_oc;Оксита́нська
+Language_oc;Окситанська
 Language_oj;Оджибве
 Language_om;Оромо
 Language_or;Орія
@@ -1008,9 +1008,9 @@ Language_pi;Палі
 Language_pl;Польська
 Language_ps;Пушту
 Language_pt;Португальська
-Language_pt-br;Португальська (Бразілія)
-Language_qu;Кічуа
-Language_rm;Романський
+Language_pt-br;Португальська (Бразилія)
+Language_qu;Кечуа
+Language_rm;Ретороманська
 Language_rn;Рунді
 Language_ro;Румунська
 Language_ru;Російська
@@ -1143,30 +1143,30 @@ MaximumMomentaryLoudness;Максимальна моментальна гучн�
 MaxTruePeak;Максимальне справжнє пікове значення
 MD5;MD5
 MD5_Unencoded;MD5 незакодованого вмісту
-MediaInfo_About;Відображає докладну інформацію \r\nпро медіафайли:\r\nMatroska, OGG (включаючи OGM)\r\nMPEG1 (включаючи VCD)\r\nMPEG2 (включаючи DVD and SVCD)\r\nMPEG4 (включаючи Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (включаючи WMV, WMA)\r\nMicrosoft RIFF (включаючи AVI, WAV)\r\nАудіоформати (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo надає зручний доступ до технічної інформації та тегів відео- й аудіофайлів.\r\nЗа винятком графічного інтерфейсу для Mac App Store, це програмне забезпечення з відкритим кодом: воно безкоштовне для кінцевого користувача, а розробники можуть вільно вивчати, вдосконалювати та розповсюджувати програму (ліцензія BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% використовує MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Сайт MediaInfo
-Menu stream(s);Меню потоків
+Menu stream(s);Потоки меню
 Menu;Меню
-Menu_Codec_List;Меню кодеків
+Menu_Codec_List;Кодеки меню
 Menu_Hint;Більше можливостей
 Menu_No;Меню відсутнє
-MenuCount;Підрахунок меню потоків
+MenuCount;Кількість потоків меню
 MenuID;Ідентифікатор меню
-Metadata_Format;Формат медіаданих
-Metadata_Format_Type;Тип кадру медіаданих
+Metadata_Format;Формат метаданих
+Metadata_Format_Type;Тип кадру метаданих
 Metadata_MuxingMode;Режим мультиплексування метаданих
 Minimize;Згорнути
 MixType;Тип міксу
 mn; хв.
-Mood;Тональність
+Mood;Настрій
 More;Більше
 Movie;Назва фільму
 ms; мс
 MSDI;MSDI
 MultipleStream;Декілька потоків
-MultiView_Count;Кількість переглядів
-MusicBy;Створено
+MultiView_Count;Кількість ракурсів
+MusicBy;Музика
 MuxingMode;Режим мультиплексування
 MuxingMode_MoreInfo;Режим мультиплексування, додаткова інформація
 MuxingMode_PackedBitstream;Стиснутий бітовий потік
@@ -1273,7 +1273,7 @@ Producer;Продюсер
 ProductionDesigner;Художник-постановник
 ProductionNumber;Номер постановки
 ProductionStudio;Студія
-ProductPlacement;Розміщення постановки
+ProductPlacement;Продакт-плейсмент
 Program name;Назва програми
 Programme;Програма
 ProgrammeHasText;Текст у програмі
@@ -1362,8 +1362,8 @@ Show;Показувати:
 ShowAll;Показати всі
 ShowMore;Показувати у виводі більше даних, зокрема різні формати часу або тривалості
 SignalGroup;Група сигналів
-SigningPresent;Наявність підпису
-SignLanguage;Мова підпису
+SigningPresent;Наявність жестової мови
+SignLanguage;Жестова мова
 Sort;Сортування
 SoundCategory;Категорія звуку
 SoundEngineer;Звукорежисер
@@ -1373,7 +1373,7 @@ Source_FrameCount;Кількість кадрів оригіналу
 Source_SamplingCount;Кількість семплів оригіналу
 Source_StreamSize;Розмір потоку оригіналу
 Source_StreamSize_Encoded;Розмір кодованого потоку оригіналу
-SpokenSubtitles;Голосові субтититри
+SpokenSubtitles;Голосові субтитри
 Standard;Стандарт
 Stored_Height;Збережена висота
 StoreMethod_InterleavedFields;Поля з чергуванням
@@ -1412,7 +1412,7 @@ Subscription_Expired;Термін дії передплати закінчивс
 Subscription_Lifetime;Виявлено довічну передплату
 Subscription_Thanks;Виявлено передплату. Дякуємо за підтримку!
 Substream;Підпотік
-SubTrack;Піддорожка
+SubTrack;Піддоріжка
 SubtstreamIdChannel;Ідентифікатор початку та індекс каналу підпотоку
 Summary;Підсумок
 Supported formats;Формати, що підтримуються
@@ -1431,12 +1431,12 @@ Technician;Технік
 TermsOfUse;Умови використання
 TertiaryAudioLanguage;Третя мова аудіо
 TestContinuousFileNames;Виявляти послідовні імена файлів
-Text - Custom;Текст - звичайний
+Text - Custom;Текст - користувацький
 Text (HTML);Текст (HTML)
 Text stream(s);Текстовий(-і) потік(-оки)
 Text streams;Текстові потоки
 Text;Текст
-Text_Codec_List;Текстовий кодек
+Text_Codec_List;Текстові кодеки
 Text_Format_List;Текстові формати
 Text_Format_WithHint_List;Текстові формати (з підказками)
 Text_Language_List;Мови тексту
@@ -1460,7 +1460,7 @@ TimeStamp;Мітка часу
 TimeZone;Часовий пояс
 Title;Заголовок
 Title_More;Більше інформації про заголовок
-Top4ToTop2;Чотири передні канали в два передні канали
+Top4ToTop2;Чотири верхні канали у два верхні канали
 TopBackToFront;Верхні задні канали у передній канал
 TopBackToSide;Верхні задні канали в бічний канал
 TopFrontToBack;Верхні передні канали у задній канал
@@ -1480,7 +1480,7 @@ TrackIndex;Індекс доріжки
 TrackUID;UID доріжки
 transfer_characteristics;Характеристики трансферу
 transfer_characteristics_Source;Характеристики трансферу (джерело)
-Translate_Reports;Переклад повідомленнь
+Translate_Reports;Переклад повідомлень
 Translator;Перекладач
 Transport;Транспорт
 Tree & Text;Дерево і текст
@@ -1523,7 +1523,7 @@ Type_ScreenCapture;Знімок екрана
 Type_Thumbnail;Мініатюра
 TypeDefinition;Визначення типу
 UniqueID;Унікальний ID
-UniversalAdID;Универсальный рекламный идентификатор
+UniversalAdID;Універсальний рекламний ідентифікатор
 UniversalAdID_Registry;Реєстр універсального рекламного ідентифікатора
 UniversalAdID_Value;Значення універсального рекламного ідентифікатора
 Unknown;Невідомо
@@ -1570,6 +1570,6 @@ WrittenBy;Записано
 Yes;Так
 Your system;Ваша система
 Your translation;Ваш переклад
-Zoom;Оптимізувати
+Zoom;Масштаб
 ZZ_Automatic_Percent;90
 ZZ_AutomaticLanguage_Percent;90

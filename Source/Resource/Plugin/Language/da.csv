@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -176,14 +176,14 @@
  video frames2; videobilleder
  video frames3; videobilleder
  video frames4;
- video stream1; videostrømme
+ video stream1; videostrøm
  video stream2; videostrømme
  video stream3; videostrømme
  video stream4;
  warppoint0;Ingen warppoints
  warppoint1; warppoint
  warppoint2; warppoints
- warppoint3; warppionts
+ warppoint3; warppoints
  warppoint4;
  week1; uge
  week2; uger
@@ -289,7 +289,7 @@ BitRate_Mode;Bitratemodus
 BitRate_Mode_CBR;Konstant
 BitRate_Mode_VBR;Variabel
 BitRate_Nominal;Nominel bitrate
-Bits-(Pixel*Frame);Bits/(Billedpunkter*Billed)
+Bits-(Pixel*Frame);Bits/(Billedpunkter*Billede)
 BitstreamLevel;Bitstrømsniveau
 Bring All to Front;Anbring alle forrest
 bsid;Bitstrøm-ID (bsid)
@@ -336,7 +336,7 @@ ClosedCaptionsLanguage;Sprog for lukkede undertekster
 ClosedCaptionsPresent;Lukkede undertekster til stede
 ClosedCaptionsType;Type af lukkede undertekster
 CloseFile;Luk fil
-CloseWindow;Lukk vinduet
+CloseWindow;Luk vinduet
 cmixlev;Center-mixniveau (cmixlev)
 Codec;Codec
 Codec_Description;Codec-beskrivelse
@@ -412,7 +412,7 @@ Cover_Mime;Cover MIME
 Cover_Type;Cover-type
 CoverData;Medtag coverbilleder i HTML, XML og JSON
 CreatedOn;Oprettet den
-Cropped;Beskæringsdeminsioner
+Cropped;Beskæringsdimensioner
 Custom;Tilpas
 CustomDownmixTargets;Tilpassede downmix-mål
 Customize;Tilpas
@@ -426,7 +426,7 @@ Default_Setting;Systemstandard
 DefaultTargetDeviceConfig;Standard-målenhedskonfiguration
 DefaultView;Standardvisning:
 Delay;Forsinkelse
-Delay_Source;Forsinkelse, original
+Delay_Source;Forsinkelse, oprindelse
 Delay_Source_Container;Container
 Delay_Source_Stream;Rå strøm
 Delete;Slet
@@ -441,7 +441,7 @@ DialogueCorrected;Dialog korrigeret
 DialogueEnhancement;Dialogforbedring
 DialogueNormalization;Dialognormalisering
 Digitized_Date;Digitaliseret den
-Dimensions;Dimentioner
+Dimensions;Dimensioner
 Director;Instruktør
 DirectorOfPhotography;Cheffotograf
 Disabled;Deaktiveret
@@ -523,7 +523,7 @@ Feature_SelectView;Vælg standardvisning
 Field;Felt
 File size;Filstørrelse
 File;Fil
-File_Append;Tilføj til eksisterende fil (Advarsel: vær opmærksom på at have sammeparametre)
+File_Append;Tilføj til eksisterende fil (Advarsel: vær opmærksom på at have samme parametre)
 File_Created_Date;Oprettelsesdato
 File_Created_Date_Local;Oprettelsesdato (lokalt)
 File_Hint;Vælg en multimediefil at undersøge
@@ -558,7 +558,7 @@ Format_Level;Formatniveau
 Format_Profile;Formatprofil
 Format_Settings;Formatindstillinger
 Format_Settings_BVOP;Formatindstillinger, BVOP
-Format_Settings_CABAC;Formatindstillinger, CABC
+Format_Settings_CABAC;Formatindstillinger, CABAC
 Format_Settings_Emphasis;Emfase
 Format_Settings_Endianness;Formatindstillinger, Endianness
 Format_Settings_Firm;Formatindstillinger, Firm
@@ -573,7 +573,7 @@ Format_Settings_Matrix_Custom;Tilpas
 Format_Settings_Matrix_Default;Standard
 Format_Settings_Mode;Tilstand
 Format_Settings_ModeExtension;Tilstandsudvidelse
-Format_Settings_PacketBitStream;Formatindstillinger
+Format_Settings_PacketBitStream;Formatindstillinger, Packet bitstrøm
 Format_Settings_PictureStructure;Formatindstillinger, billedstruktur
 Format_Settings_PS;Formatindstillinger, PS
 Format_Settings_Pulldown;Formatindstillinger, Pulldown
@@ -661,7 +661,7 @@ Genre_048;Etnisk
 Genre_049;Gotisk
 Genre_050;Darkwave
 Genre_051;Techno-Industrial
-Genre_052;Electronisk
+Genre_052;Elektronisk
 Genre_053;Pop-Folk
 Genre_054;Eurodance
 Genre_055;Dream
@@ -670,7 +670,7 @@ Genre_057;Komedie
 Genre_058;Kult
 Genre_059;Gangsta
 Genre_060;Top 40
-Genre_061;Kristent rock
+Genre_061;Kristen rap
 Genre_062;Pop/Funk
 Genre_063;Jungle
 Genre_064;Indiansk
@@ -694,14 +694,14 @@ Genre_081;Folk-Rock
 Genre_082;National folkemusik
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
 Genre_088;Keltisk
 Genre_089;Bluegrass
 Genre_090;Avantgarde
 Genre_091;Gotisk rock
-Genre_092;Progressivt rock
+Genre_092;Progressiv rock
 Genre_093;Psykedelisk rock
 Genre_094;Symfonisk rock
 Genre_095;Slow Rock
@@ -731,8 +731,8 @@ Genre_118;Rytmisk soul
 Genre_119;Freestyle
 Genre_120;Duet
 Genre_121;Punkrock
-Genre_122;Trummesolo
-Genre_123;A capella
+Genre_122;Trommesolo
+Genre_123;A cappella
 Genre_124;Euro-House
 Genre_125;Dance Hall
 Genre_126;Goa
@@ -742,18 +742,18 @@ Genre_129;Hardcore
 Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
-Genre_133;Negerpunk
+Genre_133;Afropunk
 Genre_134;Polsk punk
 Genre_135;Beat
-Genre_136;Kristent Gangsta Rap
+Genre_136;Kristen gangsta rap
 Genre_137;Heavy Metal
 Genre_138;Black Metal
 Genre_139;Crossover
 Genre_140;Moderne kristent
-Genre_141;Kristent rock
+Genre_141;Kristen rock
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
+Genre_144;Thrash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
@@ -850,7 +850,7 @@ Interlaced_TFF;Topfelt først
 Interlacement;Sammenfletning
 Interleave_Duration;Interleave, varighed
 Interleave_Preload;Interleave, forudindlæst varighed
-Interleave_VideoFrames;Interleave, varighed
+Interleave_VideoFrames;Interleave, varighed i videobilleder
 Interleaved;Interleaved
 InternetMediaType;Internet mediatype
 IRCA;IRCA
@@ -874,7 +874,7 @@ Language_ar;Arabisk
 Language_as;Assamesisk
 Language_av;Avarisk
 Language_ay;Aymara
-Language_az;Aserbajdjansk
+Language_az;Aserbajdsjansk
 Language_ba;Bashkirisk
 Language_be;Hviderussisk
 Language_bg;Bulgarsk
@@ -902,13 +902,13 @@ Language_dz;Dzongkha
 Language_ee;Ewe
 Language_el;Græsk
 Language_en;Engelsk
-Language_en-gb;Engelsk (Storbritanien)
+Language_en-gb;Engelsk (Storbritannien)
 Language_en-us;Engelsk (US)
 Language_eo;Esperanto
 Language_es;Spansk
 Language_es-419;Spansk (Latinamerika)
 Language_et;Estisk
-Language_eu;Basisk
+Language_eu;Baskisk
 Language_fa;Persisk
 Language_ff;Fulah
 Language_fi;Finsk
@@ -947,13 +947,13 @@ Language_iu;Inuktitut
 Language_ja;Japansk
 Language_jv;Javanesisk
 Language_ka;Georgisk
-Language_kg;Kongolesisk
+Language_kg;Kongo
 Language_ki;Kikuyu
 Language_kj;Kuanyama
 Language_kk;Kasakisk
-Language_kl;Grøndlandsk
+Language_kl;Grønlandsk
 Language_km;Cambodisk
-Language_kn;Canadisk
+Language_kn;Kannada
 Language_ko;Koreansk
 Language_kr;Kanuri
 Language_ks;Kashmiri
@@ -967,7 +967,7 @@ Language_lg;Ganda
 Language_li;Limburgsk
 Language_ln;Lingala
 Language_lo;Laotisk
-Language_lt;Lithauisk
+Language_lt;Litauisk
 Language_lu;Luba-Katanga
 Language_lv;Lettisk
 Language_mg;Malagassisk
@@ -1026,12 +1026,12 @@ Language_sl;Slovensk
 Language_sm;Samoansk
 Language_smi;Samisk
 Language_sn;Shona
-Language_so;Somailsk
+Language_so;Somalisk
 Language_sq;Albansk
 Language_sr;Serbisk
 Language_ss;Swazi
 Language_st;Sydsotho
-Language_su;Sudanesisk
+Language_su;Sundanesisk
 Language_sv;Svensk
 Language_sw;Swahili
 Language_ta;Tamilsk
@@ -1133,8 +1133,8 @@ MasteringDisplay_ColorPrimaries;Mastering-skærmens farveprimærer
 MasteringDisplay_Luminance;Mastering-skærmens luminans
 Matrix_Channel(s);Matrixkodning, kanaler
 Matrix_ChannelPositions;Matrixkodning, kanalpositioner
-matrix_coefficients;Matrix-coefficienter
-matrix_coefficients_Source;Matrix-coefficienter (kilde)
+matrix_coefficients;Matrix-koefficienter
+matrix_coefficients_Source;Matrix-koefficienter (kilde)
 Matrix_Format;Matrixkodning, format
 MaxCLL;Maksimalt lysniveau i indholdet
 MaxFALL;Maksimalt gennemsnitligt lysniveau pr. billede
@@ -1143,7 +1143,7 @@ MaximumMomentaryLoudness;Maksimum momentan loudness
 MaxTruePeak;Maks. true peak
 MD5;
 MD5_Unencoded;MD5 for det ukodede indhold
-MediaInfo_About;Leverer meget detaljeret information\r\nom en multimediefil:\r\nMatroska, Ogg (inklusive OGM)\r\nMPEG1 (inklusive VCD)\r\nMPEG2 (inklusive DVD og SVCD)\r\nMPEG4 (inklusive Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (inklusive WMV, WMA)\r\Microsoft RIFF (inklusive AVI, WAV)\r\nRene lydformater (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo giver nem adgang til tekniske oplysninger og tag-oplysninger om video- og lydfiler.\r\nBortset fra den grafiske brugerflade til Mac App Store er det open source-software, hvilket betyder, at det er gratis for slutbrugeren, og at udviklere frit kan studere, forbedre og videredistribuere programmet (BSD-licens)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% med MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;MediaInfos websted
 Menu stream(s);Menustrømme
@@ -1163,7 +1163,7 @@ Mood;Stemning
 More;Mere
 Movie;Filmnavn
 ms; ms
-MSDI;MSID
+MSDI;MSDI
 MultipleStream;Flere strømme
 MultiView_Count;Antal synsvinkler
 MusicBy;Musik af
@@ -1242,7 +1242,7 @@ Phone;Telefon
 PictureRatio;Billedformat
 PixelAspectRatio;Pixelforhold
 PixelAspectRatio_CleanAperture;Clean aperture-pixelforhold
-PixelAspectRatio_Original;Pixelforhold
+PixelAspectRatio_Original;Oprindeligt pixelforhold
 PlayCounter;Tæller
 Played_Count;Afspillet antal gange
 Played_First_Date;Først afspillet
@@ -1293,8 +1293,8 @@ Released_Date;Udgivet den
 RemixedBy;Remixet af
 RenderMode;Gengivelsestilstand
 Renew;Forny
-ReplayGain_Gain;Reply gain
-ReplayGain_Peak;Reply gain peak
+ReplayGain_Gain;Replay gain
+ReplayGain_Peak;Replay gain peak
 Report;Rapport
 ReportBy;Rapporteret af
 ReportFontSize;Skriftstørrelse for rapporterne:
@@ -1307,7 +1307,7 @@ ReportFont_VerySmall;Meget lille
 Resolution;Opløsning
 RestoreLifetimeSubscription;Gendan livstidsabonnement
 Retry;Prøv igen
-s;sek.
+s; sek.
 Sampled_Height;Samplet højde
 Sampled_Width;Samplet bredde
 SamplePeakLevel;Sample peak-niveau
@@ -1351,7 +1351,7 @@ Sheet (Complete);Ark (komplet)
 Sheet;Ark
 Shell extension, folder;Også for mapper
 Shell extension, separate instance;Åbn hvert element i en separat instans
-Shell extension;Shell-udvidelse ( højreklik viser MediaInfo i stifinder)
+Shell extension;Shell-udvidelse (højreklik viser MediaInfo i stifinder)
 Shell InfoTip;Shell-infotip (bevæg musen over filen i stifinder og info vises)
 ShimName;Shim-navn
 ShimVersion;Shim-version
@@ -1442,7 +1442,7 @@ Text_Language_List;Tekstsprog
 Text_No;Ingen tekst
 Text1;Første tekststrøm
 Text2;Anden tekststrøm
-Text3;Tredie tekststrøm
+Text3;Tredje tekststrøm
 TextCount;Antal tekststrømme
 TextlessElementsExist;Tekstløse elementer findes
 ThanksTo;Tak til
@@ -1473,7 +1473,7 @@ TraceLevel5;Sporingsniveau - 5
 TraceLevel9;Sporingsniveau - 9
 TraceLevel10;Sporingsniveau - 10
 Track;Spornavn
-Track_Count;Spornummer
+Track_Count;Antal spor
 TrackFormat;Sporformat
 TrackIndex;Sporindeks
 TrackUID;Spor-UID
@@ -1536,7 +1536,7 @@ Video_Format_List;Videoformater
 Video_Format_WithHint_List;Videoformater (med tip)
 Video_Language_List;Videosprog
 Video_No;Ingen video
-Video0_Delay;Video0forsinkelse
+Video0_Delay;Video0-forsinkelse
 Video1;Første videostrøm
 Video2;Anden videostrøm
 Video3;Tredje videostrøm
@@ -1550,8 +1550,8 @@ Web;Web
 WebSite;Websted
 WebSite_Audio;Gå til denne lyd-codecs websted
 WebSite_Audio_More;Gå til webstedet (%Url%) for at finde denne lyd-codec
-WebSite_General;Gå til en afspillers webstedet  til denne fil
-WebSite_General_More;Gå til en afspillers webstedet  til denne fil
+WebSite_General;Gå til webstedet for en afspiller til denne fil
+WebSite_General_More;Gå til webstedet for en afspiller til denne fil
 WebSite_Text;Gå til denne tekst-codecs websted
 WebSite_Text_More;Gå til webstedet (%Url%) for at finde denne tekst-codec
 WebSite_Url;http://MediaArea.net/MediaInfo

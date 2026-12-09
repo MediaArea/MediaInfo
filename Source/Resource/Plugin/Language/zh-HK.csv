@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -239,7 +239,7 @@ AnalyzeServicesMenu;以MediaInfo分析
 App_About;關於MediaInfo
 App_Hide;隱藏MediaInfo
 App_Quit;結束MediaInfo
-Archival_Location;檔案位置
+Archival_Location;存檔位置
 Arranger;編曲
 ArtDirector;藝術指導
 AspectRatio;闊高比
@@ -274,7 +274,7 @@ Balance_FrontBackListener;聆聽者前後平衡
 Balance_FrontBackOverheadFloor;頂部╱地面前後平衡
 BarCode;條碼
 Basic;基本
-Basic_Note;注意：想得道更多此檔案的資訊，請選擇不同檢視方式（表格、樹狀圖…）
+Basic_Note;注意：想得到更多此檔案的資訊，請選擇不同檢視方式（表格、樹狀圖…）
 BedChannelConfiguration;聲床聲道配置
 BedChannelCount;聲床聲道數量
 BinauralRenderMode;雙耳渲染模式
@@ -324,16 +324,16 @@ Choose export format;選擇匯出格式
 Choose file(s);選擇檔案
 Choose filename;選擇檔名
 Choose language;選擇語言
-Choreographer;動作指導
+Choreographer;編舞
 Chroma;色度
-ChromaSubsampling;色像取樣
+ChromaSubsampling;色度取樣
 Classifier;內容分類器
 ClearList;清除清單
 Close all before open;開啟前關閉其他檔案
 Close;關閉
 CloseAll;關閉所有檔案
 ClosedCaptionsLanguage;隱藏式字幕語言
-ClosedCaptionsPresent;隱藏式字幕呈垷
+ClosedCaptionsPresent;隱藏式字幕呈現
 ClosedCaptionsType;隱藏式字幕類型
 CloseFile;關閉檔案
 CloseWindow;關閉視窗
@@ -398,7 +398,7 @@ ContactTelephoneNumber;聯絡電話
 Container and general information;容器和一般資訊
 Content;內容
 ContentType;內容型態
-CoProducer;聯合監制
+CoProducer;聯合監製
 Copy;複製
 Copyright;版權持有
 CopyrightYear;版權年份
@@ -426,7 +426,7 @@ Default_Setting;系統預設
 DefaultTargetDeviceConfig;預設目標裝置設定
 DefaultView;預設檢視方式：
 Delay;延遲
-Delay_Source;延遲，初始值
+Delay_Source;延遲來源
 Delay_Source_Container;容器
 Delay_Source_Stream;原始串流
 Delete;刪除
@@ -549,8 +549,8 @@ FolderName;資料夾
 Forced;強制
 Format;格式
 Format_AdditionalFeatures;附加功能
-Format_Commercial;廣告名稱
-Format_Commercial_IfAny;廣告名稱
+Format_Commercial;商業名稱
+Format_Commercial_IfAny;商業名稱
 Format_Compression;壓縮方式
 Format_Description;格式描述
 Format_Info;格式資訊
@@ -588,7 +588,7 @@ Format_Url;該格式的網址
 Format_Version;格式版本
 FormatDefinition;格式定義
 FpaManufacturer;FPA製造商
-FpaPass;FPA通道
+FpaPass;FPA通過
 FpaVersion;FPA版本
 FrameCount;畫格數
 FrameCount_Source;來源畫格數
@@ -689,7 +689,7 @@ Genre_076;復刻　Retro
 Genre_077;音樂劇　Musical
 Genre_078;搖滾　Rock n Roll
 Genre_079;硬搖滾　Hard Rock
-Genre_080;民歌　Folk　
+Genre_080;民歌　Folk
 Genre_081;民歌搖滾　Folk-Rock
 Genre_082;國族民歌　National Folk
 Genre_083;搖擺　Swing
@@ -706,14 +706,14 @@ Genre_093;迷幻搖滾　Psychedelic Rock
 Genre_094;交響搖滾　Symphonic Rock
 Genre_095;慢搖滾　Slow Rock
 Genre_096;大樂隊　Big Band
-Genre_097;和聲　Chorus
+Genre_097;合唱　Chorus
 Genre_098;輕音樂　Easy Listening
 Genre_099;原味　Acoustic
 Genre_100;幽默　Humour
 Genre_101;演說　Speech
 Genre_102;香頌　Chanson
 Genre_103;歌劇　Opera
-Genre_104;小廳　Chamber Music
+Genre_104;室內樂　Chamber Music
 Genre_105;奏鳴曲　Sonata
 Genre_106;交響樂　Symphony
 Genre_107;戰利貝斯　Booty Bass
@@ -732,7 +732,7 @@ Genre_119;自由式　Freestyle
 Genre_120;二重奏　Duet
 Genre_121;龐克搖滾　Punk Rock
 Genre_122;獨鼓　Drum Solo
-Genre_123;無伴奏　A capella
+Genre_123;無伴奏　A Cappella
 Genre_124;歐式浩室　Euro-House
 Genre_125;舞廳　Dance Hall
 Genre_126;果亞　Goa
@@ -742,7 +742,7 @@ Genre_129;硬核　Hardcore
 Genre_130;驚恐　Terror
 Genre_131;獨立製作　Indie
 Genre_132;英倫流行　Britpop
-Genre_133;非裔龐克　Negerpunk
+Genre_133;非裔龐克　Afro-Punk
 Genre_134;波蘭龐克　Polsk Punk
 Genre_135;節拍　Beat
 Genre_136;基督幫派唸唱　Christian Gangsta Rap
@@ -807,7 +807,7 @@ Geolocation_Permission_Help;如要啟用讀取地理位置中繼資料，請在�
 Go to WebSite;前往網站
 Gop_OpenClosed;開啟╱關閉GOP
 Gop_OpenClosed_Closed;關閉
-Gop_OpenClosed_FirstFrame;開啟╱關閉GOP的首個畫格
+Gop_OpenClosed_FirstFrame;首個畫格的開啟╱關閉GOP
 Gop_OpenClosed_Open;開啟
 Graph;圖表
 Group;群組
@@ -850,7 +850,7 @@ Interlaced_TFF;頂場優先
 Interlacement;掃描模式
 Interleave_Duration;聲頻間距
 Interleave_Preload;聲頻預載
-Interleave_VideoFrames;聲頻間距
+Interleave_VideoFrames;聲頻間距（影片畫格）
 Interleaved;聲頻影像交錯
 InternetMediaType;網上影音類型
 IRCA;IRCA
@@ -874,7 +874,7 @@ Language_ar;阿拉伯語　Arabic
 Language_as;阿薩姆語　Assamese
 Language_av;阿華爾語　Avaric
 Language_ay;艾馬拉語　Aymara
-Language_az;阿西拜疆語　Azerbaijani
+Language_az;阿塞拜疆語　Azerbaijani
 Language_ba;巴什基爾語　Bashkir
 Language_be;白俄羅斯語　Belarusian
 Language_bg;保加利亞語　Bulgarian
@@ -1028,7 +1028,7 @@ Language_smi;薩米語　Sami
 Language_sn;紹納語　Shona
 Language_so;索馬里語　Somali
 Language_sq;阿爾巴尼亞語　Albanian
-Language_sr;西爾維亞語　Serbian
+Language_sr;塞爾維亞語　Serbian
 Language_ss;斯威士語　Swati
 Language_st;南部索托語　Sotho
 Language_su;巽他語　Sundanese
@@ -1058,19 +1058,19 @@ Language_vi;越南語　Vietnamese
 Language_vo;窩拉普克語　Volapuk
 Language_wa;華隆語　Walloon
 Language_wo;窩洛夫語　Wolof
-Language_xh;班圖語　Xhosa
+Language_xh;科薩語　Xhosa
 Language_yi;伊地語　Yiddish
 Language_yo;約魯巴語　Yoruba
 Language_yue;廣東話　Cantonese
-Language_za;壯語　Zhang
-Language_zh;中國漢語　Putonghua
+Language_za;壯語　Zhuang
+Language_zh;中文　Chinese
 Language_zh-cmn;普通話　Mandarin
 Language_zh-CN;中文（中國）　Chinese (China)
-Language_zh-cn;中國漢語　Putonghua
+Language_zh-cn;中文（中國）　Chinese (China)
 Language_zh-Hans;簡體中文　Chinese (Simplified)
 Language_zh-Hant;繁體中文　Chinese (Traditional)
 Language_zh-TW;中文（台灣）　Chinese (Taiwan)
-Language_zh-tw;臺灣華語　Mandarin
+Language_zh-tw;中文（台灣）　Chinese (Taiwan)
 Language_zh-yue;廣東話　Cantonese
 Language_zu;祖魯語　Zulu
 Language_zxx;無語言內容或不適用
@@ -1241,7 +1241,7 @@ Phase90FilterInfo2ch;90度相位濾波器資訊（雙聲道）
 Phone;電話
 PictureRatio;比例
 PixelAspectRatio;像素闊高比
-PixelAspectRatio_CleanAperture;清除Aperture闊高比
+PixelAspectRatio_CleanAperture;清除Aperture像素闊高比
 PixelAspectRatio_Original;原始像素闊高比
 PlayCounter;播放計數器
 Played_Count;已播放
@@ -1271,9 +1271,9 @@ PreviousMixType2ch;先前的雙聲道混音類型
 PrimaryAudioLanguage;主要語音
 Producer;製作
 ProductionDesigner;美術指導
-ProductionNumber;產品編號
+ProductionNumber;製作編號
 ProductionStudio;製作中心
-ProductPlacement;產品位置
+ProductPlacement;產品植入
 Program name;節目名稱
 Programme;節目
 ProgrammeHasText;節目包含文字
@@ -1323,13 +1323,13 @@ ScanOrder_Original;原始掃描順序
 ScanOrder_Stored;儲存的掃描順序
 ScanOrder_StoredDisplayedInverted;場序互換
 ScanOrder_StoreMethod;掃描順序 - 儲存方式
-ScanType;型態
+ScanType;掃描型態
 ScanType_Original;原始掃描型態
 ScanType_StoreMethod;掃描型態 - 儲存方式
 ScreenplayBy;編劇
 ScreenToCenter;螢幕至中置
 ScreenToFront;螢幕至前置
-Season;季度
+Season;季
 SecondaryAudioLanguage;第二語音
 see below;詳見下方
 Select your directory;選擇資料夾
@@ -1376,7 +1376,7 @@ Source_StreamSize_Encoded;來源編碼串流大小
 SpokenSubtitles;語音字幕
 Standard;標準
 Stored_Height;儲存高度
-StoreMethod_InterleavedFields;聲頻影像交錯場
+StoreMethod_InterleavedFields;交錯場
 StoreMethod_SeparatedFields;單獨場
 StoreMethod_SeparatedFields_1;單獨場（每批量1場）
 StoreMethod_SeparatedFields_2;單獨場（每批量兩場）
@@ -1412,7 +1412,7 @@ Subscription_Expired;訂閱已於%DATE%到期
 Subscription_Lifetime;偵測到終身訂閱
 Subscription_Thanks;偵測到訂閱，多謝支持！
 Substream;子串流
-SubTrack;子聲頻
+SubTrack;子曲目
 SubtstreamIdChannel;子串流起始ID及聲道索引
 Summary;摘要
 Supported formats;支援格式
@@ -1422,7 +1422,7 @@ SupportUs2;訂閱以支持我們，並取得專享功能。
 surmixlev;環繞混音電平（surmixlev）
 SurroundAttenuationKnown;環繞衰減已知
 SwitchGroup;切換群組
-Synopsis;系统摘要
+Synopsis;內容簡介
 SystemId;識別字
 Tagged_Application;標籤程式
 Tagged_Date;標籤於
@@ -1473,8 +1473,8 @@ TraceLevel0;追蹤層級 - 0
 TraceLevel5;追蹤層級 - 5
 TraceLevel9;追蹤層級 - 9
 TraceLevel10;追蹤層級 - 10
-Track;聲頻
-Track_Count;聲頻數
+Track;曲目名稱
+Track_Count;曲目數
 TrackFormat;音軌格式
 TrackIndex;音軌索引
 TrackUID;音軌UID

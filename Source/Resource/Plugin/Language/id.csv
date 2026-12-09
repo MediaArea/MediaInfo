@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBita
+ MBps; MB/d
  Mbps; Mb/d
  MebiBit1; MebiBit
  MebiBit2; MebiBit
@@ -211,8 +211,8 @@ acmod;Mode AC-3 (acmod)
 Active_DisplayAspectRatio;Rasio aspek tampilan aktif
 Active_Height;Tinggi aktif
 Active_Width;Lebar aktif
-ActiveFormatDescription;Deksripsi Format Aktif
-ActiveFormatDescription_MuxingMode;Deksripsi Format Aktif, mode multipleks
+ActiveFormatDescription;Deskripsi Format Aktif
+ActiveFormatDescription_MuxingMode;Deskripsi Format Aktif, mode multipleks
 Actor;Aktor
 Actor_Character;Karakter diperankan
 Add creation date to text output;Tambahkan tanggal pembuatan ke keluaran teks
@@ -240,7 +240,7 @@ App_About;Mengenai MediaInfo
 App_Hide;Sembunyikan MediaInfo
 App_Quit;Tutup MediaInfo
 Archival_Location;Lokasi pengarsipan
-Arranger;Aransemen
+Arranger;Pengaransemen
 ArtDirector;Pengarah Seni
 AspectRatio;Rasio aspek
 AssistantDirector;Asisten Sutradara
@@ -262,7 +262,7 @@ Audio3;Aliran audio ketiga
 AudioComments;Komentar Audio
 AudioCount;Banyaknya aliran audio
 AudioDescription;Deskripsi audio
-AudioDescriptionPresent;Presentasi Deskripsi Audio
+AudioDescriptionPresent;Deskripsi Audio Tersedia
 AudioDescriptionType;Jenis Deskripsi Audio
 AudioLoudnessStandard;Standar Kekencangan Audio
 AudioRenderingIndication;Indikasi render audio
@@ -274,7 +274,7 @@ Balance_FrontBackListener;Keseimbangan pendengar depan/belakang
 Balance_FrontBackOverheadFloor;Keseimbangan langit/lantai depan/belakang
 BarCode;Barcode
 Basic;Dasar
-Basic_Note;Catatan: untuk informasi berkas ini selengkapnya, silakan pilih tampilan lain (Lembar, Pohon...) 
+Basic_Note;Catatan: untuk informasi berkas ini selengkapnya, silakan pilih tampilan lain (Lembar, Pohon...)
 BedChannelConfiguration;Konfigurasi kanal alas
 BedChannelCount;Banyaknya kanal alas
 BinauralRenderMode;Mode render binaural
@@ -306,7 +306,7 @@ ChannelLayout;Tata letak kanal
 ChannelLayout_Original;Tata letak kanal asli
 ChannelMode;Mode kanal
 ChannelPositions;Posisi kanal
-ChannelPositions_Original;Properti kanal asli
+ChannelPositions_Original;Posisi kanal asli
 Chapter(s);Bab
 Chapters stream(s);Aliran bab
 Chapters;Bab
@@ -333,7 +333,7 @@ Close all before open;Tutup semua sebelum membuka
 Close;Tutup
 CloseAll;Tutup Semua Berkas
 ClosedCaptionsLanguage;Bahasa Teks Penjelas Tertutup
-ClosedCaptionsPresent;Presentasi Teks Penjelas Tertutup
+ClosedCaptionsPresent;Teks Penjelas Tertutup Tersedia
 ClosedCaptionsType;Jenis Teks Penjelas Tertutup
 CloseFile;Tutup Berkas
 CloseWindow;Tutup Jendela
@@ -389,10 +389,10 @@ Compression_Mode_Lossy;Lesapan (Lossy)
 Compression_Ratio;Rasio kompresi
 comprprof;Profil RF (compr)
 Conductor;Konduktor
-ConformanceCheck;Uji kesusukan
-ConformanceErrors;Galat kesusukan
-ConformanceInfos;Informasi kesusukan
-ConformanceWarnings;Peringatan kesusukan
+ConformanceCheck;Uji kesesuaian
+ConformanceErrors;Galat kesesuaian
+ConformanceInfos;Informasi kesesuaian
+ConformanceWarnings;Peringatan kesesuaian
 ContactEmail;Surel Kontak
 ContactTelephoneNumber;Nomor Telepon Kontak
 Container and general information;Wadah dan informasi umum
@@ -449,9 +449,9 @@ DisplayAspectRatio;Rasio aspek tampilan
 DisplayAspectRatio_CleanAperture;Rasio aspek tampilan bukaan jernih
 DisplayAspectRatio_Original;Rasio aspek tampilan asli
 DisplayCaptions;Penanganan aliran 608/708:
-DisplayCaptions_Command;Saat konten maupun perindah terdeteksi
+DisplayCaptions_Command;Saat konten maupun perintah terdeteksi
 DisplayCaptions_Content;Saat konten terdeteksi
-DisplayCaptions_Stream;Meski saat tak ada konten maupun perindah terdeteksi
+DisplayCaptions_Stream;Meski saat tak ada konten maupun perintah terdeteksi
 DistributedBy;Didistribusikan oleh
 Distributor;Distributor
 Documents;Dokumen
@@ -476,7 +476,7 @@ Duration_Start2End;Durasi konten yang terlihat
 DynamicObject;Objek dinamis
 DynamicRangeControl;Kendali Rentang Dinamis
 dynrngprof;Profil Line (dynrng)
-Eac3DrcProfile;Profil E-AC-3
+Eac3DrcProfile;Profil DRC E-AC-3
 Edit;Sunting
 EditedBy;Disunting oleh
 EditorialClassification;Klasifikasi editorial
@@ -491,7 +491,7 @@ Encoded_Date;Tanggal dikodekan
 Encoded_Hardware;Perangkat keras penulisan
 Encoded_Library;Pustaka penulisan
 Encoded_Library_Name;Nama pustaka penulisan
-Encoded_Library_Settings;Setelan_pengkodean
+Encoded_Library_Settings;Setelan pengkodean
 Encoded_Library_Version;Versi pustaka penulisan
 Encoded_Original;Dukungan asli
 EncodedBy;Dikodekan oleh
@@ -850,7 +850,7 @@ Interlaced_TFF;Bidang Atas Dahulu (TFF)
 Interlacement;Keterselang-selingan
 Interleave_Duration;Jalinan, durasi
 Interleave_Preload;Jalinan, durasi pramuat
-Interleave_VideoFrames;Jalinan, durasi
+Interleave_VideoFrames;Jalinan, durasi (bingkai video)
 Interleaved;Jalinan
 InternetMediaType;Jenis media Internet
 IRCA;IRCA
@@ -885,14 +885,14 @@ Language_bn;Bhs. Bengali
 Language_bo;Bhs. Tibet
 Language_br;Bhs. Breton
 Language_bs;Bhs. Bosnia
-Language_ca;Bhs. Katala
+Language_ca;Bhs. Katalan
 Language_ce;Bhs. Chechnya
 Language_ch;Bhs. Chamorro
 Language_cmn;Bhs. Mandarin
 Language_co;Bhs. Korsika
 Language_cr;Bhs. Cree
 Language_cs;Bhs. Ceska
-Language_cu;Bhs. Slavia Kuno
+Language_cu;Bhs. Slavonia Gereja
 Language_cv;Bhs. Chuvash
 Language_cy;Bhs. Wales
 Language_da;Bhs. Denmark
@@ -977,7 +977,7 @@ Language_mis;Bhs.-bhs. yang tidak terkode
 Language_mk;Bhs. Makedonia
 Language_ml;Bhs. Malayalam
 Language_mn;Bhs. Mongol
-Language_mn-cn;Bhs. Mongol (Tionghoa)
+Language_mn-cn;Bhs. Mongol (Tiongkok)
 Language_mo;Bhs. Moldavia
 Language_More;Bahasa, info selengkapnya
 Language_mr;Bhs. Marathi
@@ -1083,11 +1083,11 @@ LfeAttenuationKnown;Atenuasi LFE yang diketahui
 LfeMixGain;Peningkatan Padu LFE
 lfeon;LFE aktif
 Library;Pustaka multipleks
-Lifetime_Subscribe_Button;Langganan seumur hidup seharga %HARGA%
+Lifetime_Subscribe_Button;Langganan seumur hidup seharga %PRICE%
 Lightness;Kecerahan
 Lines_Count;Banyaknya garis
 Lines_MaxCountPerEvent;Maksimum banyaknya garis per peristiwa
-LineUpStart;Mulai Daftar Pemain
+LineUpStart;Mulai Line-Up
 LinkedTo_Bed_Pos;Bantalan #s
 LinkedTo_ChannelFormat_Pos;Format kanal #s
 LinkedTo_ComplementaryObject_Pos;Objek komplementer #s
@@ -1127,7 +1127,7 @@ LtRtSurroundMixGain;Peningkatan padu sekeliling LtRt
 Lyricist;Penulis lirik
 Lyrics;Lirik
 MacCreatedBy;Antarmuka grafis dibuat oleh Max Pozdeev
-Mastered_Date;Tangal diindukkan
+Mastered_Date;Tanggal diindukkan
 MasteredBy;Diindukkan oleh
 MasteringDisplay_ColorPrimaries;Primer warna layar pengindukan
 MasteringDisplay_Luminance;Pencahayaan layar pengindukan
@@ -1140,7 +1140,7 @@ MaxCLL;Tingkat Cahaya Konten (CLL) Maksimum
 MaxFALL;Tingkat Cahaya Rerata Bingkai (FALL) Maksimum
 MaxGain;Peningkatan maksimum
 MaximumMomentaryLoudness;Kekencangan sementara maksimum
-MaxTruePeak;Punjak sejati maksimum
+MaxTruePeak;Puncak sejati maksimum
 MD5;MD5
 MD5_Unencoded;MD5 dari konten tak terkodekan
 MediaInfo_About;MediaInfo menyediakan akses mudah ke informasi penandaan dan teknis dari berkas video dan audio.\r\nSelain antarmuka pengguna grafis Mac App Store, aplikasi ini merupakan perangkat lunak sumber terbuka, sehingga pengguna akhir tidak dibebankan biaya, dan pengembang bebas meneliti, meningkatkan, serta mendistribusikannya (lisensi BSD).
@@ -1201,7 +1201,7 @@ OnlyDiffer;Hanya ruas yang berbeda
 OnlyIdentical;Hanya ruas yang identik
 Open;Buka
 OpenCaptionsLanguage;Bahasa Teks Penjelas Terbuka
-OpenCaptionsPresent;Presentasi Teks Penjelas Terbuka
+OpenCaptionsPresent;Teks Penjelas Terbuka Tersedia
 OpenCaptionsType;Jenis Teks Penjelas Terbuka
 OpenFile;Membuka berkas %INDEX% dari %COUNT% ...
 OpenFileError;Tidak dapat membuka %FILE%
@@ -1236,7 +1236,7 @@ PartNumber;Nomor Bagian
 PartTotal;Total Bagian
 Performer;Artis
 Period;Periode
-Phase90FilterInfo;Info filter Pahse 90
+Phase90FilterInfo;Info filter Phase 90
 Phase90FilterInfo2ch;Info filter Phase 90 2-kanal
 Phone;Telepon
 PictureRatio;Rasio gambar
@@ -1292,7 +1292,7 @@ Reel;Kumpar
 Released_Date;Tanggal dirilis
 RemixedBy;Dipadu ulang oleh
 RenderMode;Mode render
-Renew;Diperbarui
+Renew;Perpanjang
 ReplayGain_Gain;Peningkatan putar ulang
 ReplayGain_Peak;Puncak peningkatan putar ulang
 Report;Laporan
@@ -1460,7 +1460,7 @@ TimeStamp;Cap waktu
 TimeZone;Zona waktu
 Title;Judul
 Title_More;Judul, info selengkapnya
-Top4ToTop2;Empat depan ke dua depan
+Top4ToTop2;Empat atas ke dua atas
 TopBackToFront;Belakang atas ke depan
 TopBackToSide;Belakang atas ke samping
 TopFrontToBack;Depan atas ke belakang
@@ -1487,7 +1487,7 @@ Tree & Text;Pohon & Teks
 Tree;Pohon
 Trim_Center;Pangkas tengah
 Trim_Height;Pangkas tinggi
-Trim_Surround;Pangkas sekeliing
+Trim_Surround;Pangkas sekeliling
 TrimMode;Mode pangkas
 TrimMode0i;Mode pangkas untuk 2.0
 TrimMode1i;Mode pangkas untuk 5.1

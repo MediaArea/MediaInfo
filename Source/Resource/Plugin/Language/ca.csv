@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -227,8 +227,8 @@ Advanced mode -->;Mode avançat -->
 Advanced mode;Mode avançat
 Advanced;Avançat
 Album;Àlbum
-Album_ReplayGain_Gain;Ganància reproducció àlbum
-Album_ReplayGain_Peak;Ganància màxima reproducció àlbum
+Album_ReplayGain_Gain;Guany de reproducció de l'àlbum
+Album_ReplayGain_Peak;Pic del guany de reproducció de l'àlbum
 Alignment;Alineació
 Alignment_Aligned;Alineament a intercalats
 Alignment_Split;Dividir a través intercalats
@@ -245,7 +245,7 @@ ArtDirector;Director artístic
 AspectRatio;Relació d'aspecte
 AssistantDirector;Assistent del director
 AssociatedVideo_FrameRate;Fotogrames per segon del vídeo associat
-At least one file;(Has d'obrir al menys un arxiu)
+At least one file;(Has d'obrir almenys un arxiu)
 at;a
 Attachments;Adjunts
 Audio stream(s);Pistes d'àudio
@@ -264,7 +264,7 @@ AudioCount;Total de pistes d'àudio
 AudioDescription;Audiodescripció
 AudioDescriptionPresent;Descripció àudio present
 AudioDescriptionType;Tipus descripció àudio
-AudioLoudnessStandard;Estàndard del volum d'àudio
+AudioLoudnessStandard;Estàndard de sonoritat d'àudio
 AudioRenderingIndication;Indicació de renderització d'àudio
 AudioSceneInfoID;ID d'informació de l'escena d'àudio
 AudioTrackLayout;Disposició pista àudio
@@ -274,7 +274,7 @@ Balance_FrontBackListener;Balanç frontal/posterior, oient
 Balance_FrontBackOverheadFloor;Balanç frontal/posterior, superior/terra
 BarCode;Codi de barres
 Basic;Bàsic
-Basic_Note;Nota: Per a més informació quant aquest arxiu, has de triar una vista diferent (fulla, arbre...)
+Basic_Note;Nota: Per a més informació sobre aquest arxiu, has de triar una vista diferent (fulla, arbre...)
 BedChannelConfiguration;Configuració dels canals del bed
 BedChannelCount;Nombre de canals del bed
 BinauralRenderMode;Mode de renderització binaural
@@ -324,7 +324,7 @@ Choose export format;Tria el format a exportar
 Choose file(s);Tria els arxius a obrir
 Choose filename;Tria el nom d'arxiu
 Choose language;Tria el teu idioma
-Choreographer;Coreografia
+Choreographer;Coreògraf
 Chroma;Croma
 ChromaSubsampling;Submostreig croma
 Classifier;Classificador de contingut
@@ -371,10 +371,10 @@ colour_description_present;Descripció de color present
 colour_description_present_Source;Descripció de color present (origen)
 colour_primaries;Primàries de color
 colour_primaries_Source;Primàries de color (origen)
-colour_range;Gama de color
+colour_range;Gamma de color
 colour_range_Source;Gamma de color (origen)
 Comment;Comentari
-CommissionedBy;Commissionat per
+CommissionedBy;Encarregat per
 Compare;Compara
 CompareView;Vista de comparació (funció prèmium)
 Compilation;Compilació
@@ -408,7 +408,7 @@ Country;País
 Cover;Portada
 Cover_Datas;Informació de la portada
 Cover_Description;Descripció de la portada
-Cover_Mime;Codificació de la portada
+Cover_Mime;Tipus MIME de la portada
 Cover_Type;Tipus de portada
 CoverData;Inclou les imatges de portada en HTML, XML i JSON
 CreatedOn;Creat el
@@ -458,7 +458,7 @@ Documents;Documents
 Dolby_Atmos_Metadata;Metadades Dolby Atmos
 DolbyAtmos;
 Donate;Donació
-DotsPerInch;Punts per polçada
+DotsPerInch;Punts per polzada
 DownloadFile;S'està descarregant l'arxiu %INDEX% de %COUNT%...
 DownloadFileError;No es pot descarregar %FILE%
 Downmix;Mescla reduïda
@@ -569,7 +569,7 @@ Format_Settings_GOP;Ajustos del perfil, GOP
 Format_Settings_ITU;Ajustos del perfil, ITU
 Format_Settings_Law;Ajustos del perfil, Law
 Format_Settings_Matrix;Ajustos del perfil, Matrix
-Format_Settings_Matrix_Custom;Personalitza
+Format_Settings_Matrix_Custom;Personalitzat
 Format_Settings_Matrix_Default;Predeterminat
 Format_Settings_Mode;Mode
 Format_Settings_ModeExtension;Extensió mode
@@ -580,7 +580,7 @@ Format_Settings_Pulldown;Ajustos del perfil, Pulldown
 Format_Settings_QPel;Ajustos del perfil, QPel
 Format_Settings_RefFrames;Ajustos del perfil, RefFrames
 Format_Settings_SBR;Ajustos del perfil, SBR
-Format_Settings_Sign;Ajustos del perfil, SBR
+Format_Settings_Sign;Ajustos del perfil, Sign
 Format_Settings_SliceCount;Ajustos del perfil, nombre de slices
 Format_Settings_Wrapping;Ajustos del perfil, wrapping mode
 Format_Tier;Tier del format
@@ -815,7 +815,7 @@ Grouping;Agrupament
 GroupPreset;Preajust de grup
 h; h
 HDR_Format;Format HDR
-Header file;Capçalera de l'arxiu
+Header file;Crea un arxiu de capçalera
 Height;Alçada
 Height_CleanAperture;Alçada obertura neta
 Height_Original;Alçada original
@@ -833,7 +833,7 @@ IdentClockStart;Inici rellotge ident
 IFrameInterval;Interval de fotogrames I
 Image stream(s);Pistes d'imatge
 Image;Imatge
-Image_Codec_List;Llista de còdecs
+Image_Codec_List;Còdecs d'imatge
 ImageCount;Comptador de pistes d'imatge
 ImmersiveStereo;Estèreo immersiu
 Info;Info
@@ -850,9 +850,9 @@ Interlaced_TFF;Camp superior primer
 Interlacement;Entrellaçament
 Interleave_Duration;Intercalat, duració
 Interleave_Preload;Intercalat, duració precàrrega
-Interleave_VideoFrames;Intercalat, duració
+Interleave_VideoFrames;Intercalat, duració en fotogrames de vídeo
 Interleaved;Intercalat
-InternetMediaType;Tipus medis Internet
+InternetMediaType;Tipus de mitjà d'Internet
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
@@ -892,7 +892,7 @@ Language_cmn;Mandarí
 Language_co;Cors
 Language_cr;Cree
 Language_cs;Txec
-Language_cu;Slave
+Language_cu;Eslau eclesiàstic
 Language_cv;Txuvaix
 Language_cy;Gal·lès
 Language_da;Danès
@@ -933,7 +933,7 @@ Language_hu;Hongarès
 Language_hy;Armeni
 Language_hy-az;Armeni (Azerbaidjan)
 Language_hz;Herero
-Language_ia;Associació de llengües auxiliar
+Language_ia;Interlingua
 Language_id;Indonès
 Language_ie;Interlingue
 Language_ig;Igbo
@@ -985,7 +985,7 @@ Language_ms;Malai
 Language_ms-bn;Malai (Brunei)
 Language_mt;Maltès
 Language_mul;Diversos idiomes
-Language_my;Burmès
+Language_my;Birmà
 Language_na;Nauruà
 Language_nb;Noruec bokmål
 Language_nd;Ndebele septentrional
@@ -1005,7 +1005,7 @@ Language_or;Oriya
 Language_os;Osseta
 Language_pa;Panjabi
 Language_pi;Pali
-Language_pl;Polac
+Language_pl;Polonès
 Language_ps;Paixtu
 Language_pt;Portuguès
 Language_pt-br;Portuguès (Brasil)
@@ -1084,7 +1084,7 @@ LfeMixGain;Guany de mescla LFE
 lfeon;LFE activat
 Library;Llibreria multiplexat
 Lifetime_Subscribe_Button;Subscripció vitalícia per %PRICE%
-Lightness;Lleugeresa
+Lightness;Lluminositat
 Lines_Count;Nombre de línies
 Lines_MaxCountPerEvent;Nombre màxim de línies per esdeveniment
 LineUpStart;Alineació inicial
@@ -1136,22 +1136,22 @@ Matrix_ChannelPositions;Codificació matriu, posició canals
 matrix_coefficients;Coeficients matriu
 matrix_coefficients_Source;Coeficients matriu (origen)
 Matrix_Format;Codificació matriu, format
-MaxCLL;Nivell leuger contingut màxim
-MaxFALL;Nivell leuger mitjana fotogrames màxim
+MaxCLL;Nivell de llum màxim del contingut
+MaxFALL;Nivell de llum màxim de la mitjana de fotogrames
 MaxGain;Guany màxim
 MaximumMomentaryLoudness;Sonoritat momentània màxima
 MaxTruePeak;Pic real màxim
 MD5;
 MD5_Unencoded;MD5 del contingut no codificat
-MediaInfo_About;MediaInfo proporciona informació tècnica d'arxius de vídeo i àudio.\r\nExcepte la interfaç gràfica a la Mac App Store, és de codi obert, el que significa que és gratuït per als usuaris i els desenvolupadors tenen accés lliure per a estudiar-lo, millorar-lo i redistribuir-lo (llicència BSD)
+MediaInfo_About;MediaInfo proporciona informació tècnica d'arxius de vídeo i àudio.\r\nExcepte la interfície gràfica a la Mac App Store, és de codi obert, el que significa que és gratuït per als usuaris i els desenvolupadors tenen accés lliure per a estudiar-lo, millorar-lo i redistribuir-lo (llicència BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% amb MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Lloc web de MediaInfo
-Menu stream(s);Menú de pistes
+Menu stream(s);Pistes de menú
 Menu;Menú
-Menu_Codec_List;Menú de codecs
+Menu_Codec_List;Còdecs de menú
 Menu_Hint;Més possibilitats
 Menu_No;Sense menú
-MenuCount;Nombre de pistes al menú
+MenuCount;Total de pistes de menú
 MenuID;ID menú
 Metadata_Format;Format de les metadades
 Metadata_Format_Type;Tipus de trama de metadades
@@ -1159,7 +1159,7 @@ Metadata_MuxingMode;Mode multiplexat de les metadades
 Minimize;Minimitzar
 MixType;Tipus de mescla
 mn; min
-Mood;Humor
+Mood;Estat d'ànim
 More;Més
 Movie;Nom de la pel·lícula
 ms; ms
@@ -1210,7 +1210,7 @@ Options;Opcions
 Options_Hint;Preferències
 Original;Original
 OriginalNetworkName;Nom xarxa original
-OriginalSourceForm;Formulari font original
+OriginalSourceForm;Forma font original
 OriginalSourceMedium;Mitjà font original
 OriginalSourceMedium_ID;ID al mitjà font original
 Originator;Creador
@@ -1232,17 +1232,17 @@ PackFormat;Format de paquet
 Part;Part
 Part_Count;Quantitat total
 PartialParsing;Anàlisi parcial
-PartNumber;Codi sèrie
-PartTotal;Codi publicació
+PartNumber;Número de part
+PartTotal;Total de parts
 Performer;Intèrpret
 Period;Període
 Phase90FilterInfo;Informació del filtre de fase de 90°
 Phase90FilterInfo2ch;Informació del filtre de fase de 90°, 2 canals
 Phone;Telèfon
 PictureRatio;Relació imatge
-PixelAspectRatio;Relació d'aspecte
+PixelAspectRatio;Relació d'aspecte de píxel
 PixelAspectRatio_CleanAperture;Relació aspecte píxel obertura neta
-PixelAspectRatio_Original;Relació aspecte píxel
+PixelAspectRatio_Original;Relació aspecte píxel original
 PlayCounter;Comptador reproduccions
 Played_Count;Quantitat reproduccions
 Played_First_Date;Data de la primera reproducció
@@ -1279,7 +1279,7 @@ Programme;Programa
 ProgrammeHasText;El programa té text
 ProgrammeTextLanguage;Idioma text programa
 ProgrammeTitle;Títol del programa
-Publisher;Publicista
+Publisher;Editor
 Purchased_Date;Data de compra
 PurchaseInformation;Informació sobre la compra des de l'aplicació
 Quote character;Caràcter cita
@@ -1293,8 +1293,8 @@ Released_Date;Data de publicació
 RemixedBy;Remesclat per
 RenderMode;Mode de renderització
 Renew;Renova
-ReplayGain_Gain;Ganància reproducció
-ReplayGain_Peak;Límit ganància reproducció
+ReplayGain_Gain;Guany de reproducció
+ReplayGain_Peak;Pic del guany de reproducció
 Report;Informe
 ReportBy;Notificat per
 ReportFontSize;Mida de la lletra dels informes:
@@ -1326,11 +1326,11 @@ ScanOrder_StoreMethod;Ordre d'escombrat, mètode d'emmagatzematge
 ScanType;Tipus d'escaneig
 ScanType_Original;Tipus d'escaneig original
 ScanType_StoreMethod;Tipus d'escaneig, mètode d'emmagatzematge
-ScreenplayBy;posat en escena per
+ScreenplayBy;Guió de
 ScreenToCenter;Pantalla a centre
 ScreenToFront;Pantalla a frontals
-Season;Estació
-SecondaryAudioLanguage;Idioma àudio secondari
+Season;Temporada
+SecondaryAudioLanguage;Idioma àudio secundari
 see below;mira més avall
 Select your directory;Tria el teu directori
 SelectAll;Seleccionar-ho tot
@@ -1352,7 +1352,7 @@ Sheet (Complete);Fulla (completa)
 Sheet;Fulla
 Shell extension, folder;També per a carpetes
 Shell extension, separate instance;Obre cada element en una instància separada
-Shell extension;Extensió Explorer (a Windows, clic dret a un arxiu mostrarà la opció MediaInfo)
+Shell extension;Extensió Explorer (a Windows, clic dret a un arxiu mostrarà l'opció MediaInfo)
 Shell InfoTip;Consells Explorer (a Windows, mou el ratolí sobre un arxiu per mostrar info)
 ShimName;Nom de falca
 ShimVersion;Versió de falca
@@ -1362,8 +1362,8 @@ Show;Mostra:
 ShowAll;Mostrar-ho tot
 ShowMore;Mostra més informació a la sortida, inclosos diferents formats de temps o durada
 SignalGroup;Grup de senyals
-SigningPresent;Signatura present
-SignLanguage;Idioma signatura
+SigningPresent;Llengua de signes present
+SignLanguage;Llengua de signes
 Sort;Ordenats per
 SoundCategory;Categoria de so
 SoundEngineer;Sonidista
@@ -1395,7 +1395,7 @@ StreamSize;Mida pista
 StreamSize_Demuxed;Mida de la pista desmultiplexada
 StreamSize_Encoded;Mida pista codificada
 StreamSize_Proportion;Proporció d'aquesta pista
-Subject;Subjecte
+Subject;Tema
 Subscribe;Subscriu-t'hi
 Subscribe_Button;Subscriu-t'hi (%PRICE% per un any)
 Subscribe_Failed;Compra cancel·lada o fallida
@@ -1429,12 +1429,12 @@ Tagged_Date;Data d'etiquetatge
 TargetDeviceConfig;Configuració del dispositiu de destinació
 Technician;Tècnic
 TermsOfUse;Condicions d'ús
-TertiaryAudioLanguage;Idoma àudio terciari
+TertiaryAudioLanguage;Idioma àudio terciari
 TestContinuousFileNames;Detecta noms d'arxiu consecutius
-Text - Custom;Tex: personalitzat
+Text - Custom;Text: personalitzat
 Text (HTML);Text (HTML)
 Text stream(s);Pistes de text
-Text streams;Pistaes de text
+Text streams;Pistes de text
 Text;Text
 Text_Codec_List;Còdecs de text
 Text_Format_List;Formats de text

@@ -71,9 +71,9 @@
  Gbps; Gbps
  GHz; GHz
  GiB; GiB
- GibiByte1; กิกะไบต์
- GibiByte2; กิกะไบต์
- GibiByte3; กิกะไบต์
+ GibiByte1; กิบิไบต์
+ GibiByte2; กิบิไบต์
+ GibiByte3; กิบิไบต์
  GibiByte4;
  GiBps; GiBps
  GigaBit1; กิกะบิต
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MBps
  Mbps; Mbps
  MebiBit1; เมบิบิต
  MebiBit2; เมบิบิต
@@ -382,7 +382,7 @@ ComplementaryObject;ออบเจ็กต์เสริม
 CompleteName;ชื่อเต็ม
 CompletionDate;วันที่เสร็จสมบูรณ์
 ComplexityIndex;ดัชนีความซับซ้อน
-Composer;ผู้เรียบเรียง
+Composer;ผู้ประพันธ์เพลง
 Compression_Mode;โหมดการบีบอัด
 Compression_Mode_Lossless;ไม่สูญเสียข้อมูล
 Compression_Mode_Lossy;สูญเสียข้อมูล
@@ -482,14 +482,14 @@ EditedBy;แก้ไขโดย
 EditorialClassification;การจัดประเภทเชิงบรรณาธิการ
 ElementaryStream;
 ElementCount;จำนวนองค์ประกอบ
-EMail;อี-เมลล์
+EMail;อีเมล
 Enable FFmpeg plugin;เปิดใช้งานปลั๊กอิน FFmpeg
 Encoded_Application;แอปพลิเคชันที่ใช้เขียน
 Encoded_Application_Name;ชื่อแอปพลิเคชันที่ใช้เขียน
 Encoded_Application_Version;เวอร์ชันแอปพลิเคชันที่ใช้เขียน
 Encoded_Date;วันที่เข้ารหัส
 Encoded_Hardware;ฮาร์ดแวร์ที่ใช้เขียน
-Encoded_Library;การเขียนไลบรารี
+Encoded_Library;ไลบรารีที่ใช้เขียน
 Encoded_Library_Name;ชื่อไลบรารีที่ใช้เขียน
 Encoded_Library_Settings;ตั้งค่าการเข้ารหัส
 Encoded_Library_Version;เวอร์ชันไลบรารีที่ใช้เขียน
@@ -498,7 +498,7 @@ EncodedBy;เข้ารหัสโดย
 EPG_Positions;ตำแหน่ง EPG (ภายใน)
 EpisodeTitleNumber;หมายเลขชื่อตอน
 Error;ข้อผิดพลาด
-Error_File;เกิดข้อผิดพลาดขณะที่กำลังไฟล์
+Error_File;เกิดข้อผิดพลาดขณะที่กำลังอ่านไฟล์
 Error_File_Write;เกิดข้อผิดพลาดขณะที่กำลังเขียนไฟล์
 Error_Open;ไม่สามารถเปิดไฟล์
 Error_Save;ไม่สามารถบันทึกไฟล์
@@ -573,7 +573,7 @@ Format_Settings_Matrix_Custom;กำหนดเอง
 Format_Settings_Matrix_Default;ค่าเริ่มต้น
 Format_Settings_Mode;โหมด
 Format_Settings_ModeExtension;ส่วนขยายโหมด
-Format_Settings_PacketBitStream;ตั้งค่ารูปแบบ, พ็อกเก็ตบิตสตรีม
+Format_Settings_PacketBitStream;ตั้งค่ารูปแบบ, Packet bitstream
 Format_Settings_PictureStructure;ตั้งค่ารูปแบบ, โครงสร้างภาพ
 Format_Settings_PS;ตั้งค่ารูปแบบ, PS
 Format_Settings_Pulldown;ตั้งค่ารูปแบบ, Pulldown
@@ -609,14 +609,14 @@ Gallery;แกลเลอรี
 General;ทั่วไป
 GeneralCompliance;ความสอดคล้องทั่วไป
 Genre;แนวเพลง
-Genre_000;บลู
+Genre_000;บลูส์
 Genre_001;คลาสสิคร็อค
 Genre_002;คันทรี
 Genre_003;แดนซ์
 Genre_004;ดิสโก้
 Genre_005;ฟังค์
 Genre_006;Grunge
-Genre_007;ฮิบ-ฮอบ
+Genre_007;ฮิปฮอป
 Genre_008;แจ๊ส
 Genre_009;เมทอล
 Genre_010;New Age
@@ -677,7 +677,7 @@ Genre_064;Native American
 Genre_065;คาบาเรต์
 Genre_066;New Wave
 Genre_067;Psychadelic
-Genre_068;แร็ฟ
+Genre_068;เรฟ
 Genre_069;Showtunes
 Genre_070;ตัวอย่างภาพยนตร์
 Genre_071;Lo-Fi
@@ -842,15 +842,15 @@ IntegratedLoudness;ความดังแบบ Integrated
 IntegratedLoudness_Level;ความดังแบบ Integrated (เกตตามระดับ)
 IntegratedLoudness_Speech;ความดังแบบ Integrated (เกตตามเสียงพูด)
 InteractivityEnabled;เปิดใช้งานการโต้ตอบ
-Interlaced_BFF;ช่องล่างก่อน
+Interlaced_BFF;ฟิลด์ล่างก่อน
 Interlaced_Interlaced;Interlaced
 Interlaced_PPF;Progressive
 Interlaced_Progressive;Progressive
-Interlaced_TFF;ช่องบนสุดก่อน
+Interlaced_TFF;ฟิลด์บนก่อน
 Interlacement;Interlacement
 Interleave_Duration;อินเตอร์ลีฟ, ระยะเวลา
 Interleave_Preload;อินเตอร์ลีฟ, ระยะเวลาพรีโหลด
-Interleave_VideoFrames;อินเตอร์ลีฟ, ระยะเวลา
+Interleave_VideoFrames;อินเตอร์ลีฟ, ระยะเวลา (เฟรมวีดีโอ)
 Interleaved;แบบอินเตอร์ลีฟ
 InternetMediaType;ชนิดสื่ออินเตอร์เน็ต
 IRCA;IRCA
@@ -866,7 +866,7 @@ Language;ภาษา
 Language_aa;อะฟาร์
 Language_ab;อับฮาเซีย
 Language_ae;อเวสตะ
-Language_af;แอฟริกา
+Language_af;แอฟริกานส์
 Language_ak;อาคาน
 Language_am;อัมฮาริค
 Language_an;อารากอน
@@ -892,7 +892,7 @@ Language_cmn;จีนกลาง
 Language_co;คอร์ซิกา
 Language_cr;ครี
 Language_cs;เช็ก
-Language_cu;Slave
+Language_cu;เชอร์ชสลาวิก
 Language_cv;ชูวัช
 Language_cy;เวลส์
 Language_da;เดนมาร์ก
@@ -908,7 +908,7 @@ Language_eo;เอสเปรันโต
 Language_es;สเปน
 Language_es-419;สเปน (ละตินอเมริกา)
 Language_et;เอสโตเนีย
-Language_eu;แบ็ซค์
+Language_eu;บาสก์
 Language_fa;เปอร์เซีย
 Language_ff;ฟูลาห์
 Language_fi;ฟินแลนด์
@@ -933,7 +933,7 @@ Language_hu;ฮังการี
 Language_hy;อาร์เมเนียน
 Language_hy-az;อาร์เมเนียน (อาเซอร์ไบจาน)
 Language_hz;เฮเรโร
-Language_ia;Auxiliary Language Association
+Language_ia;อินเตอร์ลิงกัว
 Language_id;อินโดนีเซีย
 Language_ie;อินเตอร์ลิงกิว
 Language_ig;อิกโบ
@@ -1039,7 +1039,7 @@ Language_te;เตลุคู
 Language_tg;ทาจิก
 Language_th;ไทย
 Language_ti;ทีกรินยา
-Language_tk;เติร์กเมนิสถาน
+Language_tk;เติร์กเมน
 Language_tl;ตากาลอค
 Language_tn;สวานา
 Language_to;ตองกา
@@ -1052,7 +1052,7 @@ Language_ug;อุยกูร์
 Language_uk;ยูเครน
 Language_und;ไม่ระบุ
 Language_ur;อูรดู
-Language_uz;อุบเบกิสถาน
+Language_uz;อุซเบก
 Language_ve;เวนดา
 Language_vi;เวียดนาม
 Language_vo;โวลาพึค
@@ -1158,11 +1158,11 @@ Metadata_Format_Type;ชนิดของเฟรมเมตาดาต้�
 Metadata_MuxingMode;โหมด Muxing ของเมตาดาต้า
 Minimize;ย่อ
 MixType;ชนิดการมิกซ์
-mn;mn
+mn; min
 Mood;อารมณ์
 More;เพิ่มเติม
 Movie;ชื่อภาพยนตร์
-ms;ms
+ms; ms
 MSDI;MSDI
 MultipleStream;หลายสตรีม
 MultiView_Count;จำนวนมุมมอง
@@ -1242,7 +1242,7 @@ Phone;โทรศัพท์
 PictureRatio;อัตราส่วนภาพ
 PixelAspectRatio;Pixel Aspect Ratio
 PixelAspectRatio_CleanAperture;Pixel Aspect Ratio ของ Clean aperture
-PixelAspectRatio_Original;Pixel Aspect Ratio
+PixelAspectRatio_Original;Pixel Aspect Ratio ต้นฉบับ
 PlayCounter;จำนวนครั้งที่เล่น
 Played_Count;จำนวนครั้งที่เล่น
 Played_First_Date;เล่นครั้งแรก
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;เล็กมาก
 Resolution;ความละเอียด
 RestoreLifetimeSubscription;กู้คืนการสมัครสมาชิกตลอดชีพ
 Retry;ลองใหม่
-s;s
+s; s
 Sampled_Height;ความสูงที่สุ่มตัวอย่าง
 Sampled_Width;ความกว้างที่สุ่มตัวอย่าง
 SamplePeakLevel;ระดับ Sample peak
@@ -1344,7 +1344,7 @@ ServiceName;ชื่อบริการ
 ServiceProvider;ผู้ให้บริการ
 Services;บริการ
 ServiceType;ชนิดบริการ
-Set;กำหนด
+Set;ชุด
 Set_Count;จำนวนชุด
 Setup;ติดตั้ง
 Sharpness;ความคมชัด
@@ -1352,8 +1352,8 @@ Sheet (Complete);ชีต (สมบูรณ์)
 Sheet;ชีต
 Shell extension, folder;สำหรับโฟลเดอร์ด้วย
 Shell extension, separate instance;เปิดแต่ละรายการในอินสแตนซ์แยกกัน
-Shell extension;ลงทะเบียนชนิดไฟล์ (เมื่อคลิกขวาใน explorer จะแสดงตัวเลือกของ Media)
-Shell InfoTip;ข้อมูลเคล็บลับ Shell (ใน explorer, เมื่อชี้เม้าท์ที่ไฟล์, จะแสดงข้อมูลไฟล์)
+Shell extension;ลงทะเบียนชนิดไฟล์ (เมื่อคลิกขวาใน explorer จะแสดงตัวเลือกของ MediaInfo)
+Shell InfoTip;ข้อมูลเคล็ดลับ Shell (ใน explorer, เมื่อชี้เมาส์ที่ไฟล์, จะแสดงข้อมูลไฟล์)
 ShimName;ชื่อ Shim
 ShimVersion;เวอร์ชัน Shim
 Show menu;แสดงเมนู
@@ -1501,7 +1501,7 @@ TrimMode8i;โหมดทริมสำหรับ 7.1.4
 TruePeakLevel;ระดับ True peak
 TruePeakLevel_Album;ระดับ True peak (อัลบั้ม)
 Type;ชนิด
-Type_Composer;ผู้เรียบเรียง
+Type_Composer;ผู้ประพันธ์เพลง
 Type_Conductor;ผู้อำนวยเพลง
 Type_Cover;ปก
 Type_Cover_Back;ปก (ด้านหลัง)

@@ -71,7 +71,7 @@
  Gbps; Gbps
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; 기비바이트
  GibiByte2; 기비바이트
  GibiByte3; 기비바이트
  GibiByte4;
@@ -97,7 +97,7 @@
  Kb; Kb
  KBps; KBps
  Kbps; Kbps
- KHz; KHz
+ KHz; kHz
  KiB; KiB
  KibiBit1; 키비비트
  KibiBit2; 키비비트
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MBps
  Mbps; Mbps
  MebiBit1; 메비비트
  MebiBit2; 메비비트
@@ -239,7 +239,7 @@ AnalyzeServicesMenu;MediaInfo로 분석
 App_About;MediaInfo에 관하여
 App_Hide;MediaInfo 가리기
 App_Quit;MediaInfo 종료
-Archival_Location;기록 장소
+Archival_Location;보관 장소
 Arranger;편곡자
 ArtDirector;미술 감독
 AspectRatio;종횡비
@@ -573,7 +573,7 @@ Format_Settings_Matrix_Custom;커스텀
 Format_Settings_Matrix_Default;기본
 Format_Settings_Mode;모드
 Format_Settings_ModeExtension;모드 확장
-Format_Settings_PacketBitStream;포맷 설정, 패킷 스트림
+Format_Settings_PacketBitStream;포맷 설정, 패킷 비트스트림
 Format_Settings_PictureStructure;포맷 설정, 픽처 구조
 Format_Settings_PS;포맷 설정, PS
 Format_Settings_Pulldown;포맷 설정, Pulldown
@@ -590,7 +590,7 @@ FormatDefinition;포맷 정의
 FpaManufacturer;FPA 제조사
 FpaPass;FPA 통과
 FpaVersion;FPA 버전
-FrameCount;포맷 개수
+FrameCount;프레임 개수
 FrameCount_Source;소스 프레임 개수
 FrameRate;프레임레이트
 FrameRate_Den;프레임레이트 분모
@@ -676,7 +676,7 @@ Genre_063;Jungle
 Genre_064;아메리카 원주민 음악
 Genre_065;Cabaret
 Genre_066;New Wave
-Genre_067;Psychadelic
+Genre_067;Psychedelic
 Genre_068;Rave
 Genre_069;Showtunes
 Genre_070;예고편
@@ -694,7 +694,7 @@ Genre_081;Folk-Rock
 Genre_082;민요
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
 Genre_088;Celtic
@@ -732,7 +732,7 @@ Genre_119;Freestyle
 Genre_120;듀엣
 Genre_121;Punk Rock
 Genre_122;드럼 솔로
-Genre_123;A capella
+Genre_123;A Cappella
 Genre_124;Euro-House
 Genre_125;Dance Hall
 Genre_126;Goa
@@ -742,7 +742,7 @@ Genre_129;Hardcore
 Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
-Genre_133;Negerpunk
+Genre_133;Afro-Punk
 Genre_134;Polsk Punk
 Genre_135;Beat
 Genre_136;Christian Gangsta Rap
@@ -753,7 +753,7 @@ Genre_140;Contemporary Christian
 Genre_141;Christian Rock
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
+Genre_144;Thrash Metal
 Genre_145;애니메이션
 Genre_146;JPop
 Genre_147;Synthpop
@@ -850,7 +850,7 @@ Interlaced_TFF;상위 필드 먼저
 Interlacement;인터레이스방식
 Interleave_Duration;인터리브,길이
 Interleave_Preload;인터리브,프리로드 길이
-Interleave_VideoFrames;인터리브,길이
+Interleave_VideoFrames;인터리브,길이 (비디오 프레임)
 Interleaved;인터리브됨
 InternetMediaType;인터넷 미디어 타입
 IRCA;IRCA
@@ -892,7 +892,7 @@ Language_cmn;중국어 (만다린)
 Language_co;코르시카어
 Language_cr;크리어
 Language_cs;체코어
-Language_cu;Slave
+Language_cu;교회 슬라브어
 Language_cv;추바시어
 Language_cy;웨일스어
 Language_da;덴마크어
@@ -933,7 +933,7 @@ Language_hu;헝가리어
 Language_hy;아르메니아어
 Language_hy-az;아르메니아어 (아제르바이잔)
 Language_hz;헤레로어
-Language_ia;Auxiliary Language Association
+Language_ia;인터링구아
 Language_id;인도네시아어
 Language_ie;인테르링구에
 Language_ig;이그보어
@@ -1082,7 +1082,7 @@ LegacyStreamDisplay;HD/HE 오디오 및 3D/HDR 비디오 스트림의 하위 호
 LfeAttenuationKnown;LFE 감쇠 알려짐
 LfeMixGain;LFE 믹스 게인
 lfeon;LFE 사용
-Library;Muxing 라이브러리
+Library;먹싱 라이브러리
 Lifetime_Subscribe_Button;평생 구독 (%PRICE%)
 Lightness;밝기
 Lines_Count;줄 개수
@@ -1162,7 +1162,7 @@ mn;분
 Mood;무드
 More;상세
 Movie;영화 이름
-ms;미리초
+ms;밀리초
 MSDI;MSDI
 MultipleStream;다중 스트림
 MultiView_Count;뷰 개수
@@ -1234,7 +1234,7 @@ Part_Count;총계
 PartialParsing;부분 분석
 PartNumber;파트 번호
 PartTotal;총 파트 개수
-Performer;연기자
+Performer;아티스트
 Period;시대
 Phase90FilterInfo;90도 위상 필터 정보
 Phase90FilterInfo2ch;90도 위상 필터 정보 2채널
@@ -1270,7 +1270,7 @@ PreviousDownmixType5ch;이전 다운믹스 종류 5채널
 PreviousMixType2ch;이전 믹스 종류 2채널
 PrimaryAudioLanguage;주 오디오 언어
 Producer;제작자
-ProductionDesigner;프로덕션
+ProductionDesigner;프로덕션 디자이너
 ProductionNumber;제작 번호
 ProductionStudio;스튜디오
 ProductPlacement;간접 광고
@@ -1352,7 +1352,7 @@ Sheet (Complete);시트 (전체)
 Sheet;시트
 Shell extension, folder;폴더에도 추가
 Shell extension, separate instance;각 항목을 별도의 인스턴스에서 열기
-Shell extension;쉘 익스텐션 (탐색기 마우스 오른쪽 버튼 메뉴에 Media Info를 추가합니다)
+Shell extension;쉘 익스텐션 (탐색기 마우스 오른쪽 버튼 메뉴에 MediaInfo를 추가합니다)
 Shell InfoTip;쉘 인포팁 (탐색기에서 파일에 마우스를 올려 놓으면 정보를 보여줍니다)
 ShimName;Shim 이름
 ShimVersion;Shim 버전
@@ -1395,7 +1395,7 @@ StreamSize;스트림 크기
 StreamSize_Demuxed;디먹싱 시 스트림 크기
 StreamSize_Encoded;인코딩된 스트림 크기
 StreamSize_Proportion;이 스트림의 비율
-Subject;제목
+Subject;주제
 Subscribe;구독
 Subscribe_Button;구독 (1년 %PRICE%)
 Subscribe_Failed;구매가 취소되었거나 실패했습니다
@@ -1428,13 +1428,13 @@ Tagged_Application;태깅 어플리케이션
 Tagged_Date;태깅한 날짜
 TargetDeviceConfig;대상 기기 구성
 Technician;기술자
-TermsOfUse;사용권한
+TermsOfUse;이용 약관
 TertiaryAudioLanguage;제3 오디오 언어
 TestContinuousFileNames;연속된 파일명 감지
 Text - Custom;텍스트 - 커스텀
 Text (HTML);텍스트 (HTML)
 Text stream(s);텍스트 스트림
-Text streams;텍스트 스트팀
+Text streams;텍스트 스트림
 Text;텍스트
 Text_Codec_List;텍스트 코덱
 Text_Format_List;텍스트 포맷
@@ -1513,9 +1513,9 @@ Type_FileIcon_32x32;파일 아이콘 (32x32)
 Type_Illustration;일러스트
 Type_LeafletPage;리플릿 페이지
 Type_Lyricist;작사가
-Type_Performer;연기자
-Type_Performer_Lead;연기자 (리드)
-Type_PerformerLogo;연기자 로고
+Type_Performer;아티스트
+Type_Performer_Lead;아티스트 (리드)
+Type_PerformerLogo;아티스트 로고
 Type_Picture;사진
 Type_PublisherLogo;발행자 로고
 Type_RecordingLocation;녹음 장소
@@ -1564,9 +1564,9 @@ Width_Original;원본 폭
 Window;윈도우
 WriteMe;제작자에게 메일쓰기
 WriteToTranslator;번역자에게 메일쓰기
-Written_Date;제작일
-Written_Location;제작 장소
-WrittenBy;제작자
+Written_Date;작성일
+Written_Location;작성 장소
+WrittenBy;작성자
 Yes;예
 Your system;이 시스템
 Your translation;사용자 번역

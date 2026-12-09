@@ -23,8 +23,8 @@
  bit2; бита
  bit3; бита
  bit4;
- Bps;Бпс
- bps;бпс
+ Bps; Б/сек
+ bps; б/сек
  Byte1; байт
  Byte2; байта
  Byte3; байта
@@ -33,13 +33,13 @@
  channel2; канала
  channel3; канала
  channel4;
- chapter1; дял
- chapter2; дяла
- chapter3; дяла
+ chapter1; глава
+ chapter2; глави
+ chapter3; глави
  chapter4;
- chapters stream1; дял поток
- chapters stream2; дял потока
- chapters stream3; дял потока
+ chapters stream1; поток с глави
+ chapters stream2; потока с глави
+ chapters stream3; потока с глави
  chapters stream4;
  character1; знак
  character2; знака
@@ -65,17 +65,17 @@
  frame2; кадъра
  frame3; кадъра
  frame4;
- GB;ГБ
- Gb;Гб
- GBps;ГБ/сек
- Gbps;Гб/сек
- GHz;ГХц
- GiB;ГиБ
+ GB; ГБ
+ Gb; Гб
+ GBps; ГБ/сек
+ Gbps; Гб/сек
+ GHz; ГХц
+ GiB; ГиБ
  GibiByte1; гибибайт
  GibiByte2; гибибайта
  GibiByte3; гибибайта
  GibiByte4;
- GiBps;ГиБайт/сек
+ GiBps; ГиБ/сек
  GigaBit1; гигабит
  GigaBit2; гигабита
  GigaBit3; гигабита
@@ -88,17 +88,17 @@
  hour2; часа
  hour3; часа
  hour4;
- Hz;Херц
+ Hz; Хц
  image stream1; картинен поток
  image stream2; картинни потока
  image stream3; картинни потока
  image stream4;
- KB;КБ
- Kb;Кб
- KBps;КБ/сек
- Kbps;Кб/сек
- KHz;КХц
- KiB;КиБ
+ KB; КБ
+ Kb; Кб
+ KBps; КБ/сек
+ Kbps; Кб/сек
+ KHz; кХц
+ KiB; КиБ
  KibiBit1; кибибит
  KibiBit2; кибибита
  KibiBit3; кибибита
@@ -107,7 +107,7 @@
  KibiByte2; кибибайта
  KibiByte3; кибибайта
  KibiByte4;
- KiBps;КиБайтСек
+ KiBps; КиБ/сек
  KiloBit1; килобит
  KiloBit2; килобита
  KiloBit3; килобита
@@ -116,10 +116,10 @@
  KiloByte2; килобайта
  KiloByte3; килобайта
  KiloByte4;
- MB;МБ
- Mb;Мб
- MBps;МБ/сек
- Mbps;Мб/сек
+ MB; МБ
+ Mb; Мб
+ MBps; МБ/сек
+ Mbps; Мб/сек
  MebiBit1; мебибит
  MebiBit2; мебибита
  MebiBit3; мебибита
@@ -136,10 +136,10 @@
  MegaByte2; мегабайта
  MegaByte3; мегабайта
  MegaByte4;
- MHz;МХц
- MiB;МиБ
- Mib;Миб
- MiBps;МиБ/сек
+ MHz; МХц
+ MiB; МиБ
+ Mib; Миб
+ MiBps; МиБ/сек
  millisecond1; милисекунда
  millisecond2; милисекунди
  millisecond3; милисекунди
@@ -180,10 +180,10 @@
  video stream2; видео потока
  video stream3; видео потока
  video stream4;
- warppoint0;Няма точки на изхвърляне
- warppoint1; точка на изхвърляне
- warppoint2; точки на изхвърляне
- warppoint3; точки на изхвърляне
+ warppoint0;Без точки на изкривяване
+ warppoint1; точка на изкривяване
+ warppoint2; точки на изкривяване
+ warppoint3; точки на изкривяване
  warppoint4;
  week1; седмица
  week2; седмици
@@ -193,8 +193,8 @@
  year2; години
  year3; години
  year4;
-, ;,
-: ;:
+, ;, 
+: ;: 
 3D;
 3DType;3D тип
 5.1.2ch;
@@ -204,7 +204,7 @@
 7.1.2ch;
 7.1ch;
 About;За
-About_Hint;За_Подсказване
+About_Hint;Как да се свържете с мен и да намерите последната версия
 AC3_Metadata;AC-3 метаданни
 Accompaniment;Съпровод
 acmod;AC-3 режим (acmod)
@@ -214,10 +214,10 @@ Active_Width;Активна ширина
 ActiveFormatDescription;Описание на активния формат (AFD)
 ActiveFormatDescription_MuxingMode;Описание на активния формат (AFD), режим на мултиплексиране
 Actor;Актьор
-Actor_Character;Актьор_Характер
+Actor_Character;Изиграна роля
 Add creation date to text output;Добавяй датата на създаване към текстовия изход
 Add version to text output;Добавяй версията към текстовия изход
-Added_Date;Дата_Прибавен
+Added_Date;Дата на добавяне
 Address;Адрес
 AdID;Идентификатор Ad-ID
 ADM: Show ChannelFormats;ADM: показвай ChannelFormats
@@ -227,11 +227,11 @@ Advanced mode -->;Разширен режим -->
 Advanced mode;Разширен режим
 Advanced;Разширен
 Album;Албум
-Album_ReplayGain_Gain;Албум_УсилващоПовторение_Усилване
-Album_ReplayGain_Peak;Албум_УсилващоПовторение_Връх
+Album_ReplayGain_Gain;Replay gain на албума
+Album_ReplayGain_Peak;Пик на replay gain на албума
 Alignment;Подравняване
-Alignment_Aligned;Подравняване_Подравнен
-Alignment_Split;Подравняване_Разделен
+Alignment_Aligned;Подравнено по блоковете на редуване
+Alignment_Split;Разделено между блоковете на редуване
 All;Всичко
 AllFields;Всички полета
 AlternateGroup;Алтернативна група
@@ -239,11 +239,11 @@ AnalyzeServicesMenu;Анализирай с MediaInfo
 App_About;За MediaInfo
 App_Hide;Скрий MediaInfo
 App_Quit;Изход от MediaInfo
-Archival_Location;Архивна_Локация
-Arranger;Подреждане
-ArtDirector;ХудожественДиректор
+Archival_Location;Местоположение на архива
+Arranger;Аранжор
+ArtDirector;Художествен директор
 AspectRatio;Съотношение
-AssistantDirector;АсистентДиректор
+AssistantDirector;Асистент-режисьор
 AssociatedVideo_FrameRate;Кадрова честота на свързаното видео
 At least one file;Най-малко един файл
 at;от
@@ -251,16 +251,16 @@ Attachments;Прикачени файлове
 Audio stream(s);Аудио поток(ци)
 Audio;Аудио
 Audio_Channels_Total;Общо аудио канали
-Audio_Codec_List;Аудио_Кодек_Списък
+Audio_Codec_List;Аудио кодеци
 Audio_Format_List;Аудио формати
 Audio_Format_WithHint_List;Аудио формати (с пояснения)
 Audio_Language_List;Езици на аудиото
-Audio_No;Аудио_№
-Audio1;Аудио1
-Audio2;Аудио2
+Audio_No;Няма аудио
+Audio1;Първи аудио поток
+Audio2;Втори аудио поток
 Audio3;Трети аудио поток
 AudioComments;Коментари за звука
-AudioCount;АудиоБрой
+AudioCount;Брой аудио потоци
 AudioDescription;Аудио описание
 AudioDescriptionPresent;Налично аудио описание
 AudioDescriptionType;Тип на аудио описанието
@@ -274,22 +274,22 @@ Balance_FrontBackListener;Баланс отпред/отзад (слушател
 Balance_FrontBackOverheadFloor;Баланс отпред/отзад (горни/долни)
 BarCode;Баркод
 Basic;Основен
-Basic_Note;Основен_Забележка
+Basic_Note;Забележка: за повече информация за този файл трябва да изберете друг изглед (Формуляр, Дърво...)
 BedChannelConfiguration;Конфигурация на bed каналите
 BedChannelCount;Брой bed канали
 BinauralRenderMode;Режим на бинаурално рендиране
-BitDepth;БитДълбочина
+BitDepth;Битова дълбочина
 BitDepth_Detected;Открита битова дълбочина
 BitDepth_Stored;Съхранена битова дълбочина
-BitRate;БитРейт
+BitRate;Битрейт
 BitRate_Encoded;Кодиран битрейт
-BitRate_Maximum;Максимален_БитРейт
-BitRate_Minimum;Минимален_БитРейт
-BitRate_Mode;Режим_БитРейт
-BitRate_Mode_CBR;Режим_БитРейт_СБР
-BitRate_Mode_VBR;Режим_БитРейт_ВБР
-BitRate_Nominal;Нормален_БитРейт
-Bits-(Pixel*Frame);Битове-(Пиксел*Кадър)
+BitRate_Maximum;Максимален битрейт
+BitRate_Minimum;Минимален битрейт
+BitRate_Mode;Режим на битрейта
+BitRate_Mode_CBR;Постоянен
+BitRate_Mode_VBR;Променлив
+BitRate_Nominal;Номинален битрейт
+Bits-(Pixel*Frame);Битове/(пиксел*кадър)
 BitstreamLevel;Ниво на битовия поток
 Bring All to Front;Изнеси всички отпред
 bsid;Идентификатор на битовия поток (bsid)
@@ -305,18 +305,18 @@ ChannelFormat;Формат на канала
 ChannelLayout;Разположение на каналите
 ChannelLayout_Original;Оригинално разположение на каналите
 ChannelMode;Режим на каналите
-ChannelPositions;КаналПозиции
+ChannelPositions;Позиции на каналите
 ChannelPositions_Original;Оригинални позиции на каналите
-Chapter(s);Дял(ове)
-Chapters stream(s);Дялове поток(ци)
-Chapters;Дялове
-Chapters_Codec_List;Дялове_Кодек_Списък
-Chapters_No;Дялове_Но
+Chapter(s);Глава(и)
+Chapters stream(s);Поток(ци) с глави
+Chapters;Глави
+Chapters_Codec_List;Кодеци на главите
+Chapters_No;Няма глави
 Chapters_Pos_Begin;Начало
 Chapters_Pos_End;Край
-ChaptersCount;ДяловеБрой
+ChaptersCount;Брой потоци с глави
 CharacterSet;Набор от знаци
-CheckNewVersion;ПровериНоваВерсия
+CheckNewVersion;Провери за нова версия
 Choose custom sheet;Избери потребителски формуляр
 Choose custom text;Избери потребителски текст
 Choose custom;Избери потребителски
@@ -326,7 +326,7 @@ Choose filename;Избери име на файл
 Choose language;Избери език
 Choreographer;Хореограф
 Chroma;Хрома
-ChromaSubsampling;ХромаПодСамплинг
+ChromaSubsampling;Цветова субдискретизация
 Classifier;Класификатор на съдържанието
 ClearList;Изчисти списъка
 Close all before open;Затвори всичко преди да отвориш
@@ -339,54 +339,54 @@ CloseFile;Затвори файла
 CloseWindow;Затвори прозореца
 cmixlev;Ниво на смесване на центъра (cmixlev)
 Codec;Кодек
-Codec_Description;Кодек_Описание
-Codec_Info;Кодек_Инфо
-Codec_Profile;Кодек_Профил
-Codec_Settings;Кодек_Настройки
-Codec_Settings_BVOP;Кодек_Настройки_БВОП
-Codec_Settings_CABAC;Кодек_Настройки_КАБАК
-Codec_Settings_Endianness;Кодек_Настройки_Безкрайност
-Codec_Settings_Firm;Кодек_Настройки_Фирм
-Codec_Settings_Floor;Кодек_Настройки_Под
-Codec_Settings_GMC;Кодек_Настройки_ГМС
-Codec_Settings_ITU;Кодек_Настройки_ИТУ
-Codec_Settings_Law;Кодек_Настройки_Закон
-Codec_Settings_Matrix;Кодек_Настройки_Матрица
-Codec_Settings_PacketBitStream;Кодек_Настройки_ПакетБитПоток
-Codec_Settings_QPel;Кодек_Настройки_КюПел
-Codec_Settings_Sign;Кодек_Настройки_Подпис
-Codec_Url;Кодек_ЮРЛ
+Codec_Description;Описание на кодека
+Codec_Info;Подробности за кодека
+Codec_Profile;Профил на кодека
+Codec_Settings;Настройки на кодека
+Codec_Settings_BVOP;Настройки на кодека, BVOP
+Codec_Settings_CABAC;Настройки на кодека, CABAC
+Codec_Settings_Endianness;Настройки на кодека, ред на байтовете
+Codec_Settings_Firm;Настройки на кодека, Firm
+Codec_Settings_Floor;Настройки на кодека, Floor
+Codec_Settings_GMC;Настройки на кодека, GMC
+Codec_Settings_ITU;Настройки на кодека, ITU
+Codec_Settings_Law;Настройки на кодека, Law
+Codec_Settings_Matrix;Настройки на кодека, матрица
+Codec_Settings_PacketBitStream;Настройки на кодека, пакетиран битов поток
+Codec_Settings_QPel;Настройки на кодека, QPel
+Codec_Settings_Sign;Настройки на кодека, знак
+Codec_Url;Уеб връзка за кодека
 CodecConfigurationBox;Бокс с конфигурация на кодека
-CodecID;КодекИД
-CodecID_Description;КодекИД_Описание
+CodecID;ИД на кодека
+CodecID_Description;Описание на кодека
 CoDirector;Сърежисьор
 Collection;Колекция
-Colorimetry;ЦветоваГама
-ColorSpace;ЦветовоПронстранство
+Colorimetry;Колориметрия
+ColorSpace;Цветово пространство
 ColorTheme;Тема
 ColorTheme_Dark;Тъмна
 ColorTheme_Light;Светла
 ColorTheme_System;Използвай системната настройка
 colour_description_present;Налично описание на цвета
 colour_description_present_Source;Налично описание на цвета (източник)
-colour_primaries;цветови_основи
+colour_primaries;Основни цветове
 colour_primaries_Source;Основни цветове (източник)
 colour_range;Цветови обхват
 colour_range_Source;Цветови обхват (източник)
 Comment;Коментар
-CommissionedBy;ПоръчанОт
+CommissionedBy;Поръчано от
 Compare;Сравни
 CompareView;Изглед за сравняване (Премиум функция)
 Compilation;Компилация
 ComplementaryObject;Допълващ обект
-CompleteName;ЦялосноИме
+CompleteName;Пълно име
 CompletionDate;Дата на завършване
 ComplexityIndex;Индекс на сложност
 Composer;Композитор
 Compression_Mode;Режим на компресия
 Compression_Mode_Lossless;Без загуби
 Compression_Mode_Lossy;Със загуби
-Compression_Ratio;КомпресияСъотношение
+Compression_Ratio;Степен на компресия
 comprprof;RF профил (compr)
 Conductor;Диригент
 ConformanceCheck;Проверка за съответствие
@@ -395,31 +395,31 @@ ConformanceInfos;Информация за съответствието
 ConformanceWarnings;Предупреждения за съответствието
 ContactEmail;Имейл за контакт
 ContactTelephoneNumber;Телефон за контакт
-Container and general information;Контейнер и главна информация
+Container and general information;Контейнер и обща информация
 Content;Съдържание
-ContentType;КонтейнерТип
-CoProducer;Ко-Продуцент
+ContentType;Тип на съдържанието
+CoProducer;Копродуцент
 Copy;Копирай
-Copyright;ЗапазенаМарка
+Copyright;Авторско право
 CopyrightYear;Година на авторското право
-CostumeDesigner;Дизайнер
+CostumeDesigner;Дизайнер на костюми
 Count;Брой
 Country;Държава
-Cover;Калъфка
-Cover_Datas;Калъфка_Дати
-Cover_Description;Калъфка_Описание
-Cover_Mime;Калъфка_Майм
-Cover_Type;Калъфка_Тип
+Cover;Обложка
+Cover_Datas;Данни на обложката
+Cover_Description;Описание на обложката
+Cover_Mime;MIME тип на обложката
+Cover_Type;Тип на обложката
 CoverData;Включвай обложките в HTML, XML и JSON
 CreatedOn;Създаден на
-Cropped;Умалена
+Cropped;Размери на изрязването
 Custom;Потребителски
 CustomDownmixTargets;Потребителски цели за даунмикс
 Customize;Нагласи
 DarkMode;Тъмен режим
 Date;Дата
 Debug;Дебъг
-Decimal point;Децимална точка
+Decimal point;Десетична точка
 Default translation;Превод по подразбиране
 Default;По подразбиране
 Default_Setting;По подразбиране за системата
@@ -440,25 +440,25 @@ dialnorm_Minimum;Нормализация на диалога, минималн�
 DialogueCorrected;Коригиран диалог
 DialogueEnhancement;Подобряване на диалога
 DialogueNormalization;Нормализация на диалога
-Digitized_Date;Дата_Дигитализиране
+Digitized_Date;Дата на цифровизиране
 Dimensions;Размери
 Director;Режисьор
-DirectorOfPhotography;Фотограф
+DirectorOfPhotography;Оператор
 Disabled;Изключен
-DisplayAspectRatio;СъотношениеОбраз
+DisplayAspectRatio;Съотношение на образа
 DisplayAspectRatio_CleanAperture;Съотношение на образа при чиста апертура
-DisplayAspectRatio_Original;Оригинално_СъотношениеОбраз
+DisplayAspectRatio_Original;Оригинално съотношение на образа
 DisplayCaptions;Обработка на 608/708 потоци:
 DisplayCaptions_Command;Когато е открито съдържание или команда
 DisplayCaptions_Content;Когато е открито съдържание
 DisplayCaptions_Stream;Дори когато не е открито съдържание или команда
-DistributedBy;РазпространенОт
+DistributedBy;Разпространено от
 Distributor;Разпространител
 Documents;Документи
 Dolby_Atmos_Metadata;Dolby Atmos метаданни
 DolbyAtmos;
 Donate;Дари
-DotsPerInch;ДотНаИнч
+DotsPerInch;Точки на инч
 DownloadFile;Изтегляне на файл(ове) %INDEX% от %COUNT% ...
 DownloadFileError;Не може да се изтегли %FILE%
 Downmix;Даунмикс
@@ -467,38 +467,38 @@ Downmix_5to2;Даунмикс от 5.1 до 2.0
 DrcSets_Count;Брой DRC набори
 DrcSets_Effects;Тип(ове) DRC ефект
 Duration;Продължителност
-Duration_End;Продължителност_Край
+Duration_End;Краен момент
 Duration_End_Command;Краен момент (команди)
 Duration_Source;Източник на продължителността
-Duration_Start;Продължителност_Начало
+Duration_Start;Начален момент
 Duration_Start_Command;Начален момент (команди)
 Duration_Start2End;Продължителност на видимото съдържание
 DynamicObject;Динамичен обект
 DynamicRangeControl;Управление на динамичния обхват
 dynrngprof;Line профил (dynrng)
 Eac3DrcProfile;E-AC-3 DRC профил
-Edit;Преработи
-EditedBy;ПреработенОт
+Edit;Редактиране
+EditedBy;Редактирано от
 EditorialClassification;Редакционна класификация
 ElementaryStream;Елементарен поток
 ElementCount;Брой елементи
 EMail;Имейл
 Enable FFmpeg plugin;Включи приставката FFmpeg
-Encoded_Application;Енкодирана_Апликация
+Encoded_Application;Записващо приложение
 Encoded_Application_Name;Име на записващото приложение
 Encoded_Application_Version;Версия на записващото приложение
-Encoded_Date;Дата_Енкодиране
+Encoded_Date;Дата на кодиране
 Encoded_Hardware;Записващ хардуер
-Encoded_Library;Библиотека_Енкодиране
+Encoded_Library;Записваща библиотека
 Encoded_Library_Name;Име на записващата библиотека
-Encoded_Library_Settings;Библиотека_Енкодиране_Настройки
+Encoded_Library_Settings;Настройки на кодирането
 Encoded_Library_Version;Версия на записващата библиотека
-Encoded_Original;Оригинално_Енкодиране
-EncodedBy;ЕнкодиранОт
-EPG_Positions;ЕПГ_Позиции
+Encoded_Original;Оригинален носител
+EncodedBy;Кодирано от
+EPG_Positions;EPG позиции (вътрешни)
 EpisodeTitleNumber;Номер на епизода
 Error;Грешка
-Error_File;ФайлЗа_Грешки
+Error_File;Грешка при четене на файла
 Error_File_Write;Грешка при запис на файла
 Error_Open;Не може да се отворят файл(ове)
 Error_Save;Файлът не може да се запази
@@ -507,32 +507,32 @@ Events_PaintOn;Брой PaintOn събития
 Events_PopOn;Брой PopOn събития
 Events_RollUp;Брой RollUp събития
 Events_Total;Брой събития
-ExecutiveProducer;ГлавенПродуцент
+ExecutiveProducer;Изпълнителен продуцент
 Exit;Излез
-Exit_Hint;Излизане_Подсказване
+Exit_Hint;Изход от програмата
 Export;Експортиране
-Export_Hint;Експортиране_Подсказване
-Extensions;Екстенции
+Export_Hint;Експортиране в потребителски формат
+Extensions;Обичайно използвани разширения
 External_Media_NotMounted;Външният носител не е достъпен
-Family;Семеен
+Family;Семейство
 Fax;Факс
 Feature_AdvancedMode;Разширен режим
 Feature_FilesCompare;Сравняване на файлове
 Feature_More;Очаквайте още
 Feature_SelectView;Избор на изглед по подразбиране
 Field;Поле
-File size;Големина файл
+File size;Размер на файла
 File;Файл
-File_Append;ФайлДобавка
-File_Created_Date;ФайлДатаСъздаване
-File_Created_Date_Local;ФайлДатаСъздаванеЛокално
-File_Hint;Файл_Подсказване
-File_Modified_Date;ФайлДатаПромяна
-File_Modified_Date_Local;ФайлДатаПромянаЛокално
-FileExtension;ФайлЕкстенция
-FileName;ИмеФайл
+File_Append;Добавяне към съществуващия файл (Внимание: параметрите трябва да са същите)
+File_Created_Date;Дата на създаване на файла
+File_Created_Date_Local;Дата на създаване на файла (локална)
+File_Hint;Избери мултимедиен файл за анализ
+File_Modified_Date;Дата на последна промяна на файла
+File_Modified_Date_Local;Дата на последна промяна на файла (локална)
+FileExtension;Разширение на файла
+FileName;Име на файла
 FileNameExtension;Име и разширение на файла
-FileSize;Големинафайл
+FileSize;Размер на файла
 Fill with a Dummy movie;Попълни с примерен филм
 Fill with a realistic movie;Попълни с реалистичен филм
 FirstDisplay_Delay_Frames;Брой кадри преди първото събитие
@@ -540,223 +540,223 @@ FirstDisplay_Type;Тип на първото събитие
 FirstFrameOfAction;Първи кадър на действието
 FlatPanelTv;Плосък телевизор
 FlowID;ИД на потока (flow)
-Folder (R);Папка (Ч)
-Folder (R)_Hint;Папка (Ч)_Подсказване
-Folder (Recursively);Папка (Рекурсивна)
+Folder (R);Папка (Р)
+Folder (R)_Hint;Избери папка за анализ (с всички подпапки, рекурсивно)
+Folder (Recursively);Папка (рекурсивно)
 Folder;Папка
-Folder_Hint;Папка_Подсказване
-FolderName;ПапкаИме
+Folder_Hint;Избери папка за анализ
+FolderName;Име на папката
 Forced;Принудителен
 Format;Формат
 Format_AdditionalFeatures;Допълнителни възможности
 Format_Commercial;Търговско име
 Format_Commercial_IfAny;Търговско име
 Format_Compression;Компресия
-Format_Description;Формат_Описание
-Format_Info;Формат_Инфо
+Format_Description;Описание на формата
+Format_Info;Подробности за формата
 Format_Level;Ниво на формата
-Format_Profile;Формат_Профил
-Format_Settings;Формат_Настройки
-Format_Settings_BVOP;Формат_Настройки_БВОП
-Format_Settings_CABAC;Формат_Настройки_Кабак
-Format_Settings_Emphasis;Формат_Настройки_Подчертаност
-Format_Settings_Endianness;Формат_Настройки_Безкрайност
-Format_Settings_Firm;Формат_Настройки_Фирм
-Format_Settings_Floor;Формат_Настройки_Под
-Format_Settings_FrameMode;Формат_Настройки_КадриМетод
-Format_Settings_GMC;Формат_Настройки_ГМС
-Format_Settings_GOP;Формат_Настройки_ГОП
-Format_Settings_ITU;Формат_Настройки_ИТУ
-Format_Settings_Law;Формат_Настройки_Закон
-Format_Settings_Matrix;Формат_Настройки_Матрица
-Format_Settings_Matrix_Custom;Формат_Настройки_Матрица_Потребител
-Format_Settings_Matrix_Default;Формат_Настройки_Матрица_Стандарт
-Format_Settings_Mode;Формат_Настройки_Метод
-Format_Settings_ModeExtension;Формат_Настройки_МетодЕкстенция
-Format_Settings_PacketBitStream;Формат_Настройки_ПакетБитПоток
+Format_Profile;Профил на формата
+Format_Settings;Настройки на формата
+Format_Settings_BVOP;Настройки на формата, BVOP
+Format_Settings_CABAC;Настройки на формата, CABAC
+Format_Settings_Emphasis;Емфазис
+Format_Settings_Endianness;Настройки на формата, ред на байтовете
+Format_Settings_Firm;Настройки на формата, Firm
+Format_Settings_Floor;Настройки на формата, Floor
+Format_Settings_FrameMode;Режим на кадрите
+Format_Settings_GMC;Настройки на формата, GMC
+Format_Settings_GOP;Настройки на формата, GOP
+Format_Settings_ITU;Настройки на формата, ITU
+Format_Settings_Law;Настройки на формата, Law
+Format_Settings_Matrix;Настройки на формата, матрица
+Format_Settings_Matrix_Custom;Потребителска
+Format_Settings_Matrix_Default;По подразбиране
+Format_Settings_Mode;Режим
+Format_Settings_ModeExtension;Разширение на режима
+Format_Settings_PacketBitStream;Настройки на формата, пакетиран битов поток
 Format_Settings_PictureStructure;Настройки на формата, структура на картината
-Format_Settings_PS;Формат_Настройки_ПС
-Format_Settings_Pulldown;Формат_Настройки_СвалящоМеню
-Format_Settings_QPel;Формат_Настройки_КюПел
-Format_Settings_RefFrames;Формат_Настройки_РефКадри
-Format_Settings_SBR;Формат_Настройки_СБР
-Format_Settings_Sign;Формат_Настройки_Подпис
+Format_Settings_PS;Настройки на формата, PS
+Format_Settings_Pulldown;Настройки на формата, Pulldown
+Format_Settings_QPel;Настройки на формата, QPel
+Format_Settings_RefFrames;Настройки на формата, референтни кадри
+Format_Settings_SBR;Настройки на формата, SBR
+Format_Settings_Sign;Настройки на формата, знак
 Format_Settings_SliceCount;Настройки на формата, брой слайсове
 Format_Settings_Wrapping;Настройки на формата, режим на опаковане
 Format_Tier;Степен (tier) на формата
-Format_Url;Формат_ЮРЛ
-Format_Version;Формат_Версия
+Format_Url;Уеб връзка за формата
+Format_Version;Версия на формата
 FormatDefinition;Дефиниция на формата
 FpaManufacturer;FPA производител
 FpaPass;FPA резултат
 FpaVersion;FPA версия
-FrameCount;БройКадри
+FrameCount;Брой кадри
 FrameCount_Source;Брой кадри в източника
-FrameRate;СкоростКадри
+FrameRate;Кадрова честота
 FrameRate_Den;Знаменател на кадровата честота
-FrameRate_Maximum;СкоростКадри_Максимум
-FrameRate_Minimum;СкоростКадри_Минимум
-FrameRate_Mode;СкоростКадри_Метод
-FrameRate_Mode_CFR;СкоростКадри_СФР
-FrameRate_Mode_VFR;СкоростКадри_ВФР
-FrameRate_Nominal;СкоростКадри_Нормално
+FrameRate_Maximum;Максимална кадрова честота
+FrameRate_Minimum;Минимална кадрова честота
+FrameRate_Mode;Режим на кадровата честота
+FrameRate_Mode_CFR;Постоянна
+FrameRate_Mode_VFR;Променлива
+FrameRate_Nominal;Номинална кадрова честота
 FrameRate_Num;Числител на кадровата честота
-FrameRate_Original;СкоростКадри_Оригинално
+FrameRate_Original;Оригинална кадрова честота
 FrameRate_Real;Реална кадрова честота
 FullParsing;Пълен анализ
 FullParsingTips;По-пълен резултат (по-бавно)
 Gallery;Галерия
-General;Генерално
+General;Общи
 GeneralCompliance;Общо съответствие
 Genre;Жанр
 Genre_000;Блус
-Genre_001; Жанр_001
-Genre_002; Жанр_002
-Genre_003; Жанр_003
-Genre_004; Жанр_004
-Genre_005; Жанр_005
-Genre_006; Жанр_006
-Genre_007; Жанр_007
-Genre_008; Жанр_008
-Genre_009; Жанр_009
-Genre_010; Жанр_010
-Genre_011; Жанр_011
-Genre_012; Жанр_012
-Genre_013; Жанр_013
-Genre_014; Жанр_014
-Genre_015; Жанр_015
-Genre_016; Жанр_016
-Genre_017; Жанр_017
-Genre_018; Жанр_018
-Genre_019; Жанр_019
-Genre_020; Жанр_020
-Genre_021; Жанр_021
-Genre_022; Жанр_022
-Genre_023; Жанр_023
-Genre_024; Жанр_024
-Genre_025; Жанр_025
-Genre_026; Жанр_026
-Genre_027; Жанр_027
-Genre_028; Жанр_028
-Genre_029; Жанр_029
-Genre_030; Жанр_030
-Genre_031; Жанр_031
-Genre_032; Жанр_032
-Genre_033; Жанр_033
-Genre_034; Жанр_034
-Genre_035; Жанр_035
-Genre_036; Жанр_036
-Genre_037; Жанр_037
-Genre_038; Жанр_038
-Genre_039; Жанр_039
-Genre_040; Жанр_040
-Genre_041; Жанр_041
-Genre_042; Жанр_042
-Genre_043; Жанр_043
-Genre_044; Жанр_044
-Genre_045; Жанр_045
-Genre_046; Жанр_046
-Genre_047; Жанр_047
-Genre_048; Жанр_048
-Genre_049; Жанр_049
-Genre_050; Жанр_050
-Genre_051; Жанр_051
-Genre_052; Жанр_052
-Genre_053; Жанр_053
-Genre_054; Жанр_054
-Genre_055; Жанр_055
-Genre_056; Жанр_056
-Genre_057; Жанр_057
-Genre_058; Жанр_058
-Genre_059; Жанр_059
-Genre_060; Жанр_060
-Genre_061; Жанр_061
-Genre_062; Жанр_062
-Genre_063; Жанр_063
-Genre_064; Жанр_064
-Genre_065; Жанр_065
-Genre_066; Жанр_066
-Genre_067; Жанр_067
-Genre_068; Жанр_068
-Genre_069; Жанр_069
-Genre_070; Жанр_070
-Genre_071; Жанр_071
-Genre_072; Жанр_072
-Genre_073; Жанр_073
-Genre_074; Жанр_074
-Genre_075; Жанр_075
-Genre_076; Жанр_076
-Genre_077; Жанр_077
-Genre_078; Жанр_078
-Genre_079; Жанр_079
-Genre_080; Жанр_080
-Genre_081; Жанр_081
-Genre_082; Жанр_082
-Genre_083; Жанр_083
-Genre_084; Жанр_084
-Genre_085; Жанр_085
-Genre_086; Жанр_086
-Genre_087; Жанр_087
-Genre_088; Жанр_088
-Genre_089; Жанр_089
-Genre_090; Жанр_090
-Genre_091; Жанр_091
-Genre_092; Жанр_092
-Genre_093; Жанр_093
-Genre_094; Жанр_094
-Genre_095; Жанр_095
-Genre_096; Жанр_096
-Genre_097; Жанр_097
-Genre_098; Жанр_098
-Genre_099; Жанр_099
-Genre_100; Жанр_100
-Genre_101; Жанр_101
-Genre_102; Жанр_102
-Genre_103; Жанр_103
-Genre_104; Жанр_104
-Genre_105; Жанр_105
-Genre_106; Жанр_106
-Genre_107; Жанр_107
-Genre_108; Жанр_108
-Genre_109; Жанр_109
-Genre_110; Жанр_110
-Genre_111; Жанр_111
-Genre_112; Жанр_112
-Genre_113; Жанр_113
-Genre_114; Жанр_114
-Genre_115; Жанр_115
-Genre_116; Жанр_116
-Genre_117; Жанр_117
-Genre_118; Жанр_118
-Genre_119; Жанр_119
-Genre_120; Жанр_120
-Genre_121; Жанр_121
-Genre_122; Жанр_122
-Genre_123; Жанр_123
-Genre_124; Жанр_124
-Genre_125; Жанр_125
-Genre_126; Жанр_126
-Genre_127; Жанр_127
-Genre_128; Жанр_128
-Genre_129; Жанр_129
-Genre_130; Жанр_130
-Genre_131; Жанр_131
-Genre_132; Жанр_132
-Genre_133; Жанр_133
-Genre_134; Жанр_134
-Genre_135; Жанр_135
-Genre_136; Жанр_136
-Genre_137; Жанр_137
-Genre_138; Жанр_138
-Genre_139; Жанр_139
-Genre_140; Жанр_140
-Genre_141; Жанр_141
-Genre_142; Жанр_142
-Genre_143; Жанр_143
-Genre_144; Жанр_144
-Genre_145; Жанр_145
-Genre_146; Жанр_146
-Genre_147; Жанр_147
+Genre_001;Classic Rock
+Genre_002;Country
+Genre_003;Dance
+Genre_004;Disco
+Genre_005;Funk
+Genre_006;Grunge
+Genre_007;Hip-Hop
+Genre_008;Jazz
+Genre_009;Metal
+Genre_010;New Age
+Genre_011;Oldies
+Genre_012;Други
+Genre_013;Pop
+Genre_014;R&B
+Genre_015;Rap
+Genre_016;Reggae
+Genre_017;Rock
+Genre_018;Techno
+Genre_019;Industrial
+Genre_020;Alternative
+Genre_021;Ska
+Genre_022;Death Metal
+Genre_023;Pranks
+Genre_024;Саундтрак
+Genre_025;Euro-Techno
+Genre_026;Ambient
+Genre_027;Trip-Hop
+Genre_028;Вокална
+Genre_029;Jazz+Funk
+Genre_030;Fusion
+Genre_031;Trance
+Genre_032;Класическа
+Genre_033;Инструментална
+Genre_034;Acid
+Genre_035;House
+Genre_036;Игра
+Genre_037;Звуков клип
+Genre_038;Gospel
+Genre_039;Noise
+Genre_040;Alt. Rock
+Genre_041;Bass
+Genre_042;Soul
+Genre_043;Punk
+Genre_044;Space
+Genre_045;Медитативна
+Genre_046;Инструментален поп
+Genre_047;Инструментален рок
+Genre_048;Етно
+Genre_049;Gothic
+Genre_050;Darkwave
+Genre_051;Techno-Industrial
+Genre_052;Електронна
+Genre_053;Поп-фолк
+Genre_054;Eurodance
+Genre_055;Dream
+Genre_056;Southern Rock
+Genre_057;Комедия
+Genre_058;Cult
+Genre_059;Gangsta Rap
+Genre_060;Top 40
+Genre_061;Christian Rap
+Genre_062;Pop/Funk
+Genre_063;Jungle
+Genre_064;Индианска музика
+Genre_065;Кабаре
+Genre_066;New Wave
+Genre_067;Psychedelic
+Genre_068;Rave
+Genre_069;Showtunes
+Genre_070;Трейлър
+Genre_071;Lo-Fi
+Genre_072;Tribal
+Genre_073;Acid Punk
+Genre_074;Acid Jazz
+Genre_075;Полка
+Genre_076;Ретро
+Genre_077;Мюзикъл
+Genre_078;Rock & Roll
+Genre_079;Hard Rock
+Genre_080;Фолк
+Genre_081;Folk-Rock
+Genre_082;Народна музика
+Genre_083;Swing
+Genre_084;Fast Fusion
+Genre_085;Bebop
+Genre_086;Латино
+Genre_087;Revival
+Genre_088;Келтска
+Genre_089;Bluegrass
+Genre_090;Авангард
+Genre_091;Gothic Rock
+Genre_092;Progressive Rock
+Genre_093;Psychedelic Rock
+Genre_094;Symphonic Rock
+Genre_095;Slow Rock
+Genre_096;Big Band
+Genre_097;Хор
+Genre_098;Easy Listening
+Genre_099;Акустична
+Genre_100;Хумор
+Genre_101;Реч
+Genre_102;Шансон
+Genre_103;Опера
+Genre_104;Камерна музика
+Genre_105;Соната
+Genre_106;Симфония
+Genre_107;Booty Bass
+Genre_108;Primus
+Genre_109;Porn Groove
+Genre_110;Сатира
+Genre_111;Slow Jam
+Genre_112;Club
+Genre_113;Танго
+Genre_114;Самба
+Genre_115;Фолклор
+Genre_116;Балада
+Genre_117;Power Ballad
+Genre_118;Rhythmic Soul
+Genre_119;Freestyle
+Genre_120;Дует
+Genre_121;Punk Rock
+Genre_122;Соло на барабани
+Genre_123;Акапела
+Genre_124;Euro-House
+Genre_125;Dance Hall
+Genre_126;Goa
+Genre_127;Drum & Bass
+Genre_128;Club-House
+Genre_129;Hardcore
+Genre_130;Terror
+Genre_131;Indie
+Genre_132;BritPop
+Genre_133;Afro-Punk
+Genre_134;Polsk Punk
+Genre_135;Beat
+Genre_136;Christian Gangsta Rap
+Genre_137;Heavy Metal
+Genre_138;Black Metal
+Genre_139;Crossover
+Genre_140;Съвременна християнска
+Genre_141;Christian Rock
+Genre_142;Merengue
+Genre_143;Salsa
+Genre_144;Thrash Metal
+Genre_145;Аниме
+Genre_146;JPop
+Genre_147;Synthpop
 Genre_148;
 Genre_149;
 Genre_150;Барок
@@ -813,28 +813,28 @@ Graph;Графика
 Group;Група
 Grouping;Групиране
 GroupPreset;Предварителна настройка на групата
-h;х
+h; ч
 HDR_Format;HDR формат
 Header file;Хедър файл
 Height;Височина
 Height_CleanAperture;Височина при чиста апертура
-Height_Original;Оригинална_Височина
+Height_Original;Оригинална височина
 Help;Помощ
 HideOthers;Скрий другите
 Hint;Подсказване
 HomeTheaterAvr;AVR за домашно кино
 How many audio streams?;Колко аудио потоци?
-How many chapters streams?;Колко глави потоци?
+How many chapters streams?;Колко потоци с глави?
 How many text streams?;Колко текстови потоци?
 How many video streams?;Колко видео потоци?
 HTML;HTML
 ID;ИД
 IdentClockStart;Начало на идентификационния часовник
 IFrameInterval;Интервал между I-кадрите
-Image stream(s);Изображение Поток(ци)
+Image stream(s);Поток(ци) с изображения
 Image;Изображение
-Image_Codec_List;Изображение_Кодек_Списък
-ImageCount;ИзображениеБрой
+Image_Codec_List;Кодеци на изображенията
+ImageCount;Брой потоци с изображения
 ImmersiveStereo;Имерсивно стерео
 Info;Инфо
 Instruments;Инструменти
@@ -842,196 +842,196 @@ IntegratedLoudness;Интегрирана гръмкост
 IntegratedLoudness_Level;Интегрирана гръмкост (с гейт по ниво)
 IntegratedLoudness_Speech;Интегрирана гръмкост (с гейт по реч)
 InteractivityEnabled;Разрешена интерактивност
-Interlaced_BFF;Сплетен_ВФФ
-Interlaced_Interlaced;Сплетен_Сплетен
-Interlaced_PPF;Сплетен_ППФ
-Interlaced_Progressive;Сплетен_Прогресивен
-Interlaced_TFF;Сплетен_ТФФ
-Interlacement;Сплитане
-Interleave_Duration;Разнообразен_Продължителност
-Interleave_Preload;Разнообразен_Презареден
-Interleave_VideoFrames;Разнообразен_ВидеоКадри
+Interlaced_BFF;Първо долното поле
+Interlaced_Interlaced;Презредово
+Interlaced_PPF;Прогресивно
+Interlaced_Progressive;Прогресивно
+Interlaced_TFF;Първо горното поле
+Interlacement;Презредовост
+Interleave_Duration;Редуване, продължителност
+Interleave_Preload;Редуване, продължителност на предварителното зареждане
+Interleave_VideoFrames;Редуване, продължителност във видео кадри
 Interleaved;Редуване на потоците
 InternetMediaType;Интернет медиен тип
-IRCA;ИРСА
-ISBN;ИСБН
-ISRC;ИСРК
+IRCA;IRCA
+ISBN;ISBN
+ISRC;ISRC
 IsStreamable;Подходящ за стрийминг
-Keywords;Тагове
+Keywords;Ключови думи
 Known codecs;Познати кодеци
 Known formats;Познати Формати
 Known parameters;Познати Параметри
 Label;Етикет
 Language;Език
-Language_aa;Език_аа
-Language_ab;Език_аб
-Language_ae;Език_ае
-Language_af;Език_аф
-Language_ak;Език_ак
-Language_am;Език_ам
-Language_an;Език_ан
-Language_ar;Език_ан
-Language_as;Език_ас
-Language_av;Език_ав
-Language_ay;Език_ай
-Language_az;Език_аз
-Language_ba;Език_ба
-Language_be;Език_бе
-Language_bg;Език_бг
-Language_bh;Език_бх
-Language_bi;Език_би
-Language_bm;Език_бм
-Language_bn;Език_бн
-Language_bo;Език_бо
-Language_br;Език_бр
-Language_bs;Език_бс
-Language_ca;Език_ка
-Language_ce;Език_ке
-Language_ch;Език_чи
+Language_aa;Афарски
+Language_ab;Абхазки
+Language_ae;Авестски
+Language_af;Африканс
+Language_ak;Акан
+Language_am;Амхарски
+Language_an;Арагонски
+Language_ar;Арабски
+Language_as;Асамски
+Language_av;Аварски
+Language_ay;Аймара
+Language_az;Азербайджански
+Language_ba;Башкирски
+Language_be;Беларуски
+Language_bg;Български
+Language_bh;Бихарски
+Language_bi;Бислама
+Language_bm;Бамбара
+Language_bn;Бенгалски
+Language_bo;Тибетски
+Language_br;Бретонски
+Language_bs;Босненски
+Language_ca;Каталонски
+Language_ce;Чеченски
+Language_ch;Чаморо
 Language_cmn;Мандарин
-Language_co;Език_ко
-Language_cr;Език_кр
-Language_cs;Език_че
-Language_cu;Език_ку
-Language_cv;Език_кв
-Language_cy;Език_ки
-Language_da;Език_да
-Language_de;Език_де
-Language_dv;Език_дв
-Language_dz;Език_дз
-Language_ee;Език_ее
-Language_el;Език_ел
-Language_en;Език_ен
-Language_en-gb;Език_ен–гб
-Language_en-us;Език_ен-юс
-Language_eo;Език_ео
-Language_es;Език_ес
+Language_co;Корсикански
+Language_cr;Крии
+Language_cs;Чешки
+Language_cu;Църковнославянски
+Language_cv;Чувашки
+Language_cy;Уелски
+Language_da;Датски
+Language_de;Немски
+Language_dv;Дивехи
+Language_dz;Дзонгкха
+Language_ee;Еве
+Language_el;Гръцки
+Language_en;Английски
+Language_en-gb;Английски (Великобритания)
+Language_en-us;Английски (САЩ)
+Language_eo;Есперанто
+Language_es;Испански
 Language_es-419;Испански (Латинска Америка)
-Language_et;Език_ет
-Language_eu;Език_еу
-Language_fa;Език_фа
-Language_ff;Език_фф
-Language_fi;Език_фи
+Language_et;Естонски
+Language_eu;Баски
+Language_fa;Персийски
+Language_ff;Фула
+Language_fi;Фински
 Language_fil;Филипински
-Language_fj;Език_фй
-Language_fo;Език_фо
-Language_fr;Език_фр
-Language_fy;Език_фе
-Language_ga;Език_га
-Language_gd;Език_гд
-Language_gl;Език_гл
-Language_gn;Език_гн
-Language_gu;Език_гу
-Language_gv;Език_гв
-Language_ha;Език_ха
-Language_he;Език_хе
-Language_hi;Език_хи
-Language_ho;Език_хо
-Language_hr;Език_хр
-Language_ht;Език_хт
-Language_hu;Език_ху
-Language_hy;Език_хй
+Language_fj;Фиджийски
+Language_fo;Фарьорски
+Language_fr;Френски
+Language_fy;Фризийски
+Language_ga;Ирландски
+Language_gd;Шотландски келтски
+Language_gl;Галисийски
+Language_gn;Гуарани
+Language_gu;Гуджарати
+Language_gv;Манкски
+Language_ha;Хауса
+Language_he;Иврит
+Language_hi;Хинди
+Language_ho;Хири моту
+Language_hr;Хърватски
+Language_ht;Хаитянски креолски
+Language_hu;Унгарски
+Language_hy;Арменски
 Language_hy-az;Арменски (Азербайджан)
-Language_hz;Език_хз
-Language_ia;Език_иа
-Language_id;Език_ид
-Language_ie;Език_ие
-Language_ig;Език_иг
-Language_ii;Език_ии
-Language_ik;Език_ик
-Language_Info;Език_Инфо
-Language_io;Език_ио
-Language_is;Език_ис
-Language_it;Език_ит
-Language_iu;Език_иу
-Language_ja;Език_яа
-Language_jv;Език_яв
-Language_ka;Език_ка
-Language_kg;Език_кг
-Language_ki;Език_ки
-Language_kj;Език_кя
-Language_kk;Език_кк
-Language_kl;Език_кл
-Language_km;Език_км
-Language_kn;Език_кн
-Language_ko;Език_ко
-Language_kr;Език_кр
-Language_ks;Език_кс
-Language_ku;Език_ку
-Language_kv;Език_кв
-Language_kw;Език_кю
-Language_ky;Език_кя
-Language_la;Език_ла
-Language_lb;Език_лб
-Language_lg;Език_лг
-Language_li;Език_ли
-Language_ln;Език_лн
-Language_lo;Език_ло
-Language_lt;Език_лт
-Language_lu;Език_лу
-Language_lv;Език_лв
-Language_mg;Език_мг
-Language_mh;Език_мх
-Language_mi;Език_ми
+Language_hz;Хереро
+Language_ia;Интерлингва
+Language_id;Индонезийски
+Language_ie;Интерлингве
+Language_ig;Игбо
+Language_ii;Съчуански и
+Language_ik;Инупиак
+Language_Info;Информация за езика
+Language_io;Идо
+Language_is;Исландски
+Language_it;Италиански
+Language_iu;Инуктитут
+Language_ja;Японски
+Language_jv;Явански
+Language_ka;Грузински
+Language_kg;Конгоански
+Language_ki;Кикую
+Language_kj;Кваняма
+Language_kk;Казахски
+Language_kl;Гренландски
+Language_km;Кхмерски
+Language_kn;Каннада
+Language_ko;Корейски
+Language_kr;Канури
+Language_ks;Кашмирски
+Language_ku;Кюрдски
+Language_kv;Коми
+Language_kw;Корнуолски
+Language_ky;Киргизки
+Language_la;Латински
+Language_lb;Люксембургски
+Language_lg;Ганда
+Language_li;Лимбургски
+Language_ln;Лингала
+Language_lo;Лаоски
+Language_lt;Литовски
+Language_lu;Луба-катанга
+Language_lv;Латвийски
+Language_mg;Малгашки
+Language_mh;Маршалски
+Language_mi;Маорски
 Language_mis;Некодирани езици
-Language_mk;Език_мк
-Language_ml;Език_мл
-Language_mn;Език_мн
+Language_mk;Македонски
+Language_ml;Малаялам
+Language_mn;Монголски
 Language_mn-cn;Монголски (Китай)
-Language_mo;Език_мо
-Language_More;Език_Повече
-Language_mr;Език_мр
-Language_ms;Език_мс
+Language_mo;Молдовски
+Language_More;Език, още информация
+Language_mr;Марати
+Language_ms;Малайски
 Language_ms-bn;Малайски (Бруней)
-Language_mt;Език_мт
-Language_mul;Език_мул
-Language_my;Език_мя
-Language_na;Език_на
-Language_nb;Език_нб
-Language_nd;Език_нд
-Language_ne;Език_не
-Language_ng;Език_нг
-Language_nl;Език_нл
+Language_mt;Малтийски
+Language_mul;Множество езици
+Language_my;Бирмански
+Language_na;Науру
+Language_nb;Норвежки (букмол)
+Language_nd;Северен ндебеле
+Language_ne;Непалски
+Language_ng;Ндонга
+Language_nl;Нидерландски
 Language_nl-be;Фламандски
-Language_nn;Език_нн
-Language_no;Език_но
-Language_nr;Език_нр
-Language_nv;Език_нв
-Language_ny;Език_ня
-Language_oc;Език_ос
-Language_oj;Език_ой
-Language_om;Език_ом
-Language_or;Език_ор
-Language_os;Език_ос
-Language_pa;Език_па
-Language_pi;Език_пи
-Language_pl;Език_пл
-Language_ps;Език_пс
-Language_pt;Език_пт
-Language_pt-br;Език_пт-бр
-Language_qu;Език_ку
-Language_rm;Език_рм
-Language_rn;Език_рн
-Language_ro;Език_ро
-Language_ru;Език_ру
-Language_rw;Език_рв
-Language_sa;Език_са
-Language_sc;Език_сц
-Language_sd;Език_сд
-Language_se;Език_се
-Language_sg;Език_сг
-Language_si;Език_си
-Language_sk;Език_ск
-Language_sl;Език_сл
-Language_sm;Език_см
+Language_nn;Норвежки (нюноршк)
+Language_no;Норвежки
+Language_nr;Южен ндебеле
+Language_nv;Навахо
+Language_ny;Нянджа
+Language_oc;Окситански
+Language_oj;Оджибва
+Language_om;Оромо
+Language_or;Ория
+Language_os;Осетински
+Language_pa;Пенджабски
+Language_pi;Пали
+Language_pl;Полски
+Language_ps;Пущу
+Language_pt;Португалски
+Language_pt-br;Португалски (Бразилия)
+Language_qu;Кечуа
+Language_rm;Реторомански
+Language_rn;Рунди
+Language_ro;Румънски
+Language_ru;Руски
+Language_rw;Киняруанда
+Language_sa;Санскрит
+Language_sc;Сардински
+Language_sd;Синдхи
+Language_se;Северносаамски
+Language_sg;Санго
+Language_si;Синхалски
+Language_sk;Словашки
+Language_sl;Словенски
+Language_sm;Самоански
 Language_smi;Саамски
-Language_sn;Език_сн
-Language_so;Език_со
-Language_sq;Език_ся
-Language_sr;Език_ср
-Language_ss;Език_сс
-Language_st;Език_ст
-Language_su;Език_су
+Language_sn;Шона
+Language_so;Сомалийски
+Language_sq;Албански
+Language_sr;Сръбски
+Language_ss;Свати
+Language_st;Сесото
+Language_su;Сундански
 Language_sv;Шведски
 Language_sw;Суахили
 Language_ta;Тамилски
@@ -1076,13 +1076,13 @@ Language_zu;Зулуски
 Language_zxx;Без езиково съдържание или неприложимо
 LanguageChanges;Промените влизат в сила след рестартиране на приложението
 Languages;Езици
-LawRating;НисъкРейтинг
-LCCN;ЛССН
+LawRating;Законов рейтинг
+LCCN;LCCN
 LegacyStreamDisplay;Показвай информация за обратна съвместимост за HD/HE аудио и 3D/HDR видео потоци
 LfeAttenuationKnown;Известно затихване на LFE
 LfeMixGain;Усилване на LFE при смесване
 lfeon;LFE включен
-Library;Библиотека
+Library;Библиотека за мултиплексиране
 Lifetime_Subscribe_Button;Доживотен абонамент за %PRICE%
 Lightness;Осветеност
 Lines_Count;Брой редове
@@ -1124,16 +1124,16 @@ Loudness_RoomType;Тип на продукционното помещение
 Loudness_RoomType_Album;Тип на продукционното помещение (албум)
 LtRtCenterMixGain;Усилване на центъра при LtRt смесване
 LtRtSurroundMixGain;Усилване на съраунда при LtRt смесване
-Lyricist;Поет
+Lyricist;Автор на текста
 Lyrics;Текстове
 MacCreatedBy;Графичен интерфейс от Max Pozdeev
-Mastered_Date;Дата изработка
-MasteredBy;ИзработкаОт
+Mastered_Date;Дата на мастериране
+MasteredBy;Мастерирано от
 MasteringDisplay_ColorPrimaries;Основни цветове на мастеринг дисплея
 MasteringDisplay_Luminance;Яркост на мастеринг дисплея
 Matrix_Channel(s);Матрично кодиране, канал(и)
 Matrix_ChannelPositions;Матрично кодиране, позиции на каналите
-matrix_coefficients;мартица_коефициент
+matrix_coefficients;Матрични коефициенти
 matrix_coefficients_Source;Матрични коефициенти (източник)
 Matrix_Format;Матрично кодиране, формат
 MaxCLL;Максимално ниво на яркост на съдържанието
@@ -1143,41 +1143,41 @@ MaximumMomentaryLoudness;Максимална моментна гръмкост
 MaxTruePeak;Макс. истински пик
 MD5;
 MD5_Unencoded;MD5 на некодираното съдържание
-MediaInfo_About;Медиа Инфо_За
+MediaInfo_About;MediaInfo предоставя лесен достъп до техническата информация и етикетите на видео и аудио файлове.\r\nС изключение на графичния интерфейс от Mac App Store, това е софтуер с отворен код, което означава, че е безплатен за крайния потребител, а разработчиците имат свободата да изучават, подобряват и разпространяват програмата (лиценз BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION%, използва MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Уебсайт на MediaInfo
 Menu stream(s);Меню поток(ци)
 Menu;Меню
-Menu_Codec_List;Меню_Кодек_Списък
-Menu_Hint;Меню_Подсказване
-Menu_No;Меню_Но
-MenuCount;МенюБрой
-MenuID;МенюИД
+Menu_Codec_List;Кодеци на менюто
+Menu_Hint;Още възможности
+Menu_No;Няма меню
+MenuCount;Брой потоци с меню
+MenuID;ИД на менюто
 Metadata_Format;Формат на метаданните
 Metadata_Format_Type;Тип на кадъра с метаданни
 Metadata_MuxingMode;Режим на мултиплексиране на метаданните
 Minimize;Минимизирай
 MixType;Тип смесване
-mn;мн
+mn; мин
 Mood;Настроение
 More;Повече
-Movie;Филм
-ms;мс
-MSDI;МСДИ
+Movie;Име на филма
+ms; мс
+MSDI;MSDI
 MultipleStream;Множество потоци
 MultiView_Count;Брой изгледи
-MusicBy;МузикаОт
-MuxingMode;МюксингРежим
-MuxingMode_MoreInfo;МюксингРежим_ПовечеИнфо
-MuxingMode_PackedBitstream;МюксингРежим_ПакетБитПоток
+MusicBy;Музика от
+MuxingMode;Режим на мултиплексиране
+MuxingMode_MoreInfo;Режим на мултиплексиране, още информация
+MuxingMode_PackedBitstream;Пакетиран битов поток
 Name;Име
 Nationality;Националност
-NetworkName;МрежаИме
+NetworkName;Име на мрежата
 New;Нов
-Newest version;Най-новата версия
-NewVersion_Menu;НоваВерсия_Меню
-NewVersion_Question_Content;НоваВерсия_Въпрос_Съдържание
-NewVersion_Question_Title;НоваВерсия_Въпрос_Име
+Newest version;Проверявай за нови версии (изисква интернет връзка)
+NewVersion_Menu;Налична е нова версия
+NewVersion_Question_Content;Налична е нова версия (v%Version%), искате ли да я изтеглите?
+NewVersion_Question_Title;Излезе нова версия!
 No;Не
 Not yet;Още не
 NumberOfChannelFormats;Брой формати на канали
@@ -1192,11 +1192,11 @@ NumberOfStreamFormats;Брой формати на потоци
 NumberOfSubstreams;Брой подпотоци
 NumberOfTrackFormats;Брой формати на писти
 NumberOfTrackUIDs;Брой UID на писти
-NumColors;НомерЦветове
+NumColors;Брой цветове
 Object;Обект
 ObjectCount;Брой обекти
-OK;Да
-One output file per input file;Един изходящ при един входящ файл
+OK;OK
+One output file per input file;Един изходен файл за всеки входен файл
 OnlyDiffer;Само полетата с разлики
 OnlyIdentical;Само еднаквите полета
 Open;Отвори
@@ -1206,31 +1206,31 @@ OpenCaptionsType;Тип на отворените субтитри
 OpenFile;Отваряне на файл(ове) %INDEX% от %COUNT% ...
 OpenFileError;Не може да се отвори %FILE%
 OpenRecent;Отвори последни
-Options;Опций
-Options_Hint;Опций_Подсказване
+Options;Опции
+Options_Hint;Настройки
 Original;Оригинал
-OriginalNetworkName;ОригиналноМрежаИме
-OriginalSourceForm;ОригиналенИзточникФормуляр
-OriginalSourceMedium;ОригиналенИзточникНосител
+OriginalNetworkName;Оригинално име на мрежата
+OriginalSourceForm;Оригинална форма на източника
+OriginalSourceMedium;Оригинален носител на източника
 OriginalSourceMedium_ID;ИД в оригиналния носител
 Originator;Създател
 Other;Други
 OtherIdentifier;Друг идентификатор
 OtherIdentifierType;Тип на другия идентификатор
 OtherViews;Други изгледи
-Output format;Изходящ Формат
-Output;Изходящ
-OverallBitRate;ОбщаБитСкорост
-OverallBitRate_Maximum;ОбщаБитСкорост_Максимум
-OverallBitRate_Minimum;ОбщаБитСкорост_Минимум
-OverallBitRate_Mode;ОбщаБитСкорост_Режим
-OverallBitRate_Nominal;ОбщаБитСкорост_Номинал
+Output format;Изходен формат
+Output;Изход
+OverallBitRate;Общ битрейт
+OverallBitRate_Maximum;Максимален общ битрейт
+OverallBitRate_Minimum;Минимален общ битрейт
+OverallBitRate_Mode;Режим на общия битрейт
+OverallBitRate_Nominal;Номинален общ битрейт
 OverallBitRate_Precision_Max;Максимална точност на общия битрейт
 OverallBitRate_Precision_Min;Минимална точност на общия битрейт
 PackageName;Име на пакета
 PackFormat;Формат на пакета
 Part;Част
-Part_Count;Част_Брой
+Part_Count;Общ брой
 PartialParsing;Частичен анализ
 PartNumber;Номер на частта
 PartTotal;Общо части
@@ -1240,21 +1240,21 @@ Phase90FilterInfo;Информация за 90° фазов филтър
 Phase90FilterInfo2ch;Информация за 90° фазов филтър, 2 канала
 Phone;Телефон
 PictureRatio;Съотношение на картината
-PixelAspectRatio;ПикселСъотношение
+PixelAspectRatio;Съотношение на пиксела
 PixelAspectRatio_CleanAperture;Съотношение на пиксела при чиста апертура
-PixelAspectRatio_Original;ПикселСъотношение_Оргинал
-PlayCounter;ИзпълнителенБрояч
-Played_Count;Изпълнени_Брой
-Played_First_Date;Изпълнени_Първа_Дата
-Played_Last_Date;Изпълнени_Последна_Дата
-PlayTime;ВремеИзпълнение
+PixelAspectRatio_Original;Оригинално съотношение на пиксела
+PlayCounter;Брояч на възпроизвежданията
+Played_Count;Брой възпроизвеждания
+Played_First_Date;Първо възпроизвеждане
+Played_Last_Date;Последно възпроизвеждане
+PlayTime;Времетраене
 PodcastCategory;Категория на подкаста
 PortableHeadphones;Преносими слушалки
 PortableSpeakers;Преносими високоговорители
 Position;Позиция
 Position_Cartesian;Позиция (декартова)
 Position_Polar;Позиция (полярна)
-Position_Total;Позиция_Обща
+Position_Total;Общо
 Preferences;Настройки
 PreferredDownmix;Предпочитан даунмикс
 Premium;Премиум
@@ -1270,9 +1270,9 @@ PreviousDownmixType5ch;Предишен тип даунмикс, 5 канала
 PreviousMixType2ch;Предишен тип смесване, 2 канала
 PrimaryAudioLanguage;Основен аудио език
 Producer;Продуцент
-ProductionDesigner;ДизайнерПродукция
+ProductionDesigner;Художник-постановчик
 ProductionNumber;Продукционен номер
-ProductionStudio;ПродукционноСтудио
+ProductionStudio;Продуцентско студио
 ProductPlacement;Продуктово позициониране
 Program name;Име на програмата
 Programme;Програма
@@ -1280,21 +1280,21 @@ ProgrammeHasText;Програмата съдържа текст
 ProgrammeTextLanguage;Език на текста в програмата
 ProgrammeTitle;Заглавие на програмата
 Publisher;Издател
-Purchased_Date;ДатаПоръчан
+Purchased_Date;Дата на закупуване
 PurchaseInformation;Информация за покупката в приложението
-Quote character;Цитат характер
-RadioStation;РадиоСтанция
+Quote character;Знак за кавички
+RadioStation;Радиостанция
 Rating;Рейтинг
 RealtimeLoudnessCorrected;Гръмкост, коригирана в реално време
-Recorded_Date;Запис_Дата
-Recorded_Location;Запис_Локация
+Recorded_Date;Дата на записа
+Recorded_Location;Място на записа
 Reel;Ролка
-Released_Date;Издаден_Дата
-RemixedBy;РемиксОт
+Released_Date;Дата на издаване
+RemixedBy;Ремикс от
 RenderMode;Режим на рендиране
 Renew;Поднови
-ReplayGain_Gain;УсилващоПовторение_Усилване
-ReplayGain_Peak;УсилващоПовторение_Усилване_Връх
+ReplayGain_Gain;Replay gain
+ReplayGain_Peak;Пик на replay gain
 Report;Отчет
 ReportBy;Отчет от
 ReportFontSize;Размер на шрифта за отчетите:
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Много малък
 Resolution;Резолюция
 RestoreLifetimeSubscription;Възстанови доживотния абонамент
 Retry;Опитай отново
-s;с
+s; с
 Sampled_Height;Семплирана височина
 Sampled_Width;Семплирана ширина
 SamplePeakLevel;Пиково ниво на семплите
@@ -1316,17 +1316,17 @@ SamplePeakLevel_Album;Пиково ниво на семплите (албум)
 SamplesPerFrame;Семпли на кадър
 SamplingCount;Брой семпли
 SamplingCount_Source;Брой семпли в източника
-SamplingRate;ВъзпроизвежданеСкорост
+SamplingRate;Честота на семплиране
 Save;Запази
-ScanOrder;СканиранеРед
+ScanOrder;Ред на сканиране
 ScanOrder_Original;Оригинален ред на сканиране
 ScanOrder_Stored;Съхранен ред на сканиране
 ScanOrder_StoredDisplayedInverted;Ред на сканиране, обърнат ред на съхранение/показване
 ScanOrder_StoreMethod;Ред на сканиране, метод на съхранение
-ScanType;СканиранеТип
+ScanType;Тип на сканиране
 ScanType_Original;Оригинален тип на сканиране
 ScanType_StoreMethod;Тип на сканиране, метод на съхранение
-ScreenplayBy;СценарийОт
+ScreenplayBy;Сценарий от
 ScreenToCenter;Екранни към центъра
 ScreenToFront;Екранни към предните
 Season;Сезон
@@ -1334,39 +1334,39 @@ SecondaryAudioLanguage;Втори аудио език
 see below;виж долу
 Select your directory;Избери папка
 SelectAll;Избери всичко
-Send HeaderFile;Изпрати Хедер Файл
-Separator_Columns;Разделител_Колони
-Separator_Lines;Разделител_Линий
+Send HeaderFile;Моля, изпратете ми хедър файла тук: http://sourceforge.net/projects/mediainfo/ (раздел Bug)
+Separator_Columns;разделител на колони
+Separator_Lines;разделител на редове
 SeriesTitle;Заглавие на поредицата
-ServiceChannel;СървисКанал
+ServiceChannel;Номер на канала на услугата
 ServiceKind;Вид услуга
-ServiceName;СървисИме
-ServiceProvider;СървисДоставчик
+ServiceName;Име на услугата
+ServiceProvider;Доставчик на услугата
 Services;Услуги
-ServiceType;СървисТип
-Set;Нагласи
-Set_Count;Нагласа_Брой
+ServiceType;Тип на услугата
+Set;Комплект
+Set_Count;Брой в комплекта
 Setup;Настрой
 Sharpness;Яснота
 Sheet (Complete);Формуляр (Цялостен)
 Sheet;Формуляр
-Shell extension, folder;Шел екстенция, папка
+Shell extension, folder;И за папки
 Shell extension, separate instance;Отваряй всеки елемент в отделен екземпляр
-Shell extension;Шел екстенция
-Shell InfoTip;Шел ИнфоИнфо
+Shell extension;Разширение за Explorer (в Windows Explorer щракнете с десния бутон върху файл и ще има опция MediaInfo)
+Shell InfoTip;Подсказка в Explorer (в Windows Explorer задръжте мишката върху файла и ще се покаже информация)
 ShimName;Име на shim
 ShimVersion;Версия на shim
-Show menu;Показ меню
-Show toolbar;Показ инструментибар
+Show menu;Показвай менюто
+Show toolbar;Показвай лентата с инструменти
 Show;Покажи:
 ShowAll;Покажи всички
 ShowMore;Показвай повече в резултата, включително различни формати на време или продължителност
 SignalGroup;Група сигнали
 SigningPresent;Наличен жестов превод
 SignLanguage;Жестов език
-Sort;Сортиране
+Sort;Сортирано по
 SoundCategory;Категория на звука
-SoundEngineer;ЗвукоИнжинер
+SoundEngineer;Звукоинженер
 Source;Източник
 Source_Duration;Продължителност на източника
 Source_FrameCount;Брой кадри в източника
@@ -1381,20 +1381,20 @@ StoreMethod_SeparatedFields;Разделени полета
 StoreMethod_SeparatedFields_1;Разделени полета (1 поле на блок)
 StoreMethod_SeparatedFields_2;Разделени полета (2 полета на блок)
 Stream;Поток
-Stream_MoreInfo;Поток_ПовечеИнфо
-StreamCount;Поток_Брой
+Stream_MoreInfo;Още информация за потока
+StreamCount;Брой потоци от този вид
 StreamFormat;Формат на потока
-StreamID;ПотокИД
+StreamID;ИД на потока
 streamIdentifier;Идентификатор на потока
-StreamKind;ПотокВид
-StreamKindID;ПотокВидИД
-StreamKindPos;ПотокВидПоз
+StreamKind;Вид на потока
+StreamKindID;Идентификатор на потока
+StreamKindPos;Идентификатор на потока
 StreamOrder;Ред на потока
 Streams;Потоци
-StreamSize;ПотокРазмер
+StreamSize;Размер на потока
 StreamSize_Demuxed;Размер на потока след демултиплексиране
 StreamSize_Encoded;Размер на кодирания поток
-StreamSize_Proportion;ПотокРазмер_Пропорций
+StreamSize_Proportion;Дял на този поток
 Subject;Относно
 Subscribe;Абонирай се
 Subscribe_Button;Абонирай се (%PRICE% за една година)
@@ -1412,7 +1412,7 @@ Subscription_Expired;Абонаментът е изтекъл на %DATE%
 Subscription_Lifetime;Открит е доживотен абонамент
 Subscription_Thanks;Открит е абонамент. Благодарим за подкрепата!
 Substream;Подпоток
-SubTrack;СубТрак
+SubTrack;Подписта
 SubtstreamIdChannel;Начален ИД на подпотока и индекс на канала
 Summary;Обобщение
 Supported formats;Поддържани формати
@@ -1423,31 +1423,31 @@ surmixlev;Ниво на смесване на съраунда (surmixlev)
 SurroundAttenuationKnown;Известно затихване на съраунда
 SwitchGroup;Група за превключване
 Synopsis;Резюме
-SystemId;СистемИД
-Tagged_Application;Етикет_Апликация
-Tagged_Date;Етикет_Дата
+SystemId;ИД
+Tagged_Application;Приложение за етикетиране
+Tagged_Date;Дата на етикетиране
 TargetDeviceConfig;Конфигурация на целевото устройство
 Technician;Техник
-TermsOfUse;УсловияНаПолзване
+TermsOfUse;Условия за ползване
 TertiaryAudioLanguage;Трети аудио език
 TestContinuousFileNames;Откривай последователни имена на файлове
 Text - Custom;Текст - Потребителски
 Text (HTML);Текст (HTML)
-Text stream(s);Текст поток(ци)
-Text streams;Текст потоци
+Text stream(s);Текстов(и) поток(ци)
+Text streams;Текстови потоци
 Text;Текст
-Text_Codec_List;Текст_Кодек_Списък
+Text_Codec_List;Текстови кодеци
 Text_Format_List;Текстови формати
 Text_Format_WithHint_List;Текстови формати (с пояснения)
 Text_Language_List;Езици на текста
-Text_No;Текст_Но
-Text1;Текст1
-Text2;Текст2
-Text3;Текст3
-TextCount;ТекстБрой
+Text_No;Няма текст
+Text1;Първи текстов поток
+Text2;Втори текстов поток
+Text3;Трети текстов поток
+TextCount;Брой текстови потоци
 TextlessElementsExist;Налични елементи без текст
-ThanksTo;БлагодарениеНа
-Thousands separator;Хиляден разделител
+ThanksTo;Благодарности на
+Thousands separator;Разделител за хилядите
 TimeCode;Таймкод
 TimeCode_FirstFrame;Таймкод на първия кадър
 TimeCode_LastFrame;Таймкод на последния кадър
@@ -1457,9 +1457,9 @@ TimeCode_Settings;Настройки на таймкода
 TimeCode_Source;Източник на таймкода
 TimeCode_Stripped;Таймкод, непрекъснат
 TimeStamp;Времеви печат
-TimeZone;ВремеваЗона
+TimeZone;Часова зона
 Title;Име
-Title_More;Име_Повече
+Title_More;Име, още информация
 Top4ToTop2;Четири горни към два горни
 TopBackToFront;Горни задни към предните
 TopBackToSide;Горни задни към страничните
@@ -1473,12 +1473,12 @@ TraceLevel0;Ниво на трасиране - 0
 TraceLevel5;Ниво на трасиране - 5
 TraceLevel9;Ниво на трасиране - 9
 TraceLevel10;Ниво на трасиране - 10
-Track;Номер
-Track_Count;Номер_Брой
+Track;Име на пистата
+Track_Count;Брой писти
 TrackFormat;Формат на пистата
 TrackIndex;Индекс на пистата
 TrackUID;UID на пистата
-transfer_characteristics;трансфер_характеристики
+transfer_characteristics;Предавателни характеристики
 transfer_characteristics_Source;Предавателни характеристики (източник)
 Translate_Reports;Превеждай отчетите
 Translator;Преводач
@@ -1526,47 +1526,47 @@ UniqueID;Уникален ИД
 UniversalAdID;Universal Ad-ID
 UniversalAdID_Registry;Регистър на Universal Ad-ID
 UniversalAdID_Value;Стойност на Universal Ad-ID
-Unknown;Незнаен
-Url;ЮРЛ
+Unknown;Неизвестен
+Url;URL
 Value;Стойност
 Video stream(s);Видео поток(ци)
 Video;Видео
-Video_Codec_List;Видео_Кодек_Списък
-Video_Delay;Видео_Забавяне
+Video_Codec_List;Видео кодеци
+Video_Delay;Забавяне спрямо видеото
 Video_Format_List;Видео формати
 Video_Format_WithHint_List;Видео формати (с пояснения)
 Video_Language_List;Езици на видеото
-Video_No;Видео_Но
-Video0_Delay;Видео0_Забавяне
-Video1;Видео1
+Video_No;Няма видео
+Video0_Delay;Забавяне на видео 0
+Video1;Първи видео поток
 Video2;Втори видео поток
 Video3;Трети видео поток
 VideoComments;Коментари за видеото
-VideoCount;ВидеоБрой
+VideoCount;Брой видео потоци
 View;Преглед
-View_Hint;Преглед_Подсказване
+View_Hint;Промяна на начина на показване на информацията
 Views;Изгледи
 Warning : more streams in the files;Предупреждение : повече потоци във файловете
 Web;Уеб
 WebSite;Уебсайт
-WebSite_Audio;Уебсайт_Аудио
-WebSite_Audio_More;Уебсайт_Аудио_Повече
-WebSite_General;Уебсайт_Генерално
-WebSite_General_More;Уебсайт_Генерално_Повече
-WebSite_Text;Уебсайт_Текст
-WebSite_Text_More;Уебсайт_Текст_Повече
-WebSite_Url;Уебсайт_ЮРЛ
-WebSite_Video;Уебсайт_Видео
-WebSite_Video_More;Уебсайт_Видео_Повече
+WebSite_Audio;Към уебсайта на този аудио кодек
+WebSite_Audio_More;Към уебсайта (%Url%), за да намерите този аудио кодек
+WebSite_General;Към уебсайта на плейър за този файл
+WebSite_General_More;Към уебсайта на плейър за този файл
+WebSite_Text;Към уебсайта на този текстов кодек
+WebSite_Text_More;Към уебсайта (%Url%), за да намерите този текстов кодек
+WebSite_Url;http://MediaArea.net/MediaInfo
+WebSite_Video;Към уебсайта на този видео кодек
+WebSite_Video_More;Към уебсайта (%Url%), за да намерите този видео кодек
 Width;Ширина
 Width_CleanAperture;Ширина при чиста апертура
-Width_Original;Ширина_Оригинал
+Width_Original;Оригинална ширина
 Window;Прозорец
-WriteMe;ПишетеМи
-WriteToTranslator;ПишетеНаПреводача
-Written_Date;Написано_Дата
-Written_Location;Написано_Локация
-WrittenBy;НаписаноОт
+WriteMe;Пиши на автора
+WriteToTranslator;Пиши на преводача
+Written_Date;Дата на написване
+Written_Location;Място на написване
+WrittenBy;Написано от
 Yes;Да
 Your system;Вашата система
 Your translation;Вашият превод

@@ -44,7 +44,7 @@
  character1; znak
  character2; znaky
  character3; znakov
- character4;
+ character4; znaku
  day1; deň
  day2; dni
  day3; dní
@@ -57,10 +57,10 @@
  file2; súbory
  file3; súborov
  file4; súboru
- fps1; snímok/sek.
- fps2; snímok/sek.
+ fps1; snímka/sek.
+ fps2; snímky/sek.
  fps3; snímok/sek.
- fps4;
+ fps4; snímky/sek.
  frame1; snímka
  frame2; snímky
  frame3; snímok
@@ -98,7 +98,7 @@
  KBps; kB/s
  Kbps; kb/s
  KHz; kHz
- KiB; kiB
+ KiB; KiB
  KibiBit1; kibibit
  KibiBit2; kibibity
  KibiBit3; kibibitov
@@ -107,7 +107,7 @@
  KibiByte2; kibibajty
  KibiByte3; kibibajtov
  KibiByte4; kibibajtu
- KiBps; kiB/s
+ KiBps; KiB/s
  KiloBit1; kilobit
  KiloBit2; kilobity
  KiloBit3; kilobitov
@@ -118,7 +118,7 @@
  KiloByte4; kilobajtu
  MB; MB
  Mb; Mb
- MBps; MebiBytov
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; mebibit
  MebiBit2; mebibity
@@ -155,7 +155,7 @@
  object1; objekt
  object2; objekty
  object3; objektov
- object4;
+ object4; objektu
  pixel1; pixel
  pixel2; pixely
  pixel3; pixelov
@@ -167,7 +167,7 @@
  slice per frame1; rez na snímku
  slice per frame2; rezy na snímku
  slice per frame3; rezov na snímku
- slice per frame4;
+ slice per frame4; rezu na snímku
  text stream1; textový stream
  text stream2; textové streamy
  text stream3; textových streamov
@@ -175,7 +175,7 @@
  video frames1; snímka videa
  video frames2; snímky videa
  video frames3; snímok videa
- video frames4;
+ video frames4; snímky videa
  video stream1; video stream
  video stream2; video streamy
  video stream3; video streamov
@@ -184,7 +184,7 @@
  warppoint1; warppoint
  warppoint2; warppointy
  warppoint3; warppointov
- warppoint4;
+ warppoint4; warppointu
  week1; týždeň
  week2; týždne
  week3; týždňov
@@ -398,7 +398,7 @@ ContactTelephoneNumber;Kontaktné telefónne číslo
 Container and general information;Hlavné informácie
 Content;Obsah
 ContentType;Typ obsahu
-CoProducer;sPoluproducent
+CoProducer;Koproducent
 Copy;Kopírovať
 Copyright;Autorské práva
 CopyrightYear;Rok autorských práv
@@ -418,7 +418,7 @@ CustomDownmixTargets;Vlastné ciele downmixu
 Customize;Prispôsobiť
 DarkMode;Tmavý režim
 Date;Dátum
-Debug;Pokročilé
+Debug;Ladenie
 Decimal point;Desatinný oddeľovač
 Default translation;Predvolený preklad
 Default;Predvolený
@@ -457,7 +457,7 @@ Distributor;Distribútor
 Documents;Dokumenty
 Dolby_Atmos_Metadata;Metadáta Dolby Atmos
 DolbyAtmos;
-Donate;Zaslat finančný dar
+Donate;Zaslať finančný dar
 DotsPerInch;Bodov na palec
 DownloadFile;Sťahuje sa súbor %INDEX% z %COUNT% ...
 DownloadFileError;Nedá sa stiahnuť %FILE%
@@ -489,7 +489,7 @@ Encoded_Application_Name;Názov použitého softvéru
 Encoded_Application_Version;Verzia použitého softvéru
 Encoded_Date;Dátum zakódovania
 Encoded_Hardware;Použitý hardvér
-Encoded_Library;Zakódoval
+Encoded_Library;Kódovacia knižnica
 Encoded_Library_Name;Názov kódovacej knižnice
 Encoded_Library_Settings;Nastavenie kodéru
 Encoded_Library_Version;Verzia kódovacej knižnice
@@ -541,8 +541,8 @@ FirstFrameOfAction;Prvá snímka deja
 FlatPanelTv;Plochý televízor
 FlowID;ID toku
 Folder (R);Adresár (R)
-Folder (R)_Hint;Select a folder to study (with all folders recursively)
-Folder (Recursively);Adresár (Recursively)
+Folder (R)_Hint;Vyberte adresár na preskúmanie (vrátane všetkých podadresárov)
+Folder (Recursively);Adresár (rekurzívne)
 Folder;Adresár
 Folder_Hint;Otvoriť všetko v adresári
 FolderName;Názov adresára
@@ -608,7 +608,7 @@ FullParsingTips;Úplnejší výstup (pomalšie)
 Gallery;Galéria
 General;Hlavné parametre
 GeneralCompliance;Všeobecná zhoda
-Genre;žáner
+Genre;Žáner
 Genre_000;Blues
 Genre_001;Classic Rock
 Genre_002;Country
@@ -676,7 +676,7 @@ Genre_063;Jungle
 Genre_064;Indiánska hudba
 Genre_065;Kabaret
 Genre_066;New Wave
-Genre_067;Psychadelic
+Genre_067;Psychedelic
 Genre_068;Rave
 Genre_069;Showtunes
 Genre_070;Trailer
@@ -694,7 +694,7 @@ Genre_081;Folk-Rock
 Genre_082;Ľudová hudba
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latinskoamerická hudba
 Genre_087;Revival
 Genre_088;Keltská hudba
@@ -732,7 +732,7 @@ Genre_119;Freestyle
 Genre_120;Dueto
 Genre_121;Punk Rock
 Genre_122;Bicie sólo
-Genre_123;A capella
+Genre_123;A cappella
 Genre_124;Euro-House
 Genre_125;Dance Hall
 Genre_126;Goa
@@ -753,7 +753,7 @@ Genre_140;Súčasná kresťanská hudba
 Genre_141;Kresťanský rock
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
+Genre_144;Thrash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
@@ -850,7 +850,7 @@ Interlaced_TFF;Horný riadok ako prvý
 Interlacement;Prekladanie riadkov obrazu
 Interleave_Duration;Prelínanie, trvanie
 Interleave_Preload;Prelínanie, trvanie prednačítania
-Interleave_VideoFrames;Prelínanie, trvanie
+Interleave_VideoFrames;Prelínanie, trvanie (snímky videa)
 Interleaved;Prelínané
 InternetMediaType;Typ internetového média
 IRCA;IRCA
@@ -884,7 +884,7 @@ Language_bm;Bambarsky
 Language_bn;Bengálsky
 Language_bo;Tibetsky
 Language_br;Bretónsky
-Language_bs;Bosansky
+Language_bs;Bosniansky
 Language_ca;Katalánsky
 Language_ce;Čečensky
 Language_ch;Čamorsky
@@ -892,7 +892,7 @@ Language_cmn;Mandarínsky
 Language_co;Korzicky
 Language_cr;Krí
 Language_cs;Česky
-Language_cu;Slave
+Language_cu;Cirkevnoslovansky
 Language_cv;Čuvašsky
 Language_cy;Walesky
 Language_da;Dánsky
@@ -908,7 +908,7 @@ Language_eo;Esperanto
 Language_es;Španielsky
 Language_es-419;Španielsky (Latinská Amerika)
 Language_et;Estónsky
-Language_eu;Baskidsky
+Language_eu;Baskicky
 Language_fa;Perzsky
 Language_ff;Fulbsky
 Language_fi;Fínsky
@@ -933,7 +933,7 @@ Language_hu;Maďarsky
 Language_hy;Arménsky
 Language_hy-az;Arménsky (Azerbajdžan)
 Language_hz;Herero
-Language_ia;Auxiliary Language Association
+Language_ia;Interlingua
 Language_id;Indonézsky
 Language_ie;Interlingue
 Language_ig;Igbosky
@@ -960,7 +960,7 @@ Language_ks;Kašmírsky
 Language_ku;Kurdsky
 Language_kv;Komijsky
 Language_kw;Kornsky
-Language_ky;Kirgyzsky
+Language_ky;Kirgizsky
 Language_la;Latinsky
 Language_lb;Luxembursky
 Language_lg;Gandsky
@@ -969,7 +969,7 @@ Language_ln;Lingalsky
 Language_lo;Laosky
 Language_lt;Litovsky
 Language_lu;Lubsky (Katanga)
-Language_lv;Lytovsky
+Language_lv;Lotyšsky
 Language_mg;Malgašsky
 Language_mh;Marshallsky
 Language_mi;Maorijsky
@@ -1143,7 +1143,7 @@ MaximumMomentaryLoudness;Maximálna okamžitá hlasitosť
 MaxTruePeak;Max. skutočná špička
 MD5;
 MD5_Unencoded;MD5 nezakódovaného obsahu
-MediaInfo_About;Supply very detailled information\r\nabout a multimedia file:\r\nMatroska, OGG (including OGM)\r\nMPEG1 (including VCD)\r\nMPEG2 (including DVD and SVCD)\r\nMPEG4 (including Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (including WMV, WMA)\r\nMicrosoft RIFF (including AVI, WAV)\r\nSound-only formats (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo poskytuje jednoduchý prístup k technickým informáciám a tagom video a audio súborov.\r\nOkrem grafického rozhrania pre Mac App Store ide o softvér s otvoreným zdrojovým kódom, čo znamená, že je pre koncového používateľa bezplatný a vývojári ho môžu slobodne študovať, vylepšovať a ďalej šíriť (licencia BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% používa MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Webová stránka MediaInfo
 Menu stream(s);Menu streamy
@@ -1242,7 +1242,7 @@ Phone;Telefón
 PictureRatio;Pomer strán obrazu
 PixelAspectRatio;Pomer bodov
 PixelAspectRatio_CleanAperture;Pomer bodov čistej apertúry
-PixelAspectRatio_Original;Pomer bodov
+PixelAspectRatio_Original;Pôvodný pomer bodov
 PlayCounter;Počítadlo prehratí
 Played_Count;Počet prehratí
 Played_First_Date;Dátum prvého prehratia
@@ -1348,12 +1348,12 @@ Set;Nastaviť
 Set_Count;Počet sád
 Setup;Hlavné
 Sharpness;Ostrosť
-Sheet (Complete);List (kompletný) 
+Sheet (Complete);List (kompletný)
 Sheet;List
 Shell extension, folder;Aj pre adresáre
 Shell extension, separate instance;Otvoriť každú položku v samostatnej inštancii
-Shell extension;Integrovať do kontextového menu Prieskumníka (pravé tlačíidlo myši)
-Shell InfoTip;Integrovať do kontextového menu (pri nadídení myši na súbor)
+Shell extension;Integrovať do kontextového menu Prieskumníka (pravé tlačidlo myši)
+Shell InfoTip;Integrovať do kontextového menu (pri prejdení myšou ponad súbor)
 ShimName;Názov shimu
 ShimVersion;Verzia shimu
 Show menu;Zobraziť menu
@@ -1532,7 +1532,7 @@ Value;Hodnota
 Video stream(s);Video stream(y)
 Video;Video
 Video_Codec_List;Video kodeky
-Video_Delay;Video delay
+Video_Delay;Oneskorenie voči videu
 Video_Format_List;Video formáty
 Video_Format_WithHint_List;Video formáty (s nápovedou)
 Video_Language_List;Jazyky videa

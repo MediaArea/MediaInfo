@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiByte
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBit
@@ -204,7 +204,7 @@
 7.1.2ch;
 7.1ch;
 About;Om
-About_Hint;Kontakt - och versionsinformation
+About_Hint;Kontakt- och versionsinformation
 AC3_Metadata;AC-3-metadata
 Accompaniment;Ackompanjemang
 acmod;AC-3-läge (acmod)
@@ -251,7 +251,7 @@ Attachments;Bilagor
 Audio stream(s);Ljudströmmar
 Audio;Ljud
 Audio_Channels_Total;Totalt antal ljudkanaler
-Audio_Codec_List;Ljudavkodare
+Audio_Codec_List;Ljudkodekar
 Audio_Format_List;Ljudformat
 Audio_Format_WithHint_List;Ljudformat (med förklaring)
 Audio_Language_List;Ljudspråk
@@ -262,7 +262,7 @@ Audio3;Tredje ljudströmmen
 AudioComments;Ljudkommentarer
 AudioCount;Antal ljudströmmar
 AudioDescription;Ljudbeskrivning
-AudioDescriptionPresent;Aktuell ljudbeskrivning
+AudioDescriptionPresent;Ljudbeskrivning finns
 AudioDescriptionType;Ljudbeskrivningstyp
 AudioLoudnessStandard;Ljudstyrkestandard
 AudioRenderingIndication;Indikering av ljudrendering
@@ -280,7 +280,7 @@ BedChannelCount;Antal bed-kanaler
 BinauralRenderMode;Binauralt renderingsläge
 BitDepth;Bitdjup
 BitDepth_Detected;Detekterat bitdjup
-BitDepth_Stored;Lagrat 
+BitDepth_Stored;Lagrat bitdjup
 BitRate;Dataflöde
 BitRate_Encoded;Kodat dataflöde
 BitRate_Maximum;Max. dataflöde
@@ -359,7 +359,7 @@ Codec_Url;Webblänk till kodek
 CodecConfigurationBox;Kodekkonfigurationsbox
 CodecID;Kodek-ID
 CodecID_Description;Kodekbeskrivning
-CoDirector;Medregisör
+CoDirector;Medregissör
 Collection;Samling
 Colorimetry;Kolorimetri
 ColorSpace;Färgrymd
@@ -377,7 +377,7 @@ Comment;Kommentar
 CommissionedBy;På uppdrag av
 Compare;Jämför
 CompareView;Jämförelsevy (Premium-funktion)
-Compilation;Kompilering
+Compilation;Samlingsalbum
 ComplementaryObject;Kompletterande objekt
 CompleteName;Fullständigt namn
 CompletionDate;Färdigställd
@@ -428,8 +428,8 @@ DefaultView;Standardvy:
 Delay;Fördröjning
 Delay_Source;Fördröjning, orig.
 Delay_Source_Container;Behållare
-Delay_Source_Stream;Raw ström
-Delete;Tabort
+Delay_Source_Stream;Rå ström
+Delete;Ta bort
 Description;Beskrivning
 Details;
 dialnorm;Dialognormalisering
@@ -458,7 +458,7 @@ Documents;Dokument
 Dolby_Atmos_Metadata;Dolby Atmos-metadata
 DolbyAtmos;
 Donate;Donera
-DotsPerInch;Punkter per inch
+DotsPerInch;Punkter per tum
 DownloadFile;Laddar ner fil(er) %INDEX% av %COUNT% ...
 DownloadFileError;Kan inte ladda ner %FILE%
 Downmix;Nedmixning
@@ -676,7 +676,7 @@ Genre_063;Jungle
 Genre_064;Native American
 Genre_065;Kabaré
 Genre_066;New Wave
-Genre_067;Psychadelic
+Genre_067;Psychedelic
 Genre_068;Rave
 Genre_069;Showtunes
 Genre_070;Trailer
@@ -694,7 +694,7 @@ Genre_081;Folkrock
 Genre_082;Nationell folkmusik
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latin
 Genre_087;Revival
 Genre_088;Keltiskt
@@ -824,16 +824,16 @@ HideOthers;Göm övriga
 Hint;Tips
 HomeTheaterAvr;Hemmabioreceiver (AVR)
 How many audio streams?;Hur många ljudströmmar?
-How many chapters streams?;Hur många kapitelströmmar
-How many text streams?;Hur många textströmmar
-How many video streams?;Hur många videoströmmar
+How many chapters streams?;Hur många kapitelströmmar?
+How many text streams?;Hur många textströmmar?
+How many video streams?;Hur många videoströmmar?
 HTML;HTML
 ID;ID
 IdentClockStart;Start för identklocka
 IFrameInterval;Intervall mellan I-bildrutor
 Image stream(s);Bildströmmar
 Image;Bild
-Image_Codec_List;Bildcodecs
+Image_Codec_List;Bildkodekar
 ImageCount;Antal bildströmmar
 ImmersiveStereo;Immersiv stereo
 Info;Info
@@ -843,14 +843,14 @@ IntegratedLoudness_Level;Integrerad ljudstyrka (nivågrindad)
 IntegratedLoudness_Speech;Integrerad ljudstyrka (talgrindad)
 InteractivityEnabled;Interaktivitet aktiverad
 Interlaced_BFF;Bottenfält först
-Interlaced_Interlaced;Sammanflätning
+Interlaced_Interlaced;Sammanflätad
 Interlaced_PPF;Progressiv
 Interlaced_Progressive;Progressiv
 Interlaced_TFF;Toppfält först
 Interlacement;Sammanflätning
 Interleave_Duration;Interfoliera, varaktighet
 Interleave_Preload;Interfoliera, förladdad varaktighet
-Interleave_VideoFrames;Interfoliera, varaktighet
+Interleave_VideoFrames;Interfoliera, varaktighet (bildrutor)
 Interleaved;Interfolierad
 InternetMediaType;Internetmediatyp
 IRCA;IRCA
@@ -892,7 +892,7 @@ Language_cmn;Mandarin
 Language_co;Korsikanska
 Language_cr;Cree
 Language_cs;Tjeckiska
-Language_cu;Slave
+Language_cu;Kyrkslaviska
 Language_cv;Tjuvasjiska
 Language_cy;Walesiska
 Language_da;Danska
@@ -917,7 +917,7 @@ Language_fj;Fijianska
 Language_fo;Färöiska
 Language_fr;Franska
 Language_fy;Frisiska
-Language_ga;Irländska
+Language_ga;Iriska
 Language_gd;Skotsk gäliska
 Language_gl;Galiciska
 Language_gn;Guaraní
@@ -933,7 +933,7 @@ Language_hu;Ungerska
 Language_hy;Armeniska
 Language_hy-az;Armeniska (Azerbajdzjan)
 Language_hz;Herero
-Language_ia;Behjälplig språkassociation
+Language_ia;Interlingua
 Language_id;Indonesiska
 Language_ie;Interlingue
 Language_ig;Igbo
@@ -961,7 +961,7 @@ Language_ku;Kurdiska
 Language_kv;Komi
 Language_kw;Korniska
 Language_ky;Kirgiziska
-Language_la;Latinska
+Language_la;Latin
 Language_lb;Luxemburgiska
 Language_lg;Luganda
 Language_li;Limburgiska
@@ -987,13 +987,13 @@ Language_mt;Maltesiska
 Language_mul;Multipla språk
 Language_my;Burmesiska
 Language_na;Nauruanska
-Language_nb;Norska Bokmal
+Language_nb;Norskt bokmål
 Language_nd;Nordndebele
 Language_ne;Nepalesiska
 Language_ng;Ndonga
 Language_nl;Nederländska
 Language_nl-be;Flamländska
-Language_nn;Norska Bokmal
+Language_nn;Nynorska
 Language_no;Norska
 Language_nr;Sydndebele
 Language_nv;Navajo
@@ -1012,7 +1012,7 @@ Language_pt-br;Portugisiska (Brasilien)
 Language_qu;Quechua
 Language_rm;Rätoromanska
 Language_rn;Rundi
-Language_ro;Romäniska
+Language_ro;Rumänska
 Language_ru;Ryska
 Language_rw;Kinyarwanda
 Language_sa;Sanskrit
@@ -1124,7 +1124,7 @@ Loudness_RoomType;Typ av produktionsrum
 Loudness_RoomType_Album;Typ av produktionsrum (album)
 LtRtCenterMixGain;LtRt-mixförstärkning, center
 LtRtSurroundMixGain;LtRt-mixförstärkning, surround
-Lyricist;Texter från
+Lyricist;Textförfattare
 Lyrics;Texter
 MacCreatedBy;Grafiskt gränssnitt skapat av Max Pozdeev
 Mastered_Date;Master-datum
@@ -1159,7 +1159,7 @@ Metadata_MuxingMode;Metadata, muxningsläge
 Minimize;Minimera
 MixType;Mixtyp
 mn; min
-Mood;Läge
+Mood;Stämning
 More;Mer
 Movie;Filmnamn
 ms; ms
@@ -1201,7 +1201,7 @@ OnlyDiffer;Endast fält med skillnader
 OnlyIdentical;Endast identiska fält
 Open;Öppna
 OpenCaptionsLanguage;Öppet textspråk
-OpenCaptionsPresent;Aktuella öppna texter
+OpenCaptionsPresent;Öppna texter finns
 OpenCaptionsType;Öppen texttyp
 OpenFile;Öppnar fil(er) %INDEX% av %COUNT% ...
 OpenFileError;Kan inte öppna %FILE%
@@ -1209,7 +1209,7 @@ OpenRecent;Öppna senaste
 Options;Alternativ
 Options_Hint;Inställningar
 Original;Original
-OriginalNetworkName;Ursprungligt nätverksnam
+OriginalNetworkName;Ursprungligt nätverksnamn
 OriginalSourceForm;Ursprunglig källform
 OriginalSourceMedium;Ursprungligt källmedium
 OriginalSourceMedium_ID;ID i ursprungligt källmedium
@@ -1325,8 +1325,8 @@ ScanOrder_StoredDisplayedInverted;Skannordning, inverterad lagrings-/visningsord
 ScanOrder_StoreMethod;Skanningsordning, lagringsmetod
 ScanType;Skanningstyp
 ScanType_Original;Ursprunglig skanningstyp
-ScanType_StoreMethod;Skanningsordning, lagringsmetod
-ScreenplayBy;Framträdande av
+ScanType_StoreMethod;Skanningstyp, lagringsmetod
+ScreenplayBy;Manus av
 ScreenToCenter;Skärm till center
 ScreenToFront;Skärm till främre
 Season;Säsong
@@ -1352,7 +1352,7 @@ Sheet (Complete);Lista (Komplett)
 Sheet;Lista
 Shell extension, folder;Även för mappar
 Shell extension, separate instance;Öppna varje objekt i en separat instans
-Shell extension;Kontextmeny (Högerklicka i på en fil i Utforskaren, så visas ett MediaInfo-alternativ)
+Shell extension;Kontextmeny (Högerklicka på en fil i Utforskaren, så visas ett MediaInfo-alternativ)
 Shell InfoTip;Knappbeskrivning (Hovra över en fil i Utforskaren, så visas information)
 ShimName;Shim-namn
 ShimVersion;Shim-version
@@ -1362,15 +1362,15 @@ Show;Visa:
 ShowAll;Visa alla
 ShowMore;Visa mer i utdata, inklusive olika format för tid eller varaktighet
 SignalGroup;Signalgrupp
-SigningPresent;Signaturer
-SignLanguage;Signaturspråk
-Sort;Sorterad av
+SigningPresent;Teckenspråkstolkning finns
+SignLanguage;Teckenspråk
+Sort;Sorterad efter
 SoundCategory;Ljudkategori
 SoundEngineer;Ljudingenjör
 Source;Källa
 Source_Duration;Källans varaktighet
-Source_FrameCount;Källans bildfrekvens
-Source_SamplingCount;Källans samplingsfrekvens
+Source_FrameCount;Källans antal bildrutor
+Source_SamplingCount;Källans antal samplingar
 Source_StreamSize;Källans strömstorlek
 Source_StreamSize_Encoded;Källans kodade strömstorlek
 SpokenSubtitles;Uppläst undertext
@@ -1433,8 +1433,8 @@ TertiaryAudioLanguage;Tertiärt ljudspråk
 TestContinuousFileNames;Upptäck sammanhängande filnamn
 Text - Custom;Text - Anpassad
 Text (HTML);Text (HTML)
-Text stream(s);Text strömm(ar)
-Text streams;Text strömmar
+Text stream(s);Textströmmar
+Text streams;Textströmmar
 Text;Text
 Text_Codec_List;Textkodekar
 Text_Format_List;Textformat
@@ -1443,7 +1443,7 @@ Text_Language_List;Textspråk
 Text_No;Ingen text
 Text1;Första textströmmen
 Text2;Andra textströmmen
-Text3;Trejde textströmmen
+Text3;Tredje textströmmen
 TextCount;Antal textströmmar
 TextlessElementsExist;Textlösa element förekommer
 ThanksTo;Tack till
@@ -1458,8 +1458,8 @@ TimeCode_Source;Tidskodskälla
 TimeCode_Stripped;Tidskod, förinspelad
 TimeStamp;Tidsstämpel
 TimeZone;Tidszon
-Title;Ttitel
-Title_More;Title, mer info
+Title;Titel
+Title_More;Titel, mer info
 Top4ToTop2;Fyra övre till två övre
 TopBackToFront;Övre bakre till främre
 TopBackToSide;Övre bakre till sida
@@ -1468,7 +1468,7 @@ TopFrontToFront;Övre främre till främre
 TopFrontToSide;Övre främre till sida
 Total;Totalt
 TotalNumberOfParts;Totalt antal delar
-TotalProgrammeDuration;Totalt programvaraktighet
+TotalProgrammeDuration;Total programvaraktighet
 TraceLevel0;Spårningsnivå - 0
 TraceLevel5;Spårningsnivå - 5
 TraceLevel9;Spårningsnivå - 9
@@ -1552,11 +1552,11 @@ WebSite;Webbplats
 WebSite_Audio;Gå till hemsidan för denna ljudkodek
 WebSite_Audio_More;Gå till webbsidan (%Url%) för att hitta denna ljudkodek
 WebSite_General;Gå till webbsidan för en spelare till denna fil
-WebSite_General_More;Gå till denna sida (%Url%) för att hitta passande spelare
+WebSite_General_More;Gå till en webbsida för att hitta en passande spelare
 WebSite_Text;Gå till webbsidan för denna textkodek
 WebSite_Text_More;Gå till denna sida (%Url%) för att hitta denna textkodek
 WebSite_Url;http://MediaArea.net/MediaInfo
-WebSite_Video;Gå till webbsidan för denna videokodec
+WebSite_Video;Gå till webbsidan för denna videokodek
 WebSite_Video_More;Gå till webbsidan (%Url%) för att hitta denna videokodek
 Width;Bredd
 Width_CleanAperture;Bredd, clean aperture

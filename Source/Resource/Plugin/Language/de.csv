@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; Gibibyte
  GibiByte2; Gibibytes
  GibiByte3; Gibibytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; Mebibit
  MebiBit2; Mebibit
@@ -180,7 +180,7 @@
  video stream2; Video-Streams
  video stream3; Video-Streams
  video stream4;
- warppoint0; Keine warppoints
+ warppoint0;Keine warppoints
  warppoint1; warppoint
  warppoint2; warppoints
  warppoint3; warppoints
@@ -269,14 +269,14 @@ AudioRenderingIndication;Audiowiedergabeanzeige
 AudioSceneInfoID;Audio-Szeneninfo-ID
 AudioTrackLayout;Audiospur-Layout
 Author;Autor
-Back4ToBack2;Vier hintere Kanäle zu zwei hintere Kanäle
+Back4ToBack2;Vier hintere Kanäle zu zwei hinteren Kanälen
 Balance_FrontBackListener;Balance zwischen vorderen und hinteren Hörern
 Balance_FrontBackOverheadFloor;Balance zwischen Decke und Boden sowie vorne und hinten
 BarCode;Barcode
 Basic;Einfach
 Basic_Note;Hinweis: Für mehr Informationen über diese Datei eine andere Ansicht wählen (Baumstruktur, Tabelle...)
-BedChannelConfiguration;Konfiguration fehlerhafter Kanäle
-BedChannelCount;Anzahl fehlerhafter Kanäle
+BedChannelConfiguration;Bed-Kanal-Konfiguration
+BedChannelCount;Anzahl der Bed-Kanäle
 BinauralRenderMode;Binauraler Rendermodus
 BitDepth;Bittiefe
 BitDepth_Detected;Erkannte Bittiefe
@@ -341,7 +341,7 @@ cmixlev;Center-Kanal Mix-Level (cmixlev)
 Codec;Codec
 Codec_Description;Codec-Beschreibung
 Codec_Info;Codec-Details
-Codec_Profile;Codec-Profile
+Codec_Profile;Codec-Profil
 Codec_Settings;Codec-Einstellungen
 Codec_Settings_BVOP;Codec-Einstellungen für BVOP
 Codec_Settings_CABAC;Codec-Einstellungen für CABAC
@@ -369,7 +369,7 @@ ColorTheme_Light;Hell
 ColorTheme_System;Systemeinstellung verwenden
 colour_description_present;Farbbeschreibung vorhanden
 colour_description_present_Source;Farbbeschreibung vorhanden (Quelle)
-colour_primaries;Primärfarben 
+colour_primaries;Primärfarben
 colour_primaries_Source;Primärfarben (Quelle)
 colour_range;Farbspektrum
 colour_range_Source;Farbspektrum (Quelle)
@@ -387,7 +387,7 @@ Compression_Mode;Kompressions-Modus
 Compression_Mode_Lossless;Verlustfrei
 Compression_Mode_Lossy;Verlustbehaftet
 Compression_Ratio;Kompressions-Verhältnis
-comprprof;RF-Profil (komprimiert)
+comprprof;RF-Profil (compr)
 Conductor;Leiter
 ConformanceCheck;Konformitätsprüfung
 ConformanceErrors;Konformitätsfehler
@@ -410,7 +410,7 @@ Cover_Datas;Cover-Daten
 Cover_Description;Cover-Beschreibung
 Cover_Mime;Cover-MIME
 Cover_Type;Cover-Typ
-CoverData;Coverbilder in HTML, XML und JSON
+CoverData;Coverbilder in HTML, XML und JSON einbinden
 CreatedOn;Erstellt am
 Cropped;Schnitt-Dimensionen
 Custom;Benutzerdefiniert
@@ -463,15 +463,15 @@ DownloadFile;Datei(en) %INDEX% von %COUNT% werden heruntergeladen ...
 DownloadFileError;%FILE% konnte nicht heruntergeladen werden.
 Downmix;Downmix
 Downmix_5.1.x;5.1 und 5.1.x Downmix
-Downmix_5to2; 5.1 zu 2.0 Downmix
+Downmix_5to2;5.1 zu 2.0 Downmix
 DrcSets_Count;Anzahl der DRC-Sets
 DrcSets_Effects;DRC-Effekttyp(en)
 Duration;Dauer
 Duration_End;Endzeit
 Duration_End_Command;Endzeit (Befehle)
-Duration_Source;Dauer Quelle)
+Duration_Source;Dauer (Quelle)
 Duration_Start;Startzeit
-Duration_Start_Command;Start time (Befehle)
+Duration_Start_Command;Startzeit (Befehle)
 Duration_Start2End;Dauer des sichtbaren Inhalts
 DynamicObject;Dynamisches Objekt
 DynamicRangeControl;Dynamikkompression
@@ -525,10 +525,10 @@ File size;Dateigröße
 File;Datei
 File_Append;An eine existierende Datei anhängen (Warnung: Auf gleiche Parameter achten!)
 File_Created_Date;Datum der Datei-Erstellung
-File_Created_Date_Local;Fileerstellungsdatum (lokal)
+File_Created_Date_Local;Datum der Datei-Erstellung (lokal)
 File_Hint;Multimedia-Datei zum Analysieren auswählen
 File_Modified_Date;Datum der letzten Datei-Veränderung
-File_Modified_Date_Local;Fileveranderungsdatum (lokal)
+File_Modified_Date_Local;Datum der letzten Datei-Veränderung (lokal)
 FileExtension;Dateierweiterung
 FileName;Dateiname
 FileNameExtension;Dateinamenerweiterung
@@ -550,7 +550,7 @@ Forced;Erzwungen
 Format;Format
 Format_AdditionalFeatures;Zusätzliche Eigenschaften
 Format_Commercial;Handelsname
-Format_Commercial_IfAny;Handelsname  (Falls vorhanden)
+Format_Commercial_IfAny;Handelsname (falls vorhanden)
 Format_Compression;Komprimierung
 Format_Description;Format-Beschreibung
 Format_Info;Format-Details
@@ -559,11 +559,11 @@ Format_Profile;Format-Profil
 Format_Settings;Format-Einstellungen
 Format_Settings_BVOP;Format-Einstellungen für BVOP
 Format_Settings_CABAC;Format-Einstellungen für CABAC
-Format_Settings_Emphasis;Schwerpunkt
-Format_Settings_Endianness;Format-Einstellungen für Endianess
+Format_Settings_Emphasis;Emphasis
+Format_Settings_Endianness;Format-Einstellungen für Endianness
 Format_Settings_Firm;Format-Einstellungen für Firm
 Format_Settings_Floor;Format-Einstellungen für Floor
-Format_Settings_FrameMode;Bildraten-Modus
+Format_Settings_FrameMode;Frame-Modus
 Format_Settings_GMC;Format-Einstellungen für GMC
 Format_Settings_GOP;Format-Einstellungen für GOP
 Format_Settings_ITU;Format-Einstellungen für ITU
@@ -732,7 +732,7 @@ Genre_119;Freestyle
 Genre_120;Duett
 Genre_121;Punk Rock
 Genre_122;Schlagzeugsolo
-Genre_123;A capella
+Genre_123;A cappella
 Genre_124;Euro-House
 Genre_125;Dance Hall
 Genre_126;Goa
@@ -809,7 +809,7 @@ Gop_OpenClosed;GOP (Offen/Geschlossen)
 Gop_OpenClosed_Closed;Geschlossen
 Gop_OpenClosed_FirstFrame;GOP (Offen/Geschlossen) des ersten Einzelbilds
 Gop_OpenClosed_Open;Offen
-Graph;Ursprüngliche Höhe
+Graph;Graph
 Group;Gruppe
 Grouping;Gruppierung
 GroupPreset;Gruppen-Voreinstellung
@@ -817,7 +817,7 @@ h; h
 HDR_Format;HDR-Format
 Header file;Header-Datei erstellen
 Height;Höhe
-Height_CleanAperture; Höhe (Clean Aperture)
+Height_CleanAperture;Höhe (Clean Aperture)
 Height_Original;Höhe (Original)
 Help;Hilfe
 HideOthers;Andere ausblenden
@@ -850,7 +850,7 @@ Interlaced_TFF;oberes Feld zuerst
 Interlacement;Interlaced
 Interleave_Duration;Interleave, Dauer
 Interleave_Preload;Interleave, Vorlaufsdauer
-Interleave_VideoFrames;Interleave, Dauer
+Interleave_VideoFrames;Interleave, Dauer (Video-Frames)
 Interleaved;Interleaved
 InternetMediaType;Internet-Medientyp
 IRCA;IRCA
@@ -866,7 +866,7 @@ Language;Sprache
 Language_aa;Afar
 Language_ab;Abchasisch
 Language_ae;Avestisch
-Language_af;Afrikaan
+Language_af;Afrikaans
 Language_ak;Akanisch
 Language_am;Amharisch
 Language_an;Aragonesisch
@@ -892,7 +892,7 @@ Language_cmn;Mandarin
 Language_co;Korsisch
 Language_cr;Cree
 Language_cs;Tschechisch
-Language_cu;Altslawisch
+Language_cu;Kirchenslawisch
 Language_cv;Tschuwaschisch
 Language_cy;Walisisch
 Language_da;Dänisch
@@ -902,8 +902,8 @@ Language_dz;Dzongkha
 Language_ee;Ewe
 Language_el;Griechisch
 Language_en;Englisch
-Language_en-gb;Englisch (Great Britain)
-Language_en-us;Englisch (United States)
+Language_en-gb;Englisch (Großbritannien)
+Language_en-us;Englisch (USA)
 Language_eo;Esperanto
 Language_es;Spanisch
 Language_es-419;Spanisch (Lateinamerika)
@@ -990,7 +990,7 @@ Language_na;Nauruisch
 Language_nb;Norwegisch Bokmål
 Language_nd;Nord-Ndebele
 Language_ne;Nepalesisch
-Language_ng;Ndongo
+Language_ng;Ndonga
 Language_nl;Niederländisch/Holländisch
 Language_nl-be;Flämisch
 Language_nn;Norwegisch (Neunorwegisch)
@@ -1008,7 +1008,7 @@ Language_pi;Pali
 Language_pl;Polnisch
 Language_ps;Paschtu/Afghanisch
 Language_pt;Portugiesisch
-Language_pt-br;Portugiesich (Brasilien)
+Language_pt-br;Portugiesisch (Brasilien)
 Language_qu;Quechua/Ketschua
 Language_rm;Rätoromanisch
 Language_rn;Kirundi (Rundisch)
@@ -1017,7 +1017,7 @@ Language_ru;Russisch
 Language_rw;Ruandisch/Kijarwanda
 Language_sa;Sanskrit
 Language_sc;Sardisch
-Language_sd;Sindhi/Zinti
+Language_sd;Sindhi
 Language_se;Nord-Sami
 Language_sg;Sango
 Language_si;Singhalesisch
@@ -1035,13 +1035,13 @@ Language_su;Sundanesisch
 Language_sv;Schwedisch
 Language_sw;Suaheli
 Language_ta;Tamilisch
-Language_te;Telugu/Tegulu
+Language_te;Telugu
 Language_tg;Tadschikisch
 Language_th;Thailändisch
 Language_ti;Tigrinja
 Language_tk;Turkmenisch
 Language_tl;Tagalog
-Language_tn;Tsuana/Sezuan
+Language_tn;Tswana
 Language_to;Tongaisch
 Language_tr;Türkisch
 Language_ts;Tsongaisch
@@ -1056,7 +1056,7 @@ Language_uz;Usbekisch
 Language_ve;Venda
 Language_vi;Vietnamesisch
 Language_vo;Volapük
-Language_wa;Walonisch
+Language_wa;Wallonisch
 Language_wo;Wolof
 Language_xh;Xhosa
 Language_yi;Jiddisch
@@ -1105,7 +1105,7 @@ LongTermLoudness;Langzeitlautstärke
 LoRoCenterMixGain;LoRo Center-Mix-Gain
 LoRoSurroundMixGain;LoRo Surround-Mix-Gain
 Loudness_Anchor;Lautstärke des Ankerelements
-Loudness_Anchor_Album; Lautstärke des Ankerelements (Album)
+Loudness_Anchor_Album;Lautstärke des Ankerelements (Album)
 Loudness_Count;Lautstärke-Informationszähler
 Loudness_Count_Album;Lautstärke-Informationszähler (Album)
 Loudness_MaximumMomentary;Maximale momentane Lautstärke
@@ -1136,8 +1136,8 @@ Matrix_ChannelPositions;Matrixkodierung, Kanalpositionen
 matrix_coefficients;Matrixkoeffizienten
 matrix_coefficients_Source;Matrixkoeffizienten (Quelle)
 Matrix_Format;Matrixkodierung, Format
-MaxCLL;Maximale Inhaltshelligkeitswert des Inhalts
-MaxFALL;Durchschnittlicher Helligkeitswert des Inhalts
+MaxCLL;Maximaler Helligkeitswert des Inhalts
+MaxFALL;Maximaler durchschnittlicher Helligkeitswert pro Frame
 MaxGain;Maximale Verstärkung
 MaximumMomentaryLoudness;Maximale momentane Lautstärke
 MaxTruePeak;Maximaler wahrer Spitzenwert
@@ -1154,7 +1154,7 @@ Menu_No;Kein Menü
 MenuCount;Anzahl der Menü-Streams
 MenuID;Menü-ID
 Metadata_Format;Metadaten-Format
-Metadata_Format_Type;Typ des Metadaten-Formats
+Metadata_Format_Type;Typ des Metadaten-Frames
 Metadata_MuxingMode;Metadaten-Multiplexmodus
 Minimize;Minimieren
 MixType;Mischtyp
@@ -1169,7 +1169,7 @@ MultiView_Count;Anzahl der Blickwinkel
 MusicBy;Musik von
 MuxingMode;Multiplexmodus
 MuxingMode_MoreInfo;Multiplexmodus, weitere Infos
-MuxingMode_PackedBitstream;Komprimierter Bitstrom
+MuxingMode_PackedBitstream;Packed Bitstream
 Name;Name
 Nationality;Nationalität
 NetworkName;Netzwerkname
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Sehr klein
 Resolution;Auflösung
 RestoreLifetimeSubscription;Lebenslanges Abonnement wiederherstellen
 Retry;Erneut versuchen
-s;s
+s; s
 Sampled_Height;Abtastungs-Höhe
 Sampled_Width;Abtastungs-Breite
 SamplePeakLevel;Abtastungs-Spitzenwert
@@ -1360,23 +1360,23 @@ Show menu;Menü anzeigen
 Show toolbar;Toolbar anzeigen
 Show;Anzeigen:
 ShowAll;Alle einblenden
-ShowMore;Mehr anzeigen
+ShowMore;Mehr in der Ausgabe anzeigen, einschließlich verschiedener Zeit- und Dauerformate
 SignalGroup;Signalgruppe
-SigningPresent;Signatur vorhanden
-SignLanguage;Signatur-Sprache
+SigningPresent;Gebärdensprache vorhanden
+SignLanguage;Gebärdensprache
 Sort;Sortiert nach
 SoundCategory;Tonkategorie
 SoundEngineer;Tontechniker
 Source;Quelle
 Source_Duration;Dauer der Quelle
 Source_FrameCount;Frame-Anzahl der Quelle
-Source_SamplingCount;Abtastrate der Quelle
+Source_SamplingCount;Anzahl der Abtastungen der Quelle
 Source_StreamSize;Streamgröße der Quelle
 Source_StreamSize_Encoded;Streamgröße der Quelle (kodiert)
 SpokenSubtitles;Gesprochene Untertitel
 Standard;Standard
 Stored_Height;Gespeicherte Höhe
-StoreMethod_InterleavedFields;Felder sind interleaved 
+StoreMethod_InterleavedFields;Felder sind interleaved
 StoreMethod_SeparatedFields;Felder sind getrennt
 StoreMethod_SeparatedFields_1;Felder sind getrennt (1 Feld pro Block)
 StoreMethod_SeparatedFields_2;Felder sind getrennt (2 Felder pro Block)
@@ -1393,7 +1393,7 @@ StreamOrder;Stream-Reihenfolge
 Streams;Streams
 StreamSize;Stream-Größe
 StreamSize_Demuxed;Streamgröße nach dem Demultiplexen
-StreamSize_Encoded;Streamgröße (kodierten)
+StreamSize_Encoded;Streamgröße (kodiert)
 StreamSize_Proportion;Proportionen dieses Streams
 Subject;Inhalt
 Subscribe;Abonnieren
@@ -1420,9 +1420,9 @@ Supported?;Unterstützt?
 SupportUs;Unterstütze uns. Erhalte das dunkle Design und weitere Funktionen.
 SupportUs2;Unterstützen Sie uns mit einem Abonnement und erhalten Sie exklusive Funktionen.
 surmixlev;Surround-Mix-Pegel (surmixlev)
-SurroundAttenuationKnown;Umgebungsdämpfung bekannt
+SurroundAttenuationKnown;Surround-Dämpfung bekannt
 SwitchGroup;Schaltergruppe
-Synopsis;Fazit
+Synopsis;Inhaltsangabe
 SystemId;System-ID
 Tagged_Application;Tagging-Anwendung
 Tagged_Date;Tagging-Datum
@@ -1460,10 +1460,10 @@ TimeStamp;Zeitstempel
 TimeZone;Zeitzone
 Title;Titel
 Title_More;Titel, mehr Informationen
-Top4ToTop2;Vier vordere Kanäle zu zwei vorderen Kanälen
+Top4ToTop2;Vier obere Kanäle zu zwei oberen Kanälen
 TopBackToFront;Obere hintere Kanäle zu vorderen Kanälen
 TopBackToSide;Obere hintere Kanäle zu seitlichen Kanälen
-TopFrontToBack;Obere vordere Kanäle zu hintere Kanälen
+TopFrontToBack;Obere vordere Kanäle zu hinteren Kanälen
 TopFrontToFront;Obere vordere Kanäle zu vorderen Kanälen
 TopFrontToSide;Obere vordere Kanäle zu seitlichen Kanälen
 Total;Gesamt
@@ -1532,7 +1532,7 @@ Value;Wert
 Video stream(s);Video-Stream(s)
 Video;Video
 Video_Codec_List;Video-Codecs
-Video_Delay;Verzögerung relativ zum Video 
+Video_Delay;Verzögerung relativ zum Video
 Video_Format_List;Video-Formate
 Video_Format_WithHint_List;Video-Formate (mit Hinweisen)
 Video_Language_List;Video-Sprachen

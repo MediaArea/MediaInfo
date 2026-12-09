@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -204,7 +204,7 @@
 7.1.2ch;
 7.1ch;
 About;Πληροφορίες
-About_Hint;Πως θα επικοινωνήσετε μαζί μου και θα βρείτε νεότερη έκδoση
+About_Hint;Πώς θα επικοινωνήσετε μαζί μου και θα βρείτε νεότερη έκδοση
 AC3_Metadata;Μεταδεδομένα AC-3
 Accompaniment;Συνοδεία
 acmod;Λειτουργία AC-3 (acmod)
@@ -316,11 +316,11 @@ Chapters_Pos_Begin;Αρχή
 Chapters_Pos_End;Τέλος
 ChaptersCount;Αριθμός των κεφαλαίων
 CharacterSet;Σύνολο χαρακτήρων
-CheckNewVersion; Έλεγχoς για ενημερωμένες εκδώσεις
+CheckNewVersion;Έλεγχος για ενημερωμένες εκδόσεις
 Choose custom sheet;Επιλέξτε το επιθυμητό προσαρμοσμένο φύλλο
 Choose custom text;Επιλέξτε το επιθυμητό προσαρμοσμένο κείμενο
 Choose custom;Επιλέξτε προσαρμοσμένο:
-Choose export format;Επιλέξτε your desired export format
+Choose export format;Επιλέξτε την επιθυμητή μορφοποίηση εξαγωγής
 Choose file(s);Επιλέξτε το αρχείο για άνοιγμα
 Choose filename;Επιλέξτε το επιθυμητό όνομα αρχείου
 Choose language;Επιλέξτε την επιθυμητή γλώσσα
@@ -493,7 +493,7 @@ Encoded_Library;Βιβλιοθήκη κωδικοποιητή
 Encoded_Library_Name;Όνομα βιβλιοθήκης κωδικοποιητή
 Encoded_Library_Settings;Ρυθμίσεις κωδικοποιητή
 Encoded_Library_Version;Έκδοση βιβλιοθήκης κωδικοποιητή
-Encoded_Original;Original
+Encoded_Original;Αρχικό μέσο
 EncodedBy;Κωδικοποιημένο από
 EPG_Positions;Θέσεις EPG (εσωτερικό)
 EpisodeTitleNumber;Αριθμός τίτλου επεισοδίου
@@ -511,7 +511,7 @@ ExecutiveProducer;Εκτελεστικός παραγωγός
 Exit;Έξοδος
 Exit_Hint;Κλείνει το πρόγραμμα
 Export;Εξαγωγή
-Export_Hint;Εξαγωγή σε custom format
+Export_Hint;Εξαγωγή σε προσαρμοσμένη μορφοποίηση
 Extensions;Συνήθεις επεκτάσεις
 External_Media_NotMounted;Το εξωτερικό μέσο δεν είναι προσβάσιμο
 Family;Οικογένεια
@@ -523,7 +523,7 @@ Feature_SelectView;Επιλογή προεπιλεγμένης προβολής
 Field;Πεδίο
 File size;Μέγεθος αρχείου
 File;Αρχείο
-File_Append;Πρόσθεση στο τέλος υπάρχοντος αρχείου (Προειδοποίηση : πρέπει να έχουν όμοιους παραμέτρους)
+File_Append;Πρόσθεση στο τέλος υπάρχοντος αρχείου (Προειδοποίηση : πρέπει να έχουν όμοιες παραμέτρους)
 File_Created_Date;Ημερομηνία δημιουργίας αρχείου
 File_Created_Date_Local;Ημερομηνία δημιουργίας αρχείου (τοπική)
 File_Hint;Επιλέξτε ένα αρχείο πολυμέσων για εξέταση
@@ -804,10 +804,10 @@ Genre_191;
 Geolocation_Permission_Title;Πρόσβαση σε δεδομένα γεωεντοπισμού
 Geolocation_Permission_Summary;Απαιτείται η άδεια «Φωτογραφίες και βίντεο» για την ανάγνωση μεταδεδομένων γεωεντοπισμού από αρχεία πολυμέσων.
 Geolocation_Permission_Help;Για να ενεργοποιήσετε την ανάγνωση μεταδεδομένων γεωεντοπισμού, ακολουθήστε τα παρακάτω βήματα στην επόμενη οθόνη:\n\n1. Ανοίξτε τις «Άδειες»\n2. Επιλέξτε «Φωτογραφίες και βίντεο»\n3. Επιλέξτε «Να επιτρέπεται».
-Go to WebSite;Επίσκεψη του δυκτιακού τόπου
+Go to WebSite;Επίσκεψη του δικτυακού τόπου
 Gop_OpenClosed;GOP, Ανοιχτό/Κλειστό
 Gop_OpenClosed_Closed;Κλειστό
-Gop_OpenClosed_FirstFrame;Групаванне
+Gop_OpenClosed_FirstFrame;GOP, Ανοιχτό/Κλειστό του πρώτου πλαισίου
 Gop_OpenClosed_Open;Ανοιχτό
 Graph;Γράφημα
 Group;Ομάδα
@@ -825,7 +825,7 @@ Hint;Υπόδειξη
 HomeTheaterAvr;AVR οικιακού κινηματογράφου
 How many audio streams?;Πόσες ροές ήχου?
 How many chapters streams?;Πόσες ροές κεφαλαίων?
-How many text streams?;Πόσες ρόες κειμένου?
+How many text streams?;Πόσες ροές κειμένου?
 How many video streams?;Πόσες ροές video?
 HTML;HTML
 ID;ID
@@ -850,7 +850,7 @@ Interlaced_TFF;Πρώτα το άνω πεδίο
 Interlacement;Διαπλοκή
 Interleave_Duration;Διεμπλοκή, διάρκεια
 Interleave_Preload;Διεμπλοκή, διάρκεια προφόρτωσης
-Interleave_VideoFrames;Διεμπλοκή, διάρκεια
+Interleave_VideoFrames;Διεμπλοκή, διάρκεια (πλαίσια video)
 Interleaved;Με διεμπλοκή
 InternetMediaType;Τύπος μέσου Internet
 IRCA;IRCA
@@ -860,7 +860,7 @@ IsStreamable;Κατάλληλο για streaming
 Keywords;Λέξεις κλειδιά
 Known codecs;Γνωστοί συμπιεστές
 Known formats;Γνωστές μορφοποιήσεις
-Known parameters;Γνωστοί παράμετροι
+Known parameters;Γνωστές παράμετροι
 Label;Ετικέτα
 Language;Γλώσσα
 Language_aa;Αφάρ
@@ -892,7 +892,7 @@ Language_cmn;Μανδαρινικά
 Language_co;Κορσικανικά
 Language_cr;Κρι
 Language_cs;Τσεχικά
-Language_cu;Slave
+Language_cu;Εκκλησιαστικά Σλαβικά
 Language_cv;Τσουβασικά
 Language_cy;Ουαλικά
 Language_da;Δανικά
@@ -933,7 +933,7 @@ Language_hu;Ουγγρικά
 Language_hy;Αρμενικά
 Language_hy-az;Αρμενικά (Αζερμπαϊτζάν)
 Language_hz;Χερέρο
-Language_ia;Auxiliary Language Association
+Language_ia;Ιντερλίνγκουα (International Auxiliary Language Association)
 Language_id;Ινδονησιακά
 Language_ie;Ιντερλίνγκουε
 Language_ig;Ίγκμπο
@@ -1149,7 +1149,7 @@ MediaInfo_WebSite;Ιστότοπος MediaInfo
 Menu stream(s);Ροές μενού
 Menu;Μενού
 Menu_Codec_List;Συμπιεστές μενού
-Menu_Hint;Περισσότερες πιθανότητες
+Menu_Hint;Περισσότερες δυνατότητες
 Menu_No;Χωρίς μενού
 MenuCount;Αριθμός των ροών μενού
 MenuID;Αναγνωριστικό μενού
@@ -1174,7 +1174,7 @@ Name;Όνομα
 Nationality;Εθνικότητα
 NetworkName;Όνομα δικτύου
 New;Νέο
-Newest version;Έλεγχος για νεότερη έκδοση (προϋποθέτει ύπαρξη σύνδεσης στο Διαδύκτιο)
+Newest version;Έλεγχος για νεότερη έκδοση (προϋποθέτει ύπαρξη σύνδεσης στο Διαδίκτυο)
 NewVersion_Menu;Υπάρχει διαθέσιμη νέα έκδοση
 NewVersion_Question_Content;Υπάρχει διαθέσιμη νέα έκδοση (v%Version%), θέλετε να την κατεβάσετε?
 NewVersion_Question_Title;Κυκλοφόρησε νέα έκδοση!
@@ -1242,7 +1242,7 @@ Phone;Τηλέφωνο
 PictureRatio;Λόγος εικόνας
 PixelAspectRatio;Λόγος εικονοστοιχείου
 PixelAspectRatio_CleanAperture;Λόγος εικονοστοιχείου καθαρού ανοίγματος
-PixelAspectRatio_Original;Λόγος εικονοστοιχείου
+PixelAspectRatio_Original;Αρχικός λόγος εικονοστοιχείου
 PlayCounter;Μετρητής αναπαραγωγών
 Played_Count;Αριθμός αναπαραγωγών
 Played_First_Date;Πρώτη αναπαραγωγή
@@ -1270,16 +1270,16 @@ PreviousDownmixType5ch;Προηγούμενος τύπος downmix 5 καναλ�
 PreviousMixType2ch;Προηγούμενος τύπος μίξης 2 καναλιών
 PrimaryAudioLanguage;Κύρια γλώσσα ήχου
 Producer;Παραγωγός
-ProductionDesigner;ProductionDesigner
+ProductionDesigner;Σκηνογράφος
 ProductionNumber;Αριθμός παραγωγής
-ProductionStudio;ProductionStudio
+ProductionStudio;Στούντιο παραγωγής
 ProductPlacement;Τοποθέτηση προϊόντος
 Program name;Όνομα προγράμματος
 Programme;Πρόγραμμα
 ProgrammeHasText;Το πρόγραμμα έχει κείμενο
 ProgrammeTextLanguage;Γλώσσα κειμένου προγράμματος
 ProgrammeTitle;Τίτλος προγράμματος
-Publisher;Εκδώτης
+Publisher;Εκδότης
 Purchased_Date;Ημερομηνία αγοράς
 PurchaseInformation;Πληροφορίες για την αγορά εντός εφαρμογής
 Quote character;Χαρακτήρας εισαγωγικών
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Πολύ μικρό
 Resolution;Ανάλυση
 RestoreLifetimeSubscription;Επαναφορά ισόβιας συνδρομής
 Retry;Επανάληψη
-s;s
+s; s
 Sampled_Height;Ύψος δειγματοληψίας
 Sampled_Width;Πλάτος δειγματοληψίας
 SamplePeakLevel;Στάθμη κορυφής δείγματος
@@ -1352,8 +1352,8 @@ Sheet (Complete);Φύλλο (Πλήρες)
 Sheet;Φύλλο
 Shell extension, folder;Και για φακέλους
 Shell extension, separate instance;Άνοιγμα κάθε στοιχείου σε ξεχωριστή εκτέλεση του προγράμματος
-Shell extension;Shell extension (in explorer right click there will be a Media Info option)
-Shell InfoTip;Shell InfoTip (in explorer, move the mouse on file, info will be displayed)
+Shell extension;Επέκταση Εξερεύνησης (στην Εξερεύνηση των Windows, με δεξί κλικ σε ένα αρχείο θα υπάρχει επιλογή MediaInfo)
+Shell InfoTip;Συμβουλή εργαλείου Εξερεύνησης (στην Εξερεύνηση των Windows, μετακινήστε το ποντίκι πάνω από το αρχείο και θα εμφανιστούν πληροφορίες)
 ShimName;Όνομα shim
 ShimVersion;Έκδοση shim
 Show menu;Εμφάνιση μενού
@@ -1532,12 +1532,12 @@ Value;Τιμή
 Video stream(s);Ροές video
 Video;Video
 Video_Codec_List;Συμπιεστές Video
-Video_Delay;Καθηστέριση video
+Video_Delay;Καθυστέρηση σε σχέση με το video
 Video_Format_List;Μορφοποιήσεις video
 Video_Format_WithHint_List;Μορφοποιήσεις video (με υποδείξεις)
 Video_Language_List;Γλώσσες video
 Video_No;Χωρίς video
-Video0_Delay;Καθηστέριση video
+Video0_Delay;Καθυστέρηση video0
 Video1;Πρώτη ροή video
 Video2;Δεύτερη ροή video
 Video3;Τρίτη ροή video
@@ -1547,17 +1547,17 @@ View;Προβολή
 View_Hint;Αλλάζει τον τρόπο προβολής πληροφοριών
 Views;Προβολές
 Warning : more streams in the files;Προειδοποίηση : υπάρχουν περισσότερες ροές στα αρχεία
-Web;Διαδύκτιο
+Web;Διαδίκτυο
 WebSite;Ιστότοπος
 WebSite_Audio;Πήγαινε στην ιστοσελίδα αυτού του συμπιεστή ήχου
-WebSite_Audio_More;Πήγαινε στην ιστοσελίδα (%Url%) to find this audio codec
+WebSite_Audio_More;Πήγαινε στην ιστοσελίδα (%Url%) για να βρεις αυτόν τον συμπιεστή ήχου
 WebSite_General;Πήγαινε στην ιστοσελίδα ενός προγράμματος αναπαραγωγής για αυτό το αρχείο
 WebSite_General_More;Πήγαινε στην ιστοσελίδα ενός προγράμματος αναπαραγωγής για αυτό το αρχείο
 WebSite_Text;Πήγαινε στην ιστοσελίδα αυτού του συμπιεστή κειμένου
-WebSite_Text_More;Πήγαινε στην ιστοσελίδα (%Url%) to find this text codec
+WebSite_Text_More;Πήγαινε στην ιστοσελίδα (%Url%) για να βρεις αυτόν τον συμπιεστή κειμένου
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Πήγαινε στην ιστοσελίδα αυτού του συμπιεστή video
-WebSite_Video_More;Πήγαινε στην ιστοσελίδα (%Url%) to find this video codec
+WebSite_Video_More;Πήγαινε στην ιστοσελίδα (%Url%) για να βρεις αυτόν τον συμπιεστή video
 Width;Πλάτος
 Width_CleanAperture;Πλάτος καθαρού ανοίγματος
 Width_Original;Αρχικό πλάτος

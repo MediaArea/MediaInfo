@@ -20,14 +20,14 @@
  audio stream3; de fluxuri audio
  audio stream4;
  bit1; bit
- bit2; biti
- bit3; de biti
+ bit2; biți
+ bit3; de biți
  bit4;
- Bps;B/s
- bps;b/s
- Byte1; Bite
- Byte2; Biti
- Byte3; de Biti
+ Bps; B/s
+ bps; b/s
+ Byte1; octet
+ Byte2; octeți
+ Byte3; de octeți
  Byte4;
  channel1; canal
  channel2; canale
@@ -43,7 +43,7 @@
  chapters stream4;
  character1; caracter
  character2; caractere
- character3; caractere
+ character3; de caractere
  character4;
  day1; zi
  day2; zile
@@ -53,42 +53,42 @@
  dB1; dB
  dB2; dB
  dB3; dB
- file1; fisier
- file2; fisiere
- file3; de fisiere
+ file1; fișier
+ file2; fișiere
+ file3; de fișiere
  file4;
- fps1; pfs
- fps2; pfs
- fps3; pfs
+ fps1; FPS
+ fps2; FPS
+ fps3; FPS
  fps4;
  frame1; cadru
  frame2; cadre
- frame3; cadre
+ frame3; de cadre
  frame4;
- GB;GB
- Gb;Gb
+ GB; GB
+ Gb; Gb
  GBps; GB/s
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
  GibiByte1; gibioctet
  GibiByte2; gibiocteți
- GibiByte3; gibiocteți
+ GibiByte3; de gibiocteți
  GibiByte4;
  GiBps; GiB/s
  GigaBit1; gigabit
  GigaBit2; gigabiți
- GigaBit3; gigabiți
+ GigaBit3; de gigabiți
  GigaBit4;
  GigaByte1; gigaoctet
  GigaByte2; gigaocteți
- GigaByte3; gigaocteți
+ GigaByte3; de gigaocteți
  GigaByte4;
- hour1; ora
+ hour1; oră
  hour2; ore
  hour3; de ore
  hour4;
- Hz;Hz
+ Hz; Hz
  image stream1; flux imagine
  image stream2; fluxuri imagine
  image stream3; de fluxuri imagine
@@ -101,20 +101,20 @@
  KiB; KiB
  KibiBit1; kibibit
  KibiBit2; kibibiți
- KibiBit3; kibibiți
+ KibiBit3; de kibibiți
  KibiBit4;
  KibiByte1; kibioctet
  KibiByte2; kibiocteți
- KibiByte3; kibiocteți
+ KibiByte3; de kibiocteți
  KibiByte4;
  KiBps; KiB/s
  KiloBit1; kilobit
  KiloBit2; kilobiți
- KiloBit3; kilobiți
+ KiloBit3; de kilobiți
  KiloBit4;
  KiloByte1; kilooctet
  KiloByte2; kiloocteți
- KiloByte3; kiloocteți
+ KiloByte3; de kiloocteți
  KiloByte4;
  MB; MB
  Mb; Mb
@@ -122,25 +122,25 @@
  Mbps; Mb/s
  MebiBit1; mebibit
  MebiBit2; mebibiți
- MebiBit3; mebibiți
+ MebiBit3; de mebibiți
  MebiBit4;
  MebiByte1; mebioctet
  MebiByte2; mebiocteți
- MebiByte3; mebiocteți
+ MebiByte3; de mebiocteți
  MebiByte4;
  MegaBit1; megabit
  MegaBit2; megabiți
- MegaBit3; megabiți
+ MegaBit3; de megabiți
  MegaBit4;
  MegaByte1; megaoctet
  MegaByte2; megaocteți
- MegaByte3; megaocteți
+ MegaByte3; de megaocteți
  MegaByte4;
  MHz; MHz
  MiB; MiB
  Mib; Mib
  MiBps; MiB/s
- millisecond1; milisecunda
+ millisecond1; milisecundă
  millisecond2; milisecunde
  millisecond3; de milisecunde
  millisecond4;
@@ -148,25 +148,25 @@
  minute2; minute
  minute3; de minute
  minute4;
- month1; luna
+ month1; lună
  month2; luni
  month3; de luni
  month4;
  object1; obiect
  object2; obiecte
- object3; obiecte
+ object3; de obiecte
  object4;
  pixel1; pixel
  pixel2; pixeli
  pixel3; de pixeli
  pixel4;
- second1; secunda
+ second1; secundă
  second2; secunde
  second3; de secunde
  second4;
  slice per frame1; slice pe cadru
  slice per frame2; slice-uri pe cadru
- slice per frame3; slice-uri pe cadru
+ slice per frame3; de slice-uri pe cadru
  slice per frame4;
  text stream1; flux text
  text stream2; fluxuri text
@@ -174,7 +174,7 @@
  text stream4;
  video frames1; cadru video
  video frames2; cadre video
- video frames3; cadre video
+ video frames3; de cadre video
  video frames4;
  video stream1; flux video
  video stream2; fluxuri video
@@ -183,11 +183,11 @@
  warppoint0;Fără puncte de warp
  warppoint1; punct de warp
  warppoint2; puncte de warp
- warppoint3; puncte de warp
+ warppoint3; de puncte de warp
  warppoint4;
- week1; saptamana
- week2; saptamani
- week3; de saptamani
+ week1; săptămână
+ week2; săptămâni
+ week3; de săptămâni
  week4;
  year1; an
  year2; ani
@@ -204,7 +204,7 @@
 7.1.2ch;
 7.1ch;
 About;Despre
-About_Hint;Sfaturi
+About_Hint;Cum mă puteți contacta și unde găsiți ultima versiune
 AC3_Metadata;Metadate AC-3
 Accompaniment;Acompaniament
 acmod;Mod AC-3 (acmod)
@@ -218,7 +218,7 @@ Actor_Character;Personaj
 Add creation date to text output;Adaugă data creării în ieșirea text
 Add version to text output;Adaugă versiunea în ieșirea text
 Added_Date;Data adăugării
-Address;Adresa
+Address;Adresă
 AdID;Identificator Ad-ID
 ADM: Show ChannelFormats;ADM: afișează ChannelFormats
 ADM: Show TrackUIDs;ADM: afișează TrackUIDs
@@ -240,12 +240,12 @@ App_About;Despre MediaInfo
 App_Hide;Ascunde MediaInfo
 App_Quit;Termină MediaInfo
 Archival_Location;Locul arhivei
-Arranger;Regizor
+Arranger;Aranjor
 ArtDirector;Director artistic
 AspectRatio;Raport imagine
 AssistantDirector;Director asistent
 AssociatedVideo_FrameRate;Frecvență cadre a fluxului video asociat
-At least one file;(Trebuie sa fie deschis cel putin un fisier)
+At least one file;(Trebuie să fie deschis cel puțin un fișier)
 at;la
 Attachments;Atașamente
 Audio stream(s);Fluxuri audio
@@ -255,12 +255,12 @@ Audio_Codec_List;Codecuri audio
 Audio_Format_List;Formate audio
 Audio_Format_WithHint_List;Formate audio (cu indicii)
 Audio_Language_List;Limbi audio
-Audio_No;Fara sunet
+Audio_No;Fără sunet
 Audio1;Primul flux audio
-Audio2;Al doilea flux audia
+Audio2;Al doilea flux audio
 Audio3;Al treilea flux audio
 AudioComments;Comentarii audio
-AudioCount;Numarul de fluxuri audio
+AudioCount;Numărul de fluxuri audio
 AudioDescription;Descriere audio
 AudioDescriptionPresent;Descriere audio prezentă
 AudioDescriptionType;Tip descriere audio
@@ -274,7 +274,7 @@ Balance_FrontBackListener;Balans față/spate la ascultător
 Balance_FrontBackOverheadFloor;Balans față/spate plafon/podea
 BarCode;Cod de bare
 Basic;Principal
-Basic_Note;Nota: pentru mai multe informatii despre acest fisier, tebuie sa selectati modul avansat
+Basic_Note;Notă: pentru mai multe informații despre acest fișier, trebuie să selectați o altă vizualizare (Afișare, Arbore...)
 BedChannelConfiguration;Configurație canale bed
 BedChannelCount;Număr de canale bed
 BinauralRenderMode;Mod de redare binaurală
@@ -305,32 +305,32 @@ ChannelFormat;Format de canal
 ChannelLayout;Dispunere canale
 ChannelLayout_Original;Dispunere canale originală
 ChannelMode;Mod canale
-ChannelPositions;Pozitia canalelor
+ChannelPositions;Poziția canalelor
 ChannelPositions_Original;Poziția canalelor originală
 Chapter(s);Capitol(e)
 Chapters stream(s);Flux(uri) capitole
 Chapters;Capitole
 Chapters_Codec_List;Codecuri capitole
-Chapters_No;Fara capitole
+Chapters_No;Fără capitole
 Chapters_Pos_Begin;Început
 Chapters_Pos_End;Sfârșit
-ChaptersCount;Numarul de fluxuri al capitolului
+ChaptersCount;Numărul de fluxuri capitole
 CharacterSet;Set de caractere
-CheckNewVersion;Verificati existenta unei vesiuni noi
-Choose custom sheet;Selectati raporul particularizat
-Choose custom text;Selectati textul particularizat
+CheckNewVersion;Verificați existența unei versiuni noi
+Choose custom sheet;Selectați raportul particularizat
+Choose custom text;Selectați textul particularizat
 Choose custom;Particularizare
-Choose export format;Selectati formatul de export particularizat
-Choose file(s);Deschideti fisierul
-Choose filename;Alegeti numele fisierului
-Choose language;Selectati limba dorita
+Choose export format;Selectați formatul de export dorit
+Choose file(s);Alegeți fișierele de deschis
+Choose filename;Alegeți numele fișierului
+Choose language;Selectați limba dorită
 Choreographer;Coregraf
 Chroma;Crominanță
 ChromaSubsampling;Subeșantionare cromatică
 Classifier;Clasificator de conținut
 ClearList;Golește lista
-Close all before open;Inchideti tot inainte de a deschide
-Close;Inchideti
+Close all before open;Închideți tot înainte de a deschide
+Close;Închideți
 CloseAll;Închide toate fișierele
 ClosedCaptionsLanguage;Limba subtitrărilor închise (Closed Captions)
 ClosedCaptionsPresent;Subtitrări închise (Closed Captions) prezente
@@ -342,7 +342,7 @@ Codec;Codec
 Codec_Description;Descriere codec
 Codec_Info;Detalii despre codec
 Codec_Profile;Profil codec
-Codec_Settings;Setari codec
+Codec_Settings;Setări codec
 Codec_Settings_BVOP;Setări codec, BVOP
 Codec_Settings_CABAC;Setări codec, CABAC
 Codec_Settings_Endianness;Setări codec, Endianness
@@ -355,12 +355,12 @@ Codec_Settings_Matrix;Setări codec, Matrice
 Codec_Settings_PacketBitStream;Setări codec, Bitstream împachetat
 Codec_Settings_QPel;Setări codec, QPel
 Codec_Settings_Sign;Setări codec, Semn
-Codec_Url;Legatira web pentru codec
+Codec_Url;Legătură web pentru codec
 CodecConfigurationBox;Box de configurare codec
 CodecID;ID codec
 CodecID_Description;Descrierea codecului
 CoDirector;Coregizor
-Collection;Colectie
+Collection;Colecție
 Colorimetry;Colorimetrie
 ColorSpace;Spațiu de culoare
 ColorTheme;Temă
@@ -382,7 +382,7 @@ ComplementaryObject;Obiect complementar
 CompleteName;Nume complet
 CompletionDate;Data finalizării
 ComplexityIndex;Indice de complexitate
-Composer;Compositor
+Composer;Compozitor
 Compression_Mode;Mod de compresie
 Compression_Mode_Lossless;Fără pierderi
 Compression_Mode_Lossy;Cu pierderi
@@ -395,18 +395,18 @@ ConformanceInfos;Informații de conformitate
 ConformanceWarnings;Avertismente de conformitate
 ContactEmail;E-mail de contact
 ContactTelephoneNumber;Număr de telefon de contact
-Container and general information;Container si informatii generale
+Container and general information;Container și informații generale
 Content;Conținut
-ContentType;Tip continut
-CoProducer;Coproducator
+ContentType;Tip conținut
+CoProducer;Coproducător
 Copy;Copiază
 Copyright;Drept autor
 CopyrightYear;Anul drepturilor de autor
 CostumeDesigner;Costume
 Count;Număr
-Country;Tara
-Cover;Coperta
-Cover_Datas;Date de pe coperta
+Country;Țară
+Cover;Copertă
+Cover_Datas;Date copertă
 Cover_Description;Descriere copertă
 Cover_Mime;MIME copertă
 Cover_Type;Tip copertă
@@ -417,7 +417,7 @@ Custom;Particularizat
 CustomDownmixTargets;Ținte de downmix personalizate
 Customize;Particularizare
 DarkMode;Mod întunecat
-Date;Data
+Date;Dată
 Debug;Depanare
 Decimal point;Punct zecimal
 Default translation;Traducere implicită
@@ -425,11 +425,11 @@ Default;Implicit
 Default_Setting;Implicit sistem
 DefaultTargetDeviceConfig;Configurație implicită a dispozitivului țintă
 DefaultView;Vizualizare implicită:
-Delay;Intarziere
+Delay;Întârziere
 Delay_Source;Întârziere, origine
 Delay_Source_Container;Container
 Delay_Source_Stream;Flux brut
-Delete;Sterge
+Delete;Șterge
 Description;Descriere
 Details;
 dialnorm;Normalizare dialog
@@ -440,10 +440,10 @@ dialnorm_Minimum;Normalizare dialog, minim
 DialogueCorrected;Dialog corectat
 DialogueEnhancement;Îmbunătățire dialog
 DialogueNormalization;Normalizare dialog
-Digitized_Date;Data digitizarii
+Digitized_Date;Data digitizării
 Dimensions;Dimensiuni
 Director;Regizor
-DirectorOfPhotography;Director de film
+DirectorOfPhotography;Director de imagine
 Disabled;Dezactivat
 DisplayAspectRatio;Raport imagine
 DisplayAspectRatio_CleanAperture;Raport imagine (clean aperture)
@@ -457,7 +457,7 @@ Distributor;Distribuitor
 Documents;Documente
 Dolby_Atmos_Metadata;Metadate Dolby Atmos
 DolbyAtmos;
-Donate;Donatii
+Donate;Donații
 DotsPerInch;Puncte pe inch
 DownloadFile;Se descarcă fișierele, %INDEX% din %COUNT% ...
 DownloadFileError;Nu se poate descărca %FILE%
@@ -484,21 +484,21 @@ ElementaryStream;Flux elementar
 ElementCount;Număr de elemente
 EMail;E-mail
 Enable FFmpeg plugin;Activează pluginul FFmpeg
-Encoded_Application;Dezvoltator aplicatie
+Encoded_Application;Aplicație de scriere
 Encoded_Application_Name;Numele aplicației de scriere
 Encoded_Application_Version;Versiunea aplicației de scriere
-Encoded_Date;Data codarii
+Encoded_Date;Data codării
 Encoded_Hardware;Hardware de scriere
-Encoded_Library;Dezvoltator biblioteci
+Encoded_Library;Bibliotecă de scriere
 Encoded_Library_Name;Numele bibliotecii de scriere
-Encoded_Library_Settings;Setari codare
+Encoded_Library_Settings;Setări codare
 Encoded_Library_Version;Versiunea bibliotecii de scriere
-Encoded_Original;Original
+Encoded_Original;Suport original
 EncodedBy;Codificat de
 EPG_Positions;Poziții EPG (intern)
 EpisodeTitleNumber;Numărul titlului episodului
 Error;Eroare
-Error_File;Eroare la citirea fisierului
+Error_File;Eroare la citirea fișierului
 Error_File_Write;Eroare la scrierea fișierului
 Error_Open;Fișierele nu pot fi deschise
 Error_Save;Fișierul nu poate fi salvat
@@ -507,12 +507,12 @@ Events_PaintOn;Număr de evenimente PaintOn
 Events_PopOn;Număr de evenimente PopOn
 Events_RollUp;Număr de evenimente RollUp
 Events_Total;Număr de evenimente
-ExecutiveProducer;Director executiv
-Exit;Iesire
-Exit_Hint;Parasire program
+ExecutiveProducer;Producător executiv
+Exit;Ieșire
+Exit_Hint;Părăsire program
 Export;Export
-Export_Hint;Export in format particularizat
-Extensions;Extensia folosita in mod curent
+Export_Hint;Export în format particularizat
+Extensions;Extensii folosite în mod obișnuit
 External_Media_NotMounted;Suportul extern nu este accesibil
 Family;Familie
 Fax;Fax
@@ -521,18 +521,18 @@ Feature_FilesCompare;Comparare fișiere
 Feature_More;Vor urma și altele
 Feature_SelectView;Selectarea vizualizării implicite
 Field;Câmp
-File size;Dimensiune fisier
-File;Fisier
-File_Append;Adaugare la fisierul existent
+File size;Dimensiune fișier
+File;Fișier
+File_Append;Adăugare la fișierul existent (Atenție: aveți grijă să folosiți aceiași parametri)
 File_Created_Date;Data creării fișierului
 File_Created_Date_Local;Data creării fișierului (locală)
-File_Hint;Selectati un fisier multimedia pentru analiza
+File_Hint;Selectați un fișier multimedia pentru analiză
 File_Modified_Date;Data ultimei modificări a fișierului
 File_Modified_Date_Local;Data ultimei modificări a fișierului (locală)
-FileExtension;Extensia fisierului
-FileName;Numele fisierului
+FileExtension;Extensia fișierului
+FileName;Numele fișierului
 FileNameExtension;Numele și extensia fișierului
-FileSize;Dimensiunea fisierului
+FileSize;Dimensiunea fișierului
 Fill with a Dummy movie;Completează cu un film fictiv
 Fill with a realistic movie;Completează cu un film realist
 FirstDisplay_Delay_Frames;Număr de cadre înaintea primului eveniment
@@ -541,10 +541,10 @@ FirstFrameOfAction;Primul cadru al acțiunii
 FlatPanelTv;Televizor cu ecran plat
 FlowID;ID flow
 Folder (R);Director (R)
-Folder (R)_Hint;Selectati un director pentru analiza (cu toate subdirecoarele incluse)
+Folder (R)_Hint;Selectați un director pentru analiză (cu toate subdirectoarele incluse)
 Folder (Recursively);Director (recursiv)
 Folder;Director
-Folder_Hint;Selectati un director pentru analiza
+Folder_Hint;Selectați un director pentru analiză
 FolderName;Numele directorului
 Forced;Forțat
 Format;Format
@@ -592,7 +592,7 @@ FpaPass;Trecere FPA
 FpaVersion;Versiune FPA
 FrameCount;Număr de cadre
 FrameCount_Source;Număr de cadre sursă
-FrameRate;Frecventa cadre
+FrameRate;Frecvență cadre
 FrameRate_Den;Numitor frecvență cadre
 FrameRate_Maximum;Frecvență cadre maximă
 FrameRate_Minimum;Frecvență cadre minimă
@@ -807,7 +807,7 @@ Geolocation_Permission_Help;Pentru a activa citirea metadatelor de geolocalizare
 Go to WebSite;Accesați site-ul web
 Gop_OpenClosed;GOP, deschis/închis
 Gop_OpenClosed_Closed;Închis
-Gop_OpenClosed_FirstFrame;Grouping
+Gop_OpenClosed_FirstFrame;GOP, deschis/închis pentru primul cadru
 Gop_OpenClosed_Open;Deschis
 Graph;Grafic
 Group;Grup
@@ -815,18 +815,18 @@ Grouping;Grupare
 GroupPreset;Presetare de grup
 h; h
 HDR_Format;Format HDR
-Header file;Generare header fisier
-Height;Inaltime
+Header file;Generare fișier header
+Height;Înălțime
 Height_CleanAperture;Înălțime (clean aperture)
 Height_Original;Înălțime originală
 Help;Ajutor
 HideOthers;Ascunde restul
 Hint;Indiciu
 HomeTheaterAvr;Receiver AV home theater
-How many audio streams?;Cate fluxuri audio?
-How many chapters streams?;Cate capitole?
-How many text streams?;Cate fluxuri text?
-How many video streams?;Cate fluxuri video?
+How many audio streams?;Câte fluxuri audio?
+How many chapters streams?;Câte fluxuri capitole?
+How many text streams?;Câte fluxuri text?
+How many video streams?;Câte fluxuri video?
 HTML;HTML
 ID;ID
 IdentClockStart;Început ceas de identificare
@@ -834,7 +834,7 @@ IFrameInterval;Interval între cadre I
 Image stream(s);Fluxuri imagine
 Image;Imagine
 Image_Codec_List;Codecuri imagine
-ImageCount;Numarul de fluxuri imagine
+ImageCount;Numărul de fluxuri imagine
 ImmersiveStereo;Stereo imersiv
 Info;Informații
 Instruments;Instrumente
@@ -850,7 +850,7 @@ Interlaced_TFF;Câmpul superior primul
 Interlacement;Întrețesere
 Interleave_Duration;Intercalare, durată
 Interleave_Preload;Intercalare, durată de preîncărcare
-Interleave_VideoFrames;Intercalare, durată
+Interleave_VideoFrames;Intercalare, durată (cadre video)
 Interleaved;Intercalat
 InternetMediaType;Tip media Internet
 IRCA;
@@ -860,9 +860,9 @@ IsStreamable;Poate fi transmis în flux
 Keywords;Cuvinte cheie
 Known codecs;Codecuri cunoscute
 Known formats;Formate cunoscute
-Known parameters;Parametrii cunoscuti
-Label;Eticheta
-Language;Traducere
+Known parameters;Parametri cunoscuți
+Label;Etichetă
+Language;Limbă
 Language_aa;Afar
 Language_ab;Abhază
 Language_ae;Avestană
@@ -892,7 +892,7 @@ Language_cmn;Mandarină
 Language_co;Corsicană
 Language_cr;Cree
 Language_cs;Cehă
-Language_cu;Slavonă
+Language_cu;Slavonă bisericească
 Language_cv;Ciuvașă
 Language_cy;Galeză
 Language_da;Daneză
@@ -984,7 +984,7 @@ Language_mr;Marathi
 Language_ms;Malaeză
 Language_ms-bn;Malaeză (Brunei)
 Language_mt;Malteză
-Language_mul;Mai multe traduceri
+Language_mul;Mai multe limbi
 Language_my;Birmană
 Language_na;Nauru
 Language_nb;Norvegiană bokmål
@@ -1082,7 +1082,7 @@ LegacyStreamDisplay;Afișează informații de compatibilitate inversă pentru fl
 LfeAttenuationKnown;Atenuare LFE cunoscută
 LfeMixGain;Câștig mixaj LFE
 lfeon;LFE activ
-Library;Biblioteca muxing
+Library;Bibliotecă de muxing
 Lifetime_Subscribe_Button;Abonament pe viață pentru %PRICE%
 Lightness;Luminozitate
 Lines_Count;Număr de linii
@@ -1127,8 +1127,8 @@ LtRtSurroundMixGain;Câștig mixaj surround LtRt
 Lyricist;Textier
 Lyrics;Versuri
 MacCreatedBy;Interfață grafică creată de Max Pozdeev
-Mastered_Date;Data realizarii
-MasteredBy;Realizat de
+Mastered_Date;Data masterizării
+MasteredBy;Masterizat de
 MasteringDisplay_ColorPrimaries;Culori primare ale monitorului de masterizare
 MasteringDisplay_Luminance;Luminanța monitorului de masterizare
 Matrix_Channel(s);Codare matricială, canal(e)
@@ -1143,13 +1143,13 @@ MaximumMomentaryLoudness;Tărie sonoră momentană maximă
 MaxTruePeak;Vârf real maxim
 MD5;
 MD5_Unencoded;MD5 al conținutului necodat
-MediaInfo_About;Furnizeaza informatii foarte detaliate\r\n despre un fisier multimedia
+MediaInfo_About;Furnizează informații foarte detaliate\r\ndespre un fișier multimedia
 MediaInfo_About_About;MediaInfo v%MI_VERSION% folosind MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Site-ul web MediaInfo
 Menu stream(s);Fluxuri meniu
 Menu;Meniu
 Menu_Codec_List;Codecuri meniu
-Menu_Hint;Mai multe posibilitati
+Menu_Hint;Mai multe posibilități
 Menu_No;Fără meniu
 MenuCount;Numărul de fluxuri meniu
 MenuID;ID meniu
@@ -1159,7 +1159,7 @@ Metadata_MuxingMode;Mod de muxing al metadatelor
 Minimize;Minimizează
 MixType;Tip de mixaj
 mn; min
-Mood;Mod
+Mood;Stare de spirit
 More;Mai mult(e)
 Movie;Numele filmului
 ms; ms
@@ -1171,10 +1171,10 @@ MuxingMode;Mod de muxing
 MuxingMode_MoreInfo;Mod de muxing, mai multe informații
 MuxingMode_PackedBitstream;Bitstream împachetat
 Name;Nume
-Nationality;Nationalitate
+Nationality;Naționalitate
 NetworkName;Nume rețea
 New;Nou
-Newest version;Verificati existenta unei versiuni noi (necesita conexiune Internet)
+Newest version;Verificați existența unei versiuni noi (necesită conexiune Internet)
 NewVersion_Menu;Este disponibilă o versiune nouă
 NewVersion_Question_Content;Este disponibilă o versiune nouă (v%Version%), doriți să o descărcați?
 NewVersion_Question_Title;A fost lansată o versiune nouă!
@@ -1196,7 +1196,7 @@ NumColors;Număr de culori
 Object;Obiect
 ObjectCount;Număr de obiecte
 OK;OK
-One output file per input file;Un fisier destinatie pentru fiecare fisier sursa
+One output file per input file;Un fișier destinație pentru fiecare fișier sursă
 OnlyDiffer;Numai câmpurile cu diferențe
 OnlyIdentical;Numai câmpurile identice
 Open;Deschide
@@ -1206,8 +1206,8 @@ OpenCaptionsType;Tipul subtitrărilor deschise (Open Captions)
 OpenFile;Se deschid fișierele, %INDEX% din %COUNT% ...
 OpenFileError;Nu se poate deschide %FILE%
 OpenRecent;Deschide recente
-Options;Optiuni
-Options_Hint;Preferinte
+Options;Opțiuni
+Options_Hint;Preferințe
 Original;Original
 OriginalNetworkName;Nume rețea originală
 OriginalSourceForm;Forma sursei originale
@@ -1218,9 +1218,9 @@ Other;Altele
 OtherIdentifier;Alt identificator
 OtherIdentifierType;Tipul celuilalt identificator
 OtherViews;Alte vizualizări
-Output format;Format iesire
-Output;Iesire
-OverallBitRate;BitRate general
+Output format;Format ieșire
+Output;Ieșire
+OverallBitRate;Rată de biți generală
 OverallBitRate_Maximum;Rată de biți generală maximă
 OverallBitRate_Minimum;Rată de biți generală minimă
 OverallBitRate_Mode;Mod rată de biți generală
@@ -1234,28 +1234,28 @@ Part_Count;Număr total
 PartialParsing;Analiză parțială
 PartNumber;Numărul părții
 PartTotal;Total părți
-Performer;Cantaret
-Period;Perioada
+Performer;Cântăreț
+Period;Perioadă
 Phase90FilterInfo;Informații filtru de fază 90
 Phase90FilterInfo2ch;Informații filtru de fază 90, 2 canale
 Phone;Telefon
 PictureRatio;Raport imagine
-PixelAspectRatio;Dimensiune pixel
+PixelAspectRatio;Raport de aspect pixel
 PixelAspectRatio_CleanAperture;Raport de aspect pixel (clean aperture)
-PixelAspectRatio_Original;Dimensiune pixel
-PlayCounter;Numar redari
+PixelAspectRatio_Original;Raport de aspect pixel original
+PlayCounter;Număr redări
 Played_Count;Număr de redări
 Played_First_Date;Prima redare
 Played_Last_Date;Ultima redare
-PlayTime;Durata redare
+PlayTime;Durată redare
 PodcastCategory;Categorie podcast
 PortableHeadphones;Căști portabile
 PortableSpeakers;Difuzoare portabile
-Position;Pozitie
+Position;Poziție
 Position_Cartesian;Poziție (carteziană)
 Position_Polar;Poziție (polară)
 Position_Total;Total
-Preferences;Preferinte
+Preferences;Preferințe
 PreferredDownmix;Downmix preferat
 Premium;
 Premium_Feature;Funcție Premium MediaInfo
@@ -1269,10 +1269,10 @@ PresentationLevel;Nivel prezentare
 PreviousDownmixType5ch;Tip de downmix anterior, 5 canale
 PreviousMixType2ch;Tip de mixaj anterior, 2 canale
 PrimaryAudioLanguage;Limba audio principală
-Producer;Producator
-ProductionDesigner;Director productie
+Producer;Producător
+ProductionDesigner;Scenograf
 ProductionNumber;Număr de producție
-ProductionStudio;Director studio
+ProductionStudio;Studio de producție
 ProductPlacement;Plasare de produse
 Program name;Nume program
 Programme;Program
@@ -1280,17 +1280,17 @@ ProgrammeHasText;Programul conține text
 ProgrammeTextLanguage;Limba textului programului
 ProgrammeTitle;Titlul programului
 Publisher;Editor
-Purchased_Date;Data achizitionarii
+Purchased_Date;Data achiziționării
 PurchaseInformation;Informații despre achiziția din aplicație
-Quote character;Citate
-RadioStation;Statia radio
+Quote character;Caracter de citare
+RadioStation;Stație radio
 Rating;Rating
 RealtimeLoudnessCorrected;Tărie sonoră corectată în timp real
-Recorded_Date;Data inregistrarii
-Recorded_Location;Locul inregistrarii
+Recorded_Date;Data înregistrării
+Recorded_Location;Locul înregistrării
 Reel;Rolă
-Released_Date;Data lansarii
-RemixedBy;Rearanjat de
+Released_Date;Data lansării
+RemixedBy;Remixat de
 RenderMode;Mod de redare
 Renew;Reînnoiește
 ReplayGain_Gain;Replay gain
@@ -1305,10 +1305,10 @@ ReportFontSize_Normal;Normală
 ReportFontSize_Small;Mică
 ReportFontSize_VeryLarge;Foarte mare
 ReportFont_VerySmall;Foarte mică
-Resolution;Rezolutie
+Resolution;Rezoluție
 RestoreLifetimeSubscription;Restabilește abonamentul pe viață
 Retry;Reîncearcă
-s;s
+s; s
 Sampled_Height;Înălțime eșantionată
 Sampled_Width;Lățime eșantionată
 SamplePeakLevel;Nivel de vârf al eșantioanelor
@@ -1317,7 +1317,7 @@ SamplesPerFrame;Eșantioane pe cadru
 SamplingCount;Număr de eșantioane
 SamplingCount_Source;Număr de eșantioane sursă
 SamplingRate;Frecvență de eșantionare
-Save;Salveaza
+Save;Salvează
 ScanOrder;Ordine de scanare
 ScanOrder_Original;Ordine de scanare originală
 ScanOrder_Stored;Ordine de scanare stocată
@@ -1344,27 +1344,27 @@ ServiceName;Nume serviciu
 ServiceProvider;Furnizor de servicii
 Services;Servicii
 ServiceType;Tip serviciu
-Set;Seteaza
-Set_Count;Seteaza numaratorul
-Setup;Setari
+Set;Set
+Set_Count;Număr de seturi
+Setup;Setări
 Sharpness;Claritate
-Sheet (Complete);Afisare (completa)
-Sheet;Afisare
+Sheet (Complete);Afișare (completă)
+Sheet;Afișare
 Shell extension, folder;Și pentru directoare
 Shell extension, separate instance;Deschide fiecare element într-o instanță separată
-Shell extension; Extenise (in explorer executati click dreapta)
+Shell extension;Extensie Explorer (în Windows Explorer, clic dreapta pe un fișier, va apărea o opțiune MediaInfo)
 Shell InfoTip;Indiciu Explorer (în Windows Explorer, deplasați mouse-ul peste fișier și informațiile vor fi afișate)
 ShimName;Nume shim
 ShimVersion;Versiune shim
-Show menu;Afisare meniu
-Show toolbar;Afisare toolbar
+Show menu;Afișare meniu
+Show toolbar;Afișare toolbar
 Show;Afișează:
 ShowAll;Afișează tot
 ShowMore;Afișează mai multe în rezultat, inclusiv diferite formate de timp sau de durată
 SignalGroup;Grup de semnale
 SigningPresent;Interpretare în limbajul semnelor prezentă
 SignLanguage;Limbajul semnelor
-Sort;Sortat de
+Sort;Sortat după
 SoundCategory;Categorie sunet
 SoundEngineer;Inginer de sunet
 Source;Sursă
@@ -1381,8 +1381,8 @@ StoreMethod_SeparatedFields;Câmpuri separate
 StoreMethod_SeparatedFields_1;Câmpuri separate (1 câmp per bloc)
 StoreMethod_SeparatedFields_2;Câmpuri separate (2 câmpuri per bloc)
 Stream;Flux
-Stream_MoreInfo;Mai multe informatii despre flux
-StreamCount;Numara fluxurile de acest tip
+Stream_MoreInfo;Mai multe informații despre flux
+StreamCount;Numărul de fluxuri de acest tip
 StreamFormat;Format de flux
 StreamID;ID flux
 streamIdentifier;Identificator flux
@@ -1412,7 +1412,7 @@ Subscription_Expired;Abonament expirat din %DATE%
 Subscription_Lifetime;Abonament pe viață detectat
 Subscription_Thanks;Abonament detectat. Vă mulțumim pentru sprijin!
 Substream;Subflux
-SubTrack;Sub-pista
+SubTrack;Sub-pistă
 SubtstreamIdChannel;ID de început al subfluxului și index de canal
 Summary;Sumar
 Supported formats;Formate acceptate
@@ -1425,28 +1425,28 @@ SwitchGroup;Grup de comutare
 Synopsis;Sinopsis
 SystemId;ID
 Tagged_Application;Aplicație de etichetare
-Tagged_Date;Data marcarii
+Tagged_Date;Data marcării
 TargetDeviceConfig;Configurație dispozitiv țintă
 Technician;Tehnician
-TermsOfUse;Condifiile de utilizare
+TermsOfUse;Condițiile de utilizare
 TertiaryAudioLanguage;Limba audio terțiară
 TestContinuousFileNames;Detectează numele de fișiere consecutive
 Text - Custom;Text - particularizat
-Text (HTML);Text (HTLM)
+Text (HTML);Text (HTML)
 Text stream(s);Fluxuri text
 Text streams;Fluxuri text
 Text;Text
-Text_Codec_List;Codec text
+Text_Codec_List;Codecuri text
 Text_Format_List;Formate text
 Text_Format_WithHint_List;Formate text (cu indicii)
 Text_Language_List;Limbi text
-Text_No;Fara text
-Text1;Frimul flux text
+Text_No;Fără text
+Text1;Primul flux text
 Text2;Al doilea flux text
 Text3;Al treilea flux text
-TextCount;Numar fluxuri text
+TextCount;Număr fluxuri text
 TextlessElementsExist;Există elemente fără text
-ThanksTo;Multumita
+ThanksTo;Mulțumiri
 Thousands separator;Separator mii
 TimeCode;Cod de timp
 TimeCode_FirstFrame;Codul de timp al primului cadru
@@ -1459,7 +1459,7 @@ TimeCode_Stripped;Cod de timp, redus
 TimeStamp;Marcaj de timp
 TimeZone;Fus orar
 Title;Titlu
-Title_More;Titlu, mai multe informatii
+Title_More;Titlu, mai multe informații
 Top4ToTop2;Patru canale superioare în două canale superioare
 TopBackToFront;Canale superioare spate către față
 TopBackToSide;Canale superioare spate către lateral
@@ -1473,17 +1473,17 @@ TraceLevel0;Nivel de trasare - 0
 TraceLevel5;Nivel de trasare - 5
 TraceLevel9;Nivel de trasare - 9
 TraceLevel10;Nivel de trasare - 10
-Track;Nume pista
-Track_Count;Numar piste
+Track;Nume pistă
+Track_Count;Număr piste
 TrackFormat;Format de pistă
 TrackIndex;Index pistă
 TrackUID;UID pistă
 transfer_characteristics;Caracteristici de transfer
 transfer_characteristics_Source;Caracteristici de transfer (sursă)
 Translate_Reports;Traduce rapoartele
-Translator;Traducator
+Translator;Traducător
 Transport;Transport
-Tree & Text;Arbore si text
+Tree & Text;Arbore și text
 Tree;Arbore
 Trim_Center;Trim centru
 Trim_Height;Trim înălțime
@@ -1532,43 +1532,43 @@ Value;Valoare
 Video stream(s);Flux(uri) video
 Video;Video
 Video_Codec_List;Codecuri video
-Video_Delay;Intrziere video
+Video_Delay;Întârziere față de video
 Video_Format_List;Formate video
 Video_Format_WithHint_List;Formate video (cu indicii)
 Video_Language_List;Limbi video
-Video_No;Fara video
-Video0_Delay;Intrziere video
+Video_No;Fără video
+Video0_Delay;Întârziere video
 Video1;Primul flux video
 Video2;Al doilea flux video
 Video3;Al treilea flux video
 VideoComments;Comentarii video
-VideoCount;Numarul de fluxuri video
+VideoCount;Numărul de fluxuri video
 View;Vizualizare
-View_Hint;Modificati modul de vizualizare a informatiilor
+View_Hint;Modificați modul de vizualizare a informațiilor
 Views;Vizualizări
-Warning : more streams in the files;Atentie: acest fisier contine mai multe fluxuri
+Warning : more streams in the files;Atenție: fișierele conțin mai multe fluxuri
 Web;
 WebSite;Site web
-WebSite_Audio;Accestai site-ul web al acestui codec audio
-WebSite_Audio_More;Accesati site-ul web (%Url%) pentru a gasii acest codec audio
-WebSite_General;Accesati site-ul web pentru un player pentru acest fisier
-WebSite_General_More;Accesati site-ul web pentru un player pentru acest fisier
-WebSite_Text;Acceasti site-ul web al acestui codec text
-WebSite_Text_More;Accesati site-ul web (%Url%) pentru a gasii acest codec pentru text
+WebSite_Audio;Accesați site-ul web al acestui codec audio
+WebSite_Audio_More;Accesați site-ul web (%Url%) pentru a găsi acest codec audio
+WebSite_General;Accesați site-ul web al unui player pentru acest fișier
+WebSite_General_More;Accesați site-ul web al unui player pentru acest fișier
+WebSite_Text;Accesați site-ul web al acestui codec text
+WebSite_Text_More;Accesați site-ul web (%Url%) pentru a găsi acest codec text
 WebSite_Url;
-WebSite_Video;Accesati site-ul web al acestui codec video
-WebSite_Video_More;Accesati site-ul web (%Url%) pentru a gasii acest codec video
-Width;Latime
+WebSite_Video;Accesați site-ul web al acestui codec video
+WebSite_Video_More;Accesați site-ul web (%Url%) pentru a găsi acest codec video
+Width;Lățime
 Width_CleanAperture;Lățime (clean aperture)
 Width_Original;Lățime originală
 Window;Fereastră
-WriteMe;Scrieti-mi
-WriteToTranslator;Scrieti-i traducatorului
-Written_Date;Data mesajului
-Written_Location;Locul mesajului
+WriteMe;Scrieți-mi
+WriteToTranslator;Scrieți-i traducătorului
+Written_Date;Data scrierii
+Written_Location;Locul scrierii
 WrittenBy;Scris de
 Yes;Da
-Your system;Sistemul dvs
+Your system;Sistemul dvs.
 Your translation;Traducerea dvs.
 Zoom;Zoom
 ZZ_Automatic_Percent;23

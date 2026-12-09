@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBits
@@ -239,7 +239,7 @@ AnalyzeServicesMenu;以 MediaInfo 分析
 App_About;關於 MediaInfo
 App_Hide;隱藏 MediaInfo
 App_Quit;結束 MediaInfo
-Archival_Location;檔案位置
+Archival_Location;典藏位置
 Arranger;編曲
 ArtDirector;藝術指導
 AspectRatio;長寬比例
@@ -324,7 +324,7 @@ Choose export format;選擇你要的輸出格式
 Choose file(s);選擇你要開啟的檔案
 Choose filename;選擇你要的檔名
 Choose language;選擇你要的語系
-Choreographer;動作指導
+Choreographer;編舞
 Chroma;彩度
 ChromaSubsampling;色度次取樣
 Classifier;內容分類器
@@ -341,7 +341,7 @@ cmixlev;中置混音位準 (cmixlev)
 Codec;編解碼器
 Codec_Description;編解碼器描述
 Codec_Info;編解碼器詳細資訊
-Codec_Profile;編解碼器設定
+Codec_Profile;編解碼器設定檔
 Codec_Settings;編解碼器設定
 Codec_Settings_BVOP;編解碼器設定, BVOP
 Codec_Settings_CABAC;編解碼器設定, CABAC
@@ -403,7 +403,7 @@ Copy;拷貝
 Copyright;著作權
 CopyrightYear;著作權年份
 CostumeDesigner;服裝設計
-Count;所有種類
+Count;數量
 Country;國家
 Cover;封面
 Cover_Datas;封面資料
@@ -412,7 +412,7 @@ Cover_Mime;封面 MIME
 Cover_Type;封面類型
 CoverData;在 HTML, XML 及 JSON 中包含封面圖片
 CreatedOn;建立於
-Cropped;裁切維度
+Cropped;裁切尺寸
 Custom;自訂
 CustomDownmixTargets;自訂降混目標
 Customize;自訂
@@ -441,7 +441,7 @@ DialogueCorrected;對白已校正
 DialogueEnhancement;對白增強
 DialogueNormalization;對白正規化
 Digitized_Date;數位化日期
-Dimensions;維度
+Dimensions;尺寸
 Director;導演
 DirectorOfPhotography;攝影導演
 Disabled;已停用
@@ -523,14 +523,14 @@ Feature_SelectView;選擇預設檢視
 Field;欄位
 File size;檔案大小
 File;檔案
-File_Append;接在現存的檔案之後 (注意: 同參數時要小心)
+File_Append;接在現存的檔案之後 (注意: 請確認使用相同的參數)
 File_Created_Date;建立日期
 File_Created_Date_Local;建立日期 (本地時間)
 File_Hint;選擇要檢視的多媒體檔案
 File_Modified_Date;最後編輯日期
 File_Modified_Date_Local;最後編輯日期 (本地時間)
 FileExtension;副檔名
-FileName;檔案
+FileName;檔名
 FileNameExtension;檔名與副檔名
 FileSize;檔案大小
 Fill with a Dummy movie;以虛構的電影填入
@@ -545,7 +545,7 @@ Folder (R)_Hint;選擇要檢視的資料夾 (遞迴所有資料夾)
 Folder (Recursively);資料夾 (遞迴)
 Folder;資料夾
 Folder_Hint;選擇要檢視的資料夾
-FolderName;資料夾
+FolderName;資料夾名稱
 Forced;強制
 Format;格式
 Format_AdditionalFeatures;額外功能
@@ -555,7 +555,7 @@ Format_Compression;壓縮
 Format_Description;格式敘述
 Format_Info;格式詳細資訊
 Format_Level;格式等級
-Format_Profile;格式類型
+Format_Profile;格式設定檔
 Format_Settings;格式設定
 Format_Settings_BVOP;格式設定, BVOP
 Format_Settings_CABAC;格式設定, CABAC
@@ -640,7 +640,7 @@ Genre_027;催哈 (Trip-Hop)
 Genre_028;人聲 (Vocal)
 Genre_029;爵士+瘋客 (Jazz+Funk)
 Genre_030;融合 (Fusion)
-Genre_031;玄幻 (Trance)
+Genre_031;出神 (Trance)
 Genre_032;古典樂 (Classical)
 Genre_033;器樂 (Instrumental)
 Genre_034;迷幻 (Acid)
@@ -717,7 +717,7 @@ Genre_104;室內樂 (Chamber Music)
 Genre_105;奏鳴曲 (Sonata)
 Genre_106;交響樂 (Symphony)
 Genre_107;Booty Bass
-Genre_108;主教 (Primus)
+Genre_108;Primus
 Genre_109;情色 (Porn Groove)
 Genre_110;諷刺 (Satire)
 Genre_111;Slow Jam
@@ -744,7 +744,7 @@ Genre_131;獨立製作 (Indie)
 Genre_132;英式搖滾 (Britpop)
 Genre_133;黑人龐克 (Negerpunk)
 Genre_134;波蘭龐克 (Polsk Punk)
-Genre_135;打擊樂 (Beat)
+Genre_135;節拍 (Beat)
 Genre_136;基督幫派饒舌 (Christian Gangsta Rap)
 Genre_137;重金屬 (Heavy Metal)
 Genre_138;黑金屬 (Black Metal)
@@ -842,15 +842,15 @@ IntegratedLoudness;整合響度
 IntegratedLoudness_Level;整合響度 (位準閘控)
 IntegratedLoudness_Speech;整合響度 (語音閘控)
 InteractivityEnabled;已啟用互動
-Interlaced_BFF;後場優先
+Interlaced_BFF;下圖場優先
 Interlaced_Interlaced;有交錯
 Interlaced_PPF;漸進式
 Interlaced_Progressive;漸進式
-Interlaced_TFF;前場優先
+Interlaced_TFF;上圖場優先
 Interlacement;交錯
 Interleave_Duration;交錯訊號, 持續時間
 Interleave_Preload;交錯訊號, 預先載入時間
-Interleave_VideoFrames;交錯訊號, 持續時間
+Interleave_VideoFrames;交錯訊號, 持續時間 (視訊影格)
 Interleaved;交錯存放
 InternetMediaType;網際網路媒體類型
 IRCA;IRCA
@@ -863,9 +863,9 @@ Known formats;已知格式
 Known parameters;已知參數
 Label;標籤
 Language;語系
-Language_aa;伊索匹亞語 (Afar)
+Language_aa;阿法爾語 (Afar)
 Language_ab;阿布哈茲語 (Abkhazian)
-Language_ae;古波斯語 (Avestan)
+Language_ae;阿維斯陀語 (Avestan)
 Language_af;南非語 (Afrikaans)
 Language_ak;阿坎語 (Akan)
 Language_am;阿姆哈拉語 (Amharic)
@@ -892,7 +892,7 @@ Language_cmn;國語 (Mandarin)
 Language_co;科西嘉語 (Corsican)
 Language_cr;克里語 (Cree)
 Language_cs;捷克語 (Czech)
-Language_cu;古教會斯拉夫語 (Slave)
+Language_cu;古教會斯拉夫語 (Church Slavic)
 Language_cv;楚瓦什語 (Chuvash)
 Language_cy;威爾斯語 (Welsh)
 Language_da;丹麥語 (Danish)
@@ -916,11 +916,11 @@ Language_fil;菲律賓語 (Filipino)
 Language_fj;斐濟語 (Fijian)
 Language_fo;法羅斯語 (Faroese)
 Language_fr;法語 (French)
-Language_fy;弗利然群島語 (Frisian)
+Language_fy;弗里西亞語 (Frisian)
 Language_ga;愛爾蘭語 (Irish)
 Language_gd;蘇格蘭蓋爾語 (Gaelic)
 Language_gl;加里西亞語 (Galician)
-Language_gn;巴拉圭語 (Guarani)
+Language_gn;瓜拉尼語 (Guarani)
 Language_gu;古吉拉特語 (Gujarati)
 Language_gv;曼島語 (Manx)
 Language_ha;豪撒語 (Hausa)
@@ -933,7 +933,7 @@ Language_hu;匈牙利語 (Hungarian)
 Language_hy;亞美尼亞語 (Armenian)
 Language_hy-az;亞美尼亞語 (亞塞拜然) (Armenian, Azerbaijani)
 Language_hz;赫雷羅語 (Herero)
-Language_ia;國際語 (Auxiliary Language Association)
+Language_ia;國際語 (Interlingua)
 Language_id;印尼語 (Indonesian)
 Language_ie;國際語 (Interlingue)
 Language_ig;伊格博語 (Igbo)
@@ -965,7 +965,7 @@ Language_la;拉丁語 (Latin)
 Language_lb;盧森堡語 (Luxembourgish)
 Language_lg;干達語 (Ganda)
 Language_li;林堡語 (Limburgish)
-Language_ln;班圖語 (Lingala)
+Language_ln;林加拉語 (Lingala)
 Language_lo;寮國語 (Lao)
 Language_lt;立陶宛語 (Lithuanian)
 Language_lu;盧巴卡丹加語 (Luba-Katanga)
@@ -993,7 +993,7 @@ Language_ne;尼泊爾語 (Nepali)
 Language_ng;恩東加語 (Ndonga)
 Language_nl;荷蘭語 (Dutch)
 Language_nl-be;佛拉蒙語 (Flemish)
-Language_nn;新挪威語 (Norwegian Bokmal)
+Language_nn;新挪威語 (Norwegian Nynorsk)
 Language_no;挪威語 (Norwegian)
 Language_nr;南恩德貝勒語 (Ndebele)
 Language_nv;納瓦霍語 (Navaho)
@@ -1006,19 +1006,19 @@ Language_os;奧塞梯語 (Ossetic)
 Language_pa;旁遮普語 (Panjabi)
 Language_pi;巴利語 (Pali)
 Language_pl;波蘭語 (Polish)
-Language_ps;阿富汗語 (Pushto)
+Language_ps;普什圖語 (Pushto)
 Language_pt;葡萄牙語 (Portuguese)
 Language_pt-br;葡萄牙語 (巴西) (Portuguese, Brazil)
-Language_qu;印加語 (Quechua)
-Language_rm;羅曼語 (Raeto-Romance)
-Language_rn;可蘭地語 (Rundi)
+Language_qu;克丘亞語 (Quechua)
+Language_rm;羅曼什語 (Raeto-Romance)
+Language_rn;隆迪語 (Rundi)
 Language_ro;羅馬尼亞語 (Romanian)
 Language_ru;俄語 (Russian)
 Language_rw;盧安達語 (Kinyarwanda)
 Language_sa;梵語 (Sanskrit)
 Language_sc;薩丁尼亞語 (Sardinian)
 Language_sd;信德語 (Sindhi)
-Language_se;薩米語 (Northern Sami)
+Language_se;北薩米語 (Northern Sami)
 Language_sg;桑戈語 (Sango)
 Language_si;錫蘭語 (Sinhala)
 Language_sk;斯洛伐克語 (Slovak)
@@ -1038,9 +1038,9 @@ Language_ta;坦米爾語 (Tamil)
 Language_te;泰盧固語 (Telugu)
 Language_tg;塔吉克語 (Tajik)
 Language_th;泰語 (Thai)
-Language_ti;達米亞語 (Tigrinya)
+Language_ti;提格利尼亞語 (Tigrinya)
 Language_tk;土庫曼語 (Turkmen)
-Language_tl;菲律賓語 (Tagalog)
+Language_tl;塔加洛語 (Tagalog)
 Language_tn;茨瓦納語 (Tswana)
 Language_to;東加語 (Tonga)
 Language_tr;土耳其語 (Turkish)
@@ -1060,7 +1060,7 @@ Language_wa;華隆語 (Walloon)
 Language_wo;沃洛夫語 (Wolof)
 Language_xh;科薩語 (Xhosa)
 Language_yi;意地緒語 (Yiddish)
-Language_yo;庫哇語 (Yoruba)
+Language_yo;約魯巴語 (Yoruba)
 Language_yue;粵語 (Cantonese)
 Language_za;壯語 (Zhuang)
 Language_zh;華語 (Chinese)
@@ -1143,7 +1143,7 @@ MaximumMomentaryLoudness;最大瞬時響度
 MaxTruePeak;最大真實尖峰值
 MD5;
 MD5_Unencoded;未編碼內容的 MD5
-MediaInfo_About;支援非常詳盡的多媒體檔案資訊:\r\nMatroska, OGG (包含 OGM)\r\nMPEG-1 (包含 VCD)\r\nMPEG-2 (包含 DVD, SVCD)\r\nMPEG-4 (包含 iTunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (包含 WMV, WMA)\r\nMicrosoft RIFF (包含 AVI, WAV)\r\n純聲音格式 (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo 可讓您輕鬆取得視訊與音訊檔案的技術資訊及標籤資訊。\r\n除了 Mac App Store 的圖形使用者介面之外, 它是開放原始碼軟體, 這表示使用者可以免費使用, 開發者也可以自由研究, 改進及再散布此程式 (BSD 授權)
 MediaInfo_About_About;MediaInfo v%MI_VERSION%, 使用 MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;MediaInfo 網站
 Menu stream(s);選單串流
@@ -1335,7 +1335,7 @@ see below;詳見下述
 Select your directory;選擇您的資料夾
 SelectAll;全選
 Send HeaderFile;請將標頭檔寄到這給我: http://sourceforge.net/projects/mediainfo/ (Bug section)
-Separator_Columns;換列字元
+Separator_Columns;欄位分隔字元
 Separator_Lines;換行字元
 SeriesTitle;系列標題
 ServiceChannel;服務頻道
@@ -1473,7 +1473,7 @@ TraceLevel0;追蹤層級 - 0
 TraceLevel5;追蹤層級 - 5
 TraceLevel9;追蹤層級 - 9
 TraceLevel10;追蹤層級 - 10
-Track;音軌
+Track;音軌名稱
 Track_Count;音軌數
 TrackFormat;音軌格式
 TrackIndex;音軌索引
@@ -1532,7 +1532,7 @@ Value;值
 Video stream(s);視訊串流
 Video;視訊
 Video_Codec_List;視訊編解碼器
-Video_Delay;視訊延遲
+Video_Delay;相對於視訊的延遲
 Video_Format_List;視訊格式
 Video_Format_WithHint_List;視訊格式 (含提示)
 Video_Language_List;視訊語系

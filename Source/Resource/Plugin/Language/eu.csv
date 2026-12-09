@@ -49,7 +49,7 @@
  day2; egun
  day3; egun
  day4;
- dB0; dB
+ dB0;0 dB
  dB1; dB
  dB2; dB
  dB3; dB
@@ -67,8 +67,8 @@
  frame4;
  GB; GB
  Gb; Gb
- GBps; GBs-ko
- Gbps; Gbs-ko
+ GBps; GBps
+ Gbps; Gbps
  GHz; GHz
  GiB; GiB
  GibiByte1; GibiByte
@@ -97,7 +97,7 @@
  Kb; Kb
  KBps; KBps
  Kbps; Kbps
- KHz; KHz
+ KHz; kHz
  KiB; KiB
  KibiBit1; KibiBit
  KibiBit2; KibiBit
@@ -206,11 +206,11 @@
 About;Honi buruz
 About_Hint;Nola jarri harremanetan nirekin eta azken bertsioa aurkitu
 AC3_Metadata;AC-3 metadatuak
-Accompaniment;Laguntza
+Accompaniment;Akonpainamendua
 acmod;AC-3 modua (acmod)
-Active_DisplayAspectRatio; Aspektu-ratioa
-Active_Height; Altuera
-Active_Width; Zabalera
+Active_DisplayAspectRatio;Aspektu-ratio aktiboa
+Active_Height;Altuera aktiboa
+Active_Width;Zabalera aktiboa
 ActiveFormatDescription;Formatu deskribapena
 ActiveFormatDescription_MuxingMode;Formatu deskribapena, Nahasketa modua
 Actor;Antzezlea
@@ -240,7 +240,7 @@ App_About;MediaInfo-ri buruz
 App_Hide;Ezkutatu MediaInfo
 App_Quit;Irten MediaInfo-tik
 Archival_Location;Fitxategien kokapena
-Arranger;Konpontzailea
+Arranger;Moldatzailea
 ArtDirector;Arte-Zuzendaria
 AspectRatio;Aspektu-ratioa
 AssistantDirector;Zuzendari-laguntzailea
@@ -273,7 +273,7 @@ Back4ToBack2;Atzeko lau kanaletatik atzeko bira
 Balance_FrontBackListener;Aurre/atze oreka, entzulea
 Balance_FrontBackOverheadFloor;Aurre/atze oreka, goikoa/zorukoa
 BarCode;BarraKodea
-Basic;Ohinarrizkoa
+Basic;Oinarrizkoa
 Basic_Note;Oharra: Fitxategi honi buruzko argibide gehiagorako, ikuspegi ezberdin bat hautatu behar duzu (Orria, Zuhaitza...)
 BedChannelConfiguration;Bed kanalen konfigurazioa
 BedChannelCount;Bed kanal kopurua
@@ -281,7 +281,7 @@ BinauralRenderMode;Errendatze binauralaren modua
 BitDepth;Bit sakonera
 BitDepth_Detected;Detektatutako bit sakonera
 BitDepth_Stored;Biltegiratutako bit sakonera
-BitRate;Bit neurria
+BitRate;Bit-ratioa
 BitRate_Encoded;Kodeketa bit-ratioa
 BitRate_Maximum;Gehinezko bit-ratioa
 BitRate_Minimum;Gutxienezko bit-ratioa
@@ -297,7 +297,7 @@ BufferSize;Buffer neurria
 Cancel;Utzi
 CaptionServiceName;Azpititulu zerbitzuaren izena
 CatalogNumber;Katalogo zenbakia
-Channel(s);Kanala
+Channel(s);Kanala(k)
 Channel(s)_Original;Jatorrizko kanala(k)
 ChannelCoded;Kodetutako kanala
 ChannelConfiguration;Kanalen konfigurazioa
@@ -324,8 +324,8 @@ Choose export format;Hautatu gogoko duzun esportazio formatua
 Choose file(s);Hautatu irekitzeko fitxategiak
 Choose filename;Hautatu gogoko duzun fitxategi-izena
 Choose language;Hautatu gogoko duzun hizkuntza
-Choreographer;Dantza-musikaria
-Chroma;Margoa
+Choreographer;Koreografoa
+Chroma;Kroma
 ChromaSubsampling;Kolore azpilaginketa
 Classifier;Eduki sailkatzailea
 ClearList;Garbitu zerrenda
@@ -358,11 +358,11 @@ Codec_Settings_Sign;Kodek ezarpenak, Sign
 Codec_Url;Kodekaren weblotura
 CodecConfigurationBox;Kodekaren konfigurazio kutxa
 CodecID;Kodek ID-a
-CodecID_Description;Kodekaren deskripzioa:
+CodecID_Description;Kodekaren deskripzioa
 CoDirector;Zuzendari albokoa
 Collection;Bilduma
 Colorimetry;Koloremetria
-ColorSpace;Kolore tartea
+ColorSpace;Kolore espazioa
 ColorTheme;Gaia
 ColorTheme_Dark;Iluna
 ColorTheme_Light;Argia
@@ -371,7 +371,7 @@ colour_description_present;Kolore deskribapena badago
 colour_description_present_Source;Kolore deskribapena badago (iturburua)
 colour_primaries;Kolore lehenak
 colour_primaries_Source;Kolore lehenak (iturburua)
-colour_range;kolore tartea
+colour_range;Kolore tartea
 colour_range_Source;Kolore tartea (iturburua)
 Comment;Iruzkina
 CommissionedBy;Eskatzailea
@@ -388,7 +388,7 @@ Compression_Mode_Lossless;Galera gabe
 Compression_Mode_Lossy;Galerarekin
 Compression_Ratio;Konpresio maila
 comprprof;RF (compr) profila
-Conductor;Gidaria
+Conductor;Orkestra-zuzendaria
 ConformanceCheck;Adostasun egiaztapena
 ConformanceErrors;Adostasun akatsak
 ConformanceInfos;Adostasun informazioa
@@ -418,7 +418,7 @@ CustomDownmixTargets;Downmix helburu pertsonalizatuak
 Customize;Pertsonalizatu
 DarkMode;Modu iluna
 Date;Eguna
-Debug;Garbiketa
+Debug;Arazketa
 Decimal point;Hamartarren puntua
 Default translation;Itzulpen lehenetsia
 Default;Lehenetsia
@@ -445,10 +445,10 @@ Dimensions;Neurriak
 Director;Zuzendaria
 DirectorOfPhotography;Argazki-zuzendaria
 Disabled;Desgaituta
-DisplayAspectRatio;Erakutsi aspektu-ratioa
+DisplayAspectRatio;Bistaratze aspektu-ratioa
 DisplayAspectRatio_CleanAperture;Irekidura garbiaren bistaratze aspektu-ratioa
-DisplayAspectRatio_Original;Jatorrizko aspektu-ratioa
-DisplayCaptions;Erakutsi azpitituluak
+DisplayAspectRatio_Original;Jatorrizko bistaratze aspektu-ratioa
+DisplayCaptions;608/708 jarioen kudeaketa:
 DisplayCaptions_Command;Edukia edo komando bat detektatzen denean
 DisplayCaptions_Content;Edukia detektatzen denean
 DisplayCaptions_Stream;Edukirik edo komandorik detektatzen ez denean ere
@@ -493,7 +493,7 @@ Encoded_Library;Kodeketa liburutegia
 Encoded_Library_Name;Kodeketa liburutegiaren izena
 Encoded_Library_Settings;Kodeketa ezarpenak
 Encoded_Library_Version;Kodeketa liburutegiaren bertsioa
-Encoded_Original;Jatorrizko sostengua
+Encoded_Original;Jatorrizko euskarria
 EncodedBy;Kodetzailea
 EPG_Positions;EPG kokapenak (barnean)
 EpisodeTitleNumber;Atalaren izenburu zenbakia
@@ -608,7 +608,7 @@ FullParsingTips;Irteera osoagoa (motelagoa)
 Gallery;Galeria
 General;Orokorra
 GeneralCompliance;Adostasun orokorra
-Genre;Genero
+Genre;Generoa
 Genre_000;Bluesa
 Genre_001;Rock Klasikoa
 Genre_002;Countrya
@@ -673,7 +673,7 @@ Genre_060;Top 40
 Genre_061;Kristau Rapa
 Genre_062;Pop/Funka
 Genre_063;Junglea
-Genre_064;Indira Amerikarra
+Genre_064;Amerikar natiboa
 Genre_065;Kabareta
 Genre_066;New Wavea
 Genre_067;Psikodelikoa
@@ -754,7 +754,7 @@ Genre_141;Kristau Rocka
 Genre_142;Merengea
 Genre_143;Salsa
 Genre_144;Trash Metal
-Genre_145;Anima
+Genre_145;Animea
 Genre_146;JPop
 Genre_147;Synthpop
 Genre_148;Abstraktoa
@@ -833,11 +833,11 @@ IdentClockStart;Identifikazio-erlojuaren hasiera
 IFrameInterval;I fotogramen tartea
 Image stream(s);Irudi jarioak
 Image;Irudia
-Image_Codec_List;Irudi kodeka
+Image_Codec_List;Irudi kodekak
 ImageCount;Irudi jario zenbatekoa
 ImmersiveStereo;Estereo murgiltzailea
 Info;Informazioa
-Instruments;Tresnak
+Instruments;Instrumentuak
 IntegratedLoudness;Ozentasun integratua
 IntegratedLoudness_Level;Ozentasun integratua (mailaren araberako atea)
 IntegratedLoudness_Speech;Ozentasun integratua (hizketaren araberako atea)
@@ -850,17 +850,17 @@ Interlaced_TFF;Goiko Eremua Lehenik
 Interlacement;Elkarlotura
 Interleave_Duration;Tartekatuta, iraupena
 Interleave_Preload;Tartekatuta, aurregertaketa iraupena
-Interleave_VideoFrames;Tartekatuta, iraupena
+Interleave_VideoFrames;Tartekatuta, bideo fotogramak
 Interleaved;Tartekatuta
 InternetMediaType;Internet multimedia mota
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
 IsStreamable;Streaming bidez igor daiteke
-Keywords;Laterteklak
-Known codecs;Ezagutu kodekak
-Known formats;Ezagutu formatuak
-Known parameters;Ezagutu parametroak
+Keywords;Gako-hitzak
+Known codecs;Kodek ezagunak
+Known formats;Formatu ezagunak
+Known parameters;Parametro ezagunak
 Label;Etiketa
 Language;Hizkuntza
 Language_aa;Afarera
@@ -892,7 +892,7 @@ Language_cmn;Mandarinera
 Language_co;Korsikera
 Language_cr;Creeera
 Language_cs;Txekiera
-Language_cu;Eslavera
+Language_cu;Eliza-eslaviera
 Language_cv;Chuvashera
 Language_cy;Galesera
 Language_da;Daniera
@@ -904,7 +904,7 @@ Language_el;Greziera
 Language_en;Ingelera
 Language_en-gb;Ingelera (Erresuma Batua)
 Language_en-us;Ingelera (Estatu Batuak)
-Language_eo;Esperantoera
+Language_eo;Esperantoa
 Language_es;Espainiera
 Language_es-419;Espainiera (Latinoamerika)
 Language_et;Estoniera
@@ -933,7 +933,7 @@ Language_hu;Hungariera
 Language_hy;Armeniera
 Language_hy-az;Armeniera (Azerbaijan)
 Language_hz;Hereroera
-Language_ia;Hizkuntza Elkarte Laguntzailea
+Language_ia;Interlingua
 Language_id;Indonesiera
 Language_ie;Interlinguera
 Language_ig;Igboera
@@ -954,10 +954,10 @@ Language_kk;Kazakhera
 Language_kl;Kalaallisutera
 Language_km;Khmerera
 Language_kn;Kannadera
-Language_ko;Koreaera
+Language_ko;Koreera
 Language_kr;Kanuriera
 Language_ks;Kashmiriera
-Language_ku;Kurdistanera
+Language_ku;Kurduera
 Language_kv;Komiera
 Language_kw;Korniera
 Language_ky;Kirghizera
@@ -969,7 +969,7 @@ Language_ln;Lingalaera
 Language_lo;Laoera
 Language_lt;Lituaniera
 Language_lu;Luba-Katangera
-Language_lv;Letoniea
+Language_lv;Letoniera
 Language_mg;Malagasiera
 Language_mh;Marshallera
 Language_mi;Maoriera
@@ -991,7 +991,7 @@ Language_nb;Norbegiera Bokmal
 Language_nd;Ndebelera
 Language_ne;Nepaliera
 Language_ng;Ndongaera
-Language_nl;Herbeherera
+Language_nl;Nederlandera
 Language_nl-be;Flandriera
 Language_nn;Norbegiera Nynorsk
 Language_no;Norbegiera
@@ -1010,7 +1010,7 @@ Language_ps;Pushtoera
 Language_pt;Portugalera
 Language_pt-br;Portugalera (Brazil)
 Language_qu;Quechuera
-Language_rm;Raeto-Erromantzea
+Language_rm;Erretorromaniera
 Language_rn;Rundiera
 Language_ro;Errumaniera
 Language_ru;Errusiera
@@ -1133,8 +1133,8 @@ MasteringDisplay_ColorPrimaries;Masterizazio pantailaren kolore lehenak
 MasteringDisplay_Luminance;Masterizazio pantailaren luminantzia
 Matrix_Channel(s);Matrize kodeketa, Kanala(k)
 Matrix_ChannelPositions;Matrize kodeketa, kanalen kokapenak
-matrix_coefficients;Matrize ezaugarriak
-matrix_coefficients_Source;Matrize ezaugarriak (iturburua)
+matrix_coefficients;Matrize koefizienteak
+matrix_coefficients_Source;Matrize koefizienteak (iturburua)
 Matrix_Format;Matrize kodeketa, formatua
 MaxCLL;Edukiaren gehienezko argi maila
 MaxFALL;Fotogramako batez besteko gehienezko argi maila
@@ -1143,7 +1143,7 @@ MaximumMomentaryLoudness;Gehienezko uneko ozentasuna
 MaxTruePeak;Gehienezko benetako gailurra
 MD5;
 MD5_Unencoded;Kodetu gabeko edukiaren MD5a
-MediaInfo_About;MediaInfo-k sarbide erraza eskaintzen du bideo eta audio agirien argibide teknikoetara eta etiketara.\r\nSoftware askea da, honek esanahi du dohainekoa dela erabiltzaileentzat eta garatzaileek askatasuna dutela ikertzeko, hobetzeko eta programa birbanatzeko (BSD baimena)
+MediaInfo_About;MediaInfo-k sarbide erraza eskaintzen du bideo eta audio fitxategien informazio teknikora eta etiketetara.\r\nMac App Store-ko interfaze grafikoa izan ezik, kode irekiko softwarea da, hau da, doakoa da azken erabiltzailearentzat eta garatzaileek askatasuna dute programa aztertzeko, hobetzeko eta birbanatzeko (BSD lizentzia)
 MediaInfo_About_About;MediaInfo v%MI_VERSION%, MediaInfoLib v%MIL_VERSION% erabiliz
 MediaInfo_WebSite;MediaInfo webgunea
 Menu stream(s);Menu jarioak
@@ -1159,9 +1159,9 @@ Metadata_MuxingMode;Metadatuen nahasketa modua
 Minimize;Minimizatu
 MixType;Nahasketa mota
 mn; min
-Mood;Modua
+Mood;Aldartea
 More;Gehiago
-Movie;Filma izena
+Movie;Filmaren izena
 ms; ms
 MSDI;MSDI
 MultipleStream;Jario anitz
@@ -1210,8 +1210,8 @@ Options;Aukerak
 Options_Hint;Hobespenak
 Original;Jatorrizkoa
 OriginalNetworkName;Jatorrizko sare-izena
-OriginalSourceForm;Jatorrizko iturburua forma
-OriginalSourceMedium;Jatorrizko iturburu tartekoa
+OriginalSourceForm;Jatorrizko iturburuaren forma
+OriginalSourceMedium;Jatorrizko iturburu euskarria
 OriginalSourceMedium_ID;IDa jatorrizko iturburu euskarrian
 Originator;Sortzailea
 Other;Besterik
@@ -1234,7 +1234,7 @@ Part_Count;Zenbatekoa guztira
 PartialParsing;Analisi partziala
 PartNumber;Zati zenbakia
 PartTotal;Zatiak guztira
-Performer;Egilea
+Performer;Interpretea
 Period;Aldia
 Phase90FilterInfo;90 graduko fase-iragazkiaren informazioa
 Phase90FilterInfo2ch;90 graduko fase-iragazkiaren informazioa, 2 kanal
@@ -1242,7 +1242,7 @@ Phone;Telefonoa
 PictureRatio;Irudiaren ratioa
 PixelAspectRatio;Pixel aspektu-ratioa
 PixelAspectRatio_CleanAperture;Irekidura garbiaren pixel aspektu-ratioa
-PixelAspectRatio_Original;Jatorrizko aspektu-ratioa
+PixelAspectRatio_Original;Jatorrizko pixel aspektu-ratioa
 PlayCounter;Erreprodukzio-zenbatzailea
 Played_Count;Erreprodukzio kopurua
 Played_First_Date;Lehen erreproduzitua
@@ -1287,7 +1287,7 @@ RadioStation;Irrati katea
 Rating;Mailaketa
 RealtimeLoudnessCorrected;Ozentasuna denbora errealean zuzenduta
 Recorded_Date;Grabaketa eguna
-Recorded_Location;Grabaketa helbidea
+Recorded_Location;Grabaketa lekua
 Reel;Bobina
 Released_Date;Argitaratze eguna
 RemixedBy;Bernahastzailea
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Oso txikia
 Resolution;Bereizmena
 RestoreLifetimeSubscription;Leheneratu bizi osorako harpidetza
 Retry;Saiatu berriro
-s;s
+s; s
 Sampled_Height;Lagindutako altuera
 Sampled_Width;Lagindutako zabalera
 SamplePeakLevel;Laginaren gailur maila
@@ -1344,8 +1344,8 @@ ServiceName;Zerbitzuaren izena
 ServiceProvider;Zerbitzu hornitzailea
 Services;Zerbitzuak
 ServiceType;Zerbitzu mota
-Set;Ezarri
-Set_Count;Ezarri kopurua
+Set;Multzoa
+Set_Count;Multzo kopurua
 Setup;Ezarpenak
 Sharpness;Garbitasuna
 Sheet (Complete);Orria (Osoa)
@@ -1424,7 +1424,7 @@ SurroundAttenuationKnown;Surround atenuazioa ezaguna
 SwitchGroup;Kommutazio taldea
 Synopsis;Laburpena
 SystemId;Id-a
-Tagged_Application;Aplikazio etiketatzea
+Tagged_Application;Etiketatze aplikazioa
 Tagged_Date;Etiketatze eguna
 TargetDeviceConfig;Helburuko gailuaren konfigurazioa
 Technician;Teknikaria
@@ -1440,7 +1440,7 @@ Text_Codec_List;Testu kodekak
 Text_Format_List;Testu formatuak
 Text_Format_WithHint_List;Testu formatuak (argibideekin)
 Text_Language_List;Testu hizkuntzak
-Text_No;Idazkirik ez
+Text_No;Testurik ez
 Text1;Lehen testu jarioa
 Text2;Bigarren testu jarioa
 Text3;Hirugarren testu jarioa
@@ -1449,14 +1449,14 @@ TextlessElementsExist;Testurik gabeko elementuak badaude
 ThanksTo;Eskerrak
 Thousands separator;Milaka bananatzaile
 TimeCode;Denbora-kodea
-TimeCode_FirstFrame;Denbora-kodea, lehen Framea
+TimeCode_FirstFrame;Lehen fotogramaren denbora-kodea
 TimeCode_LastFrame;Azken fotogramaren denbora-kodea
 TimeCode_MaxFrameNumber;Gehienezko fotograma zenbakia denbora-kodeetan
 TimeCode_MaxFrameNumber_Theory;Gehienezko fotograma zenbaki teorikoa denbora-kodeetan
 TimeCode_Settings;Denbora-kodea, ezarpenak
 TimeCode_Source;Denbora-kodea, iturburua
 TimeCode_Stripped;Denbora-kodea, murriztua
-TimeStamp;TimeZone
+TimeStamp;Denbora-zigilua
 TimeZone;Ordu-Eremua
 Title;Izenburua
 Title_More;Izenburua, informazio gehiago
@@ -1553,7 +1553,7 @@ WebSite_Audio;Joan audio kodek honen webgunera
 WebSite_Audio_More;Joan webgunera (%Url%) audio kodek hau bilatzeko
 WebSite_General;Joan fitxategi honentzako irakurgailu webgunera
 WebSite_General_More;Joan fitxategi honentzako irakurgailu webgunera
-WebSite_Text;Joan testu kode honen webgunera
+WebSite_Text;Joan testu kodek honen webgunera
 WebSite_Text_More;Joan webgunera (%Url%) testu kodek hau bilatzeko
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Joan bideo kodek honen webgunera
@@ -1565,7 +1565,7 @@ Window;Leihoa
 WriteMe;Idatzi post@ egileari
 WriteToTranslator;Idatzi itzultzaileari
 Written_Date;Idazte eguna
-Written_Location;Idazte helbidea
+Written_Location;Idazte lekua
 WrittenBy;Idazlea
 Yes;Bai
 Your system;Zure sistema

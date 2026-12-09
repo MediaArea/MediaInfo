@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; mebibit
  MebiBit2; mebibita
@@ -229,8 +229,8 @@ Advanced;Prošireno
 Album;Album
 Album_ReplayGain_Gain;Pojačavanje izvedbe albuma
 Album_ReplayGain_Peak;Vrhunac pojačanog zvuka izvedbe albuma
-Alignment;Usmjerenje
-Alignment_Aligned;Usmjerenje sukladno čimbeniku 'interleave'
+Alignment;Poravnanje
+Alignment_Aligned;Poravnato prema interleaveu
 Alignment_Split;Rasporediti preko interleavea
 All;Sve
 AllFields;Sva polja
@@ -255,7 +255,7 @@ Audio_Codec_List;Kôdeki zvuka
 Audio_Format_List;Oblici zvuka
 Audio_Format_WithHint_List;Oblici zvuka (s naznakama)
 Audio_Language_List;Jezici zvuka
-Audio_No;Nečujno
+Audio_No;Bez zvuka
 Audio1;Prvi zvučni tok
 Audio2;Drugi zvučni tok
 Audio3;Treći zvučni tok
@@ -325,7 +325,7 @@ Choose file(s);Odaberite datoteke za otvoriti
 Choose filename;Odaberite naziv datoteke
 Choose language;Odaberite jezik
 Choreographer;Koreograf
-Chroma;Kromatizam
+Chroma;Krominancija
 ChromaSubsampling;Poduzorkovanje krominancije
 Classifier;Klasifikator sadržaja
 ClearList;Isprazni spisak
@@ -341,7 +341,7 @@ cmixlev;Razina miksa središnjeg kanala (cmixlev)
 Codec;Kôdek
 Codec_Description;Opis kôdeka
 Codec_Info;Pojedinosti o kôdeku
-Codec_Profile;Profili kôdeka
+Codec_Profile;Profil kôdeka
 Codec_Settings;Postavke kôdeka
 Codec_Settings_BVOP;Postavke kôdeka za BVOP
 Codec_Settings_CABAC;Postavke kôdeka za CABAC
@@ -412,7 +412,7 @@ Cover_Mime;MIME omota
 Cover_Type;Vrsta omota
 CoverData;Uključiti slike omota u HTML, XML i JSON
 CreatedOn;Stvoreno dana
-Cropped;Omjer reza
+Cropped;Dimenzije reza
 Custom;Vlastito
 CustomDownmixTargets;Vlastita odredišta downmixa
 Customize;Prilagoditi
@@ -523,7 +523,7 @@ Feature_SelectView;Odabir polaznog prikaza
 Field;Polje
 File size;Veličina datoteke
 File;Datoteka
-File_Append;Dodati u postojeću datoteku (Pozor: Pripazite na istovjetne parametere!)
+File_Append;Dodati u postojeću datoteku (Pozor: Pripazite na istovjetne parametre!)
 File_Created_Date;Nadnevak stvaranja datoteke
 File_Created_Date_Local;Nadnevak nastanka datoteke (mjesni)
 File_Hint;Odaberite multimedijalnu datoteku za proučiti
@@ -676,7 +676,7 @@ Genre_063;Jungle
 Genre_064;Indijanska glazba
 Genre_065;Kabaret
 Genre_066;Novi val
-Genre_067;Psychadelic
+Genre_067;Psychedelic
 Genre_068;Rave
 Genre_069;Priredbene melodije
 Genre_070;Trailer
@@ -694,7 +694,7 @@ Genre_081;Folk-Rock
 Genre_082;Narodna glazba
 Genre_083;Swing
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Latino
 Genre_087;Revival
 Genre_088;Keltska glazba
@@ -742,7 +742,7 @@ Genre_129;Hardcore
 Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
-Genre_133;Negerpunk
+Genre_133;Afro-Punk
 Genre_134;Polsk Punk
 Genre_135;Beat
 Genre_136;Kršćanski gangsta rap
@@ -753,7 +753,7 @@ Genre_140;Suvremena kršćanska glazba
 Genre_141;Kršćanski rock
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
+Genre_144;Thrash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
@@ -807,7 +807,7 @@ Geolocation_Permission_Help;Kako biste omogućili čitanje geolokacijskih metapo
 Go to WebSite;Prijeći na spletni sadržaj
 Gop_OpenClosed;GOP, otvoren/zatvoren
 Gop_OpenClosed_Closed;Zatvoren
-Gop_OpenClosed_FirstFrame;Agrupamento
+Gop_OpenClosed_FirstFrame;GOP, otvoren/zatvoren za prvu sličicu
 Gop_OpenClosed_Open;Otvoren
 Graph;Grafikon
 Group;Grupa
@@ -850,7 +850,7 @@ Interlaced_TFF;Najprije gornje polje
 Interlacement;Interlace
 Interleave_Duration;Interleave, trajanje
 Interleave_Preload;Interleave, trajanje predučitavanja
-Interleave_VideoFrames;Interleave, trajanje
+Interleave_VideoFrames;Interleave, trajanje u video-sličicama
 Interleaved;Isprepleteno
 InternetMediaType;Internetska vrsta medija
 IRCA;IRCA
@@ -874,7 +874,7 @@ Language_ar;Arapski
 Language_as;Asamski
 Language_av;Avarski
 Language_ay;Ajmarski
-Language_az;Azerbejđžanski
+Language_az;Azerbajdžanski
 Language_ba;Baškirski
 Language_be;Bjeloruski
 Language_bg;Bugarski
@@ -884,7 +884,7 @@ Language_bm;Bambarski
 Language_bn;Bengalski
 Language_bo;Tibetanski
 Language_br;Bretonski
-Language_bs;Bošnjački
+Language_bs;Bosanski
 Language_ca;Katalanski
 Language_ce;Čečenski
 Language_ch;Čamoro
@@ -892,7 +892,7 @@ Language_cmn;Mandarinski
 Language_co;Korzikanski
 Language_cr;Kri
 Language_cs;Češki
-Language_cu;Slavenski
+Language_cu;Crkvenoslavenski
 Language_cv;Čuvaški
 Language_cy;Velški
 Language_da;Danski
@@ -925,7 +925,7 @@ Language_gu;Gudžaratski
 Language_gv;Manski
 Language_ha;Hausa
 Language_he;Hebrejski
-Language_hi;Hindu
+Language_hi;Hindski
 Language_ho;Hiri Motu
 Language_hr;Hrvatski
 Language_ht;Haićanski
@@ -933,7 +933,7 @@ Language_hu;Madžarski
 Language_hy;Armenski
 Language_hy-az;Armenski (Azerbajdžan)
 Language_hz;Herero
-Language_ia;Udruga za pomoćne jezike
+Language_ia;Interlingua
 Language_id;Indonezijski
 Language_ie;Interlingue
 Language_ig;Igbo
@@ -953,7 +953,7 @@ Language_kj;Kuanyama
 Language_kk;Kazaški
 Language_kl;Grenlandski
 Language_km;Kmerski
-Language_kn;Kanađanski
+Language_kn;Karnatački
 Language_ko;Korejski
 Language_kr;Kanuri
 Language_ks;Kašmirski
@@ -993,7 +993,7 @@ Language_ne;Nepalski
 Language_ng;Ndonga
 Language_nl;Nizozemski
 Language_nl-be;Flamanski
-Language_nn;Norveški Bokmal
+Language_nn;Norveški nynorsk
 Language_no;Norveški
 Language_nr;Južni ndebele
 Language_nv;Navajo
@@ -1143,12 +1143,12 @@ MaximumMomentaryLoudness;Najveća trenutna glasnoća
 MaxTruePeak;Najveća stvarna vršna razina (true peak)
 MD5;
 MD5_Unencoded;MD5 nekodiranog sadržaja
-MediaInfo_About;Pruža vrlo podrobne informacije\r\no multimedijalnim datotekama:\r\nMatroska, OGG (uključujući OGM)\r\nMPEG1 (uključujući VCD)\r\nMPEG2 (uključujući DVD i SVCD)\r\nMPEG4 (uključujući Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (uključujući WMV, WMA)\r\nMicrosoft RIFF (uključujući AVI, WAV)\r\nSamo zvukovnim oblicima (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo pruža jednostavan pristup tehničkim informacijama i oznakama video i zvučnih datoteka.\r\nOsim grafičkog sučelja za Mac App Store, riječ je o softveru otvorenog kôda, što znači da je besplatan za krajnjeg korisnika, a razvijatelji ga smiju slobodno proučavati, poboljšavati i dalje distribuirati (licencija BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% koristi MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Spletna stranica MediaInfo
 Menu stream(s);Izbornik - tokovi
 Menu;Izbornik
-Menu_Codec_List;Izbornik - kôdeksi
+Menu_Codec_List;Izbornik - kôdeki
 Menu_Hint;Dodatne mogućnosti
 Menu_No;Bez izbornika
 MenuCount;Broj izborničkih tokova
@@ -1176,7 +1176,7 @@ NetworkName;Naziv mreže
 New;Novo
 Newest version;Provjera dostupnosti nove inačice (iziskuje vezu s Internetom)
 NewVersion_Menu;Raspoloživa je novija inačica
-NewVersion_Question_Content;Raspoloživa je novija inačica (v%Version%)! Da li bi ste je željeli preuzeti?
+NewVersion_Question_Content;Raspoloživa je novija inačica (v%Version%)! Biste li je željeli preuzeti?
 NewVersion_Question_Title;Objavljena je nova inačica!
 No;Ne
 Not yet;Još ne
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Vrlo mala
 Resolution;Razlučivost
 RestoreLifetimeSubscription;Vratiti doživotnu pretplatu
 Retry;Pokušati ponovno
-s;s
+s; s
 Sampled_Height;Uzorkovana visina
 Sampled_Width;Uzorkovana širina
 SamplePeakLevel;Vršna razina uzorka
@@ -1329,14 +1329,14 @@ ScanType_StoreMethod;Vrsta pregledavanja, način pohrane
 ScreenplayBy;Scenarij
 ScreenToCenter;Kanali zaslona u središnji
 ScreenToFront;Kanali zaslona u prednje
-Season;Razdoblje
+Season;Sezona
 SecondaryAudioLanguage;Sekundarni jezik zvuka
 see below;pogledati dolje
 Select your directory;Odaberite mapu
 SelectAll;Odaberi sve
 Send HeaderFile;Molim zaglavnu datoteku poslati ovamo: http://sourceforge.net/projects/mediainfo/ (Bug section)
-Separator_Columns;Razdjelnik redaka
-Separator_Lines;Razdjelnik crta
+Separator_Columns;Razdjelnik stupaca
+Separator_Lines;Razdjelnik redaka
 SeriesTitle;Naslov serije
 ServiceChannel;Broj uslužnog kanala
 ServiceKind;Tip usluge
@@ -1384,7 +1384,7 @@ Stream;Tok
 Stream_MoreInfo;Više informacija o tom toku
 StreamCount;Broj tokova te vrste
 StreamFormat;Oblik toka
-StreamID;Prepoznavanje toka
+StreamID;ID toka
 streamIdentifier;Identifikator toka
 StreamKind;Vrsta toka
 StreamKindID;Prepoznavatelj toka
@@ -1444,7 +1444,7 @@ Text_No;Bez teksta
 Text1;Prvi tok teksta
 Text2;Drugi tok teksta
 Text3;Treći tok teksta
-TextCount;Broj tok teksta
+TextCount;Broj tokova teksta
 TextlessElementsExist;Postoje elementi bez teksta
 ThanksTo;Zahvala
 Thousands separator;Razdjelnik tisuća
@@ -1474,7 +1474,7 @@ TraceLevel5;Razina praćenja - 5
 TraceLevel9;Razina praćenja - 9
 TraceLevel10;Razina praćenja - 10
 Track;Naziv snimke
-Track_Count;Broj snimke
+Track_Count;Broj snimki
 TrackFormat;Oblik snimke
 TrackIndex;Indeks snimke
 TrackUID;UID snimke
@@ -1550,7 +1550,7 @@ Warning : more streams in the files;Pozor!: U datotekama se nalazi više tokova!
 Web;Internet
 WebSite;Spletna stranica
 WebSite_Audio;Prijeći na spletnu stranicu ovog kôdeka
-WebSite_Audio_More;Prijeći na spletnu sadržaj (%Url%) za pronalaženje tog audio-kôdeka
+WebSite_Audio_More;Prijeći na spletni sadržaj (%Url%) za pronalaženje tog audio-kôdeka
 WebSite_General;Prijeći na spletni sadržaj nekog programa za izvođenje ove datoteke
 WebSite_General_More;Prijeći na spletni sadržaj nekog programa za izvođenje ove datoteke
 WebSite_Text;Prijeći na spletnu stranicu tog tekstualnog kôdeka

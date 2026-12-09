@@ -71,7 +71,7 @@
  Gbps; Gb/s
  GHz; GHz
  GiB; GiB
- GibiByte1; GibiBytes
+ GibiByte1; GibiByte
  GibiByte2; GibiBytes
  GibiByte3; GibiBytes
  GibiByte4;
@@ -324,7 +324,7 @@ Choose export format;选择输出格式
 Choose file(s);选择文件
 Choose filename;选择文件名
 Choose language;选择语言
-Choreographer;动作指导
+Choreographer;编舞
 Chroma;色度
 ChromaSubsampling;色度抽样
 Classifier;内容类别
@@ -813,7 +813,7 @@ Graph;图表
 Group;分组
 Grouping;分组
 GroupPreset;分组预设
-h;小时
+h; 小时
 HDR_Format;HDR 格式
 Header file;创建头文件
 Height;高度
@@ -892,7 +892,7 @@ Language_cmn;普通话 (Mandarin)
 Language_co;科西嘉语 (Corsican)
 Language_cr;克里语 (Cree)
 Language_cs;捷克语 (Czech)
-Language_cu;古教会斯拉夫语 (Slavonic)
+Language_cu;教会斯拉夫语 (Church Slavic)
 Language_cv;楚瓦什语 (Chuvash)
 Language_cy;威尔士语 (Welsh)
 Language_da;丹麦语 (Danish)
@@ -968,7 +968,7 @@ Language_li;林堡语 (Limburgish)
 Language_ln;林加拉语 (Lingala)
 Language_lo;老挝语 (Lao)
 Language_lt;立陶宛语 (Lithuanian)
-Language_lu;契卢巴语 (Luba-Katanga)
+Language_lu;鲁巴加丹加语 (Luba-Katanga)
 Language_lv;拉脱维亚语 (Latvian)
 Language_mg;马达加斯加语 (Malagasy)
 Language_mh;马绍尔语 (Marshallese)
@@ -983,7 +983,7 @@ Language_More;语言详情
 Language_mr;马拉地语 (Marathi)
 Language_ms-bn;马来语 (文莱)
 Language_ms;马来语 (Malay)
-Language_mt;马尔他语 (Maltese)
+Language_mt;马耳他语 (Maltese)
 Language_mul;多国语言
 Language_my;缅甸语 (Burmese)
 Language_na;瑙鲁语 (Nauru)
@@ -1087,7 +1087,7 @@ Lifetime_Subscribe_Button;%PRICE% 终身订阅
 Lightness;亮度
 Lines_Count;行数
 Lines_MaxCountPerEvent;每个事件的最大行数
-LineUpStart;起始行
+LineUpStart;校准信号起始点
 LinkedTo_Bed_Pos;音床 #s
 LinkedTo_ChannelFormat_Pos;声道格式 #s
 LinkedTo_ComplementaryObject_Pos;互补对象 #s
@@ -1171,7 +1171,7 @@ MuxingMode;混流模式
 MuxingMode_MoreInfo;混流模式详细信息
 MuxingMode_PackedBitstream;打包比特流
 Name;名称
-Nationality;国藉
+Nationality;国籍
 NetworkName;网络名称
 New;新建
 Newest version;检查更新 (需要连接网络)
@@ -1273,7 +1273,7 @@ Producer;制片人
 ProductionDesigner;制作设计师
 ProductionNumber;制作编号
 ProductionStudio;出品工作室
-ProductPlacement;产品布置
+ProductPlacement;产品植入
 Program name;节目名称
 Programme;节目
 ProgrammeHasText;节目含有文本
@@ -1297,7 +1297,7 @@ ReplayGain_Gain;播放增益
 ReplayGain_Peak;播放增益峰值
 Report;报告
 ReportBy;报告人
-ReportFontSize;报告字体大小:
+ReportFontSize;报告字体大小：
 ReportFontSize_ExtraLarge;超大
 ReportFontSize_ExtraSmall;超小
 ReportFontSize_Large;大
@@ -1362,8 +1362,8 @@ Show;显示：
 ShowAll;全部显示
 ShowMore;在输出中显示更多内容，包括时间或时长的不同格式
 SignalGroup;信号组
-SigningPresent;含有签名
-SignLanguage;签名语言
+SigningPresent;含有手语
+SignLanguage;手语语言
 Sort;排序
 SoundCategory;声音类别
 SoundEngineer;录音师
@@ -1460,7 +1460,7 @@ TimeStamp;时间戳
 TimeZone;时区
 Title;标题
 Title_More;标题及更多信息
-Top4ToTop2;Four fronts to two fronts
+Top4ToTop2;四顶到两顶
 TopBackToFront;顶后到前
 TopBackToSide;顶后到侧
 TopFrontToBack;顶前到后
@@ -1522,7 +1522,7 @@ Type_RecordingLocation;录制地点
 Type_ScreenCapture;屏幕截图
 Type_Thumbnail;缩略图
 TypeDefinition;类型定义
-UniqueID;特征 ID
+UniqueID;唯一 ID
 UniversalAdID;通用广告 ID
 UniversalAdID_Registry;通用广告 ID 登记处
 UniversalAdID_Value;通用广告 ID 值

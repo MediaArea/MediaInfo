@@ -23,8 +23,8 @@
  bit2; ბიტი
  bit3; ბიტი
  bit4;
- Bps; Bps
- bps; bps
+ Bps; ბაიტ/წმ
+ bps; ბიტ/წმ
  Byte1; ბაიტი
  Byte2; ბაიტი
  Byte3; ბაიტი
@@ -66,16 +66,16 @@
  frame3; კადრი
  frame4;
  GB; გბ
- Gb; გბ
- GBps; გიგაბაიტ/წმ
- Gbps; გიგაბიტ/წმ
+ Gb; გბიტ
+ GBps; გბაიტ/წმ
+ Gbps; გბიტ/წმ
  GHz; გჰც
- GiB; გბაიტი
+ GiB; გიბ
  GibiByte1; გიბიბაიტი
  GibiByte2; გიბიბაიტი
  GibiByte3; გიბიბაიტი
  GibiByte4;
- GiBps; გბაიტ/წმ
+ GiBps; გიბ/წმ
  GigaBit1; გიგაბიტი
  GigaBit2; გიგაბიტი
  GigaBit3; გიგაბიტი
@@ -94,11 +94,11 @@
  image stream3; სურათის ნაკადი
  image stream4;
  KB; კბ
- Kb; კბ
+ Kb; კბიტ
  KBps; კბაიტ/წმ
  Kbps; კბიტ/წმ
  KHz; კჰც
- KiB; კბაიტი
+ KiB; კიბ
  KibiBit1; კიბიბიტი
  KibiBit2; კიბიბიტი
  KibiBit3; კიბიბიტი
@@ -107,7 +107,7 @@
  KibiByte2; კიბიბაიტი
  KibiByte3; კიბიბაიტი
  KibiByte4;
- KiBps; კბაიტ/წმ
+ KiBps; კიბ/წმ
  KiloBit1; კილობიტი
  KiloBit2; კილობიტი
  KiloBit3; კილობიტი
@@ -117,7 +117,7 @@
  KiloByte3; კილობაიტი
  KiloByte4;
  MB; მბ
- Mb; მბ
+ Mb; მბიტ
  MBps; მბაიტ/წმ
  Mbps; მბიტ/წმ
  MebiBit1; მებიბიტი
@@ -137,9 +137,9 @@
  MegaByte3; მეგაბაიტი
  MegaByte4;
  MHz; მჰც
- MiB; მბაიტი
- Mib; მიბ
- MiBps; მბაიტ/წმ
+ MiB; მიბ
+ Mib; მიბიტ
+ MiBps; მიბ/წმ
  millisecond1; მილიწამი
  millisecond2; მილიწამი
  millisecond3; მილიწამი
@@ -206,7 +206,7 @@
 About; ამის შესახებ
 About_Hint;როგორ დამიკავშირდეთ მე და ვიპოვოთ უახლესი ვერსია
 AC3_Metadata;AC-3 მეტამონაცემები
-Accompaniment;უზრუნველყოფა
+Accompaniment;აკომპანემენტი
 acmod;AC-3 რეჟიმი (acmod)
 Active_DisplayAspectRatio;გამოსახულების აქტიური ასპექტ რატიო
 Active_Height;აქტიური სიმაღლე
@@ -231,7 +231,7 @@ Album_ReplayGain_Gain;ალბომში ხმის დამარეგ�
 Album_ReplayGain_Peak;ალბომის Replay gain-ის პიკი
 Alignment;სწორება
 Alignment_Aligned;მონაცვლეობებზე გასწორებული
-Alignment_Split;Split accross interleaves
+Alignment_Split;მონაცვლეობებზე გაყოფილი
 All;ყველა
 AllFields;ყველა ველი
 AlternateGroup;ალტერნატიული ჯგუფი
@@ -257,7 +257,7 @@ Audio_Format_WithHint_List;აუდიო ფორმატები (მი�
 Audio_Language_List;აუდიოს ენები
 Audio_No;არ არის აუდიო
 Audio1;პირველი აუდიო ნაკადი
-Audio2;მეორე აუდიიო ნაკადი
+Audio2;მეორე აუდიო ნაკადი
 Audio3;მესამე აუდიო ნაკადი
 AudioComments;აუდიოს კომენტარები
 AudioCount;აუდიო ნაკადების რაოდენობა
@@ -284,7 +284,7 @@ BitDepth_Stored;შენახული ბიტური სიღრმე
 BitRate;ბიტ რეიტი
 BitRate_Encoded;ენკოდირებული ბიტ რეიტი
 BitRate_Maximum;მაქსიმალური ბიტ რეიტი
-BitRate_Minimum;მინიმალური ბიტ  რეიტი
+BitRate_Minimum;მინიმალური ბიტ რეიტი
 BitRate_Mode;ბიტ რეიტის რეჟიმი
 BitRate_Mode_CBR;მუდმივი
 BitRate_Mode_VBR;ცვლადი
@@ -294,7 +294,7 @@ BitstreamLevel;ბიტური ნაკადის დონე
 Bring All to Front;ყველას წინ გამოტანა
 bsid;ბიტური ნაკადის ID (bsid)
 BufferSize;ბუფერის ზომა
-Cancel;გაჩერება
+Cancel;გაუქმება
 CaptionServiceName;სუბტიტრების სერვისის სახელი
 CatalogNumber;კატალოგის ნომერი
 Channel(s);არხი(ები)
@@ -311,10 +311,10 @@ Chapter(s);სექცია(ები)
 Chapters stream(s);სექციების ნაკადი(ები)
 Chapters;სექციები
 Chapters_Codec_List;სექციების კოდეკები
-Chapters_No;სექცია არ არუს
+Chapters_No;სექცია არ არის
 Chapters_Pos_Begin;დასაწყისი
 Chapters_Pos_End;დასასრული
-ChaptersCount;ნაკადების სექციების რაოდენობა
+ChaptersCount;სექციების ნაკადების რაოდენობა
 CharacterSet;სიმბოლოთა ნაკრები
 CheckNewVersion;ახალი ვერსიის შემოწმება
 Choose custom sheet;აირჩიეთ თქვენი სასურველი მორგებული ცხრილი
@@ -400,10 +400,10 @@ Content;კონტენტი
 ContentType;კონტენტის ტიპი
 CoProducer;თანაპროდუსერი
 Copy;კოპირება
-Copyright;ყველა უფლება დაცულია
+Copyright;საავტორო უფლება
 CopyrightYear;საავტორო უფლების წელი
 CostumeDesigner;კოსტიუმების მხატვარი
-Count;ანგარიში
+Count;რაოდენობა
 Country;ქვეყანა
 Cover;ყდა
 Cover_Datas;ყდის მონაცემები
@@ -413,11 +413,11 @@ Cover_Type;ყდის ტიპი
 CoverData;ყდის სურათების ჩართვა HTML, XML და JSON-ში
 CreatedOn;შექმნის თარიღი
 Cropped;ჩამოჭრის ზომები
-Custom;სტანდარტული
+Custom;მორგებული
 CustomDownmixTargets;მორგებული დაუნმიქსის სამიზნეები
 Customize;მორგება
 DarkMode;მუქი რეჟიმი
-Date;თარიგი
+Date;თარიღი
 Debug;გამართვა
 Decimal point;ათწილადის გამყოფი
 Default translation;ნაგულისხმევი თარგმანი
@@ -442,7 +442,7 @@ DialogueEnhancement;დიალოგის გაუმჯობესებ�
 DialogueNormalization;დიალოგის ნორმალიზაცია
 Digitized_Date;გაციფრულების თარიღი
 Dimensions;ზომები
-Director;დირექტორი
+Director;რეჟისორი
 DirectorOfPhotography;ოპერატორ-დამდგმელი
 Disabled;გამორთული
 DisplayAspectRatio;გამოსახულების ასპექტ რატიო
@@ -467,7 +467,7 @@ Downmix_5to2;დაუნმიქსი 5.1-დან 2.0-ზე
 DrcSets_Count;DRC ნაკრებების რაოდენობა
 DrcSets_Effects;DRC ეფექტის ტიპ(ებ)ი
 Duration;ხანგრძლივობა
-Duration_End;დასასწრულის დრო
+Duration_End;დასასრულის დრო
 Duration_End_Command;დასასრულის დრო (ბრძანებები)
 Duration_Source;ხანგრძლივობის წყარო
 Duration_Start;დაწყების დრო
@@ -489,7 +489,7 @@ Encoded_Application_Name;დამწერი აპლიკაციის �
 Encoded_Application_Version;დამწერი აპლიკაციის ვერსია
 Encoded_Date;ენკოდირების თარიღი
 Encoded_Hardware;დამწერი მოწყობილობა
-Encoded_Library;დაწერილია
+Encoded_Library;დამწერი ბიბლიოთეკა
 Encoded_Library_Name;დამწერი ბიბლიოთეკის სახელი
 Encoded_Library_Settings;ენკოდირების პარამეტრები
 Encoded_Library_Version;დამწერი ბიბლიოთეკის ვერსია
@@ -498,7 +498,7 @@ EncodedBy;ენკოდირების ავტორი
 EPG_Positions;EPG პოზიციები (შიდა)
 EpisodeTitleNumber;ეპიზოდის სათაურის ნომერი
 Error;შეცდომა
-Error_File;ფაილის წაკითვის დროს აღმოჩენილია შეცდომა
+Error_File;ფაილის წაკითხვის დროს აღმოჩენილია შეცდომა
 Error_File_Write;ფაილის ჩაწერის დროს მოხდა შეცდომა
 Error_Open;ფაილ(ებ)ის გახსნა ვერ ხერხდება
 Error_Save;ფაილის შენახვა ვერ ხერხდება
@@ -540,7 +540,7 @@ FirstDisplay_Type;პირველი მოვლენის ტიპი
 FirstFrameOfAction;მოქმედების პირველი კადრი
 FlatPanelTv;ბრტყელეკრანიანი ტელევიზორი
 FlowID;ნაკადის (Flow) ID
-Folder (R);ფოლდერ (R)
+Folder (R);ფოლდერი (R)
 Folder (R)_Hint;განხილვისთვის აირჩიეთ ფოლდერი (ყველა ქვეფოლდერთან ერთად)
 Folder (Recursively);ფოლდერი (რეკურსიულად)
 Folder;ფოლდერი
@@ -584,8 +584,8 @@ Format_Settings_Sign;ფორმატის პარამეტრები,
 Format_Settings_SliceCount;ფორმატის პარამეტრები, სლაისების რაოდენობა
 Format_Settings_Wrapping;ფორმატის პარამეტრები, შეფუთვის რეჟიმი
 Format_Tier;ფორმატის იარუსი
-Format_Url;ვებ-გვერდის ფორმატი
-Format_Version;ფორნატის ვერსია
+Format_Url;ფორმატის ვებმისამართი
+Format_Version;ფორმატის ვერსია
 FormatDefinition;ფორმატის განსაზღვრება
 FpaManufacturer;FPA მწარმოებელი
 FpaPass;FPA გავლა
@@ -599,7 +599,7 @@ FrameRate_Minimum;კადრების სიხშირის მინი
 FrameRate_Mode;კადრების სიხშირის რეჟიმი
 FrameRate_Mode_CFR;მუდმივი
 FrameRate_Mode_VFR;ცვლადი
-FrameRate_Nominal;კადრების სიხშირის ნომინალური
+FrameRate_Nominal;კადრების ნომინალური სიხშირე
 FrameRate_Num;კადრების სიხშირის მრიცხველი
 FrameRate_Original;კადრების ორიგინალი სიხშირე
 FrameRate_Real;კადრების რეალური სიხშირე
@@ -804,7 +804,7 @@ Genre_191;
 Geolocation_Permission_Title;გეოლოკაციის მონაცემებზე წვდომა
 Geolocation_Permission_Summary;მედია ფაილებიდან გეოლოკაციის მეტამონაცემების წასაკითხად საჭიროა ფოტოებსა და ვიდეოებზე წვდომის ნებართვა.
 Geolocation_Permission_Help;გეოლოკაციის მეტამონაცემების წაკითხვის ჩასართავად შემდეგ ეკრანზე შეასრულეთ ეს ნაბიჯები:\n\n1. გახსენით ნებართვები\n2. აირჩიეთ ფოტოები და ვიდეოები\n3. აირჩიეთ დაშვება.
-Go to WebSite;გადადით ვებ-გვერდძე
+Go to WebSite;გადადით ვებ-გვერდზე
 Gop_OpenClosed;GOP, ღია/დახურული
 Gop_OpenClosed_Closed;დახურული
 Gop_OpenClosed_FirstFrame;GOP, პირველი კადრის ღია/დახურული
@@ -824,8 +824,8 @@ HideOthers;დანარჩენების დამალვა
 Hint;მინიშნება
 HomeTheaterAvr;საშინაო კინოთეატრის AV რესივერი
 How many audio streams?;რამდენი აუდიო ნაკადია?
-How many chapters streams?;რამდენი პუნქტია?
-How many text streams?;რამდენი ტესტის ნაკადია?
+How many chapters streams?;რამდენი სექციების ნაკადია?
+How many text streams?;რამდენი ტექსტის ნაკადია?
 How many video streams?;რამდენი ვიდეოს ნაკადია?
 HTML;HTML
 ID;ID
@@ -850,7 +850,7 @@ Interlaced_TFF;ჯერ ზედა ველი
 Interlacement;ხაზგამოტოვება
 Interleave_Duration;მონაცვლეობა, ხანგრძლივობა
 Interleave_Preload;მონაცვლეობა, წინასწარი ჩატვირთვის ხანგრძლივობა
-Interleave_VideoFrames;მონაცვლეობა, ხანგრძლივობა
+Interleave_VideoFrames;მონაცვლეობა, ხანგრძლივობა (ვიდეო კადრებში)
 Interleaved;მონაცვლეობით
 InternetMediaType;ინტერნეტ მედიის ტიპი
 IRCA;IRCA
@@ -862,7 +862,7 @@ Known codecs;ცნობილი კოდეკები
 Known formats;ცნობილი ფორმატები
 Known parameters;ცნობილი პარამეტრები
 Label;ლეიბლი
-Language;ინტერფეისის ენა
+Language;ენა
 Language_aa;აფარი
 Language_ab;აფხაზური
 Language_ae;ავესტური
@@ -892,7 +892,7 @@ Language_cmn;მანდარინი
 Language_co;კორსიკული
 Language_cr;კრი
 Language_cs;ჩეხური
-Language_cu;Slave
+Language_cu;საეკლესიო სლავური
 Language_cv;ჩუვაშური
 Language_cy;უელსური
 Language_da;დანიური
@@ -933,7 +933,7 @@ Language_hu;უნგრული
 Language_hy;სომხური
 Language_hy-az;სომხური (აზერბაიჯანი)
 Language_hz;ჰერერო
-Language_ia;Auxiliary Language Association
+Language_ia;ინტერლინგუა
 Language_id;ინდონეზიური
 Language_ie;ინტერლინგვე
 Language_ig;იგბო
@@ -1143,26 +1143,26 @@ MaximumMomentaryLoudness;მაქსიმალური მომენტა
 MaxTruePeak;მაქსიმალური ჭეშმარიტი პიკი
 MD5;
 MD5_Unencoded;არაენკოდირებული კონტენტის MD5
-MediaInfo_About;Supply very detailled information\r\nabout a multimedia file:\r\nMatroska, OGG (including OGM)\r\nMPEG1 (including VCD)\r\nMPEG2 (including DVD and SVCD)\r\nMPEG4 (including Itunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (including WMV, WMA)\r\nMicrosoft RIFF (including AVI, WAV)\r\nSound-only formats (AC3, DTS, AAC, AU, AIFF...)
+MediaInfo_About;MediaInfo უზრუნველყოფს მარტივ წვდომას ვიდეო და აუდიო ფაილების ტექნიკურ და თეგების ინფორმაციაზე.\r\nMac App Store-ის გრაფიკული ინტერფეისის გარდა, ეს არის ღია კოდის პროგრამა, რაც ნიშნავს, რომ ის უფასოა მომხმარებლისთვის, ხოლო დეველოპერებს აქვთ პროგრამის შესწავლის, გაუმჯობესებისა და გავრცელების თავისუფლება (BSD ლიცენზია)
 MediaInfo_About_About;MediaInfo v%MI_VERSION%, იყენებს MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;MediaInfo-ს ვებ-გვერდი
-Menu stream(s);ნაკადების მენიუ
+Menu stream(s);მენიუს ნაკადები
 Menu;მენიუ
-Menu_Codec_List;კოდეკების მენიუ
+Menu_Codec_List;მენიუს კოდეკები
 Menu_Hint;უფრო მეტი შესაძლებლობები
 Menu_No;არ არის მენიუ
-MenuCount;ნაკადების მენიუს რაოდენობა
+MenuCount;მენიუს ნაკადების რაოდენობა
 MenuID;მენიუს ID
 Metadata_Format;მეტამონაცემების ფორმატი
 Metadata_Format_Type;მეტამონაცემების კადრის ტიპი
 Metadata_MuxingMode;მეტამონაცემების მულტიპლექსირების რეჟიმი
 Minimize;ჩაკეცვა
 MixType;მიქსის ტიპი
-mn;მნ
+mn; წთ
 Mood;ხასიათი
 More;მეტი
 Movie;ფილმის სახელი
-ms;ms
+ms; მწმ
 MSDI;MSDI
 MultipleStream;მრავალნაკადიანი
 MultiView_Count;ხედების რაოდენობა
@@ -1173,8 +1173,8 @@ MuxingMode_PackedBitstream;შეფუთული ბიტური ნაკ
 Name;სახელი
 Nationality;ეროვნება
 NetworkName;ქსელის სახელი
-New;ახალიმოითხოვსინტერნეტს
-Newest version;ჩეამოწმე განახლება ( )
+New;ახალი
+Newest version;ახალი ვერსიების შემოწმება (მოითხოვს ინტერნეტს)
 NewVersion_Menu;პროგრამის ახალი ვერსია ხელმისაწვდომია
 NewVersion_Question_Content;ახალი ვერსია(v%Version%) უკვე ხელმისაწვდომია, გადმოწერა გსურს?
 NewVersion_Question_Title;პროგრამის ახალი ვერსია გამოვიდა!
@@ -1221,7 +1221,7 @@ OtherViews;სხვა ხედები
 Output format;გამავალის ფორმატი
 Output;გამავალი
 OverallBitRate;საერთო ბიტ რეიტი
-OverallBitRate_Maximum;მაქსიმალური ბიტ რეიტის მთლიანობა 
+OverallBitRate_Maximum;მაქსიმალური ბიტ რეიტის მთლიანობა
 OverallBitRate_Minimum;მინიმალური ბიტ რეიტის მთლიანობა
 OverallBitRate_Mode;ბიტ რეიტის რეჟიმი მთლიანობაში
 OverallBitRate_Nominal;ნომინალური საერთო ბიტ რეიტი
@@ -1270,7 +1270,7 @@ PreviousDownmixType5ch;წინა დაუნმიქსის ტიპი,
 PreviousMixType2ch;წინა მიქსის ტიპი, 2 არხი
 PrimaryAudioLanguage;აუდიოს ძირითადი ენა
 Producer;პროდუსერი
-ProductionDesigner;პროდუქცის დიზაინერი
+ProductionDesigner;პროდუქციის დიზაინერი
 ProductionNumber;წარმოების ნომერი
 ProductionStudio;პროდუქციის სტუდიო
 ProductPlacement;პროდუქტის განთავსება
@@ -1305,10 +1305,10 @@ ReportFontSize_Normal;ჩვეულებრივი
 ReportFontSize_Small;პატარა
 ReportFontSize_VeryLarge;ძალიან დიდი
 ReportFont_VerySmall;ძალიან პატარა
-Resolution;გაფართოება
+Resolution;გარჩევადობა
 RestoreLifetimeSubscription;უვადო გამოწერის აღდგენა
 Retry;ხელახლა ცდა
-s;s
+s; წმ
 Sampled_Height;დისკრეტიზებული სიმაღლე
 Sampled_Width;დისკრეტიზებული სიგანე
 SamplePeakLevel;ნიმუშის პიკური დონე
@@ -1338,7 +1338,7 @@ Send HeaderFile;გთხოვთ, გამომიგზავნოთ ჰ�
 Separator_Columns;სვეტების გამყოფი
 Separator_Lines;ხაზების გამყოფი
 SeriesTitle;სერიალის სათაური
-ServiceChannel;სერვისის არხების რაოდენობა
+ServiceChannel;სერვისის არხის ნომერი
 ServiceKind;სერვისის სახეობა
 ServiceName;სერვისის სახელი
 ServiceProvider;სერვის პროვაიდერი
@@ -1346,9 +1346,9 @@ Services;სერვისები
 ServiceType;სერვისის ტიპი
 Set;ნაკრები
 Set_Count;ნაკრებების რაოდენობა
-Setup;ინსტლაცია
+Setup;ინსტალაცია
 Sharpness;სიმკვეთრე
-Sheet (Complete);ცხირილი (სრული)
+Sheet (Complete);ცხრილი (სრული)
 Sheet;ცხრილი
 Shell extension, folder;ფოლდერებისთვისაც
 Shell extension, separate instance;თითოეული ელემენტის ცალკე ფანჯარაში გახსნა
@@ -1366,7 +1366,7 @@ SigningPresent;ჟესტური თარგმანი არსებო
 SignLanguage;ჟესტების ენა
 Sort;დალაგების შესაბამისობა
 SoundCategory;ხმის კატეგორია
-SoundEngineer;ხნის ინჟინერი
+SoundEngineer;ხმის ინჟინერი
 Source;წყარო
 Source_Duration;წყაროს ხანგრძლივობა
 Source_FrameCount;წყაროს კადრების რაოდენობა
@@ -1391,7 +1391,7 @@ StreamKindID;ნაკადის იდენტიფიკატორი
 StreamKindPos;ნაკადის იდენტიფიკატორი
 StreamOrder;ნაკადების რიგი
 Streams;ნაკადები
-StreamSize;ნაკადი ზომა
+StreamSize;ნაკადის ზომა
 StreamSize_Demuxed;ნაკადის ზომა დემულტიპლექსირების შემდეგ
 StreamSize_Encoded;ენკოდირებული ნაკადის ზომა
 StreamSize_Proportion;ამ ნაკადის წილი
@@ -1427,11 +1427,11 @@ SystemId;Id
 Tagged_Application;თეგების დამწერი აპლიკაცია
 Tagged_Date;თეგების ჩაწერის თარიღი
 TargetDeviceConfig;სამიზნე მოწყობილობის კონფიგურაცია
-Technician;ტექნიკური
+Technician;ტექნიკოსი
 TermsOfUse;გამოყენების პირობები
 TertiaryAudioLanguage;აუდიოს მესამე ენა
 TestContinuousFileNames;ფაილების თანმიმდევრული სახელების აღმოჩენა
-Text - Custom;ტექსტი - სტანდარტული
+Text - Custom;ტექსტი - მორგებული
 Text (HTML);ტექსტი (HTML)
 Text stream(s);ტექსტის ნაკადები
 Text streams;ტექსტის ნაკადები
@@ -1442,7 +1442,7 @@ Text_Format_WithHint_List;ტექსტის ფორმატები (მ
 Text_Language_List;ტექსტის ენები
 Text_No;ტექსტი არაა
 Text1;1-ლი ტექსტის ნაკადი
-Text2;2-ლი ტექსტის ნაკადი
+Text2;მე-2 ტექსტის ნაკადი
 Text3;მე-3 ტექსტის ნაკადი
 TextCount;ტექსტის ნაკადების რაოდენობა
 TextlessElementsExist;უტექსტო ელემენტები არსებობს
@@ -1483,8 +1483,8 @@ transfer_characteristics_Source;გადაცემის მახასი�
 Translate_Reports;ანგარიშების თარგმნა
 Translator;მთარგმნელი
 Transport;ტრანსპორტი
-Tree & Text;სვეტი & ტექსტი
-Tree;სვეტი
+Tree & Text;ხე & ტექსტი
+Tree;ხე
 Trim_Center;ცენტრის ტრიმი
 Trim_Height;სიმაღლის ტრიმი
 Trim_Surround;სერაუნდის ტრიმი
@@ -1542,9 +1542,9 @@ Video1;1-ლი ვიდეო ნაკადი
 Video2;მე-2 ვიდეო ნაკადი
 Video3;მე-3 ვიდეო ნაკადი
 VideoComments;ვიდეოს კომენტარები
-VideoCount;ვიდეო ნაკადების ანგარიში
+VideoCount;ვიდეო ნაკადების რაოდენობა
 View;ჩვენება
-View_Hint;ხედვის ტიპის შეცლა
+View_Hint;ხედვის ტიპის შეცვლა
 Views;ხედები
 Warning : more streams in the files;გაფრთხილება : ფაილში ბევრი ნაკადებია
 Web;ვებ-გვერდი

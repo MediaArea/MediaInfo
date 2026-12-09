@@ -16,8 +16,8 @@
   Config_Text_FloatSeparator;.
   Config_Text_ThousandsSeparator; 
  audio stream1; rrymë audio
- audio stream2; rrymë audio
- audio stream3; rrymë audio
+ audio stream2; rryma audio
+ audio stream3; rryma audio
  audio stream4;
  bit1; bit
  bit2; bit
@@ -38,8 +38,8 @@
  chapter3; kapituj
  chapter4;
  chapters stream1; rrymë kapitulli
- chapters stream2; rrymë kapitulli
- chapters stream3; rrymë kapitulli
+ chapters stream2; rryma kapitujsh
+ chapters stream3; rryma kapitujsh
  chapters stream4;
  character1; karakter
  character2; karaktere
@@ -72,8 +72,8 @@
  GHz; GHz
  GiB; GiB
  GibiByte1; GibiBajt
- GibiByte2; Gibibajt
- GibiByte3; Gibibajt
+ GibiByte2; GibiBajt
+ GibiByte3; GibiBajt
  GibiByte4;
  GiBps; GiB/s
  GigaBit1; GigaBit
@@ -90,8 +90,8 @@
  hour4;
  Hz; Hz
  image stream1; rrymë figure
- image stream2; rrymë figure
- image stream3; rrymë figure
+ image stream2; rryma figure
+ image stream3; rryma figure
  image stream4;
  KB; kB
  Kb; kb
@@ -118,7 +118,7 @@
  KiloByte4;
  MB; MB
  Mb; Mb
- MBps; MebiBajt
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBit
  MebiBit2; MebiBit
@@ -169,19 +169,19 @@
  slice per frame3; slice për kuadër
  slice per frame4;
  text stream1; rrymë teksti
- text stream2; rrymë teksti
- text stream3; rrymë teksti
+ text stream2; rryma teksti
+ text stream3; rryma teksti
  text stream4;
  video frames1; kuadër video
  video frames2; kuadro video
  video frames3; kuadro video
  video frames4;
  video stream1; rrymë video
- video stream2; rrymë video
- video stream3; rrymë video
+ video stream2; rryma video
+ video stream3; rryma video
  video stream4;
  warppoint0;Pa pikëdeformime
- warppoint1; pikëdoformim
+ warppoint1; pikëdeformim
  warppoint2; pikëdeformime
  warppoint3; pikëdeformime
  warppoint4;
@@ -240,7 +240,7 @@ App_About;Për MediaInfo
 App_Hide;Fshih MediaInfo
 App_Quit;Dil nga MediaInfo
 Archival_Location;Vendi i arkivimit
-Arranger;Radhitësi
+Arranger;Aranzhuesi
 ArtDirector;RegjisorArtistik
 AspectRatio;Raporti i aspektit
 AssistantDirector;RegjisorAsistent
@@ -440,7 +440,7 @@ dialnorm_Minimum;Normalizimi i dialogut, minimumi
 DialogueCorrected;Dialog i korrigjuar
 DialogueEnhancement;Përmirësimi i dialogut
 DialogueNormalization;Normalizimi i dialogut
-Digitized_Date;Data e shifruar
+Digitized_Date;Data e dixhitalizimit
 Dimensions;Dimensione
 Director;Regjisori
 DirectorOfPhotography;Regjisori i fotografisë
@@ -528,7 +528,7 @@ File_Created_Date;Data e krijimit të skedës
 File_Created_Date_Local;Data e krijimit të skedës (lokale)
 File_Hint;Studio një skedë multimediatike
 File_Modified_Date;Modifikimi i fundit i skedës
-File_Modified_Date_Local;Modifikimi i fundit i skedës
+File_Modified_Date_Local;Modifikimi i fundit i skedës (lokal)
 FileExtension;Sigla e skedës
 FileName;Emri i skedës
 FileNameExtension;Emri dhe sigla e skedës
@@ -837,7 +837,7 @@ Image_Codec_List;Kodekët e imazhit
 ImageCount;Numri i rrymave të imazhit
 ImmersiveStereo;Stereo imersive
 Info;Info
-Instruments;Instrumenti
+Instruments;Instrumentet
 IntegratedLoudness;Fortësia e integruar
 IntegratedLoudness_Level;Fortësia e integruar (me portë niveli)
 IntegratedLoudness_Speech;Fortësia e integruar (me portë të foluri)
@@ -850,7 +850,7 @@ Interlaced_TFF;Më Parë Fusha Sipër
 Interlacement;Gërshetimi
 Interleave_Duration;Gërshetimi, kohëzgjatja
 Interleave_Preload;Gërshetimi, kohëzgjatja para hapjes
-Interleave_VideoFrames;Gërshetimi, kohëzgjatja
+Interleave_VideoFrames;Gërshetimi, kohëzgjatja në kuadro video
 Interleaved;Gërshetuar
 InternetMediaType;Lloji i medias në internet
 IRCA;IRCA
@@ -892,7 +892,7 @@ Language_cmn;Mandarinisht
 Language_co;Korsikisht
 Language_cr;Cree
 Language_cs;Çekisht
-Language_cu;Sllavisht
+Language_cu;Sllavisht kishtare
 Language_cv;Çuvashisht
 Language_cy;Uellsisht
 Language_da;Danisht
@@ -933,7 +933,7 @@ Language_hu;Hungarisht
 Language_hy;Armenisht
 Language_hy-az;Armenisht (Azerbajxhan)
 Language_hz;Hereroisht
-Language_ia;Auxiliary Language Association
+Language_ia;Interlingua
 Language_id;Indonezisht
 Language_ie;Interlingue
 Language_ig;Igboisht
@@ -1124,7 +1124,7 @@ Loudness_RoomType;Lloji i sallës së produksionit
 Loudness_RoomType_Album;Lloji i sallës së produksionit (albumi)
 LtRtCenterMixGain;Përforcimi i miksimit të qendrës LtRt
 LtRtSurroundMixGain;Përforcimi i miksimit surround LtRt
-Lyricist;Shkrimtari
+Lyricist;Autori i tekstit
 Lyrics;Fjalët
 MacCreatedBy;Ndërfaqja grafike u krijua nga Max Pozdeev
 Mastered_Date;Data e masterizimit
@@ -1282,7 +1282,7 @@ ProgrammeTitle;Titulli i programit
 Publisher;Publikuesi
 Purchased_Date;Data e blerjes
 PurchaseInformation;Informacion për blerjen brenda aplikimit
-Quote character;Citimi i personazhit
+Quote character;Shenja e citimit
 RadioStation;Stacioni i radios
 Rating;Vlerësimi
 RealtimeLoudnessCorrected;Fortësia e korrigjuar në kohë reale
@@ -1290,7 +1290,7 @@ Recorded_Date;Data e regjistrimit
 Recorded_Location;Vendndodhja e regjistrimit
 Reel;Bobina
 Released_Date;Data e lëshimit
-RemixedBy;Miksuar nga
+RemixedBy;Rimiksuar nga
 RenderMode;Mënyra e renderimit
 Renew;Rinovo
 ReplayGain_Gain;Replay gain
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Shumë e vogël
 Resolution;Rezolucioni
 RestoreLifetimeSubscription;Rikthe abonimin e përjetshëm
 Retry;Riprovo
-s;s
+s; s
 Sampled_Height;Lartësia e shëmbëlluar
 Sampled_Width;Gjerësia e shëmbëlluar
 SamplePeakLevel;Niveli i pikut të mostrës
@@ -1326,7 +1326,7 @@ ScanOrder_StoreMethod;Rendi i skanimit, metoda e ruajtjes
 ScanType;Lloji i skanimit
 ScanType_Original;Lloji origjinal i skanimit
 ScanType_StoreMethod;Lloji i skanimit, metoda e ruajtjes
-ScreenplayBy;Vënë në ekran nga
+ScreenplayBy;Skenari nga
 ScreenToCenter;Ekrani në qendër
 ScreenToFront;Ekrani në të përparmet
 Season;Sezoni
@@ -1344,8 +1344,8 @@ ServiceName;Emri i shërbimit
 ServiceProvider;Siguruesi i shërbimit
 Services;Shërbime
 ServiceType;Lloji i shërbimit
-Set;Vendos
-Set_Count;Vendos numërimin
+Set;Seti
+Set_Count;Numri i seteve
 Setup;Sistemimi
 Sharpness;Mprehtësia
 Sheet (Complete);Fletë (Plot)
@@ -1415,7 +1415,7 @@ Substream;Nënrryma
 SubTrack;NënKolona
 SubtstreamIdChannel;ID i nisjes së nënrrymës & indeksi i kanalit
 Summary;Përmbledhja
-Supported formats;Format e përkrahura
+Supported formats;Formatet e përkrahura
 Supported?;Përkrahet?
 SupportUs;Na përkrah. Merr temën e errët dhe veçori të tjera që do të vijnë.
 SupportUs2;Na përkrah duke u abonuar dhe merr veçori ekskluzive.
@@ -1457,7 +1457,7 @@ TimeCode_Settings;Vendosjet e kodit kohor
 TimeCode_Source;Burimi i kodit kohor
 TimeCode_Stripped;Kodi kohor, i reduktuar
 TimeStamp;Vula kohore
-TimeZone;Ora lokale
+TimeZone;Zona kohore
 Title;Titulli
 Title_More;Titulli, më tepër info
 Top4ToTop2;Katër kanale të sipërme në dy të sipërme
@@ -1474,7 +1474,7 @@ TraceLevel5;Niveli i gjurmimit - 5
 TraceLevel9;Niveli i gjurmimit - 9
 TraceLevel10;Niveli i gjurmimit - 10
 Track;Emri i kolonës
-Track_Count;Numri i kolonës
+Track_Count;Numri i kolonave
 TrackFormat;Formati i kolonës
 TrackIndex;Indeksi i kolonës
 TrackUID;UID i kolonës
@@ -1512,7 +1512,7 @@ Type_FileIcon;Ikona e skedës
 Type_FileIcon_32x32;Ikona e skedës (32x32)
 Type_Illustration;Ilustrim
 Type_LeafletPage;Faqe broshure
-Type_Lyricist;Shkrimtari
+Type_Lyricist;Autori i tekstit
 Type_Performer;Interpretuesi
 Type_Performer_Lead;Interpretuesi (kryesor)
 Type_PerformerLogo;Logoja e interpretuesit

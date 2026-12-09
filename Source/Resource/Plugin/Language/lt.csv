@@ -43,8 +43,8 @@
  chapters stream4; skyrių srauto
  character1; simbolis
  character2; simboliai
- character3; simboliai
- character4;
+ character3; simbolių
+ character4; simbolio
  day1; diena
  day2; dienos
  day3; dienų
@@ -63,8 +63,8 @@
  fps4;
  frame1; kadras
  frame2; kadrai
- frame3; kadrai
- frame4;
+ frame3; kadrų
+ frame4; kadro
  GB; GB
  Gb; Gb
  GBps; GB/s
@@ -118,7 +118,7 @@
  KiloByte4; KiloBaito
  MB; MB
  Mb; Mb
- MBps; MebiBytes
+ MBps; MB/s
  Mbps; Mb/s
  MebiBit1; MebiBitas
  MebiBit2; MebiBitai
@@ -154,8 +154,8 @@
  month4; mėnesio
  object1; objektas
  object2; objektai
- object3; objektai
- object4;
+ object3; objektų
+ object4; objekto
  pixel1; pikselis
  pixel2; pikseliai
  pixel3; pikselių
@@ -166,16 +166,16 @@
  second4; sekundės
  slice per frame1; pjūvis kadre
  slice per frame2; pjūviai kadre
- slice per frame3; pjūviai kadre
- slice per frame4;
+ slice per frame3; pjūvių kadre
+ slice per frame4; pjūvio kadre
  text stream1; teksto srautas
  text stream2; teksto srautai
  text stream3; teksto srautų
  text stream4; teksto srauto
  video frames1; video kadras
  video frames2; video kadrai
- video frames3; video kadrai
- video frames4;
+ video frames3; video kadrų
+ video frames4; video kadro
  video stream1; video srautas
  video stream2; video srautai
  video stream3; video srautų
@@ -204,7 +204,7 @@
 7.1.2ch;
 7.1ch;
 About;Apie
-About_Hint;Kaip man prisijungti ir rasti naujausią versiją
+About_Hint;Kaip su manimi susisiekti ir rasti naujausią versiją
 AC3_Metadata;AC-3 metaduomenys
 Accompaniment;Akompanimentas
 acmod;AC-3 režimas (acmod)
@@ -214,7 +214,7 @@ Active_Width;Aktyvus plotis
 ActiveFormatDescription;Aktyvaus formato aprašymas
 ActiveFormatDescription_MuxingMode;Aktyvaus formato aprašymas, Muxing režimas
 Actor;Aktorius
-Actor_Character;rodyti ženklą
+Actor_Character;Vaidinamas personažas
 Add creation date to text output;Pridėti sukūrimo datą į tekstinę išvestį
 Add version to text output;Pridėti versiją į tekstinę išvestį
 Added_Date;Pridėjimo data
@@ -241,9 +241,9 @@ App_Hide;Slėpti MediaInfo
 App_Quit;Išeiti iš MediaInfo
 Archival_Location;Archyvavimo vieta
 Arranger;Aranžuotojas
-ArtDirector;Meno Katalogas
+ArtDirector;Meno vadovas
 AspectRatio;Aspekto santykis
-AssistantDirector;Asistuojantis dirigentas
+AssistantDirector;Režisieriaus asistentas
 AssociatedVideo_FrameRate;Susieto video kadrų tempas
 At least one file;(Turite atverti bent vieną failą)
 at;-
@@ -251,7 +251,7 @@ Attachments;Priedai
 Audio stream(s);Audio srautai
 Audio;Audio
 Audio_Channels_Total;Iš viso audio kanalų
-Audio_Codec_List;Audio kodekas
+Audio_Codec_List;Audio kodekai
 Audio_Format_List;Audio formatai
 Audio_Format_WithHint_List;Audio formatai (su paaiškinimais)
 Audio_Language_List;Audio kalbos
@@ -305,12 +305,12 @@ ChannelFormat;Kanalų formatas
 ChannelLayout;Kanalų išdėstymas
 ChannelLayout_Original;Originalus kanalų išdėstymas
 ChannelMode;Kanalų režimas
-ChannelPositions;Kanalo pozicijos
+ChannelPositions;Kanalų pozicijos
 ChannelPositions_Original;Originalios kanalų pozicijos
-Chapter(s);Skyrius(iai)
+Chapter(s);Skyrius (-iai)
 Chapters stream(s);Skyrių srautai
 Chapters;Skyriai
-Chapters_Codec_List;Skyrių kodekas
+Chapters_Codec_List;Skyrių kodekai
 Chapters_No;Be skyrių
 Chapters_Pos_Begin;Pradžia
 Chapters_Pos_End;Pabaiga
@@ -374,7 +374,7 @@ colour_primaries_Source;Pagrindinės spalvos (šaltinis)
 colour_range;Spalvų diapazonas
 colour_range_Source;Spalvų diapazonas (šaltinis)
 Comment;Komentaras
-CommissionedBy;Įgaliotas
+CommissionedBy;Užsakovas
 Compare;Palyginti
 CompareView;Palyginimo rodymas (Premium funkcija)
 Compilation;Rinkinys
@@ -382,13 +382,13 @@ ComplementaryObject;Papildomasis objektas
 CompleteName;Pilnas pavadinimas
 CompletionDate;Užbaigimo data
 ComplexityIndex;Sudėtingumo indeksas
-Composer;Kūrėjas
+Composer;Kompozitorius
 Compression_Mode;Glaudinimo režimas
 Compression_Mode_Lossless;Be nuostolių
 Compression_Mode_Lossy;Su nuostoliais
 Compression_Ratio;Glaudinimo laipsnis
 comprprof;RF (compr) profilis
-Conductor;Konduktorius
+Conductor;Dirigentas
 ConformanceCheck;Atitikties patikra
 ConformanceErrors;Atitikties klaidos
 ConformanceInfos;Atitikties informacija
@@ -397,8 +397,8 @@ ContactEmail;Kontaktinis el. paštas
 ContactTelephoneNumber;Kontaktinis telefono numeris
 Container and general information;Talpykla ir pagrindinė informacija
 Content;Turinys
-ContentType;TurinioTipas
-CoProducer;KoProdiuseris
+ContentType;Turinio tipas
+CoProducer;Koprodiuseris
 Copy;Kopijuoti
 Copyright;Autoriaus teisės
 CopyrightYear;Autoriaus teisių metai
@@ -413,20 +413,20 @@ Cover_Type;Viršelio tipas
 CoverData;Įtraukti viršelių paveikslėlius į HTML, XML ir JSON
 CreatedOn;Sukurta
 Cropped;Apkarpymo matmenys
-Custom;Išplėstinis
+Custom;Pasirinktinis
 CustomDownmixTargets;Pasirinktiniai downmix tikslai
 Customize;Pritaikyti
 DarkMode;Tamsusis režimas
 Date;Data
-Debug;Suderinti
+Debug;Derinimas
 Decimal point;Dešimtainis taškas
 Default translation;Numatytasis vertimas
 Default;Numatytasis
 Default_Setting;Sistemos numatytoji
 DefaultTargetDeviceConfig;Numatytoji tikslinio įrenginio konfigūracija
 DefaultView;Numatytasis rodymas:
-Delay;Atidėti
-Delay_Source;Atidėjimas, šaltinis
+Delay;Vėlinimas
+Delay_Source;Vėlinimas, šaltinis
 Delay_Source_Container;Talpykla
 Delay_Source_Stream;Neapdorotas srautas
 Delete;Pašalinti
@@ -440,12 +440,12 @@ dialnorm_Minimum;Dialogo normalizavimas, minimumas
 DialogueCorrected;Dialogas pakoreguotas
 DialogueEnhancement;Dialogo paryškinimas
 DialogueNormalization;Dialogo normalizavimas
-Digitized_Date;Skaitmeninė data
+Digitized_Date;Skaitmeninimo data
 Dimensions;Matmenys
-Director;Direktorius
-DirectorOfPhotography;Fotografijos direktorius
+Director;Režisierius
+DirectorOfPhotography;Kino operatorius
 Disabled;Išjungtas
-DisplayAspectRatio;Rodyti aspekto santykį
+DisplayAspectRatio;Rodymo aspekto santykis
 DisplayAspectRatio_CleanAperture;Švarios apertūros rodymo aspekto santykis
 DisplayAspectRatio_Original;Originalus rodymo aspekto santykis
 DisplayCaptions;608/708 srautų apdorojimas:
@@ -491,10 +491,10 @@ Encoded_Date;Užkodavimo data
 Encoded_Hardware;Rašymo aparatinė įranga
 Encoded_Library;Rašymo biblioteka
 Encoded_Library_Name;Rašymo bibliotekos pavadinimas
-Encoded_Library_Settings;Šifravimo nuostatos
+Encoded_Library_Settings;Kodavimo nuostatos
 Encoded_Library_Version;Rašymo bibliotekos versija
-Encoded_Original;Originalus
-EncodedBy;Užšifravo
+Encoded_Original;Originali laikmena
+EncodedBy;Užkodavo
 EPG_Positions;EPG pozicijos (vidinės)
 EpisodeTitleNumber;Epizodo pavadinimo numeris
 Error;Klaida
@@ -507,7 +507,7 @@ Events_PaintOn;PaintOn įvykių kiekis
 Events_PopOn;PopOn įvykių kiekis
 Events_RollUp;RollUp įvykių kiekis
 Events_Total;Įvykių kiekis
-ExecutiveProducer;Išskirtinis prodiuseris
+ExecutiveProducer;Vykdomasis prodiuseris
 Exit;Išeiti
 Exit_Hint;Išeiti iš programos
 Export;Eksportuoti
@@ -523,7 +523,7 @@ Feature_SelectView;Pasirinkti numatytąjį rodymą
 Field;Laukas
 File size;Failo dydis
 File;Failas
-File_Append;Prijungtas prie egzistuojančio failo (Dėmesio : nenaudokite tų pačių parametrų)
+File_Append;Pridėti prie esamo failo (Dėmesio : parametrai turi būti tokie patys)
 File_Created_Date;Failo sukūrimo data
 File_Created_Date_Local;Failo sukūrimo data (vietos laiku)
 File_Hint;Pasirinkite daugialypį failą studijavimui
@@ -541,8 +541,8 @@ FirstFrameOfAction;Pirmas veiksmo kadras
 FlatPanelTv;Plokščiaekranis televizorius
 FlowID;
 Folder (R);Katalogas (R)
-Folder (R)_Hint;Pasirinkite katalogą studijavimui (su visais pasikartojančiais katalogais)
-Folder (Recursively);Katalogas (Pasikartojančiai)
+Folder (R)_Hint;Pasirinkite katalogą studijavimui (su visais pakatalogiais rekursyviai)
+Folder (Recursively);Katalogas (rekursyviai)
 Folder;Katalogas
 Folder_Hint;Pasirinkite katalogą studijavimui
 FolderName;Katalogo pavadinimas
@@ -552,8 +552,8 @@ Format_AdditionalFeatures;Papildomos ypatybės
 Format_Commercial;Komercinis pavadinimas
 Format_Commercial_IfAny;Komercinis pavadinimas
 Format_Compression;Glaudinimas
-Format_Description;Formatas aprašymas
-Format_Info;Formatas detalės
+Format_Description;Formato aprašymas
+Format_Info;Formato detalės
 Format_Level;Formato lygis
 Format_Profile;Formato profilis
 Format_Settings;Formato nuostatos
@@ -573,12 +573,12 @@ Format_Settings_Matrix_Custom;Pasirinktinė
 Format_Settings_Matrix_Default;Numatytoji
 Format_Settings_Mode;Režimas
 Format_Settings_ModeExtension;Režimo plėtinys
-Format_Settings_PacketBitStream;Formato nuostatos, PacketBitStream
+Format_Settings_PacketBitStream;Formato nuostatos, Paketo bitų srautas
 Format_Settings_PictureStructure;Formato nuostatos, vaizdo struktūra
 Format_Settings_PS;Formato nuostatos, PS
 Format_Settings_Pulldown;Formato nuostatos, Pulldown
 Format_Settings_QPel;Formato nuostatos, Qpel
-Format_Settings_RefFrames;Formato nuostatos, RefFrames
+Format_Settings_RefFrames;Formato nuostatos, atraminiai kadrai
 Format_Settings_SBR;Formato nuostatos, SBR
 Format_Settings_Sign;Formato nuostatos, Sign
 Format_Settings_SliceCount;Formato nuostatos, pjūvių kiekis
@@ -596,12 +596,12 @@ FrameRate;Kadrų tempas
 FrameRate_Den;Kadrų tempo vardiklis
 FrameRate_Maximum;Maksimalus kadrų tempas
 FrameRate_Minimum;Minimalus kadrų tempas
-FrameRate_Mode;Kadrų tempo rėžimas
+FrameRate_Mode;Kadrų tempo režimas
 FrameRate_Mode_CFR;Pastovus
 FrameRate_Mode_VFR;Kintamas
-FrameRate_Nominal;Nominalus kadrų skaičius
+FrameRate_Nominal;Nominalus kadrų tempas
 FrameRate_Num;Kadrų tempo skaitiklis
-FrameRate_Original;Originalus kadrų skaičius
+FrameRate_Original;Originalus kadrų tempas
 FrameRate_Real;Tikrasis kadrų tempas
 FullParsing;Visa analizė
 FullParsingTips;Išsamesnė išvestis (lėčiau)
@@ -615,23 +615,23 @@ Genre_002;Kantri
 Genre_003;Šokių
 Genre_004;Disko
 Genre_005;Fank
-Genre_006;Purvas
+Genre_006;Grunge
 Genre_007;Hip-Hopas
 Genre_008;Džiazas
 Genre_009;Metalas
-Genre_010;Naujasis amžius
+Genre_010;New Age
 Genre_011;Senienos
 Genre_012;Kita
 Genre_013;Pop
 Genre_014;R&B
-Genre_015;Rapas
+Genre_015;Repas
 Genre_016;Regis
 Genre_017;Rokas
 Genre_018;Techno
-Genre_019;Pramininis
+Genre_019;Pramoninis
 Genre_020;Alternatyvusis
 Genre_021;Ska
-Genre_022;Mires metalas
+Genre_022;Death metalas
 Genre_023;Pokštai
 Genre_024;Garso takelis
 Genre_025;Euro-Techno
@@ -639,9 +639,9 @@ Genre_026;Aplinkos
 Genre_027;Trip-Hop
 Genre_028;Vokalas
 Genre_029;Džiazas+Fank
-Genre_030;Lidinys
+Genre_030;Fusion
 Genre_031;Tranzas
-Genre_032;Klaisikinė
+Genre_032;Klasikinė
 Genre_033;Instrumentinė
 Genre_034;Acid
 Genre_035;Hausas
@@ -651,7 +651,7 @@ Genre_038;Gospel
 Genre_039;Triukšmas
 Genre_040;AlternRokas
 Genre_041;Žemi
-Genre_042;Sielos
+Genre_042;Soulas
 Genre_043;Pankų
 Genre_044;Erdvė
 Genre_045;Meditacinė
@@ -659,34 +659,34 @@ Genre_046;Instrumentinis pop
 Genre_047;Instrumentinis rock
 Genre_048;Etninė
 Genre_049;Gotikinė
-Genre_050;Tamsa
+Genre_050;Darkwave
 Genre_051;Techno-pramoninė
 Genre_052;Elektroninė
 Genre_053;Pop-Folkas
 Genre_054;Eurošokių
 Genre_055;Svajonių
 Genre_056;Pietų Rokas
-Genre_057;Kodedijos
+Genre_057;Komedijos
 Genre_058;Kultinė
-Genre_059;Gangsterių
+Genre_059;Gangsta repas
 Genre_060;Top 40
 Genre_061;Krikščionių Repas
 Genre_062;Pop/Funk
 Genre_063;Džiunglės
-Genre_064;Gimtoji amerika
+Genre_064;Amerikos indėnų
 Genre_065;Kabaretas
 Genre_066;Naujoji banga
 Genre_067;Psichodelinė
 Genre_068;Reivas
 Genre_069;Šou
-Genre_070;Bandomasis
+Genre_070;Anonsas
 Genre_071;Lo-Fi
 Genre_072;Tribal
 Genre_073;Acid Punk
 Genre_074;Acid džiazas
 Genre_075;Polka
 Genre_076;Retro
-Genre_077;Muzikinė
+Genre_077;Miuziklas
 Genre_078;Rokenrolas
 Genre_079;Sunkus Rock
 Genre_080;Folkas
@@ -694,7 +694,7 @@ Genre_081;Folk-rokas
 Genre_082;Nacionalinis folkas
 Genre_083;Svingas
 Genre_084;Fast Fusion
-Genre_085;Bebob
+Genre_085;Bebop
 Genre_086;Lotynų
 Genre_087;Revival
 Genre_088;Keltų
@@ -742,7 +742,7 @@ Genre_129;Hardcore
 Genre_130;Terror
 Genre_131;Indie
 Genre_132;Britpop
-Genre_133;Negerpunk
+Genre_133;Afro-Punk
 Genre_134;Polsk Punk
 Genre_135;Beat
 Genre_136;Christian Gangsta Rap
@@ -753,7 +753,7 @@ Genre_140;Šiuolaikinė krikščioniška muzika
 Genre_141;Krikščioniškasis rokas
 Genre_142;Merengue
 Genre_143;Salsa
-Genre_144;Trash Metal
+Genre_144;Thrash Metal
 Genre_145;Anime
 Genre_146;JPop
 Genre_147;Synthpop
@@ -813,15 +813,15 @@ Graph;Grafikas
 Group;Grupė
 Grouping;Grupavimas
 GroupPreset;Grupės išankstinė nuostata
-h; v
+h; h
 HDR_Format;HDR formatas
-Header file;Sukurti pagrindinį failą
+Header file;Sukurti antraštės failą
 Height;Aukštis
 Height_CleanAperture;Švarios apertūros aukštis
 Height_Original;Originalus aukštis
 Help;Pagalba
 HideOthers;Slėpti kitus
-Hint;Zyma
+Hint;Užuomina
 HomeTheaterAvr;Namų kino AV imtuvas
 How many audio streams?;Kiek audio srautų?
 How many chapters streams?;Kiek skyrių srautų?
@@ -833,7 +833,7 @@ IdentClockStart;Identifikacinio laikrodžio pradžia
 IFrameInterval;I kadrų intervalas
 Image stream(s);Paveikslėlių srautai
 Image;Paveikslėlis
-Image_Codec_List;Kodeko paveikslėlis
+Image_Codec_List;Paveikslėlių kodekai
 ImageCount;Paveikslėlių srautų kiekis
 ImmersiveStereo;Imersinis stereo
 Info;Info
@@ -843,14 +843,14 @@ IntegratedLoudness_Level;Integruotasis garsumas (lygio slenkstis)
 IntegratedLoudness_Speech;Integruotasis garsumas (kalbos slenkstis)
 InteractivityEnabled;Interaktyvumas įjungtas
 Interlaced_BFF;Apatinis laukas pirmiau
-Interlaced_Interlaced;Sumaišytas
+Interlaced_Interlaced;Pakaitinė skleistinė
 Interlaced_PPF;Progresyvus
 Interlaced_Progressive;Progresyvus
 Interlaced_TFF;Viršutinis laukas pirmiau
-Interlacement;Sumaišymas
+Interlacement;Skleistinė
 Interleave_Duration;Perpynimas, trukmė
 Interleave_Preload;Perpynimas, išankstinio įkėlimo trukmė
-Interleave_VideoFrames;Perpynimas, trukmė
+Interleave_VideoFrames;Perpynimas, trukmė video kadrais
 Interleaved;Perpinta
 InternetMediaType;Interneto medijos tipas
 IRCA;IRCA
@@ -866,16 +866,16 @@ Language;Kalba
 Language_aa;Afarų
 Language_ab;Abchazų
 Language_ae;Avestanų
-Language_af;Afrikiečių
+Language_af;Afrikanų
 Language_ak;Akanų
-Language_am;Amharkų
-Language_an;Argonų
+Language_am;Amharų
+Language_an;Aragoniečių
 Language_ar;Arabų
-Language_as;Asamesų
+Language_as;Asamų
 Language_av;Avarų
 Language_ay;Aimarų
-Language_az;Azerbaidžianiečių
-Language_ba;Baškitų
+Language_az;Azerbaidžaniečių
+Language_ba;Baškirų
 Language_be;Baltarusių
 Language_bg;Bulgarų
 Language_bh;Biharų
@@ -886,13 +886,13 @@ Language_bo;Tibeto
 Language_br;Bretonų
 Language_bs;Bosnių
 Language_ca;Katalonų
-Language_ce;Čekų
+Language_ce;Čečėnų
 Language_ch;Čamorų
 Language_cmn;Kinų (mandarinų)
 Language_co;Korsikiečių
 Language_cr;Kri
 Language_cs;Čekų
-Language_cu;Slave
+Language_cu;Bažnytinė slavų
 Language_cv;Čiuvašų
 Language_cy;Valų
 Language_da;Danų
@@ -911,7 +911,7 @@ Language_et;Estų
 Language_eu;Baskų
 Language_fa;Persų
 Language_ff;Fulahų
-Language_fi;Soumių
+Language_fi;Suomių
 Language_fil;Filipiniečių
 Language_fj;Fidžių
 Language_fo;Farerų
@@ -933,7 +933,7 @@ Language_hu;Vengrų
 Language_hy;Armėnų
 Language_hy-az;Armėnų (Azerbaidžanas)
 Language_hz;Hererų
-Language_ia;Auxiliary Language Association
+Language_ia;Interlingva (Tarptautinės pagalbinės kalbos asociacija)
 Language_id;Indoneziečių
 Language_ie;Interlingue
 Language_ig;Igbų
@@ -1012,7 +1012,7 @@ Language_pt-br;Portugalų (Brazilija)
 Language_qu;Kečujų
 Language_rm;Retoromanų
 Language_rn;Rundžių
-Language_ro;Romėnų
+Language_ro;Rumunų
 Language_ru;Rusų
 Language_rw;Kinjaruandų
 Language_sa;Sanskritas
@@ -1124,11 +1124,11 @@ Loudness_RoomType;Gamybos patalpos tipas
 Loudness_RoomType_Album;Gamybos patalpos tipas (albumas)
 LtRtCenterMixGain;LtRt centrinio kanalo suvedimo stiprinimas
 LtRtSurroundMixGain;LtRt erdvinių kanalų suvedimo stiprinimas
-Lyricist;Lyrikas
+Lyricist;Tekstų autorius
 Lyrics;Dainos žodžiai
 MacCreatedBy;Grafinę sąsają sukūrė Max Pozdeev
-Mastered_Date;Sukūrimo data
-MasteredBy;Sukūrė
+Mastered_Date;Masteringo data
+MasteredBy;Masteringą atliko
 MasteringDisplay_ColorPrimaries;Masteringo ekrano pagrindinės spalvos
 MasteringDisplay_Luminance;Masteringo ekrano skaistis
 Matrix_Channel(s);Matricinis kodavimas, kanalas (-ai)
@@ -1167,7 +1167,7 @@ MSDI;MSDI
 MultipleStream;Keli srautai
 MultiView_Count;Vaizdų kiekis
 MusicBy;Muzikos autorius
-MuxingMode;Muxing rėžimas
+MuxingMode;Muxing režimas
 MuxingMode_MoreInfo;Muxing režimas, daugiau info
 MuxingMode_PackedBitstream;Supakuotas bitų srautas
 Name;Pavadinimas
@@ -1196,7 +1196,7 @@ NumColors;Spalvų skaičius
 Object;Objektas
 ObjectCount;Objektų kiekis
 OK;Gerai
-One output file per input file;Vienas įšėjimo failas per įėjimo failą
+One output file per input file;Vienas išėjimo failas vienam įėjimo failui
 OnlyDiffer;Tik besiskiriantys laukai
 OnlyIdentical;Tik vienodi laukai
 Open;Atverti
@@ -1221,9 +1221,9 @@ OtherViews;Kiti rodymai
 Output format;Išėjimo formatas
 Output;Išėjimas
 OverallBitRate;Bendras bitų tempas
-OverallBitRate_Maximum;Bendras maksimalus bitų temas
+OverallBitRate_Maximum;Bendras maksimalus bitų tempas
 OverallBitRate_Minimum;Bendras minimalus bitų tempas
-OverallBitRate_Mode;Bendro bitų tempo rėžimas
+OverallBitRate_Mode;Bendro bitų tempo režimas
 OverallBitRate_Nominal;Bendras nominalus bitų tempas
 OverallBitRate_Precision_Max;Maksimalus bendro bitų tempo tikslumas
 OverallBitRate_Precision_Min;Minimalus bendro bitų tempo tikslumas
@@ -1242,7 +1242,7 @@ Phone;Telefonas
 PictureRatio;Vaizdo santykis
 PixelAspectRatio;Pikselių aspekto koeficientas
 PixelAspectRatio_CleanAperture;Švarios apertūros pikselių aspekto koeficientas
-PixelAspectRatio_Original;Pikselių aspekto koeficientas
+PixelAspectRatio_Original;Originalus pikselių aspekto koeficientas
 PlayCounter;Rodymo skaitiklis
 Played_Count;Grota kartų
 Played_First_Date;Pirmą kartą grota
@@ -1279,8 +1279,8 @@ Programme;Programa
 ProgrammeHasText;Programoje yra teksto
 ProgrammeTextLanguage;Programos teksto kalba
 ProgrammeTitle;Programos pavadinimas
-Publisher;Skelbėjas
-Purchased_Date;Pardavimo data
+Publisher;Leidėjas
+Purchased_Date;Pirkimo data
 PurchaseInformation;Informacija apie pirkimą programoje
 Quote character;Kabutės
 RadioStation;Radijo stotis
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Labai mažas
 Resolution;Raiška
 RestoreLifetimeSubscription;Atkurti neterminuotą prenumeratą
 Retry;Bandyti dar kartą
-s;Video srautai (s)
+s; s
 Sampled_Height;Atrankos aukštis
 Sampled_Width;Atrankos plotis
 SamplePeakLevel;Atskaitų pikinis lygis
@@ -1326,7 +1326,7 @@ ScanOrder_StoreMethod;Skenavimo tvarka, saugojimo būdas
 ScanType;Skenavimo tipas
 ScanType_Original;Originalus skenavimo tipas
 ScanType_StoreMethod;Skenavimo tipas, saugojimo būdas
-ScreenplayBy;Ekrano rodymas
+ScreenplayBy;Scenarijaus autorius
 ScreenToCenter;Ekranas į centrą
 ScreenToFront;Ekranas į priekį
 Season;Sezonas
@@ -1344,8 +1344,8 @@ ServiceName;Paslaugos pavadinimas
 ServiceProvider;Paslaugos teikėjas
 Services;Paslaugos
 ServiceType;Paslaugos tipas
-Set;Nustatyti
-Set_Count;Nustatyti kiekį
+Set;Rinkinys
+Set_Count;Rinkinių kiekis
 Setup;Sąranka
 Sharpness;Ryškumas
 Sheet (Complete);Lapas (Pilnas)
@@ -1364,7 +1364,7 @@ ShowMore;Rodyti išvestyje daugiau, įskaitant skirtingus laiko ar trukmės form
 SignalGroup;Signalų grupė
 SigningPresent;Yra vertimas į gestų kalbą
 SignLanguage;Gestų kalba
-Sort;Rūšiuotojas
+Sort;Rūšiuota pagal
 SoundCategory;Garso kategorija
 SoundEngineer;Garso inžinierius
 Source;Šaltinis
@@ -1425,7 +1425,7 @@ SwitchGroup;Perjungimo grupė
 Synopsis;Trumpa apžvalga
 SystemId;Id
 Tagged_Application;Žymėjimo programa
-Tagged_Date;Pažymėta data
+Tagged_Date;Žymėjimo data
 TargetDeviceConfig;Tikslinio įrenginio konfigūracija
 Technician;Technikas
 TermsOfUse;Naudojimo sąlygos
@@ -1436,7 +1436,7 @@ Text (HTML);Tekstas (HTML)
 Text stream(s);Teksto srautai
 Text streams;Teksto srautai
 Text;Tekstas
-Text_Codec_List;Teksto kodekas
+Text_Codec_List;Teksto kodekai
 Text_Format_List;Teksto formatai
 Text_Format_WithHint_List;Teksto formatai (su paaiškinimais)
 Text_Language_List;Teksto kalbos
@@ -1474,7 +1474,7 @@ TraceLevel5;Sekimo lygis - 5
 TraceLevel9;Sekimo lygis - 9
 TraceLevel10;Sekimo lygis - 10
 Track;Takelio pavadinimas
-Track_Count;Takelio kiekis
+Track_Count;Takelių kiekis
 TrackFormat;Takelio formatas
 TrackIndex;Takelio indeksas
 TrackUID;Takelio UID
@@ -1529,22 +1529,22 @@ UniversalAdID_Value;Universalaus Ad-ID reikšmė
 Unknown;Nežinomas
 Url;Url
 Value;Reikšmė
-Video stream(s);Video srautas (ai)
+Video stream(s);Video srautas (-ai)
 Video;Video
-Video_Codec_List;Kodeko video
-Video_Delay;Video atidėjimas
+Video_Codec_List;Video kodekai
+Video_Delay;Vėlinimas video atžvilgiu
 Video_Format_List;Video formatai
 Video_Format_WithHint_List;Video formatai (su paaiškinimais)
 Video_Language_List;Video kalbos
 Video_No;Be video
-Video0_Delay;Video0 atidėjimas
+Video0_Delay;Video0 vėlinimas
 Video1;Pirmas video srautas
 Video2;Antras video srautas
 Video3;Trečias video srautas
 VideoComments;Video komentarai
 VideoCount;Video srautų kiekis
 View;Rodymas
-View_Hint;Keisti rodymo informacijos reikšmes
+View_Hint;Keisti informacijos rodymo būdą
 Views;Rodymai
 Warning : more streams in the files;Dėmesio : faile yra daugiau srautų
 Web;Web
@@ -1554,7 +1554,7 @@ WebSite_Audio_More;Eiti į svetainę (%Url%) kad rasti šį kodeką
 WebSite_General;Eiti į šio failo grotuvo internetinį puslapį
 WebSite_General_More;Eiti į šio failo grotuvo puslapį
 WebSite_Text;Eiti į šio teksto kodeko internetinį puslapį
-WebSite_Text_More;Eiti į įnternetinį puslapį  (%Url%) kad rasti šį tekstinį kodeką
+WebSite_Text_More;Eiti į internetinį puslapį (%Url%) kad rasti šį tekstinį kodeką
 WebSite_Url;http://MediaArea.net/MediaInfo
 WebSite_Video;Eiti į šio video kodeko internetinį puslapį
 WebSite_Video_More;Eiti į internetinę svetainę (%Url%) kad rasti šį kodeką

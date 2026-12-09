@@ -41,10 +41,10 @@
  chapters stream2; патокі раздзелаў
  chapters stream3; патокаў раздзелаў
  chapters stream4; патоку раздзелаў
- character1; герой
- character2; героі
- character3; герояў
- character4; героя
+ character1; сімвал
+ character2; сімвалы
+ character3; сімвалаў
+ character4; сімвала
  day1; дзень
  day2; дні
  day3; дзён
@@ -97,7 +97,7 @@
  Kb; Кбіт
  KBps; КБ/сек
  Kbps; Кбіт/сек
- KHz; КГц
+ KHz; кГц
  KiB; КіБ
  KibiBit1; Кібібіт
  KibiBit2; Кібібіты
@@ -180,7 +180,7 @@
  video stream2; відэапатокі
  video stream3; відэапатокаў
  video stream4; відэапатоку
- warppoint0;Без пункта пераходу
+ warppoint0;Без пунктаў пераходу
  warppoint1; пункт пераходу
  warppoint2; пункты пераходу
  warppoint3; пунктаў пераходу
@@ -261,9 +261,9 @@ Audio2;Другі аўдыяпаток
 Audio3;Трэці аўдыяпаток
 AudioComments;Галасавы каментарый
 AudioCount;Колькасць аўдыяпатокаў
-AudioDescription;Аўдыя апісанне
-AudioDescriptionPresent;Наяўнасць аўдыя апісання
-AudioDescriptionType;Тып аўдыя апісання
+AudioDescription;Аўдыяапісанне
+AudioDescriptionPresent;Наяўнасць аўдыяапісання
+AudioDescriptionType;Тып аўдыяапісання
 AudioLoudnessStandard;Стандарт гучнасці аўдыя
 AudioRenderingIndication;Індыкацыя рэндэрынгу аўдыя
 AudioSceneInfoID;Ідэнтыфікатар інфармацыі аб аўдыясцэне
@@ -271,7 +271,7 @@ AudioTrackLayout;Макет аўдыядарожкі
 Author;Аўтар
 Back4ToBack2;Чатыры заднія каналы ў два заднія каналы
 Balance_FrontBackListener;Баланс пярэдняга/задняга канала на ўзроўні слухача
-Balance_FrontBackOverheadFloor;Баланс пярэдняга/задняга потолочного/ніжняга канала
+Balance_FrontBackOverheadFloor;Баланс пярэдняга/задняга верхняга/ніжняга канала
 BarCode;Штрыхкод
 Basic;Каротка
 Basic_Note;Увага: для атрымання дадатковай інфармацыі аб гэтым файле абярыце іншы выгляд (табліца, дрэва,...)
@@ -359,7 +359,7 @@ Codec_Url;Спасылка на кодэк
 CodecConfigurationBox;Поле канфігурацыі кодэка
 CodecID;Ідэнтыфікатар кодэка
 CodecID_Description;Апісанне кодэка
-CoDirector;Судырэктар
+CoDirector;Сурэжысёр
 Collection;Калекцыя
 Colorimetry;Каларыметрыя
 ColorSpace;Колеравая прастора
@@ -374,7 +374,7 @@ colour_primaries_Source;Асноўныя колеры (крыніца)
 colour_range;Колеравы дыяпазон
 colour_range_Source;Колеравы дыяпазон (крыніца)
 Comment;Каментарый
-CommissionedBy;Паручыцель
+CommissionedBy;Заказчык
 Compare;Параўнаць
 CompareView;Параўнальны выгляд (прэміум-функцыя)
 Compilation;Кампіляцыя
@@ -507,7 +507,7 @@ Events_PaintOn;Колькасць падзей PaintOn
 Events_PopOn;Колькасць падзей PopOn
 Events_RollUp;Колькасць падзей RollUp
 Events_Total;Колькасць падзей
-ExecutiveProducer;Выканаўчы прадзюсер
+ExecutiveProducer;Выканаўчы прадзюсар
 Exit;Выхад
 Exit_Hint;Выхад з праграмы
 Export;Экспарт
@@ -567,7 +567,7 @@ Format_Settings_FrameMode;Рэжым кадраў
 Format_Settings_GMC;Налады фармату, GMC
 Format_Settings_GOP;Налады фармату, GOP
 Format_Settings_ITU;Налады фармату, ITU
-Format_Settings_Law;Налады фармату, ITU
+Format_Settings_Law;Налады фармату, Law
 Format_Settings_Matrix;Налады фармату, Matrix
 Format_Settings_Matrix_Custom;Выбарачная
 Format_Settings_Matrix_Default;Прадвызначаная
@@ -581,9 +581,9 @@ Format_Settings_QPel;Налады фармату, QPel
 Format_Settings_RefFrames;Налады фармату, RefFrames
 Format_Settings_SBR;Налады фармату, SBR
 Format_Settings_Sign;Налады фармату, Sign
-Format_Settings_SliceCount;Налады фармату, кольскасць фрагментаў
+Format_Settings_SliceCount;Налады фармату, колькасць фрагментаў
 Format_Settings_Wrapping;Налады фармату, рэжым пераносу
-Format_Tier;Узровень фармату
+Format_Tier;Ярус фармату
 Format_Url;Спасылка на фармат
 Format_Version;Версія фармату
 FormatDefinition;Вызначэнне фармату
@@ -813,7 +813,7 @@ Graph;Граф
 Group;Група
 Grouping;Групоўка
 GroupPreset;Перадналада групы
-h;г.
+h; г.
 HDR_Format;Фармат HDR
 Header file;Стварыць загаловак
 Height;Вышыня
@@ -850,9 +850,9 @@ Interlaced_TFF;Спачатку верхняе поле
 Interlacement;Празрадковасць
 Interleave_Duration;Чаргаванне, працягласць
 Interleave_Preload;Чаргаванне, працягласць папярэдняй загрузкі
-Interleave_VideoFrames;Чаргаванне, працягласць
+Interleave_VideoFrames;Чаргаванне, працягласць (у відэакадрах)
 Interleaved;З чаргаваннем
-InternetMediaType;Інтэрнэт-тып носьбіта
+InternetMediaType;Тып інтэрнэт-медыя
 IRCA;IRCA
 ISBN;ISBN
 ISRC;ISRC
@@ -892,7 +892,7 @@ Language_cmn;Кітайская (мандарынская)
 Language_co;Карсіканская
 Language_cr;Кры
 Language_cs;Чэшская
-Language_cu;Slave
+Language_cu;Царкоўнаславянская
 Language_cv;Чувашская
 Language_cy;Валійская
 Language_da;Дацкая
@@ -933,7 +933,7 @@ Language_hu;Венгерская
 Language_hy;Армянская
 Language_hy-az;Армянская (Азербайджан)
 Language_hz;Герэра
-Language_ia;Auxiliary Language Association
+Language_ia;Інтэрлінгва
 Language_id;Інданезійская
 Language_ie;Інтэрлінгвэ
 Language_ig;Ігба
@@ -1003,7 +1003,7 @@ Language_oj;Аджыбва
 Language_om;Арома
 Language_or;Орыя
 Language_os;Асецінская
-Language_pa;Penjabi
+Language_pa;Панджабі
 Language_pi;Палі
 Language_pl;Польская
 Language_ps;Пушту
@@ -1143,12 +1143,12 @@ MaximumMomentaryLoudness;Максімальная імгненная гучна�
 MaxTruePeak;Максімальны сапраўдны пік
 MD5;
 MD5_Unencoded;MD5 незакадзіраванага змесціва
-MediaInfo_About;MediaInfo дазваляе атрымаць доступ да падрабязнай інфармацыі\r\nпра мультымедыя-файлы Matroska, OGG (уключаючы OGM)\r\nMPEG1 (уключаючы VCD), MPEG2 (уключаючы DVD і SVCD), MPEG4 (уключаючы iTunes M4A)\r\nQuicktime\r\nRealMedia\r\nWindowsMedia (уключаючы WMV, WMA)\r\nMicrosoft RIFF (уключаючы AVI, WAV, DivX)\r\nгукавыя фарматы (AC3, DTS, SSC, AU, AIFF)
+MediaInfo_About;MediaInfo дае просты доступ да тэхнічнай інфармацыі і тэгаў відэа- і аўдыяфайлаў.\r\nЗа выключэннем графічнага інтэрфейсу для Mac App Store, гэта праграма з адкрытым зыходным кодам: яна бясплатная для карыстальнікаў, а распрацоўшчыкі могуць свабодна вывучаць, паляпшаць і распаўсюджваць яе (ліцэнзія BSD)
 MediaInfo_About_About;MediaInfo v%MI_VERSION% выкарыстоўвае MediaInfoLib v%MIL_VERSION%
 MediaInfo_WebSite;Сайт MediaInfo
-Menu stream(s);Меню патокаў
+Menu stream(s);Паток(і) меню
 Menu;Меню
-Menu_Codec_List;Меню кодэкаў
+Menu_Codec_List;Кодэкі меню
 Menu_Hint;Дадатковыя магчымасці
 Menu_No;Няма меню
 MenuCount;Колькасць патокаў меню
@@ -1158,11 +1158,11 @@ Metadata_Format_Type;Тып кадра метаданых
 Metadata_MuxingMode;Рэжым змешвання метаданых
 Minimize;Згарнуць
 MixType;Тып звядзення
-mn;хв.
+mn; хв.
 Mood;Настрой
 More;Яшчэ
 Movie;Назва фільма
-ms;мс
+ms; мс
 MSDI;MSDI
 MultipleStream;Некалькі патокаў
 MultiView_Count;Колькасць ракурсаў
@@ -1293,8 +1293,8 @@ Released_Date;Дата выпуску
 RemixedBy;Рэмікс ад
 RenderMode;Рэжым рэндэрынгу
 Renew;Працягнуць
-ReplayGain_Gain;Нармалізатар гука
-ReplayGain_Peak;Пік нармалізатара гука
+ReplayGain_Gain;Нармалізатар гуку
+ReplayGain_Peak;Пік нармалізатара гуку
 Report;Справаздача
 ReportBy;Паведамлена
 ReportFontSize;Памер шрыфту справаздач:
@@ -1308,7 +1308,7 @@ ReportFont_VerySmall;Вельмі малы
 Resolution;Раздзяляльнасць
 RestoreLifetimeSubscription;Аднавіць пажыццёвую падпіску
 Retry;Паўтарыць
-s;с
+s; с
 Sampled_Height;Вышыня пасля дыскрэтызацыі
 Sampled_Width;Шырыня пасля дыскрэтызацыі
 SamplePeakLevel;Пікавы ўзровень сэмплаў
@@ -1436,7 +1436,7 @@ Text (HTML);Тэкст (HTML)
 Text stream(s);Тэкставы(я) паток(і)
 Text streams;Тэкставыя патокі
 Text;Тэкст
-Text_Codec_List;Тэкставы кодэк
+Text_Codec_List;Тэкставыя кодэкі
 Text_Format_List;Тэкставыя фарматы
 Text_Format_WithHint_List;Тэкставыя фарматы (з падказкамі)
 Text_Language_List;Мовы тэксту
@@ -1549,8 +1549,8 @@ Views;Выгляды
 Warning : more streams in the files;Увага: у файлах ёсць яшчэ патокі
 Web;Сайт
 WebSite;Сайт
-WebSite_Audio;Сайт аўдыёкодэка
-WebSite_Audio_More;Перайсці на сайт (%Url%) для пошуку гэтага аўдыёкодэка
+WebSite_Audio;Сайт аўдыякодэка
+WebSite_Audio_More;Перайсці на сайт (%Url%) для пошуку гэтага аўдыякодэка
 WebSite_General;Перайсці на сайт прайгравальніка для гэтага файла
 WebSite_General_More;Перайсці на сайт прайгравальніка для гэтага файла
 WebSite_Text;Перайсці на сайт гэтага тэкставага кодэка
