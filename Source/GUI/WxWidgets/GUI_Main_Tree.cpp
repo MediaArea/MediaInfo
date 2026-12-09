@@ -131,7 +131,7 @@ void GUI_Main_Tree::Item_Show(const wxTreeItemId &Item)
                 //SetItemFont(ItemID, Font);
             }
         }
-        else if (Level==LevelBase+2)
+        else if (Level==LevelBase+2 && ItemID.IsOk())
             SetItemHasChildren(ItemID); //SubLevel elements detected, we are showing the availability of childrens
         else if (Level<=LevelBase && LevelBase!=(size_t)-1) //This is an upper level, finnished (except for root level, there is no upper level)
             Pos2=(size_t)-1;
