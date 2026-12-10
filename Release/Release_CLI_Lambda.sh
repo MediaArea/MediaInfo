@@ -67,12 +67,10 @@ popd
 #-----------------------------------------------------------------------
 # Build Brotli
 pushd "${release_directory}/build"
-    git clone --depth=1 https://github.com/MediaArea/brotli.git
-    pushd brotli
-        cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DBROTLI_BUILD_TOOLS=OFF -DBROTLI_DISABLE_TESTS=ON -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
-              -DCMAKE_INSTALL_PREFIX="${release_directory}/output" -DCMAKE_INSTALL_LIBDIR=lib
-        cmake --build build --target install
-    popd
+    cmake -S "${release_directory}/../../brotli" -B "${release_directory}/build/brotli" -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DBROTLI_BUILD_TOOLS=OFF \
+      -DBROTLI_DISABLE_TESTS=ON -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
+      -DCMAKE_INSTALL_PREFIX="${release_directory}/output" -DCMAKE_INSTALL_LIBDIR=lib
+    cmake --build "${release_directory}/build/brotli" --target install
 popd
 
 #-----------------------------------------------------------------------
@@ -106,7 +104,7 @@ pushd "${release_directory}/MediaInfo_CLI_${version}_Lambda_${arch}"
     mkdir bin
     cp "${release_directory}/build/openssl/LICENSE.txt" LICENSE.openssl
     cp "${release_directory}/build/curl/COPYING" LICENSE.curl
-    cp "${release_directory}/build/brotli/LICENSE" LICENSE.brotli
+    cp "${release_directory}/../../brotli/LICENSE" LICENSE.brotli
     cp "${release_directory}/../LICENSE" .
     cp "${release_directory}/../Project/GNU/CLI/mediainfo" bin/mediainfo
     zip -r -y "../MediaInfo_CLI_${version}_Lambda_${arch//aarch64/arm64}.zip" .

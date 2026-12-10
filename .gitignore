@@ -26,7 +26,8 @@ bin
 obj
 Debug
 Debug_Ansi
-Release
+Release/*
+!Release/*.sh
 Release_Ansi
 Debug_Build
 Release_Build

@@ -18,10 +18,6 @@ override_dh_auto_build:
 
 override_dh_auto_install:
 	$(call auto_build_cmd,dh_auto_install)
-	# Legacy appstream data path
-	rm -fr $(CURDIR)/debian/tmp/usr/share/metainfo
-	install -dm 755 $(CURDIR)/debian/tmp/usr/share/appdata
-	install -m 644 Project/GNU/GUI/mediainfo-gui.metainfo.xml $(CURDIR)/debian/tmp/usr/share/appdata/mediainfo-gui.appdata.xml
 
 override_dh_auto_clean:
 	$(call auto_build_cmd,dh_auto_clean)
@@ -31,7 +27,8 @@ override_dh_installchangelogs:
 	dh_installchangelogs -p mediainfo-gui History_GUI.txt
 
 override_dh_install:
-	dh_install --fail-missing
+	dh_install
+	dh_missing --fail-missing
 
 override_dh_installdocs:
 	dh_installdocs

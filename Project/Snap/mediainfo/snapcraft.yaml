@@ -38,6 +38,7 @@ parts:
     autotools-configure-parameters:
       - --prefix=/usr
     stage-packages:
+      - libbrotli1
       - libcurl4t64
       - libmms0
       - libcdt5
@@ -68,7 +69,9 @@ parts:
       - --with-graphviz=runtime
       - --with-libcurl
       - --with-libmms
+      - --with-brotli
     build-packages:
+      - libbrotli-dev
       - libcurl4-openssl-dev
       - libgraphviz-dev
       - libmms-dev

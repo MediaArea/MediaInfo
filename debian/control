@@ -2,21 +2,25 @@ Source: mediainfo
 Priority: optional
 Section: utils
 Maintainer: MediaArea.net SARL <info@mediaarea.net>
-Build-Depends: debhelper (>= 9),
+# wxWidgets 3.2 is the only flavour on Debian 12/13, Debian 11 has 3.0 (GTK3).
+Build-Depends: debhelper (>= 12),
                dh-autoreconf,
                libmediainfo-dev (>= 26.10),
                libzen-dev (>= 0.4.41),
-               libwxgtk3.0-dev,
+               libwxgtk3.2-dev | libwxgtk3.0-gtk3-dev,
+               adwaita-icon-theme,
+               libsdl2-2.0-0,
                zlib1g-dev,
                pkg-config,
-Standards-Version: 3.9.6
+               rename
+Standards-Version: 4.6.2
 Homepage: http://MediaArea.net/MediaInfo
 Vcs-Git: https://github.com/MediaArea/MediaInfo.git
 Vcs-Browser: https://github.com/MediaArea/MediaInfo
 
 Package: mediainfo
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, libmediainfo0 (>= 26.10), libzen0 (>= 0.4.41)
+Depends: ${shlibs:Depends}, ${misc:Depends}, libmediainfo0v5 (>= 26.10), libzen0v5 (>= 0.4.41)
 Description: command-line utility for reading information from audio/video files
  MediaInfo is a utility used for retrieving technical information and other
  metadata about audio or video files.
@@ -41,7 +45,7 @@ Description: command-line utility for reading information from audio/video files
 
 Package: mediainfo-gui
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, libmediainfo0 (>= 26.10), libzen0 (>= 0.4.41)
+Depends: ${shlibs:Depends}, ${misc:Depends}, libmediainfo0v5 (>= 26.10), libzen0v5 (>= 0.4.41)
 Description: graphical utility for reading information from audio/video files
  MediaInfo is a utility used for retrieving technical information and other
  metadata about audio or video files.
