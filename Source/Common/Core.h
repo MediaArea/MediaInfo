@@ -72,7 +72,7 @@ public:
     void    Menu_View_NISO_Z39_87           ();
     void    Menu_View_Graph_Svg             ();
     void    Menu_Option_Preferences_Inform  (const MediaInfoNameSpace::String &Inform);
-    String  Menu_Option_Preferences_Option  (const MediaInfoNameSpace::String &Param, const MediaInfoNameSpace::String &Value);
+    MediaInfoNameSpace::String  Menu_Option_Preferences_Option  (const MediaInfoNameSpace::String &Param, const MediaInfoNameSpace::String &Value);
     void    Menu_Debug_Complete             (bool Value);
     void    Menu_Debug_Details              (float Value);
     void    Menu_Debug_Demux                (const MediaInfoNameSpace::String &Value);
@@ -92,14 +92,14 @@ public:
     //Accessors to MI
     size_t Count_Get();
     size_t Count_Get (size_t FilePos, stream_t StreamKind, size_t StreamNumber=(size_t)-1);
-    String Get (size_t FilePos, stream_t StreamKind, size_t StreamNumber, size_t Parameter, info_t InfoKind=Info_Text);
-    String Get (size_t FilePos, stream_t StreamKind, size_t StreamNumber, const String &Parameter, info_t InfoKind=Info_Text);
-    String Summary_Get(int File_Pos, stream_t StreamKind, size_t StreamPos);
-    String Parameters();
-    String StreamName (stream_t StreamKind);
+    MediaInfoNameSpace::String Get (size_t FilePos, stream_t StreamKind, size_t StreamNumber, size_t Parameter, info_t InfoKind=Info_Text);
+    MediaInfoNameSpace::String Get (size_t FilePos, stream_t StreamKind, size_t StreamNumber, const MediaInfoNameSpace::String &Parameter, info_t InfoKind=Info_Text);
+    MediaInfoNameSpace::String Summary_Get(int File_Pos, stream_t StreamKind, size_t StreamPos);
+    MediaInfoNameSpace::String Parameters();
+    MediaInfoNameSpace::String StreamName (stream_t StreamKind);
     size_t State_Get();
-    static String FormatCount(const String& Message, size_t Count,
-        stream_t Kind=Stream_General, const String& Formats=String());
+    static MediaInfoNameSpace::String FormatCount(const MediaInfoNameSpace::String& Message, size_t Count,
+        stream_t Kind=Stream_General, const MediaInfoNameSpace::String& Formats=MediaInfoNameSpace::String());
 
     //Temp
     void    Data_Prepare();
