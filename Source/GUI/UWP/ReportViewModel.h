@@ -6,7 +6,7 @@
 
 #pragma once
 
-#include "MediaInfo/MediaInfo_Internal.h"
+#include "MediaInfo/MediaInfo.h"
 
 //---------------------------------------------------------------------------
 namespace MediaInfo

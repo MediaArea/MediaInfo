@@ -11,7 +11,7 @@
 #include "ZenLib/Ztring.h"
 #include "ZenLib/ZtringList.h"
 #include "ZenLib/ZtringListList.h"
-#include "MediaInfo/MediaInfo_Internal.h"
+#include "MediaInfo/MediaInfo.h"
 
 //---------------------------------------------------------------------------
 using namespace ZenLib;
