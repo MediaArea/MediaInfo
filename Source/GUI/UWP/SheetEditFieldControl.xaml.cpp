@@ -13,7 +13,7 @@
 #include "ZenLib/Ztring.h"
 #include "ZenLib/ZtringList.h"
 #include "ZenLib/ZtringListList.h"
-#include "MediaInfo/MediaInfo_Internal.h"
+#include "MediaInfo/MediaInfo.h"
 
 //---------------------------------------------------------------------------
 using namespace ZenLib;
@@ -136,7 +136,7 @@ void SheetEditFieldControl::Get_Parameters()
     _Parameters=ref new Map<size_t, IMapView<Platform::String^, Platform::String^>^>();
 
     //TODO: Handle this in MediaInfoLib for portability and resilience
-    Ztring ParametersCSV=MediaInfo_Internal().Option(__T("Info_Parameters_CSV"));
+    Ztring ParametersCSV=MediaInfo().Option(__T("Info_Parameters_CSV"));
 
     ZtringList ParametersByStream;
     ParametersByStream.Separator_Set(0, Ztring(ZenLib::EOL)+Ztring(ZenLib::EOL));

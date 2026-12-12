@@ -8,7 +8,7 @@
 #include "pch.h"
 #include "SheetView.xaml.h"
 
-#include "MediaInfo/MediaInfo_Internal.h"
+#include "MediaInfo/MediaInfo.h"
 #include "ZenLib/Ztring.h"
 #include "ZenLib/ZtringList.h"
 #include "ZenLib/ZtringListList.h"
