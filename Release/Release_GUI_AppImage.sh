@@ -25,6 +25,7 @@
 # - libcurl4-openssl-dev
 # - libmms-dev
 # - zlib1g-dev
+# - libbrotli-dev
 # - libltdl-dev
 # - libexpat1-dev
 # - libpango1.0-dev
@@ -85,7 +86,7 @@ pushd "${release_directory}/../../ZenLib/Project/GNU/Library"
 popd
 
 pushd "${release_directory}/../../MediaInfoLib/Project/GNU/Library"
-    ./configure --prefix="${release_directory}/AppDir/usr" --with-libcurl --with-graphviz --with-libmms --enable-shared --disable-static
+    ./configure --prefix="${release_directory}/AppDir/usr" --with-libcurl --with-graphviz --with-libmms --with-brotli --enable-shared --disable-static
     make -j$(nproc)
     make install
     patchelf --set-rpath '$ORIGIN' "${release_directory}/AppDir/usr/lib/libmediainfo.so"

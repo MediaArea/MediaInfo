@@ -166,6 +166,18 @@
       <AdditionalLibraryDirectories>..\..\..\..\MediaInfoLib\Project\MSVC2022\x64\Release;..\..\..\..\ZenLib\Project\MSVC2022\x64\Release;..\..\..\..\zlib\contrib\vstudio\vc17\x64\Release\zlibuwp;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
     </Link>
   </ItemDefinitionGroup>
+  <PropertyGroup>
+    <!-- Brotli (Brotli-compressed boxes): linked when MediaInfoLib_UWP uses it, i.e. when the brotli folder with its UWP project is next to MediaInfo; -p:MediaInfoLib_Brotli=false to not use it -->
+    <MediaInfoLib_Brotli Condition="'$(MediaInfoLib_Brotli)'=='' and Exists('$(MSBuildThisFileDirectory)..\..\..\..\brotli\Project\MSVC2022\brotliuwp.vcxproj')">true</MediaInfoLib_Brotli>
+    <BrotliUwpDir Condition="'$(Platform)'=='Win32'">..\..\..\..\brotli\Project\MSVC2022\$(Configuration)\brotliuwp</BrotliUwpDir>
+    <BrotliUwpDir Condition="'$(Platform)'!='Win32'">..\..\..\..\brotli\Project\MSVC2022\$(Platform)\$(Configuration)\brotliuwp</BrotliUwpDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(MediaInfoLib_Brotli)'=='true'">
+    <Link>
+      <AdditionalDependencies>%(AdditionalDependencies);brotliuwp.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories);$(BrotliUwpDir)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="..\..\..\Source\GUI\UWP\AboutPage.xaml.h">
       <DependentUpon>..\..\..\Source\GUI\UWP\AboutPage.xaml</DependentUpon>

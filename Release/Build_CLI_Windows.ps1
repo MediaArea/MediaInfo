@@ -32,6 +32,14 @@ switch ($msvc) {
 
 #-----------------------------------------------------------------------
 # Prepare
+# Brotli (Brotli-compressed boxes): used when the brotli folder is next to MediaInfoLib
+if (Test-Path -Path "${release_directory}\..\..\brotli\Project\$msvc") {
+    Push-Location -Path "${release_directory}\..\..\brotli\Project\$msvc"
+        ((Get-Content -Path brotlicommon.vcxproj) -Replace 'MultiThreadedDLL','MultiThreaded') | Set-Content -Path brotlicommon.vcxproj
+        ((Get-Content -Path brotlidec.vcxproj) -Replace 'MultiThreadedDLL','MultiThreaded') | Set-Content -Path brotlidec.vcxproj
+    Pop-Location
+}
+
 Push-Location -Path "${release_directory}\..\..\zlib\contrib\vstudio\$vc"
     ((Get-Content -Path zlibstat.vcxproj) -Replace 'MultiThreadedDLL','MultiThreaded') | Set-Content -Path zlibstat.vcxproj
 Pop-Location

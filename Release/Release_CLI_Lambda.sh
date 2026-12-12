@@ -7,7 +7,7 @@
  ##
 
 # This script is intended to run on a Amazon Linux environment with the following prerequisites:
-# Development Tools package group and git, zip, zlib-devel, perl-IPC-Cmd packages, perl-Time-Piece installed
+# Development Tools package group and git, zip, cmake, zlib-devel, perl-IPC-Cmd packages, perl-Time-Piece installed
 
 #-----------------------------------------------------------------------
 # Helpers
@@ -65,6 +65,17 @@ pushd "${release_directory}/build"
 popd
 
 #-----------------------------------------------------------------------
+# Build Brotli
+pushd "${release_directory}/build"
+    git clone --depth=1 https://github.com/MediaArea/brotli.git
+    pushd brotli
+        cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DBROTLI_BUILD_TOOLS=OFF -DBROTLI_DISABLE_TESTS=ON -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
+              -DCMAKE_INSTALL_PREFIX="${release_directory}/output" -DCMAKE_INSTALL_LIBDIR=lib
+        cmake --build build --target install
+    popd
+popd
+
+#-----------------------------------------------------------------------
 # Build ZenLib
 pushd "${release_directory}/../../ZenLib/Project/GNU/Library"
     autoreconf -if
@@ -76,8 +87,8 @@ popd
 # Build MediaInfoLib
 pushd "${release_directory}/../../MediaInfoLib/Project/GNU/Library"
     autoreconf -if
-    # Set PKG_CONFIG_PATH to allow libcurl .pc to find the its dependencies
-    PKG_CONFIG_PATH="${release_directory}/output/lib/pkgconfig" ./configure --enable-static --disable-shared --enable-staticlibs --with-libcurl="${release_directory}/output"
+    # Set PKG_CONFIG_PATH to allow libcurl .pc to find the its dependencies, and to find Brotli
+    PKG_CONFIG_PATH="${release_directory}/output/lib/pkgconfig" ./configure --enable-static --disable-shared --enable-staticlibs --with-libcurl="${release_directory}/output" --with-brotli
     make
 popd
 
@@ -95,6 +106,7 @@ pushd "${release_directory}/MediaInfo_CLI_${version}_Lambda_${arch}"
     mkdir bin
     cp "${release_directory}/build/openssl/LICENSE.txt" LICENSE.openssl
     cp "${release_directory}/build/curl/COPYING" LICENSE.curl
+    cp "${release_directory}/build/brotli/LICENSE" LICENSE.brotli
     cp "${release_directory}/../LICENSE" .
     cp "${release_directory}/../Project/GNU/CLI/mediainfo" bin/mediainfo
     zip -r -y "../MediaInfo_CLI_${version}_Lambda_${arch//aarch64/arm64}.zip" .
