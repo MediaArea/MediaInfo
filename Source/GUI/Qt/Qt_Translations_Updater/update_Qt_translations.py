@@ -9,7 +9,7 @@ import sys
 def load_translations_from_directory(directory):
     translations = {}
     for filename in os.listdir(directory):
-        if filename.endswith('.csv'):
+        if filename.endswith('.csv') and not filename.startswith('_'):  # Files starting with _ are not catalogs
             lang_code = filename[:-4]  # Remove '.csv' extension
             csv_file = os.path.join(directory, filename)
             with open(csv_file, mode='r', encoding='utf-8') as file:

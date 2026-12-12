@@ -331,7 +331,8 @@ void __fastcall TMainF::GUI_Configure()
         BaseFolder=Application->ExeName.c_str();
         fs::path language_source_path = BaseFolder.substr(0, BaseFolder.rfind(__T("\\"))).c_str();
         language_source_path = language_source_path / "Plugin\\Language";
-        if (fs::exists(language_path) && fs::is_directory(language_path)) {
+        std::error_code ec;
+        if (fs::is_directory(language_path, ec) && fs::is_directory(language_source_path, ec)) {
             try {
                 for (const auto& entry : fs::directory_iterator(language_source_path)) {
                     fs::path current = entry.path();

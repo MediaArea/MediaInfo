@@ -121,6 +121,7 @@
         <ILINK_LibraryPath>..\..\..\..\zlib\contrib\BCB\Win64\Release\;..\..\..\..\ZenLib\Project\BCB\Library\Win64\Release\;..\..\..\..\MediaInfoLib\Project\BCB\Dll\Win64\Release\;$(ILINK_LibraryPath)</ILINK_LibraryPath>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Base_Win64x)'!=''">
+        <ILINK_LibraryPath>..\..\..\..\zlib\contrib\BCB\Win64x\Release\;..\..\..\..\ZenLib\Project\BCB\Library\Win64x\Release\;..\..\..\..\MediaInfoLib\Project\BCB\Dll\Win64x\Release\;$(ILINK_LibraryPath)</ILINK_LibraryPath>
         <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;$(DCC_Namespace)</DCC_Namespace>
         <BT_BuildType>Debug</BT_BuildType>
         <Manifest_File>..\..\..\Source\GUI\VCL\Manifest.manifest</Manifest_File>

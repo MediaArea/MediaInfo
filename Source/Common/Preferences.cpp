@@ -193,7 +193,6 @@ int Preferences::Config_Load()
         File::Delete(BaseFolder+__T("Language\\gr.csv"));
 
     RefreshFilesList(Prefs_Language);
-    Load(Prefs_Language, Config(FolderNames[Prefs_Language]));
 	{
 		//Now we prioritize language files in the app dir instead of the language files in the user dir
 		//TODO: forbid edit of default language files
@@ -203,8 +202,10 @@ int Preferences::Config_Load()
 		if (!Dir::Exists(BaseFolder+__T("Plugin")))
 			Dir::Create(BaseFolder+__T("Plugin"));
 		BaseFolder+=__T("Plugin\\");
-		Load(Prefs_Language, Config(FolderNames[Prefs_Language]));
+		int Loaded=Load(Prefs_Language, Config(FolderNames[Prefs_Language]));
 		BaseFolder=BaseFolderOld;
+		if (Loaded<0) //Not in the app dir
+			Load(Prefs_Language, Config(FolderNames[Prefs_Language]));
 	}
     RefreshFilesList(Prefs_Sheet);
     Load(Prefs_Sheet, Config(FolderNames[Prefs_Sheet]));
@@ -335,8 +336,10 @@ int Preferences::Config_Save()
     if (Config(__T("Sponsored")).empty()) Config(__T("Sponsored"))=__T("0");
     if (Config(__T("Theme")).empty()) Config(__T("Theme"))=__T("0");
 
-    HANDLE Temp=CreateFileW(FileName_To_Wide(BaseFolder+__T("MediaInfo.cfg")).c_str(), GENERIC_WRITE, 0, NULL, CREATE_ALWAYS, 0, NULL);
-    if (Temp==INVALID_HANDLE_VALUE)
+    if (Config.Save(BaseFolder+__T("MediaInfo.cfg")))
+        return 1;
+
+    //Not writable (e.g. in the program folder), using AppData
     {
         //Base folder
         Ztring NewBaseFolder;
@@ -361,8 +364,6 @@ int Preferences::Config_Save()
 
         BaseFolder=NewBaseFolder+__T("\\Plugin\\");
     }
-    else
-        CloseHandle(Temp);
 
     return Config.Save(BaseFolder+__T("MediaInfo.cfg"));;
 }
@@ -464,6 +465,31 @@ int Preferences::Remove(Prefs_t KindOfList, const ZenLib::Ztring &Name)
 //***************************************************************************
 
 //---------------------------------------------------------------------------
+//Reads an UTF-8 text file, only its complete lines in the first MaxSize bytes
+static Ztring UTF8_File_Read(const Ztring &FileName, size_t MaxSize=(size_t)-1)
+{
+    File F;
+    if (!F.Open(FileName))
+        return Ztring();
+    int64u Size=F.Size_Get();
+    bool IsPartial=Size>MaxSize;
+    if (IsPartial)
+        Size=MaxSize;
+    std::string Buffer((size_t)Size, '\0');
+    size_t BytesCount=Size?F.Read((int8u*)&Buffer[0], (size_t)Size):0;
+    if (BytesCount==Error)
+        return Ztring();
+    Buffer.resize(BytesCount);
+    if (IsPartial)
+    {
+        size_t End=Buffer.find_last_of("\r\n");
+        Buffer.resize(End==std::string::npos?0:End);
+    }
+    size_t Begin=Buffer.compare(0, 3, "\xEF\xBB\xBF")?0:3; //BOM
+    return Ztring().From_UTF8(Buffer.c_str()+Begin, 0, Buffer.size()-Begin);
+}
+
+//---------------------------------------------------------------------------
 int Preferences::RefreshFilesList(Prefs_t KindOfList)
 {
     //Default available?
@@ -475,14 +501,37 @@ int Preferences::RefreshFilesList(Prefs_t KindOfList)
     if (KindOfList==Prefs_Language)
     {
         //Special case : Languages, should show the name of language in the local version
+        //Names come from one list, catalogs are opened only if they are not in it
+        const Ztring Folder=BaseFolder+FolderNames[KindOfList]+__T("\\");
+        ZtringListList Names;
+        Names.Write(UTF8_File_Read(Folder+__T("_LanguageNames.csv")));
         FilesList[Prefs_Language_List].clear();
         for (size_t Pos=0; Pos<FilesList[KindOfList].size(); Pos++)
         {
-            ZtringListListF Lang;
-            Lang.Load(FilesList[KindOfList][Pos]);
-            Ztring Local=Lang(__T("  Language_Name"));
+            const Ztring Code=FilesList[KindOfList][Pos].SubString(Folder, __T(".csv"));
+            if (!Code.empty() && Code[0]==__T('_'))
+            {
+                //Files starting with _ are not catalogs
+                FilesList[KindOfList].erase(FilesList[KindOfList].begin()+Pos);
+                Pos--;
+                continue;
+            }
+            Ztring Local=Names.Read(Code);
+            if (Local.empty())
+            {
+                //Not in the list, the name is in the header of the catalog
+                ZtringListList Header;
+                Header.Write(UTF8_File_Read(FilesList[KindOfList][Pos], 4096));
+                Local=Header.Read(__T("  Language_Name"));
+            }
+            if (Local.empty())
+            {
+                ZtringListListF Lang;
+                Lang.Load(FilesList[KindOfList][Pos]);
+                Local=Lang.Read(__T("  Language_Name"));
+            }
             if (Local.size()==0)
-                Local=FilesList[KindOfList][Pos].SubString(BaseFolder+FolderNames[KindOfList]+__T("\\"), __T(".csv"));
+                Local=Code;
             if (Local.find(__T("(Chris)"))==Ztring::npos) //quick method for no more showing Chris translation (deprecated)
                 FilesList[Prefs_Language_List].push_back(Local);
             else
@@ -573,19 +622,16 @@ void __fastcall ThreadInternetCheck::Execute()
         //Inscription version connue pour pas repeter l'avertissement
         int Version_Pos=Prefs->Config.Find(__T("NewestVersion"));
         Prefs->Config(Version_Pos, 1)=NewestVersion;
-        Prefs->Config_Save();
     }
 
     //Donation button
     if (Prefs->Config(__T("Donate_Display"))==__T("0") && Download(__T("DonateButton"))==__T("1"))
     {
         Prefs->Config(__T("Donate_Display"))=__T("1");
-        Prefs->Config_Save();
     }
     if (Prefs->Config(__T("Donate_Display"))==__T("1") && Download(__T("DonateButton"))==__T("0"))
     {
         Prefs->Config(__T("Donate_Display"))=__T("0");
-        Prefs->Config_Save();
     }
 
     //Sponsored
@@ -689,20 +735,16 @@ void __fastcall ThreadInternetCheck::Execute()
         Prefs->Config(__T("SponsorBannerWeight"))=BannerWeight.Quote();
     }
 
-    Prefs->Config_Save();
-
     Ztring SponsorBannerInstallGracePeriod=Download(__T("SponsorBannerInstallGracePeriod"));
     if (!SponsorBannerInstallGracePeriod.empty())
     {
         Prefs->Config(__T("SponsorBannerInstallGracePeriod"))=SponsorBannerInstallGracePeriod;
-        Prefs->Config_Save();
     }
 
     Ztring SponsorBannerCloseGracePeriod=Download(__T("SponsorBannerCloseGracePeriod"));
     if (!SponsorBannerCloseGracePeriod.empty())
     {
         Prefs->Config(__T("SponsorBannerCloseGracePeriod"))=SponsorBannerCloseGracePeriod;
-        Prefs->Config_Save();
     }
 
     //Plugins
@@ -710,36 +752,34 @@ void __fastcall ThreadInternetCheck::Execute()
     if (!GraphPlugin64URL.empty())
     {
         Prefs->Config(__T("GraphPlugin64URL"))=GraphPlugin64URL;
-        Prefs->Config_Save();
     }
 
     Ztring GraphPluginURL=Download(__T("GraphPluginURL"));
     if (!GraphPluginURL.empty())
     {
         Prefs->Config(__T("GraphPluginURL"))=GraphPluginURL;
-        Prefs->Config_Save();
     }
 
     Ztring GraphPluginVersion=Download(__T("GraphPluginVersion"));
     if (!GraphPluginVersion.empty())
     {
         Prefs->Config(__T("GraphPluginVersion"))=GraphPluginVersion;
-        Prefs->Config_Save();
     }
 
     Ztring FFmpegPluginURL=Download(__T("FFmpegPluginURL"));
     if (!FFmpegPluginURL.empty())
     {
         Prefs->Config(__T("FFmpegPluginURL"))=FFmpegPluginURL;
-        Prefs->Config_Save();
     }
 
     Ztring FFmpegPluginVersion=Download(__T("FFmpegPluginVersion"));
     if (!FFmpegPluginVersion.empty())
     {
         Prefs->Config(__T("FFmpegPluginVersion"))=FFmpegPluginVersion;
-        Prefs->Config_Save();
     }
+
+    //Saved once, after all the changes
+    Prefs->Config_Save();
 
     //Chargement de pages
     ZtringListList Pages=Download.SubSheet(__T("Url"));

@@ -51,6 +51,10 @@ tr -d '\r' < "../../Resource/Plugin/Language/en.csv" > "English.lproj/lang.csv"
 for source in ../../Resource/Plugin/Language/*.csv; do
    locale=$(basename -s ".csv" "$source")
 
+    if [ "${locale:0:1}" == "_" ] ; then
+        continue # Not a catalog
+    fi
+
     if [ "$locale" == "en" ] ; then
         locale="English"
     elif [ "$locale" == "pt" ] ; then
