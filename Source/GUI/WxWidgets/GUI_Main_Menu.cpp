@@ -45,23 +45,6 @@ enum
     ID_Menu_View_Tree,
     ID_Menu_View_Text,
     ID_Menu_View_HTML,
-    ID_Menu_View_XML,
-    ID_Menu_View_JSON,
-    ID_Menu_View_MPEG7_Strict,
-    ID_Menu_View_MPEG7_Relaxed,
-    ID_Menu_View_MPEG7_Extended,
-    ID_Menu_View_PBCore_1_2,
-    ID_Menu_View_PBCore_2_0,
-    ID_Menu_View_EBUCore_1_5,
-    ID_Menu_View_EBUCore_1_6,
-    ID_Menu_View_EBUCore_1_8_ps,
-    ID_Menu_View_EBUCore_1_8_sp,
-    ID_Menu_View_EBUCore_1_8_ps_json,
-    ID_Menu_View_EBUCore_1_8_sp_json,
-    ID_Menu_View_FIMS_1_1,
-    ID_Menu_View_FIMS_1_2,
-    ID_Menu_View_reVTMD,
-    ID_Menu_View_NISO_Z39_87,
     ID_Menu_Options_Full_Parse,
     ID_Menu_Debug_Complete,
     ID_Menu_Debug_Details,
@@ -72,6 +55,8 @@ enum
     ID_Menu_Help_Info_Formats,
     ID_Menu_Help_Info_Codecs,
     ID_Menu_Help_Info_Parameters,
+    ID_Menu_View_OutputFormat_First,
+    ID_Menu_View_OutputFormat_Last=ID_Menu_View_OutputFormat_First+99,
 };
 
 //---------------------------------------------------------------------------
@@ -88,23 +73,7 @@ BEGIN_EVENT_TABLE(GUI_Main, wxFrame)
     EVT_MENU(ID_Menu_View_Tree,             GUI_Main::OnMenu_View_Tree)
     EVT_MENU(ID_Menu_View_Text,             GUI_Main::OnMenu_View_Text)
     EVT_MENU(ID_Menu_View_HTML,             GUI_Main::OnMenu_View_HTML)
-    EVT_MENU(ID_Menu_View_XML,              GUI_Main::OnMenu_View_XML)
-    EVT_MENU(ID_Menu_View_JSON,             GUI_Main::OnMenu_View_JSON)
-    EVT_MENU(ID_Menu_View_MPEG7_Strict,     GUI_Main::OnMenu_View_MPEG7_Strict)
-    EVT_MENU(ID_Menu_View_MPEG7_Relaxed,    GUI_Main::OnMenu_View_MPEG7_Relaxed)
-    EVT_MENU(ID_Menu_View_MPEG7_Extended,   GUI_Main::OnMenu_View_MPEG7_Extended)
-    EVT_MENU(ID_Menu_View_PBCore_1_2,       GUI_Main::OnMenu_View_PBCore_1_2)
-    EVT_MENU(ID_Menu_View_PBCore_2_0,       GUI_Main::OnMenu_View_PBCore_2_0)
-    EVT_MENU(ID_Menu_View_EBUCore_1_5,      GUI_Main::OnMenu_View_EBUCore_1_5)
-    EVT_MENU(ID_Menu_View_EBUCore_1_6,      GUI_Main::OnMenu_View_EBUCore_1_6)
-    EVT_MENU(ID_Menu_View_EBUCore_1_8_ps,   GUI_Main::OnMenu_View_EBUCore_1_8_ps)
-    EVT_MENU(ID_Menu_View_EBUCore_1_8_sp,   GUI_Main::OnMenu_View_EBUCore_1_8_sp)
-    EVT_MENU(ID_Menu_View_EBUCore_1_8_ps_json, GUI_Main::OnMenu_View_EBUCore_1_8_ps_json)
-    EVT_MENU(ID_Menu_View_EBUCore_1_8_sp_json, GUI_Main::OnMenu_View_EBUCore_1_8_sp_json)
-    EVT_MENU(ID_Menu_View_FIMS_1_1,         GUI_Main::OnMenu_View_FIMS_1_1)
-    EVT_MENU(ID_Menu_View_FIMS_1_2,         GUI_Main::OnMenu_View_FIMS_1_2)
-    EVT_MENU(ID_Menu_View_reVTMD,           GUI_Main::OnMenu_View_reVTMD)
-    EVT_MENU(ID_Menu_View_NISO_Z39_87,      GUI_Main::OnMenu_View_NISO_Z39_87)
+    EVT_MENU_RANGE(ID_Menu_View_OutputFormat_First, ID_Menu_View_OutputFormat_Last, GUI_Main::OnMenu_View_OutputFormat)
     EVT_MENU(ID_Menu_Options_Full_Parse,    GUI_Main::OnMenu_Options_Full_Parse)
     EVT_MENU(ID_Menu_Debug_Complete,        GUI_Main::OnMenu_Debug_Complete)
     EVT_MENU(ID_Menu_Debug_Details,         GUI_Main::OnMenu_Debug_Details)
@@ -155,23 +124,15 @@ void GUI_Main::Menu_Create()
     Menu_View_Tree              =Menu_View->AppendRadioItem(ID_Menu_View_Tree, __T("Tree"));
     Menu_View_Text              =Menu_View->AppendRadioItem(ID_Menu_View_Text, __T("Text"));
     Menu_View_HTML              =Menu_View->AppendRadioItem(ID_Menu_View_HTML, __T("HTML"));
-    Menu_View_XML               =Menu_View->AppendRadioItem(ID_Menu_View_XML, __T("XML"));
-    Menu_View_JSON              =Menu_View->AppendRadioItem(ID_Menu_View_JSON, __T("JSON"));
-    Menu_View_MPEG7_Strict      =Menu_View->AppendRadioItem(ID_Menu_View_MPEG7_Strict, __T("MPEG-7 (strict)"));
-    Menu_View_MPEG7_Relaxed     =Menu_View->AppendRadioItem(ID_Menu_View_MPEG7_Relaxed, __T("MPEG-7 (relaxed)"));
-    Menu_View_MPEG7_Extended    =Menu_View->AppendRadioItem(ID_Menu_View_MPEG7_Extended, __T("MPEG-7 (extended)"));
-    Menu_View_PBCore_1_2        =Menu_View->AppendRadioItem(ID_Menu_View_PBCore_1_2, __T("PBCore 1.2"));
-    Menu_View_PBCore_2_0        =Menu_View->AppendRadioItem(ID_Menu_View_PBCore_2_0, __T("PBCore 2.0"));
-    Menu_View_EBUCore_1_5       =Menu_View->AppendRadioItem(ID_Menu_View_EBUCore_1_5, __T("EBUCore 1.5"));
-    Menu_View_EBUCore_1_6       =Menu_View->AppendRadioItem(ID_Menu_View_EBUCore_1_6, __T("EBUCore 1.6"));
-    Menu_View_EBUCore_1_8_ps    =Menu_View->AppendRadioItem(ID_Menu_View_EBUCore_1_8_ps, __T("EBUCore 1.8 (acq. metadata: parameter then segment)"));
-    Menu_View_EBUCore_1_8_sp    =Menu_View->AppendRadioItem(ID_Menu_View_EBUCore_1_8_sp, __T("EBUCore 1.8 (acq. metadata: segment then parameter)"));
-    Menu_View_EBUCore_1_8_ps_json  =Menu_View->AppendRadioItem(ID_Menu_View_EBUCore_1_8_ps_json, __T("EBUCore 1.8 (acq. metadata: parameter then segment, json output)"));
-    Menu_View_EBUCore_1_8_sp_json  =Menu_View->AppendRadioItem(ID_Menu_View_EBUCore_1_8_sp_json, __T("EBUCore 1.8 (acq. metadata: segment then parameter, json output)"));
-    Menu_View_FIMS_1_1          =Menu_View->AppendRadioItem(ID_Menu_View_FIMS_1_1, __T("FIMS 1.1 (beta)"));
-    Menu_View_FIMS_1_2          =Menu_View->AppendRadioItem(ID_Menu_View_FIMS_1_2, __T("FIMS 1.2 (beta)"));
-    Menu_View_NISO_Z39_87       =Menu_View->AppendRadioItem(ID_Menu_View_NISO_Z39_87, __T("NISO Z39.87"));
-    Menu_View_reVTMD            =Menu_View->AppendRadioItem(ID_Menu_View_reVTMD, __T("reVTMD"));
+    const std::vector<Core::output_format>& OutputFormats=Core::OutputFormats_Get();
+    Menu_View_OutputFormats.clear();
+    for (size_t Pos=0; Pos<OutputFormats.size(); Pos++)
+    {
+        if (OutputFormats[Pos].Name==__T("Text") || OutputFormats[Pos].Name==__T("HTML") || ID_Menu_View_OutputFormat_First+(int)Pos>ID_Menu_View_OutputFormat_Last)
+            Menu_View_OutputFormats.push_back(NULL); //Dedicated view
+        else
+            Menu_View_OutputFormats.push_back(Menu_View->AppendRadioItem(ID_Menu_View_OutputFormat_First+(int)Pos, OutputFormats[Pos].Description.c_str()));
+    }
 
     //Options - Demux
     Menu_Options                =new wxMenu;
@@ -331,186 +292,14 @@ void GUI_Main::OnMenu_View_HTML(wxCommandEvent& WXUNUSED(event))
 }
 
 //---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_XML(wxCommandEvent& WXUNUSED(event))
+void GUI_Main::OnMenu_View_OutputFormat(wxCommandEvent& event)
 {
     //Configuring
-    C->Menu_View_XML();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_JSON(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_JSON();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_MPEG7_Strict(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_MPEG7_Strict();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_MPEG7_Relaxed(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_MPEG7_Relaxed();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_MPEG7_Extended(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_MPEG7_Extended();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_PBCore_1_2(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_PBCore();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_PBCore_2_0(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_PBCore2();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_EBUCore_1_5(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_EBUCore_1_5();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_EBUCore_1_6(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_EBUCore_1_6();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_EBUCore_1_8_ps(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_EBUCore_1_8_ps();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_EBUCore_1_8_sp(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_EBUCore_1_8_sp();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_EBUCore_1_8_ps_json(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_EBUCore_1_8_ps_json();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_EBUCore_1_8_sp_json(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_EBUCore_1_8_sp_json();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_FIMS_1_1(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_FIMS_1_1();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_FIMS_1_2(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_FIMS_1_2();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_reVTMD(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_reVTMD();
-
-    //Showing
-    GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);
-    delete View; View = View_New;
-}
-
-//---------------------------------------------------------------------------
-void GUI_Main::OnMenu_View_NISO_Z39_87(wxCommandEvent& WXUNUSED(event))
-{
-    //Configuring
-    C->Menu_View_NISO_Z39_87();
+    size_t Pos=event.GetId()-ID_Menu_View_OutputFormat_First;
+    const std::vector<Core::output_format>& OutputFormats=Core::OutputFormats_Get();
+    if (Pos>=OutputFormats.size())
+        return;
+    C->Menu_View_OutputFormat(OutputFormats[Pos].Name);
 
     //Showing
     GUI_Main_Common_Core* View_New = new GUI_Main_Text(C, this);

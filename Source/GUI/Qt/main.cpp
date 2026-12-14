@@ -50,9 +50,9 @@ int main(int argc, char *argv[])
     if(!parser.value(outputOption).isEmpty())
     {
         int i=0;
-        while(i<NB_VIEW)
+        while(i<viewCount())
         {
-            if(parser.value(outputOption).compare(nameView(ViewMode(i)), Qt::CaseInsensitive)==0)
+            if(parser.value(outputOption).compare(keyView(i), Qt::CaseInsensitive)==0 || parser.value(outputOption).compare(nameView(i), Qt::CaseInsensitive)==0)
             {
                 cout << parser.value(outputOption).toStdString() << " view selected" << endl;
                 output=i;
@@ -60,7 +60,7 @@ int main(int argc, char *argv[])
             }
             i++;
         }
-        if(i>=NB_VIEW) {
+        if(i>=viewCount()) {
             cout << "Unknown view: " << parser.value(outputOption).toStdString() << endl;
         }
     }

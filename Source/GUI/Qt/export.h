@@ -10,6 +10,8 @@
 #include <QDialog>
 #include <QIODevice>
 #include <QDebug>
+#include <QVariant>
+#include "views.h"
 
 namespace Ui {
     class Export;
@@ -18,30 +20,19 @@ namespace Ui {
 class Export : public QDialog {
     Q_OBJECT
 public:
+    // Modes of the GUI, then the output formats provided by MediaInfoLib (see views.h)
     enum ExportMode {
         TEXT=0,
         HTML=1,
-        XML,
-        JSON,
         CSV,
         GRAPH,
-        PBCORE,
-        PBCORE2,
-        EBUCORE_1_5,
-        EBUCORE_1_6,
-        EBUCORE_1_8_ps,
-        EBUCORE_1_8_sp,
-        EBUCORE_1_8_ps_JSON,
-        EBUCORE_1_8_sp_JSON,
-        FIMS_1_1,
-        FIMS_1_2,
-        FIMS_1_3,
-        MPEG7_Strict,
-        MPEG7_Relaxed,
-        MPEG7_Extended,
-        NISO_Z39_87,
-        NB_EXPORT_MODE
+        OUTPUTFORMAT, // First output format provided by MediaInfoLib
     };
+    static int modeCount();
+    static bool isOutputFormat(int mode);
+    static QString keyMode(int mode); // Name in the settings
+    static int modeFromSetting(const QVariant& value); // Also reads the mode indexes of older versions
+    static const Core::output_format& outputFormat(int mode);
 
     Export(const QString& filename, int mode, QWidget *parent = 0);
     ~Export();

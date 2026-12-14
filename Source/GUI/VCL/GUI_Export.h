@@ -28,6 +28,7 @@
     #define MediaInfoNameSpace MediaInfoLib
 #endif
 #include <ZenLib/Ztring.h>
+#include <vector>
 //---------------------------------------------------------------------------
 class TExportF : public TForm
 {
@@ -39,24 +40,6 @@ __published:    // IDE-managed Components
     TTabSheet *Export_CSV;
     TTabSheet *Export_Text;
     TTabSheet *Export_HTML;
-    TTabSheet *Export_XML;
-    TTabSheet *Export_JSON;
-    TTabSheet *Export_MPEG7_Strict;
-    TTabSheet *Export_MPEG7_Relaxed;
-    TTabSheet *Export_MPEG7_Extended;
-    TTabSheet *Export_PBCore;
-    TTabSheet *Export_PBCore2;
-    TTabSheet *Export_EBUCore_1_5;
-    TTabSheet *Export_EBUCore_1_6;
-    TTabSheet *Export_EBUCore_1_8_sp;
-    TTabSheet *Export_EBUCore_1_8_ps;
-    TTabSheet *Export_EBUCore_1_8_sp_json;
-    TTabSheet *Export_EBUCore_1_8_ps_json;
-    TTabSheet *Export_FIMS_1_1;
-    TTabSheet *Export_FIMS_1_2;
-    TTabSheet *Export_FIMS_1_3;
-    TTabSheet *Export_reVTMD;
-    TTabSheet *Export_NISO_Z39_87;
     TTabSheet *Export_Graph_Svg;
     TTabSheet *Export_Custom;
     TGroupBox *Name_Choose;
@@ -95,24 +78,6 @@ __published:    // IDE-managed Components
     TLabel *CSV_Decimal_Caption;
     TComboBox *CSV_Decimal;
     TSaveDialog *SaveDialog1;
-    TCheckBox *Export_XML_SideCar;
-    TCheckBox *Export_JSON_SideCar;
-    TCheckBox *Export_MPEG7_Strict_SideCar;
-    TCheckBox *Export_MPEG7_Relaxed_SideCar;
-    TCheckBox *Export_MPEG7_Extended_SideCar;
-    TCheckBox *Export_PBCore_SideCar;
-    TCheckBox *Export_PBCore2_SideCar;
-    TCheckBox *Export_EBUCore_1_5_SideCar;
-    TCheckBox *Export_EBUCore_1_6_SideCar;
-    TCheckBox *Export_EBUCore_1_8_ps_SideCar;
-    TCheckBox *Export_EBUCore_1_8_sp_SideCar;
-    TCheckBox *Export_EBUCore_1_8_ps_json_SideCar;
-    TCheckBox *Export_EBUCore_1_8_sp_json_SideCar;
-    TCheckBox *Export_FIMS_1_1_SideCar;
-    TCheckBox *Export_FIMS_1_2_SideCar;
-    TCheckBox *Export_FIMS_1_3_SideCar;
-    TCheckBox *Export_reVTMD_SideCar;
-    TCheckBox *Export_NISO_Z39_87_SideCar;
     TCheckBox *Export_Graph_Svg_SideCar;
     void __fastcall Name_FileSelectClick(TObject *Sender);
     void __fastcall ExportChange(TObject *Sender);
@@ -122,24 +87,6 @@ __published:    // IDE-managed Components
     void __fastcall CSV_Stream_AudioChange(TObject *Sender);
     void __fastcall CSV_Stream_TextChange(TObject *Sender);
     void __fastcall CSV_Stream_OtherChange(TObject *Sender);
-    void __fastcall Export_reVTMD_SideCarClick(TObject *Sender);
-    void __fastcall Export_XML_SideCarClick(TObject *Sender);
-    void __fastcall Export_JSON_SideCarClick(TObject *Sender);
-    void __fastcall Export_MPEG7_Strict_SideCarClick(TObject *Sender);
-    void __fastcall Export_MPEG7_Relaxed_SideCarClick(TObject *Sender);
-    void __fastcall Export_MPEG7_Extended_SideCarClick(TObject *Sender);
-    void __fastcall Export_PBCore_SideCarClick(TObject *Sender);
-    void __fastcall Export_PBCore2_SideCarClick(TObject *Sender);
-    void __fastcall Export_EBUCore_1_5_SideCarClick(TObject *Sender);
-    void __fastcall Export_EBUCore_1_6_SideCarClick(TObject *Sender);
-    void __fastcall Export_EBUCore_1_8_ps_SideCarClick(TObject *Sender);
-    void __fastcall Export_EBUCore_1_8_sp_SideCarClick(TObject *Sender);
-    void __fastcall Export_EBUCore_1_8_ps_json_SideCarClick(TObject *Sender);
-    void __fastcall Export_EBUCore_1_8_sp_json_SideCarClick(TObject *Sender);
-    void __fastcall Export_FIMS_1_1_SideCarClick(TObject *Sender);
-    void __fastcall Export_FIMS_1_2_SideCarClick(TObject *Sender);
-    void __fastcall Export_FIMS_1_3_SideCarClick(TObject *Sender);
-    void __fastcall Export_NISO_Z39_87_SideCarClick(TObject *Sender);
     void __fastcall Export_Graph_Svg_SideCarClick(TObject *Sender);
 
 private:    // User declarations
@@ -149,6 +96,15 @@ private:    // User declarations
     void GUI_Configure();
     MediaInfoNameSpace::MediaInfoList *ToExport;
     bool CloseDialog;
+
+    //Output formats provided by MediaInfoLib (MainF->OutputFormats), with their pages (NULL if there is a dedicated page)
+    std::vector<TTabSheet*> Export_OutputFormats;
+    std::vector<TCheckBox*> Export_OutputFormats_SideCar;
+    void OutputFormats_Create();
+    int OutputFormats_Pos(); //Position of the active page in MainF->OutputFormats, -1 if it is not an output format page
+    ZenLib::Ztring OutputFormats_Extension(int Pos);
+    ZenLib::Ztring OutputFormats_SideCar(int Pos); //End of the sidecar file name
+    void __fastcall Export_OutputFormat_SideCarClick(TObject *Sender);
 public:        // User declarations
     __fastcall TExportF(TComponent* Owner);
     int Run(MediaInfoNameSpace::MediaInfoList &MI, ZenLib::Ztring DefaultFolder);

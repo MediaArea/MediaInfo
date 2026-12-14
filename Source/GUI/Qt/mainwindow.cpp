@@ -192,10 +192,10 @@ MainWindow::MainWindow(const QStringList& filesnames, int viewasked, QWidget *pa
     defaultSettings();
     applySettings();
 
-    if( (viewasked>=0) && (viewasked<NB_VIEW) )
-        view=ViewMode(viewasked);
+    if( (viewasked>=0) && (viewasked<viewCount()) )
+        view=viewasked;
     else
-        view = (ViewMode)settings->value("defaultView",VIEW_EASY).toInt();
+        view = viewFromSetting(settings->value("defaultView",VIEW_EASY));
 
 #if defined(_WIN32) && defined(WINAPI_FAMILY) && (WINAPI_FAMILY==WINAPI_FAMILY_APP) //Setup UI for winRT
     addToolBar(Qt::LeftToolBarArea, ui->toolBar);
@@ -219,8 +219,8 @@ MainWindow::MainWindow(const QStringList& filesnames, int viewasked, QWidget *pa
 
     menuView = new QMenu(this);
     QActionGroup* menuItemGroup = new QActionGroup(this);
-    for(int v=VIEW_EASY;v<NB_VIEW;v++) {
-        QAction* action = new QAction(nameView((ViewMode)v), menuItemGroup);
+    foreach(ViewMode v, viewMenuOrder()) {
+        QAction* action = new QAction(nameView(v), menuItemGroup);
         action->setCheckable(true);
         #if defined(MEDIAINFO_HTML_NO)
         if (v==VIEW_HTML || v==VIEW_GRAPH)
@@ -442,8 +442,9 @@ void MainWindow::changeEvent(QEvent *e)
         ui->toolBar->setToolButtonStyle(Qt::ToolButtonStyle(Qt::ToolButtonIconOnly));
         ui->toolBar->setToolButtonStyle(Qt::ToolButtonStyle(settings->value("iconStyle",Qt::ToolButtonIconOnly).toInt()));
         // update texts of view menu items
-        for(int v=VIEW_EASY;v<NB_VIEW;v++) {
-            ui->menuView->actions().at(v)->setText(nameView((ViewMode)v));
+        foreach(QAction* action, ui->menuView->actions()) {
+            if(action->property("view").isValid())
+                action->setText(nameView(action->property("view").toInt()));
         }
         // set MediaInfoLib language
         file.setFileName(":/languages/Plugin/Language/" + settings->value("language", "en").toString() + ".csv");
@@ -588,7 +589,19 @@ void MainWindow::refreshDisplay() {
     }
     else
     {
-        switch(view) {
+        if(isOutputFormatView(view)) {
+            const Core::output_format& Format=outputFormat(view);
+            C->Menu_View_OutputFormat(Format.Name);
+            viewWidget = new QTextBrowser();
+            if(Format.IsXml()) {
+                xis.reset(new QDomDocument());
+                xis->setContent(wstring2QString(C->Inform_Get()));
+                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
+            }
+            else
+                static_cast<QTextBrowser*>(viewWidget)->setText(wstring2QString(C->Inform_Get()));
+        }
+        else switch(view) {
             default:
             case VIEW_TEXT:
                 C->Menu_View_Text();
@@ -619,122 +632,6 @@ void MainWindow::refreshDisplay() {
                 break;
             case VIEW_CSV:
                 C->Menu_View_CSV();
-                viewWidget = new QTextBrowser();
-                static_cast<QTextBrowser*>(viewWidget)->setText(wstring2QString(C->Inform_Get()));
-                break;
-            case VIEW_PBCORE:
-                C->Menu_View_PBCore();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_PBCORE2:
-                C->Menu_View_PBCore2();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_EBUCORE_1_5:
-                C->Menu_View_EBUCore_1_5();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_EBUCORE_1_6:
-                C->Menu_View_EBUCore_1_6();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_EBUCORE_1_8_ps:
-                C->Menu_View_EBUCore_1_8_ps();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_EBUCORE_1_8_sp:
-                C->Menu_View_EBUCore_1_8_sp();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_EBUCORE_1_8_ps_JSON:
-                C->Menu_View_EBUCore_1_8_ps_json();
-                viewWidget = new QTextBrowser();
-                static_cast<QTextBrowser*>(viewWidget)->setText(wstring2QString(C->Inform_Get()));
-                break;
-            case VIEW_EBUCORE_1_8_sp_JSON:
-                C->Menu_View_EBUCore_1_8_sp_json();
-                viewWidget = new QTextBrowser();
-                static_cast<QTextBrowser*>(viewWidget)->setText(wstring2QString(C->Inform_Get()));
-                break;
-            case VIEW_FIMS_1_1:
-                C->Menu_View_FIMS_1_1();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_FIMS_1_2:
-                C->Menu_View_FIMS_1_2();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_FIMS_1_3:
-                C->Menu_View_FIMS_1_3();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_NISO_Z39_87:
-                C->Menu_View_NISO_Z39_87();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_MPEG7_Strict:
-                C->Menu_View_MPEG7_Strict();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-
-            case VIEW_MPEG7_Relaxed:
-                C->Menu_View_MPEG7_Relaxed();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-
-            case VIEW_MPEG7_Extended:
-                C->Menu_View_MPEG7_Extended();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-
-            case VIEW_XML:
-                C->Menu_View_XML();
-                viewWidget = new QTextBrowser();
-                xis.reset(new QDomDocument());
-                xis->setContent(wstring2QString(C->Inform_Get()));
-                static_cast<QTextBrowser*>(viewWidget)->setText(xis->toString(4));
-                break;
-            case VIEW_JSON:
-                C->Menu_View_JSON();
                 viewWidget = new QTextBrowser();
                 static_cast<QTextBrowser*>(viewWidget)->setText(wstring2QString(C->Inform_Get()));
                 break;
@@ -1185,15 +1082,15 @@ void MainWindow::actionView_toggled(QAction* view)
 
 void MainWindow::on_actionPreferences_triggered()
 {
-    ViewMode oldView = (ViewMode)settings->value("defaultView",VIEW_EASY).toInt();
+    ViewMode oldView = viewFromSetting(settings->value("defaultView",VIEW_EASY));
     Preferences p(settings,C,this);
     if(p.exec() == QDialog::Accepted) {
         p.saveSettings();
         settings->setValue("geometry", saveGeometry()); // we save positions and geometry as they might be restored in the applySettings function
         settings->setValue("windowState", saveState());
         applySettings();
-        if(settings->value("defaultView",VIEW_EASY)!=oldView) {
-            this->view = (ViewMode)settings->value("defaultView",VIEW_EASY).toInt();
+        if(viewFromSetting(settings->value("defaultView",VIEW_EASY))!=oldView) {
+            this->view = viewFromSetting(settings->value("defaultView",VIEW_EASY));
             refreshDisplay();
         }
     }
@@ -1206,7 +1103,7 @@ void MainWindow::on_actionExport_triggered()
         name = wstring2QString(C->Get(0, Stream_General, 0, __T("CompleteName")))+".txt";
     else
         name = getCommonDir(C).absoluteFilePath("MediaInfo.txt");
-    Export e(name,settings->value("exportMode",Export::TEXT).toInt(),this);
+    Export e(name,Export::modeFromSetting(settings->value("exportMode",Export::TEXT)),this);
     if(e.exec() == QDialog::Accepted) {
         QFile file(e.getFileName());
 
@@ -1216,7 +1113,11 @@ void MainWindow::on_actionExport_triggered()
         if(!file.open(e.getOpenMode()))
             QMessageBox::warning(this,"Error","The file cannot be open");
         C->Menu_Debug_Complete(e.isAdvancedChecked());
-        switch(e.getExportMode()) {
+        if(Export::isOutputFormat(e.getExportMode())) {
+            C->Menu_View_OutputFormat(Export::outputFormat(e.getExportMode()).Name);
+            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
+        }
+        else switch(e.getExportMode()) {
         case Export::TEXT:
             C->Menu_View_Text();
             if(e.getExportConfig()==0)
@@ -1243,74 +1144,6 @@ void MainWindow::on_actionExport_triggered()
             break;
         case Export::GRAPH:
             C->Menu_Option_Preferences_Inform(__T("Graph_Svg"));
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::XML:
-            C->Menu_View_XML();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::JSON:
-            C->Menu_View_JSON();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::PBCORE:
-            C->Menu_View_PBCore();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::PBCORE2:
-            C->Menu_View_PBCore2();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::EBUCORE_1_5:
-            C->Menu_View_EBUCore_1_5();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::EBUCORE_1_6:
-            C->Menu_View_EBUCore_1_6();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::EBUCORE_1_8_ps:
-            C->Menu_View_EBUCore_1_8_ps();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::EBUCORE_1_8_sp:
-            C->Menu_View_EBUCore_1_8_sp();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::EBUCORE_1_8_ps_JSON:
-            C->Menu_View_EBUCore_1_8_ps_json();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::EBUCORE_1_8_sp_JSON:
-            C->Menu_View_EBUCore_1_8_sp_json();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::FIMS_1_1:
-            C->Menu_View_FIMS_1_1();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::FIMS_1_2:
-            C->Menu_View_FIMS_1_2();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::FIMS_1_3:
-            C->Menu_View_FIMS_1_3();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::NISO_Z39_87:
-            C->Menu_View_NISO_Z39_87();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::MPEG7_Strict:
-            C->Menu_View_MPEG7_Strict();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::MPEG7_Relaxed:
-            C->Menu_View_MPEG7_Relaxed();
-            file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
-            break;
-        case Export::MPEG7_Extended:
-            C->Menu_View_MPEG7_Extended();
             file.write(wstring2QString(C->Inform_Get()).toStdString().c_str());
             break;
         case Export::CSV:
@@ -1427,7 +1260,7 @@ void MainWindow::on_actionExport_triggered()
             break;
         }
 
-        settings->setValue("exportMode",e.getExportMode());
+        settings->setValue("exportMode",Export::keyMode(e.getExportMode()));
     }
 }
 
@@ -1446,7 +1279,10 @@ void MainWindow::on_actionFull_Parse_toggled(bool checked)
 void MainWindow::on_actionTrace_toggled(bool checked)
 {
     C->MI->Option_Static(__T("Trace_Level"), checked?__T("1"):__T("0"));
-    ui->menuView->actions().at(VIEW_TEXT)->trigger();
+    foreach(QAction* action, ui->menuView->actions()) {
+        if(action->property("view").isValid() && action->property("view").toInt()==VIEW_TEXT)
+            action->trigger();
+    }
 }
 
 void MainWindow::on_actionClose_All_triggered()

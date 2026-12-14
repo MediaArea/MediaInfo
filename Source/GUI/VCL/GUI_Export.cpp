@@ -23,6 +23,7 @@ TExportF *ExportF;
 
 //---------------------------------------------------------------------------
 #include "Common/Preferences.h"
+#include "GUI/VCL/GUI_Main.h"
 #include <ZenLib/ZtringListListF.h>
 #include <ZenLib/FileName.h>
 #include <ZenLib/File.h>
@@ -78,113 +79,12 @@ void TExportF::Name_Adapt()
         SaveDialog1->DefaultExt=__T("html");
         SaveDialog1->Filter=__T("HTML File|*.html");
     }
-    else if (Export->ActivePage==Export_XML)
+    else if (OutputFormats_Pos()>=0)
     {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_JSON)
-    {
-        FN.Extension_Set(__T("json"));
-        SaveDialog1->DefaultExt=__T("json");
-        SaveDialog1->Filter=__T("JSON File|*.json");
-    }
-    else if (Export->ActivePage==Export_MPEG7_Strict)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("MPEG-7 File|*.xml");
-    }
-    else if (Export->ActivePage==Export_MPEG7_Relaxed)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("MPEG-7 File|*.xml");
-    }
-    else if (Export->ActivePage==Export_MPEG7_Extended)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("MPEG-7 File|*.xml");
-    }
-    else if (Export->ActivePage==Export_PBCore)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_PBCore2)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_5)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_6)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_ps)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_sp)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_ps_json)
-    {
-        FN.Extension_Set(__T("json"));
-        SaveDialog1->DefaultExt=__T("json");
-        SaveDialog1->Filter=__T("JSON File|*.json");
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_sp_json)
-    {
-        FN.Extension_Set(__T("json"));
-        SaveDialog1->DefaultExt=__T("json");
-        SaveDialog1->Filter=__T("JSON File|*.json");
-    }
-    else if (Export->ActivePage==Export_FIMS_1_1)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_FIMS_1_2)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_FIMS_1_3)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_reVTMD)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
-    }
-    else if (Export->ActivePage==Export_NISO_Z39_87)
-    {
-        FN.Extension_Set(__T("xml"));
-        SaveDialog1->DefaultExt=__T("xml");
-        SaveDialog1->Filter=__T("XML File|*.xml");
+        Ztring Extension=OutputFormats_Extension(OutputFormats_Pos());
+        FN.Extension_Set(Extension);
+        SaveDialog1->DefaultExt=Extension.c_str();
+        SaveDialog1->Filter=(MainF->OutputFormats[OutputFormats_Pos()][1]+__T("|*.")+Extension).c_str();
     }
     else if (Export->ActivePage==Export_Graph_Svg)
     {
@@ -224,46 +124,12 @@ int TExportF::Run(MediaInfoNameSpace::MediaInfoList &MI, ZenLib::Ztring DefaultF
 
     Ztring Info=MI.Option(__T("Inform_Get"), Ztring());
 
-    if (Info==__T("XML"))
-        Export->ActivePage=Export_XML;
-    else if (Info==__T("MIXML"))
-        Export->ActivePage=Export_XML;
-    else if (Info==__T("JSON"))
-        Export->ActivePage=Export_JSON;
-    else if (Info==__T("MPEG-7_Strict"))
-        Export->ActivePage=Export_MPEG7_Strict;
-    else if (Info==__T("MPEG-7_Relaxed"))
-        Export->ActivePage=Export_MPEG7_Relaxed;
-    else if (Info==__T("MPEG-7_Extended"))
-        Export->ActivePage=Export_MPEG7_Extended;
-    else if (Info==__T("PBCore_1.2"))
-        Export->ActivePage=Export_PBCore;
-    else if (Info==__T("PBCore_2.0"))
-        Export->ActivePage=Export_PBCore2;
-    else if (Info==__T("EBUCore_1.5"))
-        Export->ActivePage=Export_EBUCore_1_5;
-    else if (Info==__T("EBUCore_1.6"))
-        Export->ActivePage=Export_EBUCore_1_6;
-    else if (Info==__T("EBUCore_1.8_ps"))
-        Export->ActivePage=Export_EBUCore_1_8_ps;
-    else if (Info==__T("EBUCore_1.8_sp"))
-        Export->ActivePage=Export_EBUCore_1_8_sp;
-    else if (Info==__T("EBUCore_1.8_ps_json"))
-        Export->ActivePage=Export_EBUCore_1_8_ps_json;
-    else if (Info==__T("EBUCore_1.8_sp_json"))
-        Export->ActivePage=Export_EBUCore_1_8_sp_json;
-    else if (Info==__T("FIMS_1.1"))
-        Export->ActivePage=Export_FIMS_1_1;
-    else if (Info==__T("FIMS_1.2"))
-        Export->ActivePage=Export_FIMS_1_2;
-    else if (Info==__T("FIMS_1.3"))
-        Export->ActivePage=Export_FIMS_1_3;
-    else if (Info==__T("NISO_Z39.87"))
-        Export->ActivePage=Export_NISO_Z39_87;
+    OutputFormats_Create();
+    int OutputFormat_Pos=MainF->OutputFormats_Find(Info);
+    if (OutputFormat_Pos>=0 && Export_OutputFormats[OutputFormat_Pos])
+        Export->ActivePage=Export_OutputFormats[OutputFormat_Pos];
     else if (Info==__T("Graph_Svg"))
         Export->ActivePage=Export_Graph_Svg;
-    else if (Info==__T("reVTMD"))
-        Export->ActivePage=Export_reVTMD;
 
     ExportChange(NULL);
 
@@ -487,290 +353,17 @@ void TExportF::Export_Run()
         Text=ToExport->Inform().c_str();
         Append_Separator=__T("<hr>\r\n");
     }
-    else if (Export->ActivePage==Export_XML)
+    else if (OutputFormats_Pos()>=0)
     {
-        ToExport->Option_Static(__T("Inform"), __T("MIXML"));
-        if (Export_XML_SideCar->Checked)
+        int Pos=OutputFormats_Pos();
+        ToExport->Option_Static(__T("Inform"), MainF->OutputFormats[Pos][0]);
+        if (Export_OutputFormats_SideCar[Pos]->Checked)
         {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
+            for (size_t FilePos=0; FilePos<ToExport->Count_Get(); FilePos++)
             {
-                Text=ToExport->Inform(Pos).c_str();
+                Text=ToExport->Inform(FilePos).c_str();
                 File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".mediainfo.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_JSON)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("JSON"));
-        if (Export_JSON_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".mediainfo.json"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_MPEG7_Strict)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("MPEG-7_Strict"));
-        if (Export_MPEG7_Strict_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".mpeg7_strict.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-
-    else if (Export->ActivePage==Export_MPEG7_Relaxed)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("MPEG-7_Relaxed"));
-        if (Export_MPEG7_Relaxed_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".mpeg7_relaxed.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-
-    else if (Export->ActivePage==Export_MPEG7_Extended)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("MPEG-7_Extended"));
-        if (Export_MPEG7_Extended_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".mpeg7_extended.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_PBCore)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("PBCore_1.2"));
-        if (Export_PBCore_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".PBCore.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_PBCore2)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("PBCore_2.0"));
-        if (Export_PBCore2_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".PBCore2.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_5)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("EBUCore_1.5"));
-        if (Export_EBUCore_1_5_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".EBUCore.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_6)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("EBUCore_1.6"));
-        if (Export_EBUCore_1_6_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".EBUCore.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_ps)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("EBUCore_1.8_parameterSegment"));
-        if (Export_EBUCore_1_8_ps_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".EBUCore.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_sp)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("EBUCore_1.8_segmentParameter"));
-        if (Export_EBUCore_1_8_sp_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".EBUCore.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_ps_json)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("EBUCore_1.8_parameterSegment_JSON"));
-        if (Export_EBUCore_1_8_ps_json_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".EBUCore.json"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_sp_json)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("EBUCore_1.8_segmentParameter_JSON"));
-        if (Export_EBUCore_1_8_sp_json_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".EBUCore.json"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_FIMS_1_1)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("FIMS_1.1"));
-        if (Export_FIMS_1_1_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".FIMS.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_FIMS_1_2)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("FIMS_1.2"));
-        if (Export_FIMS_1_2_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".FIMS.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_FIMS_1_3)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("FIMS_1.3"));
-        if (Export_FIMS_1_3_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".FIMS.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_reVTMD)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("reVTMD"));
-        if (Export_reVTMD_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".reVTMD.xml"));
-                F.Write(Text);
-            }
-            return;
-        }
-        Text=ToExport->Inform().c_str();
-    }
-    else if (Export->ActivePage==Export_NISO_Z39_87)
-    {
-        ToExport->Option_Static(__T("Inform"), __T("NISO_Z39_87"));
-        if (Export_NISO_Z39_87_SideCar->Checked)
-        {
-            for (size_t Pos=0; Pos<ToExport->Count_Get(); Pos++)
-            {
-                Text=ToExport->Inform(Pos).c_str();
-                File F;
-                F.Create(Ztring(ToExport->Get(Pos, Stream_General, 0, __T("CompleteName")).c_str())+__T(".NISO_Z39_87.xml"));
+                F.Create(Ztring(ToExport->Get(FilePos, Stream_General, 0, __T("CompleteName")).c_str())+OutputFormats_SideCar(Pos));
                 F.Write(Text);
             }
             return;
@@ -841,133 +434,97 @@ void TExportF::Export_Run()
 }
 //---------------------------------------------------------------------------
 
+void TExportF::OutputFormats_Create()
+{
+    if (!Export_OutputFormats.empty())
+        return; //Already done
+
+    for (size_t Pos=0; Pos<MainF->OutputFormats.size(); Pos++)
+    {
+        Export_OutputFormats.push_back(NULL);
+        Export_OutputFormats_SideCar.push_back(NULL);
+        if (!MainF->M_View_OutputFormats[Pos])
+            continue; //Not usable or with a dedicated page
+
+        TTabSheet* Page=new TTabSheet(this);
+        Page->PageControl=Export;
+        Page->Caption=MainF->OutputFormats[Pos][1].c_str();
+        Page->PageIndex=Export_Graph_Svg->PageIndex;
+        TCheckBox* SideCar=new TCheckBox(this);
+        SideCar->Parent=Page;
+        SideCar->SetBounds(Export_Graph_Svg_SideCar->Left, Export_Graph_Svg_SideCar->Top, Export_Graph_Svg_SideCar->Width, Export_Graph_Svg_SideCar->Height);
+        SideCar->Caption=(__T("Sidecar file (filename")+OutputFormats_SideCar(Pos)+__T(")")).c_str();
+        SideCar->OnClick=Export_OutputFormat_SideCarClick;
+        Export_OutputFormats[Pos]=Page;
+        Export_OutputFormats_SideCar[Pos]=SideCar;
+    }
+}
+//---------------------------------------------------------------------------
+
+int TExportF::OutputFormats_Pos()
+{
+    for (size_t Pos=0; Pos<Export_OutputFormats.size(); Pos++)
+        if (Export_OutputFormats[Pos] && Export->ActivePage==Export_OutputFormats[Pos])
+            return (int)Pos;
+    return -1;
+}
+//---------------------------------------------------------------------------
+
+Ztring TExportF::OutputFormats_Extension(int Pos)
+{
+    const Ztring& MimeType=MainF->OutputFormats[Pos][2];
+    if (MimeType==__T("application/ld+json"))
+        return __T("jsonld");
+    if (MimeType.size()>=4 && MimeType.rfind(__T("json"))==MimeType.size()-4)
+        return __T("json");
+    if (MimeType.size()>=3 && MimeType.rfind(__T("xml"))==MimeType.size()-3)
+        return __T("xml");
+    return __T("txt");
+}
+//---------------------------------------------------------------------------
+
+Ztring TExportF::OutputFormats_SideCar(int Pos)
+{
+    //Names used by older versions are kept
+    const Ztring& Name=MainF->OutputFormats[Pos][0];
+    Ztring Extension=OutputFormats_Extension(Pos);
+    if (Name==__T("XML") || Name==__T("JSON"))
+        return __T(".mediainfo.")+Extension;
+    if (Name.find(__T("MPEG-7_"))==0)
+    {
+        Ztring Profile=Name.substr(7);
+        Profile.MakeLowerCase();
+        return __T(".mpeg7_")+Profile+__T(".")+Extension;
+    }
+    if (Name.find(__T("PBCore_2"))==0)
+        return __T(".PBCore2.")+Extension;
+    if (Name.find(__T("PBCore"))==0)
+        return __T(".PBCore.")+Extension;
+    if (Name.find(__T("EBUCore"))==0)
+        return __T(".EBUCore.")+Extension;
+    if (Name.find(__T("FIMS"))==0)
+        return __T(".FIMS.")+Extension;
+    Ztring ToReturn=Name;
+    ToReturn.FindAndReplace(__T("."), __T("_"), 0, Ztring_Recursive);
+    return __T(".")+ToReturn+__T(".")+Extension;
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TExportF::Export_OutputFormat_SideCarClick(TObject *Sender)
+{
+    int Pos=OutputFormats_Pos();
+    if (Pos>=0)
+        Name_Choose->Visible=Export_OutputFormats_SideCar[Pos]->Checked?false:true;
+}
+//---------------------------------------------------------------------------
+
 void __fastcall TExportF::ExportChange(TObject *Sender)
 {
-    if (Export->ActivePage==Export_XML)
+    if (OutputFormats_Pos()>=0)
     {
-        Export_XML_SideCarClick(Sender);
+        Export_OutputFormat_SideCarClick(Sender);
         File_Append->Checked=false;
         File_Append->Visible=false;
-        Name_Choose->Visible=Export_XML_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_JSON)
-    {
-        Export_JSON_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_JSON_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_MPEG7_Strict)
-    {
-        Export_MPEG7_Strict_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_MPEG7_Strict_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_MPEG7_Relaxed)
-    {
-        Export_MPEG7_Relaxed_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_MPEG7_Relaxed_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_MPEG7_Extended)
-    {
-        Export_MPEG7_Extended_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_MPEG7_Extended_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_PBCore)
-    {
-        Export_PBCore_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_PBCore_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_PBCore2)
-    {
-        Export_PBCore2_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_PBCore2_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_5)
-    {
-        Export_EBUCore_1_5_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_EBUCore_1_5_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_6)
-    {
-        Export_EBUCore_1_6_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_EBUCore_1_6_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_ps)
-    {
-        Export_EBUCore_1_8_ps_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_EBUCore_1_8_ps_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_sp)
-    {
-        Export_EBUCore_1_8_sp_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_EBUCore_1_8_sp_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_ps_json)
-    {
-        Export_EBUCore_1_8_ps_json_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_EBUCore_1_8_ps_json_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_EBUCore_1_8_sp_json)
-    {
-        Export_EBUCore_1_8_sp_json_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_EBUCore_1_8_sp_json_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_FIMS_1_1)
-    {
-        Export_FIMS_1_1_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_FIMS_1_1_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_FIMS_1_2)
-    {
-        Export_FIMS_1_2_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_FIMS_1_2_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_FIMS_1_3)
-    {
-        Export_FIMS_1_3_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_FIMS_1_3_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_reVTMD)
-    {
-        Export_reVTMD_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_reVTMD_SideCar->Checked?false:true;;
-    }
-    else if (Export->ActivePage==Export_NISO_Z39_87)
-    {
-        Export_NISO_Z39_87_SideCarClick(Sender);
-        File_Append->Checked=false;
-        File_Append->Visible=false;
-        Name_Choose->Visible=Export_NISO_Z39_87_SideCar->Checked?false:true;;
     }
     else if (Export->ActivePage==Export_Graph_Svg)
     {
@@ -1033,115 +590,6 @@ void __fastcall TExportF::CSV_Stream_TextChange(TObject *Sender)
 void __fastcall TExportF::CSV_Stream_OtherChange(TObject *Sender)
 {
     CSV_Stream_Change(CSV_Stream_Other, CSV_Stream_Other_Warning, Stream_Other);
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_XML_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_XML_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_JSON_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_JSON_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_MPEG7_Strict_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_MPEG7_Strict_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_MPEG7_Relaxed_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_MPEG7_Relaxed_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_MPEG7_Extended_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_MPEG7_Extended_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_PBCore_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_PBCore_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_PBCore2_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_PBCore2_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_EBUCore_1_5_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_EBUCore_1_5_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_EBUCore_1_6_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_EBUCore_1_6_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_EBUCore_1_8_ps_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_EBUCore_1_8_ps_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_EBUCore_1_8_sp_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_EBUCore_1_8_sp_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_EBUCore_1_8_ps_json_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_EBUCore_1_8_ps_json_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_EBUCore_1_8_sp_json_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_EBUCore_1_8_sp_json_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_FIMS_1_1_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_FIMS_1_1_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_FIMS_1_2_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_FIMS_1_2_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_FIMS_1_3_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_FIMS_1_3_SideCar->Checked?false:true;
-}
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_reVTMD_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_reVTMD_SideCar->Checked?false:true;
-}
-
-//---------------------------------------------------------------------------
-
-void __fastcall TExportF::Export_NISO_Z39_87_SideCarClick(TObject *Sender)
-{
-    Name_Choose->Visible=Export_NISO_Z39_87_SideCar->Checked?false:true;
 }
 //---------------------------------------------------------------------------
 

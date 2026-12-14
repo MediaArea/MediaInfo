@@ -25,7 +25,12 @@ Export::Export(const QString& filename, int mode, QWidget *parent) :
     setWindowTitle(tr("Export"));
 #endif
 
-    for(int i=0;i<Export::NB_EXPORT_MODE;i++) {
+    QList<int> modes;
+    modes << TEXT << HTML;
+    for(int i=OUTPUTFORMAT;i<modeCount();i++)
+        modes << i;
+    modes << CSV << GRAPH;
+    foreach(int i, modes) {
         ui->comboBoxMode->addItem(name(i),i);
         if(i==mode)
             ui->comboBoxMode->setCurrentIndex(ui->comboBoxMode->count()-1);
@@ -88,7 +93,56 @@ bool Export::isAdvancedChecked() {
     return ui->checkBoxAdvanced->isChecked();
 }
 
+int Export::modeCount() {
+    return OUTPUTFORMAT+viewCount()-VIEW_OUTPUTFORMAT;
+}
+
+bool Export::isOutputFormat(int mode) {
+    return mode>=OUTPUTFORMAT && mode<modeCount();
+}
+
+const Core::output_format& Export::outputFormat(int mode) {
+    return ::outputFormat(VIEW_OUTPUTFORMAT+mode-OUTPUTFORMAT);
+}
+
+QString Export::keyMode(int mode) {
+    if(isOutputFormat(mode))
+        return keyView(VIEW_OUTPUTFORMAT+mode-OUTPUTFORMAT);
+    switch(mode) {
+    case TEXT: return "Text";
+    case HTML: return "HTML";
+    case CSV: return "CSV";
+    case GRAPH: return "Graph";
+    default: return QString();
+    }
+}
+
+int Export::modeFromSetting(const QVariant& value) {
+    bool isIndex;
+    int index=value.toInt(&isIndex);
+    QString key;
+    if(isIndex) {
+        // Indexes of the modes in older versions
+        static const char* const oldModes[]={
+            "Text", "HTML", "XML", "JSON", "CSV", "Graph", "PBCore_1.2", "PBCore_2.0",
+            "EBUCore_1.5", "EBUCore_1.6", "EBUCore_1.8_ps", "EBUCore_1.8_sp", "EBUCore_1.8_ps_JSON", "EBUCore_1.8_sp_JSON",
+            "FIMS_1.1", "FIMS_1.2", "FIMS_1.3", "MPEG-7_Strict", "MPEG-7_Relaxed", "MPEG-7_Extended", "NISO_Z39.87",
+        };
+        if(index<0 || index>=(int)(sizeof(oldModes)/sizeof(oldModes[0])))
+            return TEXT;
+        key=oldModes[index];
+    }
+    else
+        key=value.toString();
+    for(int mode=0;mode<modeCount();mode++)
+        if(key.compare(keyMode(mode), Qt::CaseInsensitive)==0)
+            return mode;
+    return TEXT;
+}
+
 QString Export::extension(int mode) {
+    if(isOutputFormat(mode))
+        return QString::fromWCharArray(outputFormat(mode).Extension().c_str());
     switch(mode) {
     default:
     case TEXT: return "txt";
@@ -99,29 +153,20 @@ QString Export::extension(int mode) {
         break;
     case GRAPH: return "svg";
         break;
-    case XML:
-    case PBCORE:
-    case PBCORE2:
-    case MPEG7_Strict:
-    case MPEG7_Relaxed:
-    case MPEG7_Extended:
-    case NISO_Z39_87:
-    case FIMS_1_1:
-    case FIMS_1_2:
-    case FIMS_1_3:
-    case EBUCORE_1_5:
-    case EBUCORE_1_6:
-    case EBUCORE_1_8_ps:
-    case EBUCORE_1_8_sp: return "xml";
-        break;
-    case JSON:
-    case EBUCORE_1_8_ps_JSON:
-    case EBUCORE_1_8_sp_JSON: return "json";
-        break;
     }
 }
 
 QString Export::extensionName(int mode) {
+    if(isOutputFormat(mode)) {
+        const Core::output_format& f=outputFormat(mode);
+        if(f.MimeType==__T("application/ld+json"))
+            return "JSON-LD";
+        if(f.IsJson())
+            return "JSON";
+        if(f.IsXml())
+            return "XML";
+        return tr("Text");
+    }
     switch(mode) {
     default:
     case TEXT: return tr("Text");
@@ -132,106 +177,43 @@ QString Export::extensionName(int mode) {
         break;
     case GRAPH: return tr("Graph");
         break;
-    case XML:
-    case PBCORE:
-    case PBCORE2:
-    case MPEG7_Strict:
-    case MPEG7_Relaxed:
-    case MPEG7_Extended:
-    case NISO_Z39_87:
-    case FIMS_1_1:
-    case FIMS_1_2:
-    case FIMS_1_3:
-    case EBUCORE_1_5:
-    case EBUCORE_1_6:
-    case EBUCORE_1_8_ps:
-    case EBUCORE_1_8_sp: return "XML";
-        break;
-    case JSON:
-    case EBUCORE_1_8_ps_JSON:
-    case EBUCORE_1_8_sp_JSON: return "JSON";
-        break;
     }
 }
 
 QString Export::name(int mode) {
+    if(isOutputFormat(mode))
+        return nameView(VIEW_OUTPUTFORMAT+mode-OUTPUTFORMAT);
     switch(mode) {
     default:
     case TEXT: return tr("Text");
         break;
     case HTML: return tr("HTML");
         break;
-    case XML: return tr("XML");
-        break;
-    case JSON: return tr("JSON");
-        break;
     case CSV: return tr("CSV");
         break;
     case GRAPH: return tr("Graph");
-        break;
-    case PBCORE: return tr("PBCore");
-        break;
-    case PBCORE2: return tr("PBCore 2");
-        break;
-    case MPEG7_Strict: return tr("MPEG-7 (strict)");
-        break;
-    case MPEG7_Relaxed: return tr("MPEG-7 (relaxed)");
-        break;
-    case MPEG7_Extended: return tr("MPEG-7 (extended)");
-        break;
-   case EBUCORE_1_5: return tr("EBUCore 1.5");
-       break;
-   case EBUCORE_1_6: return tr("EBUCore 1.6");
-       break;
-   case EBUCORE_1_8_ps: return tr("EBUCore 1.8 parameter then segment");
-       break;
-   case EBUCORE_1_8_sp: return tr("EBUCore 1.8 segment then parameter");
-       break;
-   case EBUCORE_1_8_ps_JSON: return tr("EBUCore 1.8 parameter then segment (JSON output)");
-       break;
-   case EBUCORE_1_8_sp_JSON: return tr("EBUCore 1.8 segment then parameter (JSON output)");
-       break;
-   case FIMS_1_1: return tr("FIMS 1.1");
-       break;
-   case FIMS_1_2: return tr("FIMS 1.2");
-       break;
-   case FIMS_1_3: return tr("FIMS 1.3");
-       break;
-    case NISO_Z39_87: return tr("NISO Z39.87");
         break;
     }
 }
 
 void Export::on_comboBoxMode_currentIndexChanged(int index)
 {
+    int mode=ui->comboBoxMode->itemData(index).toInt();
     QStringList filename = path.split(".");
-    filename[filename.size()-1] = extension(index);
+    filename[filename.size()-1] = extension(mode);
     path = filename.join(".");
 
-    switch(index) {
+    if(isOutputFormat(mode)) {
+        ui->comboBoxConfig->setEnabled(false);
+        ui->checkBoxAdvanced->setEnabled(false);
+    }
+    else switch(mode) {
     default:
     case TEXT:
         ui->comboBoxConfig->setDisabled(ui->checkBoxAdvanced->isChecked());
         ui->checkBoxAdvanced->setEnabled(true);
         break;
-    case XML:
-    case JSON:
     case GRAPH:
-    case PBCORE:
-    case PBCORE2:
-    case MPEG7_Strict:
-    case MPEG7_Relaxed:
-    case MPEG7_Extended:
-    case EBUCORE_1_5:
-    case EBUCORE_1_6:
-    case EBUCORE_1_8_ps:
-    case EBUCORE_1_8_sp:
-    case EBUCORE_1_8_ps_JSON:
-    case EBUCORE_1_8_sp_JSON:
-    case FIMS_1_1:
-    case FIMS_1_2:
-    case FIMS_1_3:
-    case NISO_Z39_87:
         ui->comboBoxConfig->setEnabled(false);
         ui->checkBoxAdvanced->setEnabled(false);
         break;
@@ -243,7 +225,7 @@ void Export::on_comboBoxMode_currentIndexChanged(int index)
     }
 
     auto CSV_Options_Visibility{ false };
-    if (index == CSV)
+    if (mode == CSV)
         CSV_Options_Visibility = true;
 
     ui->label_3->setVisible(CSV_Options_Visibility);

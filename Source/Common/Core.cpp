@@ -220,20 +220,6 @@ void Core::Menu_View_HTML ()
 }
 
 //---------------------------------------------------------------------------
-void Core::Menu_View_XML ()
-{
-    MI->Option(__T("Inform"), __T("XML"));
-    Kind=Kind_XML;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_JSON ()
-{
-    MI->Option(__T("Inform"), __T("JSON"));
-    Kind=Kind_JSON;
-}
-
-//---------------------------------------------------------------------------
 void Core::Menu_View_CSV ()
 {
     MI->Option(__T("Inform"), __T("CSV"));
@@ -241,128 +227,69 @@ void Core::Menu_View_CSV ()
 }
 
 //---------------------------------------------------------------------------
-void Core::Menu_View_PBCore ()
-{
-    MI->Option(__T("Inform"), __T("PBCore1"));
-    Kind=Kind_PBCore;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_PBCore2 ()
-{
-    MI->Option(__T("Inform"), __T("PBCore2"));
-    Kind=Kind_PBCore2;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_MPEG7 ()
-{
-    Menu_View_MPEG7_Relaxed();
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_MPEG7_Strict ()
-{
-    MI->Option(__T("Inform"), __T("MPEG-7_Strict"));
-    Kind=Kind_MPEG7_Strict;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_MPEG7_Relaxed()
-{
-    MI->Option(__T("Inform"), __T("MPEG-7_Relaxed"));
-    Kind = Kind_MPEG7_Relaxed;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_MPEG7_Extended()
-{
-    MI->Option(__T("Inform"), __T("MPEG-7_Extended"));
-    Kind = Kind_MPEG7_Extended;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_EBUCore_1_5 ()
-{
-    MI->Option(__T("Inform"), __T("EBUCore_1.5"));
-    Kind=Kind_EBUCore_1_5;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_EBUCore_1_6()
-{
-    MI->Option(__T("Inform"), __T("EBUCore_1.6"));
-    Kind = Kind_EBUCore_1_6;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_EBUCore_1_8_ps()
-{
-    MI->Option(__T("Inform"), __T("EBUCore_1.8_parameterSegment"));
-    Kind=Kind_EBUCore_1_8_ps;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_EBUCore_1_8_sp()
-{
-    MI->Option(__T("Inform"), __T("EBUCore_1.8_segmentParameter"));
-    Kind=Kind_EBUCore_1_8_sp;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_EBUCore_1_8_ps_json()
-{
-    MI->Option(__T("Inform"), __T("EBUCore_1.8_parameterSegment_JSON"));
-    Kind=Kind_EBUCore_1_8_ps_json;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_EBUCore_1_8_sp_json()
-{
-    MI->Option(__T("Inform"), __T("EBUCore_1.8_segmentParameter_JSON"));
-    Kind=Kind_EBUCore_1_8_sp_json;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_FIMS_1_1 ()
-{
-    MI->Option(__T("Inform"), __T("FIMS_1.1"));
-    Kind=Kind_FIMS_1_1;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_FIMS_1_2 ()
-{
-    MI->Option(__T("Inform"), __T("FIMS_1.2"));
-    Kind=Kind_FIMS_1_2;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_FIMS_1_3 ()
-{
-    MI->Option(__T("Inform"), __T("FIMS_1.3"));
-    Kind=Kind_FIMS_1_3;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_reVTMD()
-{
-    MI->Option(__T("Inform"), __T("reVTMD"));
-    Kind = Kind_reVTMD;
-}
-
-//---------------------------------------------------------------------------
-void Core::Menu_View_NISO_Z39_87()
-{
-    MI->Option(__T("Inform"), __T("NISO_Z39.87"));
-    Kind = Kind_NISO_Z39_87;
-}
-
-//---------------------------------------------------------------------------
 void Core::Menu_View_Graph_Svg()
 {
     MI->Option(__T("Inform"), __T("Graph_Svg"));
     Kind = Kind_Graph_Svg;
+}
+
+//---------------------------------------------------------------------------
+void Core::Menu_View_OutputFormat(const String& Name)
+{
+    MI->Option(__T("Inform"), Name);
+    Kind = Kind_OutputFormat;
+}
+
+//---------------------------------------------------------------------------
+bool Core::output_format::IsXml() const
+{
+    return MimeType.size()>=3 && MimeType.compare(MimeType.size()-3, 3, __T("xml"))==0;
+}
+
+//---------------------------------------------------------------------------
+bool Core::output_format::IsJson() const
+{
+    return MimeType.size()>=4 && MimeType.compare(MimeType.size()-4, 4, __T("json"))==0;
+}
+
+//---------------------------------------------------------------------------
+String Core::output_format::Extension() const
+{
+    if (MimeType==__T("application/ld+json"))
+        return __T("jsonld");
+    if (IsJson())
+        return __T("json");
+    if (IsXml())
+        return __T("xml");
+    if (MimeType==__T("text/html"))
+        return __T("html");
+    return __T("txt");
+}
+
+//---------------------------------------------------------------------------
+const std::vector<Core::output_format>& Core::OutputFormats_Get()
+{
+    static std::vector<output_format> OutputFormats;
+    if (OutputFormats.empty())
+    {
+        ZtringListList List;
+        List.Separator_Set(0, __T("\n"));
+        List.Separator_Set(1, __T(","));
+        Ztring CSV=MediaInfoNameSpace::MediaInfoList::Option_Static(__T("Info_OutputFormats_CSV"));
+        CSV.FindAndReplace(__T("\r"), Ztring(), 0, Ztring_Recursive);
+        List.Write(CSV);
+        for (size_t Pos=0; Pos<List.size(); Pos++)
+        {
+            if (List[Pos].size()<3 || List[Pos][0].empty())
+                continue;
+            output_format OutputFormat;
+            OutputFormat.Name=List[Pos][0];
+            OutputFormat.Description=List[Pos][1];
+            OutputFormat.MimeType=List[Pos][2];
+            OutputFormats.push_back(OutputFormat);
+        }
+    }
+    return OutputFormats;
 }
 
 //---------------------------------------------------------------------------

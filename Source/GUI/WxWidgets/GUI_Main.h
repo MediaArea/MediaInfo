@@ -44,6 +44,7 @@ using namespace MediaInfoNameSpace;
 //---------------------------------------------------------------------------
 
 //---------------------------------------------------------------------------
+#include <vector>
 class Core;
 class FileDrop;
 class GUI_Main_Common_Core;
@@ -75,23 +76,7 @@ public:
     wxMenuItem* Menu_View_Tree;
     wxMenuItem* Menu_View_Text;
     wxMenuItem* Menu_View_HTML;
-    wxMenuItem* Menu_View_XML;
-    wxMenuItem* Menu_View_JSON;
-    wxMenuItem* Menu_View_MPEG7_Strict;
-    wxMenuItem* Menu_View_MPEG7_Relaxed;
-    wxMenuItem* Menu_View_MPEG7_Extended;
-    wxMenuItem* Menu_View_PBCore_1_2;
-    wxMenuItem* Menu_View_PBCore_2_0;
-    wxMenuItem* Menu_View_EBUCore_1_5;
-    wxMenuItem* Menu_View_EBUCore_1_6;
-    wxMenuItem* Menu_View_EBUCore_1_8_ps;
-    wxMenuItem* Menu_View_EBUCore_1_8_sp;
-    wxMenuItem* Menu_View_EBUCore_1_8_ps_json;
-    wxMenuItem* Menu_View_EBUCore_1_8_sp_json;
-    wxMenuItem* Menu_View_FIMS_1_1;
-    wxMenuItem* Menu_View_FIMS_1_2;
-    wxMenuItem* Menu_View_reVTMD;
-    wxMenuItem* Menu_View_NISO_Z39_87;
+    std::vector<wxMenuItem*> Menu_View_OutputFormats; //Same order as Core::OutputFormats_Get(), NULL if not in the menu
     wxMenu*     Menu_Options;
     wxMenuItem* Menu_Options_Full_Parse;
     wxMenu*     Menu_Debug;
@@ -120,23 +105,7 @@ public:
     void OnMenu_View_Tree               (wxCommandEvent &event);
     void OnMenu_View_Text               (wxCommandEvent &event);
     void OnMenu_View_HTML               (wxCommandEvent &event);
-    void OnMenu_View_XML                (wxCommandEvent &event);
-    void OnMenu_View_JSON               (wxCommandEvent &event);
-    void OnMenu_View_MPEG7_Strict       (wxCommandEvent &event);
-    void OnMenu_View_MPEG7_Relaxed      (wxCommandEvent &event);
-    void OnMenu_View_MPEG7_Extended     (wxCommandEvent &event);
-    void OnMenu_View_PBCore_1_2         (wxCommandEvent &event);
-    void OnMenu_View_PBCore_2_0         (wxCommandEvent &event);
-    void OnMenu_View_EBUCore_1_5        (wxCommandEvent &event);
-    void OnMenu_View_EBUCore_1_6        (wxCommandEvent &event);
-    void OnMenu_View_EBUCore_1_8_ps     (wxCommandEvent &event);
-    void OnMenu_View_EBUCore_1_8_sp     (wxCommandEvent &event);
-    void OnMenu_View_EBUCore_1_8_ps_json   (wxCommandEvent &event);
-    void OnMenu_View_EBUCore_1_8_sp_json   (wxCommandEvent &event);
-    void OnMenu_View_FIMS_1_1           (wxCommandEvent &event);
-    void OnMenu_View_FIMS_1_2           (wxCommandEvent &event);
-    void OnMenu_View_reVTMD             (wxCommandEvent &event);
-    void OnMenu_View_NISO_Z39_87        (wxCommandEvent &event);
+    void OnMenu_View_OutputFormat       (wxCommandEvent &event);
     void OnMenu_Options_Full_Parse      (wxCommandEvent &event);
     void OnMenu_Debug_Complete          (wxCommandEvent &event);
     void OnMenu_Debug_Details           (wxCommandEvent &event);
@@ -157,6 +126,7 @@ public:
 
     //Helpers
     void View_Refresh();
+    static int OutputFormat_Find(const wxString &View); //Position in Core::OutputFormats_Get(), -1 if not found
 
 private:
     //Non-GUI Elements
