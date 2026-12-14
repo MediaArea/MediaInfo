@@ -30,6 +30,9 @@
 @interface MyWindowController ()
 - (void)applyTextSizeToEasyTab;
 - (void)textSizeDidChange:(NSNotification *)notification;
+- (NSString *)currentInform;
+- (void)addOutputFormatsToMenu:(NSMenu *)menu;
+- (void)setupExportFormats;
 @end
 
 NSString* TextKindToNSString(ViewMenu_Kind kind)
@@ -38,26 +41,8 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 	switch (kind)
 	{
 		case Kind_HTML:			_ret = @"HTML"; break;
-		case Kind_XML:			_ret = @"XML"; break;
 		case Kind_CSV:			_ret = @"CSV"; break;
-		case Kind_JSON:			_ret = @"JSON"; break;
 		case Kind_Graph_Svg:		_ret = @"Graph_Svg"; break;
-		case Kind_MPEG7_Strict:		_ret = @"MPEG-7_Strict"; break;
-		case Kind_MPEG7_Relaxed:	_ret = @"MPEG-7_Relaxed"; break;
-		case Kind_MPEG7_Extended:	_ret = @"MPEG-7_Extended"; break;
-		case Kind_PBCore:		_ret = @"PBCore"; break;
-		case Kind_PBCore2:		_ret = @"PBCore2"; break;
-		case Kind_EBUCore_1_5:	_ret = @"EBUCore_1.5"; break;
-		case Kind_EBUCore_1_6:	_ret = @"EBUCore_1.6"; break;
-		case Kind_EBUCore_1_8_ps:	_ret = @"EBUCore_1.8_ps"; break;
-		case Kind_EBUCore_1_8_sp:	_ret = @"EBUCore_1.8_sp"; break;
-		case Kind_EBUCore_1_8_ps_json:	_ret = @"EBUCore_1.8_ps_JSON"; break;
-		case Kind_EBUCore_1_8_sp_json:	_ret = @"EBUCore_1.8_sp_JSON"; break;
-		case Kind_FIMS_1_1:		_ret = @"FIMS_1.1"; break;
-		case Kind_FIMS_1_2:		_ret = @"FIMS_1.2"; break;
-		case Kind_FIMS_1_3:		_ret = @"FIMS_1.3"; break;
-		case Kind_reVTMD:		_ret = @"reVTMD"; break;
-		case Kind_NISO_Z39_87:		_ret = @"NISO_Z39.87"; break;
 		case Kind_Text:
 								_ret = @"";
 		default:				break;
@@ -69,6 +54,7 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 
 -(void)dealloc {
 	[mediaList release];
+	[_lastOutputFormat release];
 	[[NSNotificationCenter defaultCenter] removeObserver:self];
     for(id observer in observers) {
         [[NSNotificationCenter defaultCenter] removeObserver:observer];
@@ -82,6 +68,10 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 	[easyTable setBackgroundColor:[NSColor clearColor]];
 	[easyGeneralLinkButton setHidden:YES];
 	_lastTextKind = Kind_Text;
+	_lastOutputFormat = nil;
+	[self addOutputFormatsToMenu:otherViewsMenu];
+	[self addOutputFormatsToMenu:[[[NSApp mainMenu] itemWithTag:kViewMenuTag] submenu]];
+	[self setupExportFormats];
 	[tabSelector setMenu:otherViewsMenu forSegment:tabSelector.segmentCount - 1];
 	_exportSavePanel = nil;
     fileSelectorIsHidden = NO;
@@ -115,44 +105,13 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
                 [self selectTextTab:nil];
             else if ([defaultView isEqualToString:@"HTML"])
                 [self selectViewHTML:nil];
-            else if ([defaultView isEqualToString:@"XML"])
-                [self selectViewXML:nil];
-            else if ([defaultView isEqualToString:@"JSON"])
-                [self selectViewJSON:nil];
             else if ([defaultView isEqualToString:@"Graph_Svg"])
                 [self selectViewGraph_Svg:nil];
-            else if ([defaultView isEqualToString:@"MPEG-7_Strict"])
-                [self selectViewMPEG7_Strict:nil];
-            else if ([defaultView isEqualToString:@"MPEG-7_Relaxed"])
-                [self selectViewMPEG7_Relaxed:nil];
-            else if ([defaultView isEqualToString:@"MPEG-7_Extended"])
-                [self selectViewMPEG7_Extended:nil];
-            else if ([defaultView isEqualToString:@"PBCore"])
-                [self selectViewPBCore:nil];
-            else if ([defaultView isEqualToString:@"PBCore2"])
-                [self selectViewPBCore2:nil];
-            else if ([defaultView isEqualToString:@"EBUCore_1.5"])
-                [self selectViewEBUCore15:nil];
-             else if ([defaultView isEqualToString:@"EBUCore_1.6"])
-                [self selectViewEBUCore16:nil];
-            else if ([defaultView isEqualToString:@"EBUCore_1.8_ps"])
-                [self selectViewEBUCore18_ps:nil];
-            else if ([defaultView isEqualToString:@"EBUCore_1.8_sp"])
-                [self selectViewEBUCore18_sp:nil];
-            else if ([defaultView isEqualToString:@"EBUCore_1.8_ps_JSON"])
-                [self selectViewEBUCore18_ps_json:nil];
-            else if ([defaultView isEqualToString:@"EBUCore_1.8_sp_JSON"])
-                [self selectViewEBUCore18_sp_json:nil];
-            else if ([defaultView isEqualToString:@"FIMS_1.1"])
-                [self selectViewFIMS11:nil];
-            else if ([defaultView isEqualToString:@"FIMS_1.2"])
-                [self selectViewFIMS12:nil];
-            else if ([defaultView isEqualToString:@"FIMS_1.3"])
-                [self selectViewFIMS13:nil];
-            else if ([defaultView isEqualToString:@"reVTMD"])
-                [self selectViewReVTMD:nil];
-            else if ([defaultView isEqualToString:@"NISO_Z39.87"])
-                [self selectViewNISO_Z39_87:nil];
+            else {
+                NSString *outputFormat = [oMediaInfoList outputFormatNamed:defaultView];
+                if (outputFormat)
+                    [self selectViewOutputFormatNamed:outputFormat];
+            }
             }
         else {
             [observers addObject:[[NSNotificationCenter defaultCenter] addObserverForName:[SubscriptionManager subscriptionStateChangedNotification] object:[SubscriptionManager shared] queue:[NSOperationQueue mainQueue] usingBlock:^(NSNotification *notification) {
@@ -340,94 +299,18 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
     [self _selectViewOFKind:Kind_HTML];
 }
 
--(IBAction)selectViewXML:(id)sender
+-(IBAction)selectViewOutputFormat:(id)sender
 {
-	[self _selectViewOFKind:Kind_XML];
+	NSString *name = [sender representedObject];
+	if (name)
+		[self selectViewOutputFormatNamed:name];
 }
 
--(IBAction)selectViewJSON:(id)sender
+-(void)selectViewOutputFormatNamed:(NSString*)name
 {
-	[self _selectViewOFKind:Kind_JSON];
-}
-
--(IBAction)selectViewMPEG7_Strict:(id)sender
-{
-	[self _selectViewOFKind:Kind_MPEG7_Strict];
-}
-
--(IBAction)selectViewMPEG7_Relaxed:(id)sender
-{
-	[self _selectViewOFKind:Kind_MPEG7_Relaxed];
-}
-
--(IBAction)selectViewMPEG7_Extended:(id)sender
-{
-	[self _selectViewOFKind:Kind_MPEG7_Extended];
-}
-
--(IBAction)selectViewPBCore:(id)sender
-{
-	[self _selectViewOFKind:Kind_PBCore];
-}
-
--(IBAction)selectViewPBCore2:(id)sender
-{
-	[self _selectViewOFKind:Kind_PBCore2];
-}
-
--(IBAction)selectViewEBUCore15:(id)sender
-{
-	[self _selectViewOFKind:Kind_EBUCore_1_5];
-}
-
--(IBAction)selectViewEBUCore16:(id)sender
-{
-	[self _selectViewOFKind:Kind_EBUCore_1_6];
-}
-
--(IBAction)selectViewEBUCore18_ps:(id)sender
-{
-	[self _selectViewOFKind:Kind_EBUCore_1_8_ps];
-}
-
--(IBAction)selectViewEBUCore18_sp:(id)sender
-{
-	[self _selectViewOFKind:Kind_EBUCore_1_8_sp];
-}
-
--(IBAction)selectViewEBUCore18_ps_json:(id)sender
-{
-	[self _selectViewOFKind:Kind_EBUCore_1_8_ps_json];
-}
-
--(IBAction)selectViewEBUCore18_sp_json:(id)sender
-{
-	[self _selectViewOFKind:Kind_EBUCore_1_8_sp_json];
-}
-
--(IBAction)selectViewFIMS11:(id)sender
-{
-	[self _selectViewOFKind:Kind_FIMS_1_1];
-}
-
--(IBAction)selectViewFIMS12:(id)sender
-{
-	[self _selectViewOFKind:Kind_FIMS_1_2];
-}
-
--(IBAction)selectViewFIMS13:(id)sender
-{
-	[self _selectViewOFKind:Kind_FIMS_1_3];
-}
-
--(IBAction)selectViewReVTMD:(id)sender
-{
-	[self _selectViewOFKind:Kind_reVTMD];
-}
-
--(IBAction)selectViewNISO_Z39_87:(id)sender
-{
-	[self _selectViewOFKind:Kind_NISO_Z39_87];
+	[_lastOutputFormat release];
+	_lastOutputFormat = [name copy];
+	[self _selectViewOFKind:Kind_OutputFormat];
 }
 
 -(IBAction)selectViewGraph_Svg:(id)sender
@@ -435,6 +318,80 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 	[self _selectViewOFKind:Kind_Graph_Svg];
 }
 
+
+-(NSString*)currentInform
+{
+	if (_lastTextKind == Kind_OutputFormat)
+		return _lastOutputFormat;
+	return TextKindToNSString(_lastTextKind);
+}
+
+-(void)addOutputFormatsToMenu:(NSMenu*)menu
+{
+	if (!menu)
+		return;
+
+	//The application menu is shared by all windows, add the formats once
+	for (NSMenuItem *item in [menu itemArray]) {
+		if ([item action] == @selector(selectViewOutputFormat:))
+			return;
+	}
+
+	//Library formats are inserted before Graph
+	NSInteger index = [menu numberOfItems];
+	for (NSInteger i = 0; i < [menu numberOfItems]; i++) {
+		if ([[menu itemAtIndex:i] action] == @selector(selectViewGraph_Svg:)) {
+			index = i;
+			break;
+		}
+	}
+
+	for (NSArray *format in [oMediaInfoList outputFormats]) {
+		NSString *name = [format objectAtIndex:0];
+		if ([name isEqualToString:@"Text"] || [name isEqualToString:@"HTML"])
+			continue; //Already in the menu
+		NSMenuItem *item = [[NSMenuItem alloc] initWithTitle:[format objectAtIndex:1] action:@selector(selectViewOutputFormat:) keyEquivalent:@""];
+		[item setRepresentedObject:name];
+		[menu insertItem:item atIndex:index++];
+		[item release];
+	}
+}
+
+-(void)setupExportFormats
+{
+	NSMenu *menu = [exportFormatButton menu];
+	[[menu itemWithTag:0] setRepresentedObject:@"Text"];
+	[[menu itemWithTag:1] setRepresentedObject:@"HTML"];
+	[[menu itemWithTag:3] setRepresentedObject:@"CSV"];
+	[[menu itemWithTag:5] setRepresentedObject:@"Graph_Svg"];
+
+	//Library formats are inserted before Graph
+	NSInteger index = [menu indexOfItemWithTag:5];
+	if (index < 0)
+		index = [menu numberOfItems];
+	for (NSArray *format in [oMediaInfoList outputFormats]) {
+		NSString *name = [format objectAtIndex:0];
+		if ([name isEqualToString:@"Text"] || [name isEqualToString:@"HTML"])
+			continue; //Already in the list
+		NSMenuItem *item = [[NSMenuItem alloc] initWithTitle:[format objectAtIndex:1] action:nil keyEquivalent:@""];
+		[item setTag:-1];
+		[item setRepresentedObject:name];
+		[menu insertItem:item atIndex:index++];
+		[item release];
+	}
+
+	//Last used format, or the tag saved by older versions
+	NSUserDefaults *ud = [NSUserDefaults standardUserDefaults];
+	NSString *saved = [ud stringForKey:@"exportFormat"];
+	if (!saved && [ud objectForKey:@"exportFormatTag"]) {
+		NSArray *legacyTags = @[@"Text", @"HTML", @"XML", @"CSV", @"JSON", @"Graph_Svg", @"MPEG-7_Strict", @"MPEG-7_Relaxed", @"MPEG-7_Extended", @"PBCore_1.2", @"PBCore_2.0", @"", @"EBUCore_1.6", @"EBUCore_1.8_ps", @"EBUCore_1.8_sp", @"EBUCore_1.8_ps_JSON", @"EBUCore_1.8_sp_JSON", @"", @"", @"FIMS_1.3", @"", @"NISO_Z39.87"];
+		NSInteger tag = [ud integerForKey:@"exportFormatTag"];
+		if (tag >= 0 && tag < (NSInteger)[legacyTags count])
+			saved = [legacyTags objectAtIndex:tag];
+	}
+	NSInteger selected = saved ? [exportFormatButton indexOfItemWithRepresentedObject:saved] : -1;
+	[exportFormatButton selectItemAtIndex:(selected >= 0 ? selected : 0)];
+}
 
 - (NSDragOperation)draggingEntered:(id <NSDraggingInfo>)sender {
 	
@@ -470,23 +427,25 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 
 -(IBAction)changeExportFormat:(id)sender
 {
+	NSString *format = [[exportFormatButton selectedItem] representedObject];
+	if (format)
+		[[NSUserDefaults standardUserDefaults] setObject:format forKey:@"exportFormat"];
+
 	if (!_exportSavePanel)
 		return;
 
-	NSInteger tag = exportFormatButton.selectedTag;
-
-	if (tag == 4 || tag == 15 || tag == 16)
-		[_exportSavePanel setAllowedFileTypes:@[@"json"]];
-	else if (tag == 5)
-		[_exportSavePanel setAllowedFileTypes:@[@"svg"]];
-	else if (tag == 3)
-		[_exportSavePanel setAllowedFileTypes:@[@"csv"]];
-	else if (tag == 1)
-		[_exportSavePanel setAllowedFileTypes:@[@"html"]];
-	else if (tag > 1)
-		[_exportSavePanel setAllowedFileTypes:@[@"xml"]];
+	NSString *extension;
+	if (!format || [format isEqualToString:@"Text"])
+		extension = @"txt";
+	else if ([format isEqualToString:@"HTML"])
+		extension = @"html";
+	else if ([format isEqualToString:@"CSV"])
+		extension = @"csv";
+	else if ([format isEqualToString:@"Graph_Svg"])
+		extension = @"svg";
 	else
-		[_exportSavePanel setAllowedFileTypes:@[@"txt"]];
+		extension = [oMediaInfoList outputFormatExtension:format];
+	[_exportSavePanel setAllowedFileTypes:@[extension]];
 }
 
 -(IBAction)export:(id)sender {
@@ -511,77 +470,9 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 			exporter.extensionHidden = [savePanel isExtensionHidden];
 			
 			BOOL result;
-			NSString *format = nil;
-			switch (exportFormatButton.selectedTag)
-			{
-				case 1:
-					format = TextKindToNSString(Kind_HTML);
-					break;
-				case 2:
-					format = TextKindToNSString(Kind_XML);
-					break;
-				case 3:
-					format = TextKindToNSString(Kind_CSV);
-					break;
-				case 4:
-					format = TextKindToNSString(Kind_JSON);
-					break;
-				case 5:
-					format = TextKindToNSString(Kind_Graph_Svg);
-					break;
-				case 6:
-					format = TextKindToNSString(Kind_MPEG7_Strict);
-					break;
-				case 7:
-					format = TextKindToNSString(Kind_MPEG7_Relaxed);
-					break;
-				case 8:
-					format = TextKindToNSString(Kind_MPEG7_Extended);
-					break;
-				case 9:
-					format = TextKindToNSString(Kind_PBCore);
-					break;
-				case 10:
-					format = TextKindToNSString(Kind_PBCore2);
-					break;
-				case 11:
-					format = TextKindToNSString(Kind_EBUCore_1_5);
-					break;
-				case 12:
-					format = TextKindToNSString(Kind_EBUCore_1_6);
-					break;
-				case 13:
-					format = TextKindToNSString(Kind_EBUCore_1_8_ps);
-					break;
-				case 14:
-					format = TextKindToNSString(Kind_EBUCore_1_8_sp);
-					break;
-				case 15:
-					format = TextKindToNSString(Kind_EBUCore_1_8_ps_json);
-					break;
-				case 16:
-					format = TextKindToNSString(Kind_EBUCore_1_8_sp_json);
-					break;
-				case 17:
-					format = TextKindToNSString(Kind_FIMS_1_1);
-					break;
-				case 18:
-					format = TextKindToNSString(Kind_FIMS_1_2);
-					break;
-				case 19:
-					format = TextKindToNSString(Kind_FIMS_1_3);
-					break;
-				case 20:
-					format = TextKindToNSString(Kind_reVTMD);
-					break;
-				case 21:
-					format = TextKindToNSString(Kind_NISO_Z39_87);
-					break;
-				case 0:
-				default:
-					//Text or Unknown tag
-					break;
-			}
+			NSString *format = [[exportFormatButton selectedItem] representedObject];
+			if ([format isEqualToString:@"Text"])
+				format = nil; //Text or unknown item
 
 			if (format)
 				result = [exporter exportFormat:format toUrl:savePanel.URL];
@@ -927,7 +818,7 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
     if (_lastTextKind!=Kind_HTML && _lastTextKind!=Kind_Graph_Svg)
         return;
 
-    NSString *_inform = TextKindToNSString(_lastTextKind);
+    NSString *_inform = [self currentInform];
     [mediaList setOption:@"Inform" withValue:_inform];
 
     NSString *html=[mediaList informAtIndex:index];
@@ -948,7 +839,7 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 
 -(void)updateTextTabWithFileAtIndex:(NSUInteger)index
 {
-	NSString *_inform = TextKindToNSString(_lastTextKind);
+	NSString *_inform = [self currentInform];
 	if (!_inform)
 	{
 		[mediaList setOption:@"Inform" withValue:@""];
@@ -1128,80 +1019,12 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
         BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kHTMLTabIndex && _lastTextKind == Kind_HTML ? YES : NO;
         [menuItem setState: (state ? NSOnState : NSOffState)];
     }
-	else if(action == @selector(selectViewXML:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_XML ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewJSON:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_JSON ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
 	else if(action == @selector(selectViewGraph_Svg:)) {
 		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_Graph_Svg ? YES : NO;
 		[menuItem setState: (state ? NSOnState : NSOffState)];
 	}
-	else if(action == @selector(selectViewMPEG7_Strict:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_MPEG7_Strict ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewMPEG7_Relaxed:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_MPEG7_Relaxed ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewMPEG7_Extended:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_MPEG7_Extended ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewPBCore:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_PBCore ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewPBCore2:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_PBCore2 ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewEBUCore15:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_EBUCore_1_5 ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewEBUCore16:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_EBUCore_1_6 ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewEBUCore18_ps:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_EBUCore_1_8_ps ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewEBUCore18_sp:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_EBUCore_1_8_sp ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewEBUCore18_ps_json:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_EBUCore_1_8_ps_json ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewEBUCore18_sp_json:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_EBUCore_1_8_sp_json ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewFIMS11:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_FIMS_1_1 ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewFIMS12:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_FIMS_1_2 ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewFIMS13:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_FIMS_1_3 ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewReVTMD:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_reVTMD ? YES : NO;
-		[menuItem setState: (state ? NSOnState : NSOffState)];
-	}
-	else if(action == @selector(selectViewNISO_Z39_87:)) {
-		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_NISO_Z39_87 ? YES : NO;
+	else if(action == @selector(selectViewOutputFormat:)) {
+		BOOL state = [tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kTextTabIndex && _lastTextKind == Kind_OutputFormat && [_lastOutputFormat isEqualToString:[menuItem representedObject]] ? YES : NO;
 		[menuItem setState: (state ? NSOnState : NSOffState)];
 	}
 	else if(action == @selector(export:)) {

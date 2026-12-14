@@ -38,6 +38,62 @@
     MediaInfoList_Option(NULL, [option WCHARString], [value WCHARString]);
 }
 
++(NSArray*)outputFormats {
+    static NSArray *outputFormats = nil;
+    if (!outputFormats) {
+        NSMutableArray *list = [[NSMutableArray alloc] init]; //kept for the lifetime of the application
+        NSString *csv = [NSString stringFromWCHAR:MediaInfoList_Option(NULL, [@"Info_OutputFormats_CSV" WCHARString], [@"" WCHARString])];
+        csv = [csv stringByReplacingOccurrencesOfString:@"\r" withString:@""];
+        for (NSString *line in [csv componentsSeparatedByString:@"\n"]) {
+            NSArray *fields = [line componentsSeparatedByString:@","];
+            if ([fields count] < 3 || [[fields objectAtIndex:0] length] == 0)
+                continue;
+            [list addObject:@[[fields objectAtIndex:0], [fields objectAtIndex:1], [fields objectAtIndex:2]]];
+        }
+        outputFormats = list;
+    }
+    return outputFormats;
+}
+
++(NSString*)outputFormatNamed:(NSString*)value {
+    if (!value)
+        return nil;
+
+    //Names saved by older versions
+    NSDictionary *legacyNames = @{
+        @"PBCore": @"PBCore_1.2",
+        @"PBCore2": @"PBCore_2.0",
+        @"EBUCore 1.6": @"EBUCore_1.6",
+    };
+    NSString *legacyName = [legacyNames objectForKey:value];
+    if (legacyName)
+        value = legacyName;
+
+    for (NSArray *format in [oMediaInfoList outputFormats]) {
+        if ([[format objectAtIndex:0] isEqualToString:value])
+            return [format objectAtIndex:0];
+    }
+    return nil;
+}
+
++(NSString*)outputFormatExtension:(NSString*)name {
+    for (NSArray *format in [oMediaInfoList outputFormats]) {
+        if (![[format objectAtIndex:0] isEqualToString:name])
+            continue;
+        NSString *mimeType = [format objectAtIndex:2];
+        if ([mimeType isEqualToString:@"application/ld+json"])
+            return @"jsonld";
+        if ([mimeType rangeOfString:@"json"].location != NSNotFound)
+            return @"json";
+        if ([mimeType rangeOfString:@"xml"].location != NSNotFound)
+            return @"xml";
+        if ([mimeType isEqualToString:@"text/html"])
+            return @"html";
+        break;
+    }
+    return @"txt";
+}
+
 - (BOOL)openURL:(NSURL *)fileURL {
 	
 	NSString *filename = [fileURL path];
