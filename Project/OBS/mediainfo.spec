@@ -30,7 +30,7 @@ Group:          Applications/Multimedia
 License:        BSD-2-Clause
 URL:            http://MediaArea.net/MediaInfo
 Packager:       MediaArea.net SARL <info@mediaarea.net>
-Source0:        %{name}_%{version}.tar.gz
+Source0:        %{name}_%{version}.tar.xz
 
 Requires:       %{libzen_name}%{?_isa} >= %{libzen_version}
 Requires:       %{libmediainfo_name}%{?_isa} >= %{libmediainfo_version}
@@ -293,7 +293,3 @@ install -m 644 Project/GNU/GUI/mediainfo-gui.metainfo.xml %{buildroot}%{_datadir
 %endif
 
 %changelog
-* Thu Jan 01 2009 MediaArea.net SARL <info@mediaarea.net> - %{mediainfo_version}
-- See History.txt for more info and real dates
-- Previous packages made by Toni Graffy <toni@links2linux.de>
-- Fedora style made by Vasiliy N. Glazov <vascom2@gmail.com>

@@ -11,6 +11,8 @@
         020CA2F42247933B005BDC43 /* SubscribeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 020CA2F32247933B005BDC43 /* SubscribeViewController.swift */; };
         023546DC21EC7F7600CEDA8C /* libmediainfo.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 023546DB21EC7F7600CEDA8C /* libmediainfo.a */; };
         023546DE21EC801600CEDA8C /* libzen.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 023546DD21EC801600CEDA8C /* libzen.a */; };
+        0B70200000000000000000D2 /* libbrotlidec.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B70200000000000000000D1 /* libbrotlidec.a */; };
+        0B70200000000000000000C2 /* libbrotlicommon.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 0B70200000000000000000C1 /* libbrotlicommon.a */; };
         023546E021EC8C2200CEDA8C /* libc++.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 023546DF21EC8C2200CEDA8C /* libc++.tbd */; };
         023546E221EC8C9200CEDA8C /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 023546E121EC8C9200CEDA8C /* libz.tbd */; };
         0247292821455CBD00D6E5F7 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0247292721455CBD00D6E5F7 /* AboutViewController.swift */; };
@@ -35,6 +37,8 @@
         02209F5224031C410018C9D7 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Main.strings; sourceTree = "<group>"; };
         023546DB21EC7F7600CEDA8C /* libmediainfo.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libmediainfo.a; sourceTree = "<group>"; };
         023546DD21EC801600CEDA8C /* libzen.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libzen.a; sourceTree = "<group>"; };
+        0B70200000000000000000D1 /* libbrotlidec.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libbrotlidec.a; sourceTree = "<group>"; };
+        0B70200000000000000000C1 /* libbrotlicommon.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libbrotlicommon.a; sourceTree = "<group>"; };
         023546DF21EC8C2200CEDA8C /* libc++.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libc++.tbd"; path = "usr/lib/libc++.tbd"; sourceTree = SDKROOT; };
         023546E121EC8C9200CEDA8C /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
         0247292721455CBD00D6E5F7 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
@@ -176,6 +180,8 @@
             files = (
                 023546DC21EC7F7600CEDA8C /* libmediainfo.a in Frameworks */,
                 023546DE21EC801600CEDA8C /* libzen.a in Frameworks */,
+                0B70200000000000000000D2 /* libbrotlidec.a in Frameworks */,
+                0B70200000000000000000C2 /* libbrotlicommon.a in Frameworks */,
                 020CA2F2223A92C2005BDC43 /* StoreKit.framework in Frameworks */,
                 023546E221EC8C9200CEDA8C /* libz.tbd in Frameworks */,
                 023546E021EC8C2200CEDA8C /* libc++.tbd in Frameworks */,
@@ -236,6 +242,8 @@
                 023546DF21EC8C2200CEDA8C /* libc++.tbd */,
                 023546DD21EC801600CEDA8C /* libzen.a */,
                 023546DB21EC7F7600CEDA8C /* libmediainfo.a */,
+                0B70200000000000000000D1 /* libbrotlidec.a */,
+                0B70200000000000000000C1 /* libbrotlicommon.a */,
                 E9B99CFF6DCFBC6AED6A809E /* Pods_MediaInfo.framework */,
             );
             name = Frameworks;
