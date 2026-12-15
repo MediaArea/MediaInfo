@@ -47,6 +47,7 @@ private:
     GUI_Main* Main;
     wxStaticText* ViewsLabel;
     wxComboBox* ViewsComboBox;
+    std::vector<wxString> ViewsKeys; //Value of the View setting for each item of ViewsComboBox
     wxStaticText* SizesLabel;
     wxComboBox* SizesComboBox;
 };

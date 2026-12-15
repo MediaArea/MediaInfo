@@ -116,90 +116,12 @@ GUI_Main::GUI_Main(int argc, MediaInfoNameSpace::Char** argv_ansi, const wxPoint
         Menu_View_Text->Check();
         OnMenu_View_Text(*EventTemp);
     }
-    else if (view==wxT("XML"))
+    else if (OutputFormat_Find(view)>=0 && Menu_View_OutputFormats[OutputFormat_Find(view)])
     {
-        Menu_View_XML->Check();
-        OnMenu_View_XML(*EventTemp);
-    }
-    else if (view==wxT("JSON"))
-    {
-        Menu_View_JSON->Check();
-        OnMenu_View_JSON(*EventTemp);
-    }
-    else if (view==wxT("MPEG7_Strict"))
-    {
-        Menu_View_MPEG7_Strict->Check();
-        OnMenu_View_MPEG7_Strict(*EventTemp);
-    }
-    else if (view==wxT("MPEG7_Relaxed") || view==wxT("MPEG7"))
-    {
-        Menu_View_MPEG7_Relaxed->Check();
-        OnMenu_View_MPEG7_Relaxed(*EventTemp);
-    }
-    else if (view==wxT("MPEG7_Extended"))
-    {
-        Menu_View_MPEG7_Extended->Check();
-        OnMenu_View_MPEG7_Extended(*EventTemp);
-    }
-    else if (view==wxT("PBCore_1_2"))
-    {
-        Menu_View_PBCore_1_2->Check();
-        OnMenu_View_PBCore_1_2(*EventTemp);
-    }
-    else if (view==wxT("PBCore_2_0"))
-    {
-        Menu_View_PBCore_2_0->Check();
-        OnMenu_View_PBCore_2_0(*EventTemp);
-    }
-    else if (view==wxT("EBUCore_1_5"))
-    {
-        Menu_View_EBUCore_1_5->Check();
-        OnMenu_View_EBUCore_1_5(*EventTemp);
-    }
-    else if (view==wxT("EBUCore_1_6"))
-    {
-        Menu_View_EBUCore_1_6->Check();
-        OnMenu_View_EBUCore_1_6(*EventTemp);
-    }
-    else if (view==wxT("EBUCore_1_8_ps"))
-    {
-        Menu_View_EBUCore_1_8_ps->Check();
-        OnMenu_View_EBUCore_1_8_ps(*EventTemp);
-    }
-    else if (view==wxT("EBUCore_1_8_sp"))
-    {
-        Menu_View_EBUCore_1_8_sp->Check();
-        OnMenu_View_EBUCore_1_8_sp(*EventTemp);
-    }
-    else if (view==wxT("EBUCore_1_8_ps_json"))
-    {
-        Menu_View_EBUCore_1_8_ps_json->Check();
-        OnMenu_View_EBUCore_1_8_ps_json(*EventTemp);
-    }
-    else if (view==wxT("EBUCore_1_8_sp_json"))
-    {
-        Menu_View_EBUCore_1_8_sp_json->Check();
-        OnMenu_View_EBUCore_1_8_sp_json(*EventTemp);
-    }
-    else if (view==wxT("FIMS_1_1"))
-    {
-        Menu_View_FIMS_1_1->Check();
-        OnMenu_View_FIMS_1_1(*EventTemp);
-    }
-    else if (view==wxT("FIMS_1_2"))
-    {
-        Menu_View_FIMS_1_2->Check();
-        OnMenu_View_FIMS_1_2(*EventTemp);
-    }
-    else if (view==wxT("reVTMD"))
-    {
-        Menu_View_reVTMD->Check();
-        OnMenu_View_reVTMD(*EventTemp);
-    }
-    else if (view==wxT("NISO_Z39_87"))
-    {
-        Menu_View_NISO_Z39_87->Check();
-        OnMenu_View_NISO_Z39_87(*EventTemp);
+        int Pos=OutputFormat_Find(view);
+        Menu_View_OutputFormats[Pos]->Check();
+        wxCommandEvent Event(wxEVT_MENU, Menu_View_OutputFormats[Pos]->GetId());
+        OnMenu_View_OutputFormat(Event);
     }
     else
     {
@@ -268,6 +190,27 @@ void GUI_Main::OnSize(wxSizeEvent& WXUNUSED(event))
 //***************************************************************************
 // Helpers
 //***************************************************************************
+
+//---------------------------------------------------------------------------
+int GUI_Main::OutputFormat_Find(const wxString &View)
+{
+    //Names are the ones of the library, names from older versions ("EBUCore_1_8_ps_json", "MPEG7_Strict"...) are accepted
+    wxString ToFind=View;
+    if (ToFind==wxT("MPEG7"))
+        ToFind=wxT("MPEG7_Relaxed");
+    ToFind.Replace(wxT("-"), wxEmptyString);
+    ToFind.Replace(wxT("."), wxT("_"));
+    const std::vector<Core::output_format>& OutputFormats=Core::OutputFormats_Get();
+    for (size_t Pos=0; Pos<OutputFormats.size(); Pos++)
+    {
+        wxString Name(OutputFormats[Pos].Name.c_str());
+        Name.Replace(wxT("-"), wxEmptyString);
+        Name.Replace(wxT("."), wxT("_"));
+        if (Name.CmpNoCase(ToFind)==0)
+            return (int)Pos;
+    }
+    return -1;
+}
 
 //---------------------------------------------------------------------------
 void GUI_Main::View_Refresh()

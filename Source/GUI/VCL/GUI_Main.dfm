@@ -883,119 +883,11 @@ object MainF: TMainF
         RadioItem = True
         OnClick = M_View_HTMLClick
       end
-      object M_View_XML: TMenuItem
-        AutoCheck = True
-        Caption = 'XML'
-        RadioItem = True
-        OnClick = M_View_XMLClick
-      end
-      object M_View_JSON: TMenuItem
-        AutoCheck = True
-        Caption = 'JSON'
-        RadioItem = True
-        OnClick = M_View_JSONClick
-      end
       object M_View_Graph_Svg: TMenuItem
         AutoCheck = True
         Caption = 'Graph'
         RadioItem = True
         OnClick = M_View_Graph_SvgClick
-      end
-      object M_View_MPEG7_Strict: TMenuItem
-        AutoCheck = True
-        Caption = 'MPEG-7 (strict)'
-        RadioItem = True
-        OnClick = M_View_MPEG7_StrictClick
-      end
-      object M_View_MPEG7_Relaxed: TMenuItem
-        AutoCheck = True
-        Caption = 'MPEG-7 (relaxed)'
-        RadioItem = True
-        OnClick = M_View_MPEG7_RelaxedClick
-      end
-      object M_View_MPEG7_Extended: TMenuItem
-        AutoCheck = True
-        Caption = 'MPEG-7 (extended)'
-        RadioItem = True
-        OnClick = M_View_MPEG7_ExtendedClick
-      end
-      object M_View_PBCore: TMenuItem
-        AutoCheck = True
-        Caption = 'PBCore 1.2'
-        RadioItem = True
-        OnClick = M_View_PBCoreClick
-      end
-      object M_View_PBCore2: TMenuItem
-        AutoCheck = True
-        Caption = 'PBCore 2.0'
-        RadioItem = True
-        OnClick = M_View_PBCore2Click
-      end
-      object M_View_EBUCore_1_5: TMenuItem
-        AutoCheck = True
-        Caption = 'EBUCore 1.5'
-        RadioItem = True
-        OnClick = M_View_EBUCore_1_5Click
-      end
-      object M_View_EBUCore_1_6: TMenuItem
-        AutoCheck = True
-        Caption = 'EBUCore 1.6'
-        RadioItem = True
-        OnClick = M_View_EBUCore_1_6Click
-      end
-      object M_View_EBUCore_1_8_ps: TMenuItem
-        AutoCheck = True
-        Caption = 'EBUCore 1.8 (acq. metadata: parameter then segment)'
-        RadioItem = True
-        OnClick = M_View_EBUCore_1_8_psClick
-      end
-      object M_View_EBUCore_1_8_sp: TMenuItem
-        AutoCheck = True
-        Caption = 'EBUCore 1.8 (acq. metadata: segment then parameter)'
-        RadioItem = True
-        OnClick = M_View_EBUCore_1_8_spClick
-      end
-      object M_View_EBUCore_1_8_ps_json: TMenuItem
-        AutoCheck = True
-        Caption = 'EBUCore 1.8 (acq. metadata: parameter then segment, json)'
-        RadioItem = True
-        OnClick = M_View_EBUCore_1_8_ps_jsonClick
-      end
-      object M_View_EBUCore_1_8_sp_json: TMenuItem
-        AutoCheck = True
-        Caption = 'EBUCore 1.8 (acq. metadata: segment then parameter, json)'
-        RadioItem = True
-        OnClick = M_View_EBUCore_1_8_sp_jsonClick
-      end
-      object M_View_FIMS_1_1: TMenuItem
-        AutoCheck = True
-        Caption = 'FIMS 1.1 (beta)'
-        RadioItem = True
-        OnClick = M_View_FIMS_1_1Click
-      end
-      object M_View_FIMS_1_2: TMenuItem
-        AutoCheck = True
-        Caption = 'FIMS 1.2 (beta)'
-        RadioItem = True
-        OnClick = M_View_FIMS_1_2Click
-      end
-      object M_View_FIMS_1_3: TMenuItem
-        AutoCheck = True
-        Caption = 'FIMS 1.3 (beta)'
-        RadioItem = True
-        OnClick = M_View_FIMS_1_3Click
-      end
-      object M_View_reVTMD: TMenuItem
-        AutoCheck = True
-        Caption = 'reVTMD'
-        RadioItem = True
-        OnClick = M_View_reVTMDClick
-      end
-      object M_View_NISO_Z39_87: TMenuItem
-        AutoCheck = True
-        Caption = 'NISO Z39.87'
-        RadioItem = True
-        OnClick = M_View_NISO_Z39_87Click
       end
       object M_View_Custom: TMenuItem
         AutoCheck = True
@@ -1221,71 +1113,8 @@ object MainF: TMainF
       RadioItem = True
       OnClick = M_View_HTMLClick
     end
-    object ToolBar_View_XML: TMenuItem
-      Caption = 'XML'
-      RadioItem = True
-    end
-    object ToolBar_View_JSON: TMenuItem
-      Caption = 'JSON'
-      RadioItem = True
-    end
     object ToolBar_View_Graph_Svg: TMenuItem
       Caption = 'Graph'
-      RadioItem = True
-    end
-    object ToolBar_View_MPEG7_Strict: TMenuItem
-      Caption = 'MPEG-7 (strict)'
-      RadioItem = True
-    end
-    object ToolBar_View_MPEG7_Relaxed: TMenuItem
-      Caption = 'MPEG-7 (relaxed)'
-      RadioItem = True
-    end
-    object ToolBar_View_MPEG7_Extended: TMenuItem
-      Caption = 'MPEG-7 (extended)'
-      RadioItem = True
-    end
-    object ToolBar_View_PBCore: TMenuItem
-      Caption = 'PBCore 1.2'
-      RadioItem = True
-    end
-    object ToolBar_View_PBCore2: TMenuItem
-      Caption = 'PBCore 2.0'
-      RadioItem = True
-    end
-    object ToolBar_View_EBUCore_1_5: TMenuItem
-      Caption = 'EBUCore 1.5'
-    end
-    object ToolBar_View_EBUCore_1_6: TMenuItem
-      Caption = 'EBUCore 1.6'
-    end
-    object ToolBar_View_EBUCore_1_8_ps: TMenuItem
-      Caption = 'EBUCore 1.8 (acq. metadata: parameter then segment)'
-    end
-    object ToolBar_View_EBUCore_1_8_sp: TMenuItem
-      Caption = 'EBUCore 1.8 (acq. metadata: segment then parameter)'
-    end
-    object ToolBar_View_EBUCore_1_8_ps_json: TMenuItem
-      Caption = 'EBUCore 1.8 (acq. metadata: parameter then segment, json)'
-    end
-    object ToolBar_View_EBUCore_1_8_sp_json: TMenuItem
-      Caption = 'EBUCore 1.8 (acq. metadata: segment then parameter, json)'
-    end
-    object ToolBar_View_FIMS_1_1: TMenuItem
-      Caption = 'FIMS 1.1 (beta)'
-    end
-    object ToolBar_View_FIMS_1_2: TMenuItem
-      Caption = 'FIMS 1.2 (beta)'
-    end
-    object ToolBar_View_FIMS_1_3: TMenuItem
-      Caption = 'FIMS 1.3 (beta)'
-    end
-    object ToolBar_View_NISO_Z39_87: TMenuItem
-      Caption = 'NISO Z39.87'
-      RadioItem = True
-    end
-    object ToolBar_View_reVTMD: TMenuItem
-      Caption = 'reVTMD'
       RadioItem = True
     end
     object ToolBar_View_Custom: TMenuItem

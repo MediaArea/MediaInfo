@@ -15,6 +15,7 @@
 #endif
 #include "GUI/WxWidgets/GUI_Preferences.h"
 #include "GUI/WxWidgets/GUI_Main.h"
+#include "Common/Core.h"
 
 //---------------------------------------------------------------------------
 
@@ -30,31 +31,19 @@ GUI_Preference_Panel_General::GUI_Preference_Panel_General(wxWindow* Parent, GUI
 
     // Default view
     ViewsLabel=new wxStaticText(this, wxID_ANY, wxT("Default view:"));
-    wxString Views[]=
-    {
-        wxT("Easy"),
-        wxT("Text"),
-        wxT("HTML"),
-        wxT("XML"),
-        wxT("JSON"),
-        wxT("MPEG-7 (strict)"),
-        wxT("MPEG-7 (relaxed)"),
-        wxT("MPEG-7 (extended)"),
-        wxT("PBCore 1.2"),
-        wxT("PBCore 2.0"),
-        wxT("EBUCore 1.5"),
-        wxT("EBUCore 1.6"),
-        wxT("EBUCore 1.8 (acq. metadata: parameter then segment)"),
-        wxT("EBUCore 1.8 (acq. metadata: segment then parameter)"),
-        wxT("EBUCore 1.8 (acq. metadata: parameter then segment, json output)"),
-        wxT("EBUCore 1.8 (acq. metadata: segment then parameter, json output)"),
-        wxT("FIMS 1.1 (beta)"),
-        wxT("FIMS 1.2 (beta)"),
-        wxT("NISO Z39.87"),
-        wxT("reVTMD")
-    };
+    wxArrayString Views;
+    Views.Add(wxT("Easy")); ViewsKeys.push_back(wxT("Easy"));
+    Views.Add(wxT("Text")); ViewsKeys.push_back(wxT("Text"));
+    Views.Add(wxT("HTML")); ViewsKeys.push_back(wxT("HTML"));
+    const std::vector<Core::output_format>& OutputFormats=Core::OutputFormats_Get();
+    for (size_t Pos=0; Pos<OutputFormats.size(); Pos++)
+        if (Pos<Main->Menu_View_OutputFormats.size() && Main->Menu_View_OutputFormats[Pos])
+        {
+            Views.Add(OutputFormats[Pos].Description.c_str());
+            ViewsKeys.push_back(OutputFormats[Pos].Name.c_str());
+        }
     ViewsComboBox=new wxComboBox(this, wxID_ANY, wxT("Select an option"), wxDefaultPosition,
-                                 wxDefaultSize, WXSIZEOF(Views), Views, wxCB_READONLY);
+                                 wxDefaultSize, Views, wxCB_READONLY);
     ViewsComboBox->Bind(wxEVT_COMBOBOX, &GUI_Preference_Panel_General::ChangeDefaultView, this);
 
     // Font size
@@ -86,48 +75,13 @@ bool GUI_Preference_Panel_General::TransferDataToWindow()
     wxConfigBase* Config=wxConfigBase::Get();
 
     wxString View=Config->Read(wxT("/View"), wxT("Easy"));
-    if (View==wxT("Easy"))
-        ViewsComboBox->SetSelection(0);
-    else if (View==wxT("Text"))
-        ViewsComboBox->SetSelection(1);
-    else if (View==wxT("HTML"))
-        ViewsComboBox->SetSelection(2);
-    else if (View==wxT("XML"))
-        ViewsComboBox->SetSelection(3);
-    else if (View==wxT("JSON"))
-        ViewsComboBox->SetSelection(4);
-    else if (View==wxT("MPEG7_Strict"))
-        ViewsComboBox->SetSelection(5);
-    else if (View==wxT("MPEG7_Relaxed"))
-        ViewsComboBox->SetSelection(6);
-    else if (View==wxT("MPEG7_Extended"))
-        ViewsComboBox->SetSelection(7);
-    else if (View==wxT("PBCore_1_2"))
-        ViewsComboBox->SetSelection(8);
-    else if (View==wxT("PBCore_2_0"))
-        ViewsComboBox->SetSelection(9);
-    else if (View==wxT("EBUCore_1_5"))
-        ViewsComboBox->SetSelection(10);
-    else if (View==wxT("EBUCore_1_6"))
-        ViewsComboBox->SetSelection(11);
-    else if (View==wxT("EBUCore_1_8_ps"))
-        ViewsComboBox->SetSelection(12);
-    else if (View==wxT("EBUCore_1_8_sp"))
-        ViewsComboBox->SetSelection(13);
-    else if (View==wxT("EBUCore_1_8_ps_json"))
-        ViewsComboBox->SetSelection(14);
-    else if (View==wxT("EBUCore_1_8_sp_json"))
-        ViewsComboBox->SetSelection(15);
-    else if (View==wxT("FIMS_1_1"))
-        ViewsComboBox->SetSelection(16);
-    else if (View==wxT("FIMS_1_2"))
-        ViewsComboBox->SetSelection(17);
-    else if (View==wxT("NISO_Z39_87"))
-        ViewsComboBox->SetSelection(18);
-    else if (View==wxT("reVTMD"))
-        ViewsComboBox->SetSelection(19);
-    else
-        ViewsComboBox->SetSelection(0);
+    int OutputFormat_Pos=GUI_Main::OutputFormat_Find(View);
+    if (OutputFormat_Pos>=0)
+        View=Core::OutputFormats_Get()[OutputFormat_Pos].Name.c_str();
+    ViewsComboBox->SetSelection(0);
+    for (size_t Pos=0; Pos<ViewsKeys.size(); Pos++)
+        if (ViewsKeys[Pos]==View)
+            ViewsComboBox->SetSelection((int)Pos);
 
     long TextSize=Config->ReadLong(wxT("/TextSize"), 0);
     if (TextSize+3<SizesComboBox->GetCount())
@@ -145,30 +99,8 @@ bool GUI_Preference_Panel_General::TransferDataFromWindow()
     if (Config==NULL)
         return false;
 
-    switch (ViewsComboBox->GetSelection())
-    {
-        case 0: Config->Write(wxT("/View"), wxT("Easy")); break;
-        case 1: Config->Write(wxT("/View"), wxT("Text")); break;
-        case 2: Config->Write(wxT("/View"), wxT("HTML")); break;
-        case 3: Config->Write(wxT("/View"), wxT("XML")); break;
-        case 4: Config->Write(wxT("/View"), wxT("JSON")); break;
-        case 5: Config->Write(wxT("/View"), wxT("MPEG7_Strict")); break;
-        case 6: Config->Write(wxT("/View"), wxT("MPEG7_Relaxed")); break;
-        case 7: Config->Write(wxT("/View"), wxT("MPEG7_Extended")); break;
-        case 8: Config->Write(wxT("/View"), wxT("PBCore_1_2")); break;
-        case 9: Config->Write(wxT("/View"), wxT("PBCore_2_0")); break;
-        case 10: Config->Write(wxT("/View"), wxT("EBUCore_1_5")); break;
-        case 11: Config->Write(wxT("/View"), wxT("EBUCore_1_6")); break;
-        case 12: Config->Write(wxT("/View"), wxT("EBUCore_1_8_ps")); break;
-        case 13: Config->Write(wxT("/View"), wxT("EBUCore_1_8_sp")); break;
-        case 14: Config->Write(wxT("/View"), wxT("EBUCore_1_8_ps_json")); break;
-        case 15: Config->Write(wxT("/View"), wxT("EBUCore_1_8_sp_json")); break;
-        case 16: Config->Write(wxT("/View"), wxT("FIMS_1_1")); break;
-        case 17: Config->Write(wxT("/View"), wxT("FIMS_1_2")); break;
-        case 18: Config->Write(wxT("/View"), wxT("NISO_Z39_87")); break;
-        case 19: Config->Write(wxT("/View"), wxT("reVTMD")); break;
-        default: Config->Write(wxT("/View"), wxT("Easy")); break;
-    }
+    int Selection=ViewsComboBox->GetSelection();
+    Config->Write(wxT("/View"), Selection>=0 && Selection<(int)ViewsKeys.size()?ViewsKeys[Selection]:wxString(wxT("Easy")));
 
     Config->Write(wxT("/TextSize"), SizesComboBox->GetSelection()-3);
     Main->View_Refresh();

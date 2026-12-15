@@ -97,157 +97,25 @@ void __fastcall TPreferencesF::General_Language_SelChange(TObject *Sender)
 //---------------------------------------------------------------------------
 void __fastcall TPreferencesF::General_Output_SelChange(TObject *Sender)
 {
-    if (General_Output_Sel->ItemIndex==0)
+    if (General_Output_Sel->ItemIndex<0 || General_Output_Sel->ItemIndex>=(int)General_Output_Keys.size())
+        return;
+    Ztring Key=General_Output_Keys[General_Output_Sel->ItemIndex];
+    Prefs->Config(__T("Output"))=Key;
+
+    if (Key==__T("Basic"))
     {
-        Prefs->Config(__T("Output"))=__T("Basic");
         MainF->Page->ActivePage=MainF->Page_Easy;
         MainF->Page_Easy_FileChange(NULL);
-        General_Output_More->Visible=false;
     }
-    if (General_Output_Sel->ItemIndex==1)
-    {
-        Prefs->Config(__T("Output"))=__T("Sheet");
+    else if (Key==__T("Sheet"))
         MainF->Page->ActivePage=MainF->Page_Sheet;
-        General_Output_More->Visible=true;
-    }
-    if (General_Output_Sel->ItemIndex==2)
-    {
-        Prefs->Config(__T("Output"))=__T("Tree");
+    else if (Key==__T("Tree") || Key==__T("Text"))
         MainF->Page->ActivePage=MainF->Page_Tree;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==3)
-    {
-        Prefs->Config(__T("Output"))=__T("Text");
-        MainF->Page->ActivePage=MainF->Page_Tree;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==4)
-    {
-        Prefs->Config(__T("Output"))=__T("HTML");
+    else if (Key==__T("HTML"))
         MainF->Page->ActivePage=MainF->Page_HTML;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==5)
-    {
-        Prefs->Config(__T("Output"))=__T("XML");
+    else
         MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==6)
-    {
-        Prefs->Config(__T("Output"))=__T("JSON");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==7)
-    {
-        Prefs->Config(__T("Output"))=__T("Graph_Svg");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==8)
-    {
-        Prefs->Config(__T("Output"))=__T("MPEG-7_Strict");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==9)
-    {
-        Prefs->Config(__T("Output"))=__T("MPEG-7_Relaxed");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==10)
-    {
-        Prefs->Config(__T("Output"))=__T("MPEG-7_Extended");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==11)
-    {
-        Prefs->Config(__T("Output"))=__T("PBCore_1.2");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==12)
-    {
-        Prefs->Config(__T("Output"))=__T("PBCore_2.0");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==13)
-    {
-        Prefs->Config(__T("Output"))=__T("EBUCore_1.5");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==14)
-    {
-        Prefs->Config(__T("Output"))=__T("EBUCore_1.6");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==15)
-    {
-        Prefs->Config(__T("Output"))=__T("EBUCore_1.8_ps");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==16)
-    {
-        Prefs->Config(__T("Output"))=__T("EBUCore_1.8_sp");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==17)
-    {
-        Prefs->Config(__T("Output"))=__T("EBUCore_1.8_ps_json");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==18)
-    {
-        Prefs->Config(__T("Output"))=__T("EBUCore_1.8_sp_json");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==19)
-    {
-        Prefs->Config(__T("Output"))=__T("FIMS_1.1");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==20)
-    {
-        Prefs->Config(__T("Output"))=__T("FIMS_1.2");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==21)
-    {
-        Prefs->Config(__T("Output"))=__T("FIMS_1.3");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==22)
-    {
-        Prefs->Config(__T("Output"))=__T("NISO_Z39.87");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==23)
-    {
-        Prefs->Config(__T("Output"))=__T("reVTMD");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=false;
-    }
-    if (General_Output_Sel->ItemIndex==24)
-    {
-        Prefs->Config(__T("Output"))=__T("Custom");
-        MainF->Page->ActivePage=MainF->Page_Custom;
-        General_Output_More->Visible=true;
-    }
+    General_Output_More->Visible=Key==__T("Sheet") || Key==__T("Custom");
 }
 
 //---------------------------------------------------------------------------
@@ -622,15 +490,14 @@ void __fastcall TPreferencesF::General_Language_MoreClick(TObject *Sender)
 //---------------------------------------------------------------------------
 void __fastcall TPreferencesF::General_Output_MoreClick(TObject *Sender)
 {
-         if (General_Output_Sel->ItemIndex==1)
+    if (General_Output_Sel->ItemIndex<0 || General_Output_Sel->ItemIndex>=(int)General_Output_Keys.size())
+        return;
+    Ztring Key=General_Output_Keys[General_Output_Sel->ItemIndex];
+         if (Key==__T("Sheet"))
         Tree->Select(Tree->Items->Item[3]);
-    else if (General_Output_Sel->ItemIndex==2)
+    else if (Key==__T("Tree") || Key==__T("Text") || Key==__T("HTML"))
         Tree->Select(Tree->Items->Item[4]);
-    else if (General_Output_Sel->ItemIndex==3)
-        Tree->Select(Tree->Items->Item[4]);
-    else if (General_Output_Sel->ItemIndex==4)
-        Tree->Select(Tree->Items->Item[4]);
-    else if (General_Output_Sel->ItemIndex==9)
+    else if (Key==__T("Custom"))
         Tree->Select(Tree->Items->Item[5]);
 }
 
@@ -757,56 +624,25 @@ void __fastcall TPreferencesF::GUI_Configure()
     CB_CheckUpdate->Caption=Prefs->Translate(__T("Newest version")).c_str();
     //--Special case : Output
     General_Output_Sel->Items->Clear();
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("Basic")).c_str());
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("Sheet")).c_str());
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("Tree")).c_str());
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("Text")).c_str());
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("HTML")).c_str());
-    General_Output_Sel->Items->Add("XML");
-    General_Output_Sel->Items->Add("JSON");
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("Graph")).c_str());
-    General_Output_Sel->Items->Add("MPEG-7 (strict)");
-    General_Output_Sel->Items->Add("MPEG-7 (relaxed)");
-    General_Output_Sel->Items->Add("MPEG-7 (extended)");
-    General_Output_Sel->Items->Add("PBCore_1.2");
-    General_Output_Sel->Items->Add("PBCore_2.0");
-    General_Output_Sel->Items->Add("EBUCore_1.5");
-    General_Output_Sel->Items->Add("EBUCore_1.6");
-    General_Output_Sel->Items->Add("EBUCore_1.8 (segment then parameter)");
-    General_Output_Sel->Items->Add("EBUCore_1.8 (parameter then segment)");
-    General_Output_Sel->Items->Add("EBUCore_1.8 (segment then parameter, json output)");
-    General_Output_Sel->Items->Add("EBUCore_1.8 (parameter then segment, json output)");
-    General_Output_Sel->Items->Add("FIMS_1.1");
-    General_Output_Sel->Items->Add("FIMS_1.2");
-    General_Output_Sel->Items->Add("FIMS_1.3");
-    General_Output_Sel->Items->Add("NISO_Z39.87");
-    General_Output_Sel->Items->Add("reVTMD");
-    General_Output_Sel->Items->Add(Prefs->Translate(__T("Custom")).c_str());
-         if (Prefs->Config(__T("Output"))==__T("Basic"))      General_Output_Sel->ItemIndex=0;
-    else if (Prefs->Config(__T("Output"))==__T("Sheet"))      General_Output_Sel->ItemIndex=1;
-    else if (Prefs->Config(__T("Output"))==__T("Tree"))       General_Output_Sel->ItemIndex=2;
-    else if (Prefs->Config(__T("Output"))==__T("Text"))       General_Output_Sel->ItemIndex=3;
-    else if (Prefs->Config(__T("Output"))==__T("HTML"))       General_Output_Sel->ItemIndex=4;
-    else if (Prefs->Config(__T("Output"))==__T("XML"))        General_Output_Sel->ItemIndex=5;
-    else if (Prefs->Config(__T("Output"))==__T("JSON"))       General_Output_Sel->ItemIndex=6;
-    else if (Prefs->Config(__T("Output"))==__T("Graph_Svg")) General_Output_Sel->ItemIndex=7;
-    else if (Prefs->Config(__T("Output"))==__T("MPEG-7_Strict")) General_Output_Sel->ItemIndex=8;
-    else if (Prefs->Config(__T("Output"))==__T("MPEG-7_Relaxed")) General_Output_Sel->ItemIndex=9;
-    else if (Prefs->Config(__T("Output"))==__T("MPEG-7_Extended")) General_Output_Sel->ItemIndex=10;
-    else if (Prefs->Config(__T("Output"))==__T("PBCore_1.2")) General_Output_Sel->ItemIndex=11;
-    else if (Prefs->Config(__T("Output"))==__T("PBCore_2.0")) General_Output_Sel->ItemIndex=12;
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.5")) General_Output_Sel->ItemIndex=13;
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.6")) General_Output_Sel->ItemIndex=14;
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_ps")) General_Output_Sel->ItemIndex=15;
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_sp")) General_Output_Sel->ItemIndex=16;
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_ps_json")) General_Output_Sel->ItemIndex=17;
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_sp_json")) General_Output_Sel->ItemIndex=18;
-    else if (Prefs->Config(__T("Output"))==__T("FIMS_1.1")) General_Output_Sel->ItemIndex=19;
-    else if (Prefs->Config(__T("Output"))==__T("FIMS_1.2")) General_Output_Sel->ItemIndex=20;
-    else if (Prefs->Config(__T("Output"))==__T("FIMS_1.3")) General_Output_Sel->ItemIndex=21;
-    else if (Prefs->Config(__T("Output"))==__T("NISO_Z39.87")) General_Output_Sel->ItemIndex=22;
-    else if (Prefs->Config(__T("Output"))==__T("reVTMD"))     General_Output_Sel->ItemIndex=23;
-    else if (Prefs->Config(__T("Output"))==__T("Custom"))     General_Output_Sel->ItemIndex=24;
+    General_Output_Keys.clear();
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("Basic")).c_str()); General_Output_Keys.push_back(__T("Basic"));
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("Sheet")).c_str()); General_Output_Keys.push_back(__T("Sheet"));
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("Tree")).c_str()); General_Output_Keys.push_back(__T("Tree"));
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("Text")).c_str()); General_Output_Keys.push_back(__T("Text"));
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("HTML")).c_str()); General_Output_Keys.push_back(__T("HTML"));
+    for (size_t Pos=0; Pos<MainF->OutputFormats.size(); Pos++)
+        if (MainF->M_View_OutputFormats[Pos])
+        {
+            General_Output_Sel->Items->Add(MainF->OutputFormats[Pos][1].c_str());
+            General_Output_Keys.push_back(MainF->OutputFormats[Pos][0]);
+        }
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("Graph")).c_str()); General_Output_Keys.push_back(__T("Graph_Svg"));
+    General_Output_Sel->Items->Add(Prefs->Translate(__T("Custom")).c_str()); General_Output_Keys.push_back(__T("Custom"));
+    General_Output_Sel->ItemIndex=0;
+    int OutputFormat_Pos=MainF->OutputFormats_Find(Prefs->Config(__T("Output")));
+    for (size_t Pos=0; Pos<General_Output_Keys.size(); Pos++)
+        if (General_Output_Keys[Pos]==Prefs->Config(__T("Output")) || (OutputFormat_Pos>=0 && General_Output_Keys[Pos]==MainF->OutputFormats[OutputFormat_Pos][0]))
+            General_Output_Sel->ItemIndex=(int)Pos;
     //-Advanced
     Setup_Advanced->Caption=Prefs->Translate(__T("Advanced")).c_str();
     CB_InscrireShell->Caption=Prefs->Translate(__T("Shell extension")).c_str();

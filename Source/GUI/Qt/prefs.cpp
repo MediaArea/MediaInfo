@@ -39,12 +39,12 @@ Preferences::Preferences(QSettings* settings, Core* C, QWidget *parent) :
     ui->treeWidget->setColumnHidden(1,true);
     ui->treeWidget->expandAll();
 
-    for(int v=VIEW_EASY;v<NB_VIEW;v++) {
+    foreach(ViewMode v, viewMenuOrder()) {
         #if defined(MEDIAINFO_HTML_NO)
         if (v==VIEW_HTML || v==VIEW_GRAPH)
             continue;
         #endif
-        ui->comboBox_defaultview->addItem(nameView((ViewMode)v),v);
+        ui->comboBox_defaultview->addItem(nameView(v),v);
     }
 
     QDir dir(":/languages/Translations");
@@ -79,7 +79,7 @@ Preferences::Preferences(QSettings* settings, Core* C, QWidget *parent) :
     ui->showMenu->setChecked(settings->value("showMenu",true).toBool());
     ui->showToolbar->setChecked(settings->value("showToolbar",true).toBool());
     ui->closeAllBeforeOpen->setChecked(settings->value("closeBeforeOpen",true).toBool());
-    ui->comboBox_defaultview->setCurrentIndex(settings->value("defaultView",VIEW_EASY).toInt());
+    ui->comboBox_defaultview->setCurrentIndex(ui->comboBox_defaultview->findData(viewFromSetting(settings->value("defaultView",VIEW_EASY))));
     ui->shellExtension->setChecked(settings->value("shellExtension",true).toBool());
     ui->shellExtension_separateInstance->setChecked(settings->value("shellExtension_separateInstance",false).toBool());
     ui->informVersion->setChecked(settings->value("informVersion",false).toBool());
@@ -160,7 +160,7 @@ void Preferences::saveSettings() {
     settings->setValue("showToolbar",ui->showToolbar->isChecked());
     settings->setValue("closeBeforeOpen",ui->closeAllBeforeOpen->isChecked());
     settings->setValue("checkForNewVersion",ui->checkForNewVersion->isChecked());
-    settings->setValue("defaultView",ui->comboBox_defaultview->currentIndex());
+    settings->setValue("defaultView",keyView(ui->comboBox_defaultview->currentData().toInt()));
     settings->setValue("language",ui->comboBox_language->itemData(ui->comboBox_language->currentIndex()).toString());
     settings->setValue("rememberToolBarPosition",ui->rememberToolBarPosition->isChecked());
     settings->setValue("rememberGeometry",ui->rememberGeometry->isChecked());

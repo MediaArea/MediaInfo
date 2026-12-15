@@ -55,4 +55,10 @@ typedef enum oMediaInfoStream_t
 +(void)setLanguageWithContents:(NSString*)langContents;
 +(void)setOptionStatic:(NSString*)option withValue:(NSString*)value;
 
+// Output formats provided by the library: NSArray of @[name, description, MIME type]
++(NSArray*)outputFormats;
+// Library name of an output format, also from names saved by older versions, or nil
++(NSString*)outputFormatNamed:(NSString*)value;
++(NSString*)outputFormatExtension:(NSString*)name;
+
 @end

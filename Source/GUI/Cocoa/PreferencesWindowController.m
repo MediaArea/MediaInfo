@@ -12,6 +12,7 @@
 #import "TextSize.h"
 #import "SubscribeWindowController.h"
 #import "SubscriptionManager.h"
+#import "oMediaInfoList.h"
 
 @interface PreferencesWindowController () 
 
@@ -146,30 +147,20 @@ static PreferencesWindowController *prefsCtrl = nil;
 	[self addViewToComboWithTitle:@"Compare" andValue:@"Compare"];
 	[self addViewToComboWithTitle:@"Text" andValue:@"Text"];
     [self addViewToComboWithTitle:@"HTML" andValue:@"HTML"];
-	[self addViewToComboWithTitle:@"XML" andValue:@"XML"];
-	[self addViewToComboWithTitle:@"JSON" andValue:@"JSON"];
+	for (NSArray *format in [oMediaInfoList outputFormats]) {
+		NSString *name = [format objectAtIndex:0];
+		if ([name isEqualToString:@"Text"] || [name isEqualToString:@"HTML"])
+			continue; //Already in the list
+		[self addViewToComboWithTitle:[format objectAtIndex:1] andValue:name];
+	}
 	[self addViewToComboWithTitle:@"Graph" andValue:@"Graph_Svg"];
-	[self addViewToComboWithTitle:@"MPEG-7 (strict)" andValue:@"MPEG-7_Strict"];
-	[self addViewToComboWithTitle:@"MPEG-7 (relaxed)" andValue:@"MPEG-7_Relaxed"];
-	[self addViewToComboWithTitle:@"MPEG-7 (extended)" andValue:@"MPEG-7_Extended"];
-	[self addViewToComboWithTitle:@"PBCore" andValue:@"PBCore"];
-	[self addViewToComboWithTitle:@"PBCore2" andValue:@"PBCore2"];
-	[self addViewToComboWithTitle:@"EBUCore 1.5" andValue:@"EBUCore 1.5"];
-	[self addViewToComboWithTitle:@"EBUCore 1.6" andValue:@"EBUCore 1.6"];
-	[self addViewToComboWithTitle:@"EBUCore 1.8 (acq. metadata: parameter then segment)" andValue:@"EBUCore_1.8_ps"];
-	[self addViewToComboWithTitle:@"EBUCore 1.8 (acq. metadata: segment then parameter)" andValue:@"EBUCore_1.8_sp"];
-	[self addViewToComboWithTitle:@"EBUCore 1.8 (acq. metadata: parameter then segment, json output)" andValue:@"EBUCore_1.8_ps_JSON"];
-	[self addViewToComboWithTitle:@"EBUCore 1.8 (acq. metadata: segment then parameter, json output)" andValue:@"EBUCore_1.8_sp_JSON"];
-	[self addViewToComboWithTitle:@"FIMS 1.1" andValue:@"FIMS_1.1"];
-	[self addViewToComboWithTitle:@"FIMS 1.2" andValue:@"FIMS_1.2"];
-	[self addViewToComboWithTitle:@"FIMS 1.3" andValue:@"FIMS_1.3"];
-	[self addViewToComboWithTitle:@"reVTMD" andValue:@"reVTMD"];
-	[self addViewToComboWithTitle:@"NISO Z39.87" andValue:@"NISO_Z39.87"];
 
 	NSString *savedView = [[NSUserDefaults standardUserDefaults] objectForKey:@"defaultView"];
 	
 	if(savedView == nil)
 		savedView = @"Easy";
+	else if ([oMediaInfoList outputFormatNamed:savedView])
+		savedView = [oMediaInfoList outputFormatNamed:savedView]; //Also names saved by older versions
 
 	for(NSMenuItem *i in [[viewCombo menu] itemArray]) {
 		if([[i representedObject] isEqualToString:savedView]) {

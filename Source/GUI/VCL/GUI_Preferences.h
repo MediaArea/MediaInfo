@@ -118,6 +118,7 @@ __published:    // IDE-managed Components
     void __fastcall Advanced_LegacyStreamDisplayClick(TObject *Sender);
     void __fastcall CB_InscrireShell_RetainLegacyClick(TObject *Sender);
 private:    // User declarations
+    std::vector<ZenLib::Ztring> General_Output_Keys; //Value of the Output preference for each item of General_Output_Sel
 public:        // User declarations
     __fastcall TPreferencesF(TComponent* Owner);
     void __fastcall ComboBox_Update(TComboBox *CB, Prefs_t List);

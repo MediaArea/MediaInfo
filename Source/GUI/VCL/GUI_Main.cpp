@@ -393,32 +393,16 @@ void __fastcall TMainF::GUI_Configure()
         I->Option_Static(__T("LegacyStreamDisplay"), Prefs->Config(__T("LegacyStreamDisplay")));
 
     //Menu - View
+    OutputFormats_Create();
          if (Prefs->Config(__T("Output"))==__T("Basic")) {M_View_EasyClick(NULL); M_View_Easy->Checked=true;}
     else if (Prefs->Config(__T("Output"))==__T("Sheet")) {M_View_SheetClick(NULL); M_View_Sheet->Checked=true;}
     else if (Prefs->Config(__T("Output"))==__T("Tree")) {M_View_TreeClick(NULL); M_View_Tree->Checked=true;}
     else if (Prefs->Config(__T("Output"))==__T("Text")) {M_View_TextClick(NULL); M_View_Text->Checked=true;}
     else if (Prefs->Config(__T("Output"))==__T("HTML")) {M_View_HTMLClick(NULL); M_View_HTML->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("XML")) {M_View_XMLClick(NULL); M_View_XML->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("MIXML")) {M_View_XMLClick(NULL); M_View_XML->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("JSON")) {M_View_JSONClick(NULL); M_View_JSON->Checked=true;}
     else if (Prefs->Config(__T("Output"))==__T("Graph_Svg")) {M_View_Graph_SvgClick(NULL); M_View_Graph_Svg->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("MPEG-7_Strict")) {M_View_MPEG7_StrictClick(NULL); M_View_MPEG7_Strict->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("MPEG-7_Relaxed")) {M_View_MPEG7_RelaxedClick(NULL); M_View_MPEG7_Relaxed->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("MPEG-7_Extended")) {M_View_MPEG7_ExtendedClick(NULL); M_View_MPEG7_Extended->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("PBCore_1.2")) {M_View_PBCoreClick(NULL); M_View_PBCore->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("PBCore_2.0")) {M_View_PBCore2Click(NULL); M_View_PBCore2->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.5")) {M_View_EBUCore_1_5Click(NULL); M_View_EBUCore_1_5->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.6")) {M_View_EBUCore_1_6Click(NULL); M_View_EBUCore_1_6->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_ps")) {M_View_EBUCore_1_8_psClick(NULL); M_View_EBUCore_1_8_ps->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_sp")) {M_View_EBUCore_1_8_spClick(NULL); M_View_EBUCore_1_8_sp->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_ps_json")) {M_View_EBUCore_1_8_ps_jsonClick(NULL); M_View_EBUCore_1_8_ps_json->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("EBUCore_1.8_sp_json")) {M_View_EBUCore_1_8_sp_jsonClick(NULL); M_View_EBUCore_1_8_sp_json->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("FIMS_1.1")) {M_View_FIMS_1_1Click(NULL); M_View_FIMS_1_1->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("FIMS_1.2")) {M_View_FIMS_1_2Click(NULL); M_View_FIMS_1_2->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("FIMS_1.3")) {M_View_FIMS_1_3Click(NULL); M_View_FIMS_1_3->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("NISO_Z39.87")) {M_View_NISO_Z39_87Click(NULL); M_View_NISO_Z39_87->Checked=true;}
-    else if (Prefs->Config(__T("Output"))==__T("reVTMD")) {M_View_reVTMDClick(NULL); M_View_reVTMD->Checked=true;}
     else if (Prefs->Config(__T("Output"))==__T("Custom")) {M_View_CustomClick(NULL); M_View_Custom->Checked=true;}
+    else if (OutputFormats_Find(Prefs->Config(__T("Output")))>=0) {M_View_OutputFormatClick(M_View_OutputFormats[OutputFormats_Find(Prefs->Config(__T("Output")))]);}
+    else {M_View_EasyClick(NULL); M_View_Easy->Checked=true;} //Including output formats not provided anymore by MediaInfoLib
 
     //Menu - Options
     M_Options_ShowToolBar->Checked=Prefs->Config(__T("ShowToolBar")).To_int32s();
@@ -1079,10 +1063,12 @@ void __fastcall TMainF::Refresh(TTabSheet *Page)
     //Custom
     else if (Page==Page_Custom)
     {
-        if (M_View_XML->Checked)
-            I->Option_Static(__T("Inform"), __T("MIXML"));
-        else if (M_View_JSON->Checked)
-            I->Option_Static(__T("Inform"), __T("JSON"));
+        int OutputFormat_Pos=-1;
+        for (size_t Pos=0; Pos<M_View_OutputFormats.size(); Pos++)
+            if (M_View_OutputFormats[Pos] && M_View_OutputFormats[Pos]->Checked)
+                OutputFormat_Pos=(int)Pos;
+        if (OutputFormat_Pos>=0)
+            I->Option_Static(__T("Inform"), OutputFormats[OutputFormat_Pos][0]);
         else if (M_View_Graph_Svg->Checked)
         {
             if (!Prefs->Config(__T("Graph_Adm_ShowTrackUIDs")).empty())
@@ -1093,38 +1079,6 @@ void __fastcall TMainF::Refresh(TTabSheet *Page)
 
             I->Option_Static(__T("Inform"), __T("Graph_Svg"));
         }
-        else if (M_View_MPEG7_Strict->Checked)
-            I->Option_Static(__T("Inform"), __T("MPEG-7_Strict"));
-        else if (M_View_MPEG7_Relaxed->Checked)
-            I->Option_Static(__T("Inform"), __T("MPEG-7_Relaxed"));
-        else if (M_View_MPEG7_Extended->Checked)
-            I->Option_Static(__T("Inform"), __T("MPEG-7_Extended"));
-        else if (M_View_PBCore->Checked)
-            I->Option_Static(__T("Inform"), __T("PBCore_1.2"));
-        else if (M_View_PBCore2->Checked)
-            I->Option_Static(__T("Inform"), __T("PBCore_2.0"));
-        else if (M_View_EBUCore_1_5->Checked)
-            I->Option_Static(__T("Inform"), __T("EBUCore_1.5"));
-        else if (M_View_EBUCore_1_6->Checked)
-            I->Option_Static(__T("Inform"), __T("EBUCore_1.6"));
-        else if (M_View_EBUCore_1_8_ps->Checked)
-            I->Option_Static(__T("Inform"), __T("EBUCore_1.8_ps"));
-        else if (M_View_EBUCore_1_8_sp->Checked)
-            I->Option_Static(__T("Inform"), __T("EBUCore_1.8_sp"));
-        else if (M_View_EBUCore_1_8_ps_json->Checked)
-            I->Option_Static(__T("Inform"), __T("EBUCore_1.8_ps_JSON"));
-        else if (M_View_EBUCore_1_8_sp_json->Checked)
-            I->Option_Static(__T("Inform"), __T("EBUCore_1.8_sp_JSON"));
-        else if (M_View_FIMS_1_1->Checked)
-            I->Option_Static(__T("Inform"), __T("FIMS_1.1"));
-        else if (M_View_FIMS_1_2->Checked)
-            I->Option_Static(__T("Inform"), __T("FIMS_1.2"));
-        else if (M_View_FIMS_1_3->Checked)
-            I->Option_Static(__T("Inform"), __T("FIMS_1.3"));
-        else if (M_View_reVTMD->Checked)
-            I->Option_Static(__T("Inform"), __T("reVTMD"));
-        else if (M_View_NISO_Z39_87->Checked)
-            I->Option_Static(__T("Inform"), __T("NISO_Z39.87"));
         else
             I->Option_Static(__T("Inform"), Prefs->Details[Prefs_Custom].Read());
         Ztring S1=I->Inform();
@@ -1476,62 +1430,6 @@ void __fastcall TMainF::M_View_HTMLClick(TObject *Sender)
 }
 
 //---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_XMLClick(TObject *Sender)
-{
-    M_View_XML->Checked=true;
-    ToolBar_View_XML->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_JSONClick(TObject *Sender)
-{
-    M_View_JSON->Checked=true;
-    ToolBar_View_JSON->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_MPEG7_StrictClick(TObject *Sender)
-{
-    M_View_MPEG7_Strict->Checked=true;
-    ToolBar_View_MPEG7_Strict->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_MPEG7_RelaxedClick(TObject *Sender)
-{
-    M_View_MPEG7_Relaxed->Checked=true;
-    ToolBar_View_MPEG7_Relaxed->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_MPEG7_ExtendedClick(TObject *Sender)
-{
-    M_View_MPEG7_Extended->Checked=true;
-    ToolBar_View_MPEG7_Extended->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_reVTMDClick(TObject *Sender)
-{
-    M_View_reVTMD->Checked=true;
-    ToolBar_View_reVTMD->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_NISO_Z39_87Click(TObject *Sender)
-{
-    M_View_NISO_Z39_87->Checked=true;
-    ToolBar_View_NISO_Z39_87->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
 void __fastcall TMainF::M_View_Graph_SvgClick(TObject *Sender)
 {
     M_View_Graph_Svg->Checked=true;
@@ -1540,90 +1438,64 @@ void __fastcall TMainF::M_View_Graph_SvgClick(TObject *Sender)
 }
 
 //---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_PBCoreClick(TObject *Sender)
+void TMainF::OutputFormats_Create()
 {
-    M_View_PBCore->Checked=true;
-    ToolBar_View_PBCore->Checked=true;
-    ChangePage(Page_Custom);
+    if (!OutputFormats.empty())
+        return; //Already done
+
+    OutputFormats.Separator_Set(0, __T("\n"));
+    OutputFormats.Separator_Set(1, __T(","));
+    Ztring List=I->Option_Static(__T("Info_OutputFormats_CSV"));
+    List.FindAndReplace(__T("\r"), Ztring(), 0, Ztring_Recursive);
+    OutputFormats.Write(List);
+
+    for (size_t Pos=0; Pos<OutputFormats.size(); Pos++)
+    {
+        M_View_OutputFormats.push_back(NULL);
+        ToolBar_View_OutputFormats.push_back(NULL);
+        if (OutputFormats[Pos].size()<3 || OutputFormats[Pos][0].empty() || OutputFormats[Pos][0]==__T("Text") || OutputFormats[Pos][0]==__T("HTML"))
+            continue; //Not usable or with a dedicated view
+
+        for (int Menu=0; Menu<2; Menu++)
+        {
+            TMenuItem* Item=new TMenuItem(this);
+            Item->Caption=OutputFormats[Pos][1].c_str();
+            Item->AutoCheck=true;
+            Item->RadioItem=true;
+            Item->Tag=(int)Pos;
+            Item->OnClick=M_View_OutputFormatClick;
+            if (Menu==0)
+            {
+                M_View->Insert(M_View->IndexOf(M_View_Graph_Svg), Item);
+                M_View_OutputFormats[Pos]=Item;
+            }
+            else
+            {
+                ToolBar_View_Menu->Items->Insert(ToolBar_View_Menu->Items->IndexOf(ToolBar_View_Graph_Svg), Item);
+                ToolBar_View_OutputFormats[Pos]=Item;
+            }
+        }
+    }
 }
 
 //---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_PBCore2Click(TObject *Sender)
+int TMainF::OutputFormats_Find(const Ztring& Name)
 {
-    M_View_PBCore2->Checked=true;
-    ToolBar_View_PBCore2->Checked=true;
-    ChangePage(Page_Custom);
+    Ztring ToFind=Name;
+    if (ToFind==__T("MIXML"))
+        ToFind=__T("XML");
+    for (size_t Pos=0; Pos<OutputFormats.size(); Pos++)
+        if (M_View_OutputFormats[Pos] && _wcsicmp(OutputFormats[Pos][0].c_str(), ToFind.c_str())==0)
+            return (int)Pos;
+    return -1;
 }
 
 //---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_EBUCore_1_5Click(TObject *Sender)
+void __fastcall TMainF::M_View_OutputFormatClick(TObject *Sender)
 {
-    M_View_EBUCore_1_5->Checked=true;
-    ToolBar_View_EBUCore_1_5->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_EBUCore_1_6Click(TObject *Sender)
-{
-    M_View_EBUCore_1_6->Checked=true;
-    ToolBar_View_EBUCore_1_6->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_EBUCore_1_8_psClick(TObject *Sender)
-{
-    M_View_EBUCore_1_8_ps->Checked=true;
-    ToolBar_View_EBUCore_1_8_ps->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_EBUCore_1_8_spClick(TObject *Sender)
-{
-    M_View_EBUCore_1_8_sp->Checked=true;
-    ToolBar_View_EBUCore_1_8_sp->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_EBUCore_1_8_ps_jsonClick(TObject *Sender)
-{
-    M_View_EBUCore_1_8_ps_json->Checked=true;
-    ToolBar_View_EBUCore_1_8_ps_json->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_EBUCore_1_8_sp_jsonClick(TObject *Sender)
-{
-    M_View_EBUCore_1_8_sp_json->Checked=true;
-    ToolBar_View_EBUCore_1_8_sp_json->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_FIMS_1_1Click(TObject *Sender)
-{
-    M_View_FIMS_1_1->Checked=true;
-    ToolBar_View_FIMS_1_1->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_FIMS_1_2Click(TObject *Sender)
-{
-    M_View_FIMS_1_2->Checked=true;
-    ToolBar_View_FIMS_1_2->Checked=true;
-    ChangePage(Page_Custom);
-}
-
-//---------------------------------------------------------------------------
-void __fastcall TMainF::M_View_FIMS_1_3Click(TObject *Sender)
-{
-    M_View_FIMS_1_3->Checked=true;
-    ToolBar_View_FIMS_1_3->Checked=true;
+    size_t Pos=((TMenuItem*)Sender)->Tag;
+    M_View_OutputFormats[Pos]->Checked=true;
+    ToolBar_View_OutputFormats[Pos]->Checked=true;
     ChangePage(Page_Custom);
 }
 

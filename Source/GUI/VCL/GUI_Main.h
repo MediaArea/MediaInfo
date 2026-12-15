@@ -38,6 +38,8 @@
 #include <Winapi.WebView2.hpp>
 #include <SHDocVw.hpp>
 #include "GUI_Sponsor.h"
+#include <vector>
+#include <ZenLib/ZtringListList.h>
 //---------------------------------------------------------------------------
 
 //---------------------------------------------------------------------------
@@ -175,44 +177,8 @@ __published:    // IDE-managed Components
     TMenuItem *M_Debug_TraceLevel90;
     TMenuItem *M_Debug_TraceLevel100;
     TMenuItem *M_NewVersion;
-    TMenuItem *M_View_XML;
-    TMenuItem *M_View_JSON;
-    TMenuItem *M_View_MPEG7_Strict;
-    TMenuItem *M_View_MPEG7_Relaxed;
-    TMenuItem *M_View_MPEG7_Extended;
-    TMenuItem *M_View_PBCore;
-    TMenuItem *M_View_PBCore2;
-    TMenuItem *M_View_EBUCore_1_5;
-    TMenuItem *M_View_EBUCore_1_6;
-    TMenuItem *M_View_EBUCore_1_8_ps;
-    TMenuItem *M_View_EBUCore_1_8_sp;
-    TMenuItem *M_View_EBUCore_1_8_ps_json;
-    TMenuItem *M_View_EBUCore_1_8_sp_json;
-    TMenuItem *M_View_FIMS_1_1;
-    TMenuItem *M_View_FIMS_1_2;
-    TMenuItem *M_View_FIMS_1_3;
     TMenuItem *M_Sponsor;
-    TMenuItem *M_View_reVTMD;
-    TMenuItem *M_View_NISO_Z39_87;
     TMenuItem *M_View_Graph_Svg;
-    TMenuItem *ToolBar_View_XML;
-    TMenuItem *ToolBar_View_JSON;
-    TMenuItem *ToolBar_View_MPEG7_Strict;
-    TMenuItem *ToolBar_View_MPEG7_Relaxed;
-    TMenuItem *ToolBar_View_MPEG7_Extended;
-    TMenuItem *ToolBar_View_PBCore;
-    TMenuItem *ToolBar_View_PBCore2;
-    TMenuItem *ToolBar_View_EBUCore_1_5;
-    TMenuItem *ToolBar_View_EBUCore_1_6;
-    TMenuItem *ToolBar_View_EBUCore_1_8_ps;
-    TMenuItem *ToolBar_View_EBUCore_1_8_sp;
-    TMenuItem *ToolBar_View_EBUCore_1_8_ps_json;
-    TMenuItem *ToolBar_View_EBUCore_1_8_sp_json;
-    TMenuItem *ToolBar_View_FIMS_1_1;
-    TMenuItem *ToolBar_View_FIMS_1_2;
-    TMenuItem *ToolBar_View_FIMS_1_3;
-    TMenuItem *ToolBar_View_reVTMD;
-    TMenuItem *ToolBar_View_NISO_Z39_87;
     TMenuItem *ToolBar_View_Graph_Svg;
     TImageCollection *ImageCollection1;
     TVirtualImageList *Menu_Image;
@@ -274,25 +240,7 @@ __published:    // IDE-managed Components
     void __fastcall M_Debug_Dummy_MovieClick(TObject *Sender);
     void __fastcall M_Debug_DummyClick(TObject *Sender);
     void __fastcall M_NewVersionClick(TObject *Sender);
-    void __fastcall M_View_MPEG7_StrictClick(TObject *Sender);
-    void __fastcall M_View_MPEG7_RelaxedClick(TObject *Sender);
-    void __fastcall M_View_MPEG7_ExtendedClick(TObject *Sender);
-    void __fastcall M_View_PBCoreClick(TObject *Sender);
-    void __fastcall M_View_PBCore2Click(TObject *Sender);
-    void __fastcall M_View_EBUCore_1_5Click(TObject *Sender);
-    void __fastcall M_View_EBUCore_1_6Click(TObject *Sender);
-    void __fastcall M_View_EBUCore_1_8_psClick(TObject *Sender);
-    void __fastcall M_View_EBUCore_1_8_spClick(TObject *Sender);
-    void __fastcall M_View_EBUCore_1_8_ps_jsonClick(TObject *Sender);
-    void __fastcall M_View_EBUCore_1_8_sp_jsonClick(TObject *Sender);
-    void __fastcall M_View_FIMS_1_1Click(TObject *Sender);
-    void __fastcall M_View_FIMS_1_2Click(TObject *Sender);
-    void __fastcall M_View_FIMS_1_3Click(TObject *Sender);
-    void __fastcall M_View_XMLClick(TObject *Sender);
-    void __fastcall M_View_JSONClick(TObject *Sender);
     void __fastcall M_SponsorClick(TObject *Sender);
-    void __fastcall M_View_reVTMDClick(TObject *Sender);
-    void __fastcall M_View_NISO_Z39_87Click(TObject *Sender);
     void __fastcall M_View_Graph_SvgClick(TObject *Sender);
     void __fastcall M_Options_FullParsingClick(TObject *Sender);
     void __fastcall ApplicationEvents1OnSettingChange(TObject *Sender, int Flag, const UnicodeString Section,
@@ -313,7 +261,15 @@ private:    // User declarations
     bool __fastcall WindowsDarkModeEnabled();
     void __fastcall ConfigTheme();
     std::wstring __fastcall InjectHTMLStyle(const wchar_t* HTMLDocument);
+    void OutputFormats_Create();
 public:        // User declarations
+    //Output formats provided by MediaInfoLib (Info_OutputFormats), with their menu items (NULL if there is a dedicated view)
+    ZenLib::ZtringListList OutputFormats; //Name, description, MIME type
+    std::vector<TMenuItem*> M_View_OutputFormats;
+    std::vector<TMenuItem*> ToolBar_View_OutputFormats;
+    int OutputFormats_Find(const ZenLib::Ztring& Name); //Position in OutputFormats, also with the names of older versions, -1 if not found
+    void __fastcall M_View_OutputFormatClick(TObject *Sender);
+
     MESSAGE void __fastcall HandleDropFiles (TMessage&);
     BEGIN_MESSAGE_MAP
         MESSAGE_HANDLER(WM_DROPFILES, TMessage, HandleDropFiles);
