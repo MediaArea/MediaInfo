@@ -278,7 +278,7 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
             [oMediaInfoList setOptionStatic:@"Graph_Adm_ShowTrackUIDs" withValue:(value?@"1":@"0")];
         }
 
-        if ([[NSUserDefaults standardUserDefaults] objectForKey:@"graphAdmShowChannelFormat"]!=nil)
+        if ([[NSUserDefaults standardUserDefaults] objectForKey:@"graphAdmShowChannelFormats"]!=nil)
         {
             BOOL value = [[NSUserDefaults standardUserDefaults] boolForKey:@"graphAdmShowChannelFormats"];
             [oMediaInfoList setOptionStatic:@"Graph_Adm_ShowChannelFormats" withValue:(value?@"1":@"0")];
