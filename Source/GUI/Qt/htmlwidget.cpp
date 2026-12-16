@@ -13,6 +13,10 @@
 #include <QDir>
 #include <QStyleHints>
 #include <QVBoxLayout>
+#ifndef EDGE_WEBVIEW2_YES
+#include <QDesktopServices>
+#include <QWebEnginePage>
+#endif
 
 #define wstring2QString(_DATA) \
     QString::fromUtf8(Ztring(_DATA).To_UTF8().c_str())
@@ -20,6 +24,26 @@
     Ztring().From_UTF8(_DATA.toUtf8())
 
 using namespace ZenLib;
+
+#ifndef EDGE_WEBVIEW2_YES
+namespace {
+// Open the web links of the report in the default browser
+class ReportPage : public QWebEnginePage {
+public:
+    using QWebEnginePage::QWebEnginePage;
+
+protected:
+    bool acceptNavigationRequest(const QUrl &url, NavigationType type, bool isMainFrame) override {
+        if (isMainFrame && (url.scheme() == "http" || url.scheme() == "https")) {
+            if (type == NavigationTypeLinkClicked)
+                QDesktopServices::openUrl(url);
+            return false;
+        }
+        return QWebEnginePage::acceptNavigationRequest(url, type, isMainFrame);
+    }
+};
+}
+#endif
 
 HTMLViewWidget::HTMLViewWidget(Core *C, QSettings *settings, QWidget *parent)
     : QWidget(parent), C(C), FilePos(0) {
@@ -50,6 +74,10 @@ HTMLViewWidget::HTMLViewWidget(Core *C, QSettings *settings, QWidget *parent)
         layout->addWidget(webView);
         this->setLayout(layout);
     }
+
+#ifndef EDGE_WEBVIEW2_YES
+    webView->setPage(new ReportPage(webView));
+#endif
 
 #if defined(EDGE_WEBVIEW2_YES) && (QT_VERSION >= QT_VERSION_CHECK(6, 8, 0))
     webView->setPreferredColorScheme(qApp->styleHints()->colorScheme());
