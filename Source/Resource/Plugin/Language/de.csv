@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Verlustbehaftet
 Compression_Ratio;Kompressions-Verhältnis
 comprprof;RF-Profil (compr)
 Conductor;Leiter
+Conformance_EbuQcCards;HTML: EBU-QC-Karte zu jeder Konformitätsmeldung anzeigen
 ConformanceCheck;Konformitätsprüfung
 ConformanceErrors;Konformitätsfehler
 ConformanceInfos;Konformitätsinformationen
@@ -477,6 +478,7 @@ DynamicObject;Dynamisches Objekt
 DynamicRangeControl;Dynamikkompression
 dynrngprof;Leitungsprofil (dynrng)
 Eac3DrcProfile;E-AC-3 Dynamikkompressionsprofil
+EbuQcCards;EBU-QC-Karten
 Edit;Bearbeiten
 EditedBy;Bearbeitet von
 EditorialClassification;Redaktionelle Klassifizierung

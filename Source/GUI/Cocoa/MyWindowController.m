@@ -13,6 +13,7 @@
 #import "SubscribeWindowController.h"
 #import "ProgressDialog.h"
 #import "TextSize.h"
+#import "PreferencesWindowController.h"
 
 #define kEasyTabIndex 0
 #define kTreeTabIndex 1
@@ -30,6 +31,7 @@
 @interface MyWindowController ()
 - (void)applyTextSizeToEasyTab;
 - (void)textSizeDidChange:(NSNotification *)notification;
+- (void)ebuQcCardsDidChange:(NSNotification *)notification;
 - (NSString *)currentInform;
 - (void)addOutputFormatsToMenu:(NSMenu *)menu;
 - (void)setupExportFormats;
@@ -82,6 +84,10 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 	[[NSNotificationCenter defaultCenter] addObserver:self
 											 selector:@selector(textSizeDidChange:)
 												 name:TextSizeDidChangeNotification
+											   object:nil];
+	[[NSNotificationCenter defaultCenter] addObserver:self
+											 selector:@selector(ebuQcCardsDidChange:)
+												 name:EbuQcCardsDidChangeNotification
 											   object:nil];
 
 	[self applyTextSizeToEasyTab];
@@ -956,6 +962,14 @@ NSString* TextKindToNSString(ViewMenu_Kind kind)
 
 	[textField.textStorage setAttributedString:as];
 	[as release];
+}
+
+- (void)ebuQcCardsDidChange:(NSNotification *)notification {
+	if (!mediaList || selectedFileIndex >= [mediaList count])
+		return;
+
+	if ([tabs indexOfTabViewItem:tabs.selectedTabViewItem] == kHTMLTabIndex && _lastTextKind == Kind_HTML)
+		[self updateHTMLTabWithFileAtIndex:selectedFileIndex];
 }
 
 - (void)textSizeDidChange:(NSNotification *)notification {

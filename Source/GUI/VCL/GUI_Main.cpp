@@ -391,6 +391,8 @@ void __fastcall TMainF::GUI_Configure()
     //Options that are set before opening files
     if (!Prefs->Config(__T("LegacyStreamDisplay")).empty())
         I->Option_Static(__T("LegacyStreamDisplay"), Prefs->Config(__T("LegacyStreamDisplay")));
+    if (!Prefs->Config(__T("Conformance_EbuQcCards")).empty())
+        I->Option_Static(__T("Conformance_EbuQcCards"), Prefs->Config(__T("Conformance_EbuQcCards")));
 
     //Menu - View
     OutputFormats_Create();

@@ -38,6 +38,7 @@ class ReportDetailFragment : Fragment() {
     private var _binding: ReportDetailBinding? = null
     private val binding get() = _binding!!
     private var currentViewMode: String = "HTML"
+    private var displayedEbuQcCards: Boolean = false
     var reportId: Int? = null
 
     private val saveFile =
@@ -181,9 +182,23 @@ class ReportDetailFragment : Fragment() {
         }, viewLifecycleOwner, Lifecycle.State.RESUMED)
     }
 
+    override fun onResume() {
+        super.onResume()
+
+        // The option may have been changed in the settings
+        if (currentViewMode == "HTML" && updateEbuQcCards() != displayedEbuQcCards)
+            showReport()
+    }
+
+    private fun updateEbuQcCards(): Boolean {
+        Core.ebuQcCards = sharedPreferences?.getBoolean(getString(R.string.preferences_ebuqc_cards_key), false) ?: false
+        return Core.ebuQcCards
+    }
+
     private fun showReport() {
         val id = reportId ?: return
         val mode = currentViewMode
+        displayedEbuQcCards = updateEbuQcCards()
         // Show the report
         viewLifecycleOwner.lifecycleScope.launch {
             val reportObject = activityListener.getReportViewModel().getReport(id)

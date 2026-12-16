@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Cu pierderi
 Compression_Ratio;Rată de compresie
 comprprof;Profil RF (compr)
 Conductor;Dirijor
+Conformance_EbuQcCards;HTML: afișează cardul EBU QC pentru fiecare mesaj de conformitate
 ConformanceCheck;Verificare de conformitate
 ConformanceErrors;Erori de conformitate
 ConformanceInfos;Informații de conformitate
@@ -477,6 +478,7 @@ DynamicObject;Obiect dinamic
 DynamicRangeControl;Controlul gamei dinamice
 dynrngprof;Profil Line (dynrng)
 Eac3DrcProfile;Profil DRC E-AC-3
+EbuQcCards;Carduri EBU QC
 Edit;Editare
 EditedBy;Editat de
 EditorialClassification;Clasificare editorială

@@ -84,6 +84,7 @@ Preferences::Preferences(QSettings* settings, Core* C, QWidget *parent) :
     ui->shellExtension_separateInstance->setChecked(settings->value("shellExtension_separateInstance",false).toBool());
     ui->informVersion->setChecked(settings->value("informVersion",false).toBool());
     ui->informTimestamp->setChecked(settings->value("informTimestamp",false).toBool());
+    ui->ebuQcCards->setChecked(settings->value("ebuQcCards",false).toBool());
     ui->displayCaptions->setCurrentIndex(settings->value("displayCaptions",1).toInt());
     ui->legacyStreamDisplay->setChecked(settings->value("legacyStreamDisplay",false).toBool());
     ui->coverData->setChecked(settings->value("coverData",false).toBool());
@@ -168,6 +169,7 @@ void Preferences::saveSettings() {
     settings->setValue("shellExtension_separateInstance",ui->shellExtension_separateInstance->isChecked());
     settings->setValue("informVersion",ui->informVersion->isChecked());
     settings->setValue("informTimestamp",ui->informTimestamp->isChecked());
+    settings->setValue("ebuQcCards",ui->ebuQcCards->isChecked());
     settings->setValue("displayCaptions",ui->displayCaptions->currentIndex());
     settings->setValue("legacyStreamDisplay",ui->legacyStreamDisplay->isChecked());
     settings->setValue("coverData",ui->coverData->isChecked());

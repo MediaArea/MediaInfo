@@ -18,6 +18,7 @@
 "Clear list" = "Clear list"; /* csv="ClearList"; */
 "Subscribe" = "Subscribe"; /* csv="Subscribe"; */
 "Dark mode" = "Dark mode"; /* csv="DarkMode"; */
+"EBU QC cards" = "EBU QC cards"; /* csv="EbuQcCards"; */
 "Documents" = "Documents"; /* csv="Documents"; */
 "Language" = "Language"; /*csv="Language"; */
 "Gallery" = "Gallery"; /* csv="Gallery"; */

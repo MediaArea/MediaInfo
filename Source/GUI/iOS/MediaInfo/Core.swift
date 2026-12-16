@@ -19,6 +19,7 @@ extension Notification.Name {
     static let darkModeDisabled = Notification.Name("net.mediaarea.mediainfo.ios.notifications.darkModeDisabled")
     static let translateReportEnabled = Notification.Name("net.mediaarea.mediainfo.ios.notifications.translateReportEnabled")
     static let translateReportDisabled = Notification.Name("net.mediaarea.mediainfo.ios.notifications.translateReportDisabled")
+    static let ebuQcCardsChanged = Notification.Name("net.mediaarea.mediainfo.ios.notifications.ebuQcCardsChanged")
 }
 
 class Core {
@@ -63,6 +64,16 @@ class Core {
         set {
             UserDefaults.standard.set(newValue, forKey: "UserLocale")
             NotificationCenter.default.post(name: newValue ? .translateReportEnabled : .translateReportDisabled, object: nil)
+        }
+    }
+
+    var ebuQcCards: Bool {
+        get {
+            return UserDefaults.standard.bool(forKey: "EbuQcCards")
+        }
+        set {
+            UserDefaults.standard.set(newValue, forKey: "EbuQcCards")
+            NotificationCenter.default.post(name: .ebuQcCardsChanged, object: nil)
         }
     }
 
@@ -236,6 +247,12 @@ class Core {
 
         _ = "Input_Compressed".withWideChars { wName in
             "zlib+base64".withWideChars { wValue in
+                MediaInfo_Option(mi, wName, wValue)
+            }
+        }
+
+        _ = "Conformance_EbuQcCards".withWideChars { wName in
+            (ebuQcCards ? "1" : "0").withWideChars { wValue in
                 MediaInfo_Option(mi, wName, wValue)
             }
         }

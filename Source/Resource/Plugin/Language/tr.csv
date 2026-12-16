@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Kayıplı
 Compression_Ratio;Sıkıştırma oranı
 comprprof;comprprof
 Conductor;Orkestra şefi
+Conformance_EbuQcCards;HTML: Her uygunluk iletisinin EBU QC kartını göster
 ConformanceCheck;Uygunluk Denetimi
 ConformanceErrors;Uygunluk Hataları
 ConformanceInfos;Uygunluk Bilgileri
@@ -477,6 +478,7 @@ DynamicObject;Dinamik Nesne
 DynamicRangeControl;Dinamik Aralık Kontrolü
 dynrngprof;dynrngprof
 Eac3DrcProfile;E-AC-3 DRC Profili
+EbuQcCards;EBU QC kartları
 Edit;Düzenle
 EditedBy;Düzenleyen
 EditorialClassification;Editöryal Sınıflandırma

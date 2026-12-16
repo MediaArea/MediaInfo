@@ -389,6 +389,7 @@ Compression_Mode_Lossy;非可逆
 Compression_Ratio;圧縮比
 comprprof;RF（compr）プロファイル
 Conductor;指揮
+Conformance_EbuQcCards;HTML：適合性メッセージごとにEBU QCカードを表示
 ConformanceCheck;適合性の確認
 ConformanceErrors;適合性エラー
 ConformanceInfos;適合性情報
@@ -477,6 +478,7 @@ DynamicObject;ダイナミックオブジェクト
 DynamicRangeControl;ダイナミックレンジコントロール（DRC）
 dynrngprof;ライン（dynrng）プロファイル
 Eac3DrcProfile;E-AC-3 DRCプロファイル
+EbuQcCards;EBU QCカード
 Edit;編集
 EditedBy;編集者
 EditorialClassification;編集分類

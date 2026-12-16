@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Lesapan (Lossy)
 Compression_Ratio;Rasio kompresi
 comprprof;Profil RF (compr)
 Conductor;Konduktor
+Conformance_EbuQcCards;HTML: Tampilkan kartu EBU QC untuk setiap pesan kesesuaian
 ConformanceCheck;Uji kesesuaian
 ConformanceErrors;Galat kesesuaian
 ConformanceInfos;Informasi kesesuaian
@@ -477,6 +478,7 @@ DynamicObject;Objek dinamis
 DynamicRangeControl;Kendali Rentang Dinamis
 dynrngprof;Profil Line (dynrng)
 Eac3DrcProfile;Profil DRC E-AC-3
+EbuQcCards;Kartu EBU QC
 Edit;Sunting
 EditedBy;Disunting oleh
 EditorialClassification;Klasifikasi editorial

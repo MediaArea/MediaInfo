@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Com perdas
 Compression_Ratio;Taxa de Compressão
 comprprof;Perfil RF (compr)
 Conductor;Regente
+Conformance_EbuQcCards;HTML: Exibir o cartão EBU QC de cada mensagem de conformidade
 ConformanceCheck;Verificação de conformidade
 ConformanceErrors;Erros de conformidade
 ConformanceInfos;Informação de conformidade
@@ -477,6 +478,7 @@ DynamicObject;Objeto dinâmico
 DynamicRangeControl;Controle de Faixa Dinâmica (DRC)
 dynrngprof;Perfil de linha (dynrng)
 Eac3DrcProfile;Perfil E-AC-3 DRC
+EbuQcCards;Cartões EBU QC
 Edit;Editar
 EditedBy;Editado por
 EditorialClassification;Classificação editorial

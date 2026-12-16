@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Me humbje
 Compression_Ratio;Raporti i kompresimit
 comprprof;Profili RF (compr)
 Conductor;Dirigjenti
+Conformance_EbuQcCards;HTML: Trego kartën EBU QC për çdo mesazh konformiteti
 ConformanceCheck;Kontrolli i konformitetit
 ConformanceErrors;Gabimet e konformitetit
 ConformanceInfos;Informacionet e konformitetit
@@ -477,6 +478,7 @@ DynamicObject;Objekt dinamik
 DynamicRangeControl;Kontrolli i diapazonit dinamik
 dynrngprof;Profili Line (dynrng)
 Eac3DrcProfile;Profili DRC E-AC-3
+EbuQcCards;Kartat EBU QC
 Edit;Edito
 EditedBy;Edituar nga
 EditorialClassification;Klasifikimi editorial

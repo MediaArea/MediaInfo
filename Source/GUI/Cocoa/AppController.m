@@ -84,6 +84,8 @@
 		[oMediaInfoList setLanguageWithContents:langContents];
 	}
 
+	[oMediaInfoList applyEbuQcCardsPreference];
+
 }
 
 - (void)applicationWillBecomeActive:(NSNotification *)aNotification {

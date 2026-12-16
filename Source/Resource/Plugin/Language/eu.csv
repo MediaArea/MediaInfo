@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Galerarekin
 Compression_Ratio;Konpresio maila
 comprprof;RF (compr) profila
 Conductor;Orkestra-zuzendaria
+Conformance_EbuQcCards;HTML: Erakutsi adostasun mezu bakoitzaren EBU QC fitxa
 ConformanceCheck;Adostasun egiaztapena
 ConformanceErrors;Adostasun akatsak
 ConformanceInfos;Adostasun informazioa
@@ -477,6 +478,7 @@ DynamicObject;Objektu dinamikoa
 DynamicRangeControl;Tarte dinamikoaren kontrola
 dynrngprof;Line (dynrng) profila
 Eac3DrcProfile;E-AC-3 DRC profila
+EbuQcCards;EBU QC fitxak
 Edit;Editatu
 EditedBy;Editatzailea
 EditorialClassification;Sailkapen editoriala

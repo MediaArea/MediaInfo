@@ -560,6 +560,19 @@
            </property>
           </widget>
          </item>
+         <item row="15" column="0" colspan="2">
+          <widget class="QCheckBox" name="ebuQcCards">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="text">
+            <string>Conformance_EbuQcCards</string>
+           </property>
+          </widget>
+         </item>
         </layout>
        </widget>
        <widget class="QWidget" name="Sheet">

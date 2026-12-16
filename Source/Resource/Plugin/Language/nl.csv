@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Met verlies
 Compression_Ratio;Compressieverhouding
 comprprof;RF-profiel (compr)
 Conductor;Dirigent
+Conformance_EbuQcCards;HTML: EBU QC-kaart van elk conformiteitsbericht tonen
 ConformanceCheck;Conformiteitscontrole
 ConformanceErrors;Conformiteitsfouten
 ConformanceInfos;Conformiteitsinformatie
@@ -477,6 +478,7 @@ DynamicObject;Dynamisch object
 DynamicRangeControl;
 dynrngprof;Line-profiel (dynrng)
 Eac3DrcProfile;E-AC-3 DRC-profiel
+EbuQcCards;EBU QC-kaarten
 Edit;Bewerken
 EditedBy;Bewerkt door
 EditorialClassification;Redactionele classificatie

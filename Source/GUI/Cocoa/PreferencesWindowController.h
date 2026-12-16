@@ -8,6 +8,8 @@
 
 #import <Cocoa/Cocoa.h>
 
+extern NSString * const EbuQcCardsDidChangeNotification;
+
 @interface PreferencesWindowController : NSWindowController {
     IBOutlet NSTabView *tabView;
     IBOutlet NSTextField *languageLabel;
@@ -22,6 +24,7 @@
     IBOutlet NSButton *graphAdmShowChannelFormats;
     IBOutlet NSButton *subscribeButton;
     IBOutlet NSPopUpButton *displayCaptionsCombo;
+    IBOutlet NSButton *ebuQcCards;
     NSMutableArray *observers;
 }
 

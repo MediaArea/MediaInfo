@@ -104,8 +104,15 @@ class ReportViewController: UIViewController, UIDocumentPickerDelegate {
         }
 
         NotificationCenter.default.addObserver(self, selector: #selector(subscriptionStateChanged(_:)), name: .subscriptionStateChanged, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(ebuQcCardsChanged(_:)), name: .ebuQcCardsChanged, object: nil)
 
         configureView()
+    }
+
+    @objc func ebuQcCardsChanged(_ notification: Notification) {
+        if currentView == "HTML" {
+            configureView()
+        }
     }
 
     @objc func subscriptionStateChanged(_ notification: Notification) {

@@ -389,6 +389,7 @@ Compression_Mode_Lossy;손실
 Compression_Ratio;압축률
 comprprof;RF (compr) 프로파일
 Conductor;지휘자
+Conformance_EbuQcCards;HTML: 각 적합성 메시지의 EBU QC 카드 표시
 ConformanceCheck;적합성 검사
 ConformanceErrors;적합성 오류
 ConformanceInfos;적합성 정보
@@ -477,6 +478,7 @@ DynamicObject;동적 객체
 DynamicRangeControl;다이내믹 레인지 컨트롤
 dynrngprof;라인 (dynrng) 프로파일
 Eac3DrcProfile;E-AC-3 DRC 프로파일
+EbuQcCards;EBU QC 카드
 Edit;편집
 EditedBy;편집
 EditorialClassification;편집 분류

@@ -10,6 +10,7 @@
         <customObject id="-2" userLabel="File's Owner" customClass="PreferencesWindowController">
             <connections>
                 <outlet property="displayCaptionsCombo" destination="YiQ-ue-k2j" id="YY5-lp-ACy"/>
+                <outlet property="ebuQcCards" destination="Ebu-Qc-001" id="Ebu-Qc-004"/>
                 <outlet property="graphAdmShowChannelFormats" destination="SRz-4F-F2V" id="MST-K8-oSS"/>
                 <outlet property="graphAdmShowTrackUIDs" destination="UWP-Ms-fVg" id="8uz-It-VNh"/>
                 <outlet property="langsCombo" destination="26" id="47"/>
@@ -215,6 +216,17 @@
                                                 <action selector="captionsOptionChanged:" target="-2" id="8GD-WQ-DlJ"/>
                                             </connections>
                                         </popUpButton>
+                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ebu-Qc-001">
+                                            <rect key="frame" x="10" y="156" width="546" height="18"/>
+                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                            <buttonCell key="cell" type="check" title="HTML: show the EBU QC card of each conformance message" bezelStyle="regularSquare" imagePosition="left" lineBreakMode="truncatingTail" inset="2" id="Ebu-Qc-002">
+                                                <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                <font key="font" metaFont="system"/>
+                                            </buttonCell>
+                                            <connections>
+                                                <action selector="ebuQcCardsClicked:" target="-2" id="Ebu-Qc-003"/>
+                                            </connections>
+                                        </button>
                                     </subviews>
                                 </view>
                             </tabViewItem>

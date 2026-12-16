@@ -389,6 +389,7 @@ Compression_Mode_Lossy;สูญเสียข้อมูล
 Compression_Ratio;อัตราส่วนการบีบอัด
 comprprof;โพรไฟล์ RF (compr)
 Conductor;ผู้อำนวยเพลง
+Conformance_EbuQcCards;HTML: แสดงการ์ด EBU QC ของแต่ละข้อความความสอดคล้อง
 ConformanceCheck;การตรวจสอบความสอดคล้อง
 ConformanceErrors;ข้อผิดพลาดด้านความสอดคล้อง
 ConformanceInfos;ข้อมูลด้านความสอดคล้อง
@@ -477,6 +478,7 @@ DynamicObject;ออบเจ็กต์ไดนามิก
 DynamicRangeControl;การควบคุมช่วงไดนามิก
 dynrngprof;โพรไฟล์ Line (dynrng)
 Eac3DrcProfile;โพรไฟล์ DRC ของ E-AC-3
+EbuQcCards;การ์ด EBU QC
 Edit;แก้ไข
 EditedBy;แก้ไขโดย
 EditorialClassification;การจัดประเภทเชิงบรรณาธิการ

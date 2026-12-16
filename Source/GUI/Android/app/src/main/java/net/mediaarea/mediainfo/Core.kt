@@ -18,6 +18,8 @@ object Core {
     val views: MutableList<ReportView> = mutableListOf()
     val version: String = mi.Option("Info_Version").replace("MediaInfoLib - v", "")
     var language: String =  ""
+    @Volatile
+    var ebuQcCards: Boolean = false
 
     init {
         // populate views list
@@ -52,6 +54,7 @@ object Core {
         mi.Option("Inform", format)
         mi.Option("Inform_Compress", "")
         mi.Option("Input_Compressed", "zlib+base64")
+        mi.Option("Conformance_EbuQcCards", if (ebuQcCards) "1" else "0")
 
         if (format == "Text" && !export) {
             if (language.isNotEmpty()) {

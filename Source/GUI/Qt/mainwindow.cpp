@@ -919,6 +919,7 @@ void MainWindow::applySettings() {
 #endif
 
     C->Menu_Option_Preferences_Option(__T("LegacyStreamDisplay"), settings->value("legacyStreamDisplay",false).toBool() ? __T("1") : __T("0"));
+    C->Menu_Option_Preferences_Option(__T("Conformance_EbuQcCards"), settings->value("ebuQcCards",false).toBool() ? __T("1") : __T("0"));
     C->Menu_Option_Preferences_Option(__T("Cover_Data"), settings->value("coverData",false).toBool() ? __T("base64") : __T(""));
     C->Menu_Option_Preferences_Option(__T("File_TestContinuousFileNames"), settings->value("testContinuousFileNames",false).toBool() ? __T("1") : __T("0"));
 
@@ -1083,6 +1084,7 @@ void MainWindow::actionView_toggled(QAction* view)
 void MainWindow::on_actionPreferences_triggered()
 {
     ViewMode oldView = viewFromSetting(settings->value("defaultView",VIEW_EASY));
+    bool oldEbuQcCards = settings->value("ebuQcCards",false).toBool();
     Preferences p(settings,C,this);
     if(p.exec() == QDialog::Accepted) {
         p.saveSettings();
@@ -1093,6 +1095,8 @@ void MainWindow::on_actionPreferences_triggered()
             this->view = viewFromSetting(settings->value("defaultView",VIEW_EASY));
             refreshDisplay();
         }
+        else if(view==VIEW_HTML && settings->value("ebuQcCards",false).toBool()!=oldEbuQcCards)
+            refreshDisplay();
     }
 }
 
