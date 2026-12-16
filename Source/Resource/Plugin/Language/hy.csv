@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Կորստով
 Compression_Ratio;Սեղման աստիճանը
 comprprof;RF (compr) պրոֆիլը
 Conductor;Դիրիժորը
+Conformance_EbuQcCards;HTML՝ ցուցադրել EBU QC քարտը համապատասխանության յուրաքանչյուր հաղորդագրության համար
 ConformanceCheck;Համապատասխանության ստուգում
 ConformanceErrors;Համապատասխանության սխալներ
 ConformanceInfos;Համապատասխանության տեղեկություններ
@@ -477,6 +478,7 @@ DynamicObject;Դինամիկ օբյեկտ
 DynamicRangeControl;Դինամիկ տիրույթի կառավարումը
 dynrngprof;Line (dynrng) պրոֆիլը
 Eac3DrcProfile;E-AC-3 DRC պրոֆիլը
+EbuQcCards;EBU QC քարտեր
 Edit;Փոփոխել
 EditedBy;Փոփոխվել է
 EditorialClassification;Խմբագրական դասակարգումը

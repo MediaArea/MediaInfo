@@ -389,6 +389,7 @@ Compression_Mode_Lossy;S gubicima
 Compression_Ratio;Omjer sažimanja
 comprprof;RF profil (compr)
 Conductor;Ravnatelj
+Conformance_EbuQcCards;HTML: prikazati EBU QC karticu za svaku poruku o sukladnosti
 ConformanceCheck;Provjera sukladnosti
 ConformanceErrors;Pogreške sukladnosti
 ConformanceInfos;Informacije o sukladnosti
@@ -477,6 +478,7 @@ DynamicObject;Dinamički objekt
 DynamicRangeControl;Upravljanje dinamičkim rasponom
 dynrngprof;Line profil (dynrng)
 Eac3DrcProfile;DRC profil E-AC-3
+EbuQcCards;EBU QC kartice
 Edit;Uređivanje
 EditedBy;Uredio
 EditorialClassification;Urednička klasifikacija

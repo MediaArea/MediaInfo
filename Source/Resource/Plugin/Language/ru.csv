@@ -389,6 +389,7 @@ Compression_Mode_Lossy;С потерями
 Compression_Ratio;Степень сжатия
 comprprof;Профиль RF (compr)
 Conductor;Дирижёр
+Conformance_EbuQcCards;HTML: показывать карточку EBU QC для каждого сообщения о соответствии
 ConformanceCheck;Проверка соответствия
 ConformanceErrors;Ошибки соответствия
 ConformanceInfos;Информация о соответствии
@@ -477,6 +478,7 @@ DynamicObject;Динамический объект
 DynamicRangeControl;Управление динамическим диапазоном
 dynrngprof;Профиль Line (dynrng)
 Eac3DrcProfile;Профиль УДД E-AC-3
+EbuQcCards;Карточки EBU QC
 Edit;Изменить
 EditedBy;Изменено
 EditorialClassification;Рубрикация

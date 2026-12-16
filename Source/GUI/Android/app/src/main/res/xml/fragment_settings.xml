@@ -15,6 +15,12 @@
         android:summary="@string/permissions_geolocation_summary"
         app:selectable="true" />
 
+    <SwitchPreferenceCompat
+        android:key="@string/preferences_ebuqc_cards_key"
+        android:title="@string/ebuqc_cards_title"
+        android:defaultValue="false"
+        app:singleLineTitle="false" />
+
     <PreferenceCategory
         android:title="@string/premium_title"
         android:summary="@string/premium_summary">

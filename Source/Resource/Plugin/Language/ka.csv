@@ -389,6 +389,7 @@ Compression_Mode_Lossy;დანაკარგებით
 Compression_Ratio;შეკუმშვის რატიო
 comprprof;RF (compr) პროფილი
 Conductor;დირიჟორი
+Conformance_EbuQcCards;HTML: EBU QC ბარათის ჩვენება შესაბამისობის თითოეული შეტყობინებისთვის
 ConformanceCheck;შესაბამისობის შემოწმება
 ConformanceErrors;შესაბამისობის შეცდომები
 ConformanceInfos;შესაბამისობის ინფორმაცია
@@ -477,6 +478,7 @@ DynamicObject;დინამიკური ობიექტი
 DynamicRangeControl;დინამიკური დიაპაზონის მართვა
 dynrngprof;Line (dynrng) პროფილი
 Eac3DrcProfile;E-AC-3 DRC პროფილი
+EbuQcCards;EBU QC ბარათები
 Edit;რედაქტირება
 EditedBy;რედაქტირების ავტორი
 EditorialClassification;სარედაქციო კლასიფიკაცია

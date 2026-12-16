@@ -53,6 +53,7 @@ typedef enum oMediaInfoStream_t
 - (void)closeAtIndex:(NSUInteger)fileIndex;
 
 +(void)setLanguageWithContents:(NSString*)langContents;
++(void)applyEbuQcCardsPreference;
 +(void)setOptionStatic:(NSString*)option withValue:(NSString*)value;
 
 // Output formats provided by the library: NSArray of @[name, description, MIME type]

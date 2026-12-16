@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Ztrátový
 Compression_Ratio;Kompresní poměr
 comprprof;Profil RF (compr)
 Conductor;Dirigent
+Conformance_EbuQcCards;HTML: zobrazit kartu EBU QC u každé zprávy o shodě
 ConformanceCheck;Kontrola shody
 ConformanceErrors;Chyby shody
 ConformanceInfos;Informace o shodě
@@ -477,6 +478,7 @@ DynamicObject;Dynamický objekt
 DynamicRangeControl;Řízení dynamického rozsahu
 dynrngprof;Profil Line (dynrng)
 Eac3DrcProfile;Profil DRC pro E-AC-3
+EbuQcCards;Karty EBU QC
 Edit;Upravit
 EditedBy;Upravil
 EditorialClassification;Redakční klasifikace

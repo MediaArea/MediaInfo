@@ -389,6 +389,7 @@ Compression_Mode_Lossy;با اتلاف
 Compression_Ratio;نرخ فشردگی
 comprprof;پروفایل RF (compr)
 Conductor;رهبر ارکستر
+Conformance_EbuQcCards;HTML: نمایش کارت EBU QC برای هر پیام انطباق
 ConformanceCheck;بررسی انطباق
 ConformanceErrors;خطاهای انطباق
 ConformanceInfos;اطلاعات انطباق
@@ -477,6 +478,7 @@ DynamicObject;شیء پویا
 DynamicRangeControl;کنترل دامنه دینامیکی
 dynrngprof;پروفایل Line (dynrng)
 Eac3DrcProfile;پروفایل DRC برای E-AC-3
+EbuQcCards;کارت‌های EBU QC
 Edit;ویرایش
 EditedBy;ویرایش شده توسط
 EditorialClassification;طبقه بندی تحریریه

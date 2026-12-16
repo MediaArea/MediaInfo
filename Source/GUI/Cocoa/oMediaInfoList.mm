@@ -38,6 +38,11 @@
     MediaInfoList_Option(NULL, [option WCHARString], [value WCHARString]);
 }
 
++(void)applyEbuQcCardsPreference {
+    BOOL value = [[NSUserDefaults standardUserDefaults] boolForKey:@"ebuQcCards"];
+    [self setOptionStatic:@"Conformance_EbuQcCards" withValue:(value?@"1":@"0")];
+}
+
 +(NSArray*)outputFormats {
     static NSArray *outputFormats = nil;
     if (!outputFormats) {

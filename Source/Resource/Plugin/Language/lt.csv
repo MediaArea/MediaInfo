@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Su nuostoliais
 Compression_Ratio;Glaudinimo laipsnis
 comprprof;RF (compr) profilis
 Conductor;Dirigentas
+Conformance_EbuQcCards;HTML: rodyti kiekvieno atitikties pranešimo EBU QC kortelę
 ConformanceCheck;Atitikties patikra
 ConformanceErrors;Atitikties klaidos
 ConformanceInfos;Atitikties informacija
@@ -477,6 +478,7 @@ DynamicObject;Dinaminis objektas
 DynamicRangeControl;Dinaminio diapazono valdymas
 dynrngprof;Line (dynrng) profilis
 Eac3DrcProfile;E-AC-3 DRC profilis
+EbuQcCards;EBU QC kortelės
 Edit;Redaguoti
 EditedBy;Redagavo
 EditorialClassification;Redakcinė klasifikacija

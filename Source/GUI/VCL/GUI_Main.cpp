@@ -253,6 +253,9 @@ __fastcall TMainF::TMainF(TComponent* Owner)
     if (I == NULL)
         I = new MediaInfoList;
 
+    //HTML
+    Page_HTML_HTML->OnBeforeNavigate2=Page_HTML_HTMLBeforeNavigate2;
+
     //Footer
     //Note: If Height is set after Parent, button will be too small on high-DPI
     //      If Font is set before Parent, button text will be too large on high-DPI
@@ -391,6 +394,8 @@ void __fastcall TMainF::GUI_Configure()
     //Options that are set before opening files
     if (!Prefs->Config(__T("LegacyStreamDisplay")).empty())
         I->Option_Static(__T("LegacyStreamDisplay"), Prefs->Config(__T("LegacyStreamDisplay")));
+    if (!Prefs->Config(__T("Conformance_EbuQcCards")).empty())
+        I->Option_Static(__T("Conformance_EbuQcCards"), Prefs->Config(__T("Conformance_EbuQcCards")));
 
     //Menu - View
     OutputFormats_Create();
@@ -1990,6 +1995,17 @@ void __fastcall TMainF::Footer_ButtonClick(TObject *Sender)
     const Ztring URL=I->Inform();
     I->Option(__T("Inform"), Inform_Save);
     ShellExecute(NULL, NULL, URL.c_str(), NULL, NULL, SW_SHOWNORMAL);
+}
+
+//---------------------------------------------------------------------------
+void __fastcall TMainF::Page_HTML_HTMLBeforeNavigate2(TObject *ASender, const _di_IDispatch pDisp, const OleVariant &URL, const OleVariant &Flags, const OleVariant &TargetFrameName, const OleVariant &PostData, const OleVariant &Headers, WordBool &Cancel)
+{
+    //Open the web links of the report in the default browser
+    const UnicodeString Url=URL;
+    if (Url.Pos(L"https://")!=1 && Url.Pos(L"http://")!=1)
+        return;
+    Cancel=true;
+    ShellExecute(NULL, NULL, Url.c_str(), NULL, NULL, SW_SHOWNORMAL);
 }
 
 //***************************************************************************

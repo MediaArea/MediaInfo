@@ -389,6 +389,7 @@ Compression_Mode_Lossy;有损
 Compression_Ratio;压缩比
 comprprof;RF (压缩) 配置文件
 Conductor;指挥
+Conformance_EbuQcCards;HTML: 显示每条一致性消息的 EBU QC 卡片
 ConformanceCheck;一致性检查
 ConformanceErrors;一致性错误
 ConformanceInfos;一致性信息
@@ -477,6 +478,7 @@ DynamicObject;动态对象
 DynamicRangeControl;动态范围控制
 dynrngprof;线性 (动态范围) 配置文件
 Eac3DrcProfile;E-AC-3 动态范围控制配置
+EbuQcCards;EBU QC 卡片
 Edit;编辑
 EditedBy;编辑者
 EditorialClassification;编辑分类

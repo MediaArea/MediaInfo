@@ -9,6 +9,7 @@
 
 #include "edgewebview2widget.h"
 #include <QDebug>
+#include <QDesktopServices>
 #include <QResizeEvent>
 #include <QWindow>
 #include <QTimer>
@@ -90,6 +91,28 @@ HRESULT WebView2Widget::InitializeWebView() {
                                                                     m_webviewProfile->put_PreferredColorScheme(m_preferredColorScheme);
                                                                 }
                                                             }
+
+                                                            // Open the web links of the report in the default browser
+                                                            m_webview->add_NavigationStarting(
+                                                                Microsoft::WRL::Callback<ICoreWebView2NavigationStartingEventHandler>(
+                                                                    [this](ICoreWebView2 *, ICoreWebView2NavigationStartingEventArgs *args) -> HRESULT {
+                                                                        LPWSTR uri = nullptr;
+                                                                        if (FAILED(args->get_Uri(&uri)))
+                                                                            return S_OK;
+                                                                        const QUrl url(QString::fromWCharArray(uri));
+                                                                        CoTaskMemFree(uri);
+                                                                        if (url.scheme() != "http" && url.scheme() != "https")
+                                                                            return S_OK;
+                                                                        args->put_Cancel(TRUE);
+                                                                        BOOL isUserInitiated = FALSE;
+                                                                        args->get_IsUserInitiated(&isUserInitiated);
+                                                                        if (isUserInitiated)
+                                                                            QTimer::singleShot(0, this, [url]() { QDesktopServices::openUrl(url); });
+                                                                        return S_OK;
+                                                                    }
+                                                                ).Get(),
+                                                                nullptr
+                                                            );
 
                                                             // Use a single-shot timer to delay resizing until after the widget is properly laid out
                                                             QTimer::singleShot(0, this, [this]() {

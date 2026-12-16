@@ -58,3 +58,6 @@
 
 /* Class = "NSMenuItem"; title = "Even when no content or command is detected"; ObjectID = "sik-bk-btb"; */
 "sik-bk-btb.title" = "Even when no content or command is detected"; /* csv="DisplayCaptions_Stream"; */
+
+/* Class = "NSButtonCell"; title = "HTML: show the EBU QC card of each conformance message"; ObjectID = "Ebu-Qc-002"; */
+"Ebu-Qc-002.title" = "HTML: show the EBU QC card of each conformance message"; /* csv="Conformance_EbuQcCards"; */

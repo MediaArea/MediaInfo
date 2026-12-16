@@ -464,6 +464,7 @@ Compression_Mode_Lossy;مع فقد
 Compression_Ratio;نسبة الضغط
 comprprof;بروفايل RF (compr)
 Conductor;قائد الاوركسترا
+Conformance_EbuQcCards;HTML: إظهار بطاقة EBU QC لكل رسالة مطابقة
 ConformanceCheck;فحص المطابقة
 ConformanceErrors;أخطاء المطابقة
 ConformanceInfos;معلومات المطابقة
@@ -552,6 +553,7 @@ DynamicObject;كائن ديناميكي
 DynamicRangeControl;التحكم في النطاق الديناميكي
 dynrngprof;بروفايل Line (dynrng)
 Eac3DrcProfile;بروفايل DRC لـE-AC-3
+EbuQcCards;بطاقات EBU QC
 Edit;تغيير
 EditedBy;حرره
 EditorialClassification;التصنيف التحريري

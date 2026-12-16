@@ -167,6 +167,14 @@ class ReportsListViewController: UITableViewController, NSFetchedResultsControll
                 items.append(subscribeAction)
             }
 
+            let ebuQcCardsAction = UIAction(title: NSLocalizedString("EBU QC cards", tableName: "Core", comment: "")) { (action: UIAction) in
+                Core.shared.ebuQcCards = !Core.shared.ebuQcCards
+            }
+            if Core.shared.ebuQcCards {
+                ebuQcCardsAction.image = UIImage(systemName: "checkmark")
+            }
+            items.append(ebuQcCardsAction)
+
             let aboutAction = UIAction(title: NSLocalizedString("About", tableName: "Core", comment: "")) { (action: UIAction) in
                 let storyboard = UIStoryboard(name: "Main", bundle: Bundle.main)
                 let aboutViewController = storyboard.instantiateViewController(withIdentifier: "AboutViewController")
@@ -228,6 +236,10 @@ class ReportsListViewController: UITableViewController, NSFetchedResultsControll
                 }
             }))
         }
+
+        menuViewController.addAction(PopMenuDefaultAction(title: (Core.shared.ebuQcCards ? "✓ " : "") + NSLocalizedString("EBU QC cards", tableName: "Core", comment: ""), didSelect: { _ in
+            Core.shared.ebuQcCards = !Core.shared.ebuQcCards
+        }))
 
         if #available(iOS 13.0, *) {
             menuViewController.addAction(PopMenuDefaultAction(title: NSLocalizedString("Language", tableName: "Core", comment: ""), didSelect: { [menuViewController] _ in

@@ -389,6 +389,7 @@ Compression_Mode_Lossy;有損
 Compression_Ratio;壓縮比
 comprprof;RF (compr) 設定檔
 Conductor;指揮
+Conformance_EbuQcCards;HTML: 顯示每則符合性訊息的 EBU QC 卡片
 ConformanceCheck;符合性檢查
 ConformanceErrors;符合性錯誤
 ConformanceInfos;符合性資訊
@@ -477,6 +478,7 @@ DynamicObject;動態物件
 DynamicRangeControl;動態範圍控制
 dynrngprof;Line (dynrng) 設定檔
 Eac3DrcProfile;E-AC-3 DRC 設定檔
+EbuQcCards;EBU QC 卡片
 Edit;編輯
 EditedBy;編輯者
 EditorialClassification;編輯分類

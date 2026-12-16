@@ -17,6 +17,7 @@
     [self addSubview:webView];
 
     webView.UIDelegate = self;
+    webView.navigationDelegate = self;
 
     // Fix bug with WKWebKit on macOS < 12 where background color
     // doesn't follows the system theme
@@ -45,6 +46,17 @@
         [self initialize];
 
     return self;
+}
+
+// Open the web links of the report in the default browser
+-(void)webView:(WKWebView *)view decidePolicyForNavigationAction:(WKNavigationAction *)navigationAction decisionHandler:(void (^)(WKNavigationActionPolicy))decisionHandler {
+    NSURL *url = navigationAction.request.URL;
+    if (navigationAction.navigationType == WKNavigationTypeLinkActivated && ([url.scheme isEqualToString:@"https"] || [url.scheme isEqualToString:@"http"])) {
+        [[NSWorkspace sharedWorkspace] openURL:url];
+        decisionHandler(WKNavigationActionPolicyCancel);
+        return;
+    }
+    decisionHandler(WKNavigationActionPolicyAllow);
 }
 
 -(void)setContent:(NSString *)content {

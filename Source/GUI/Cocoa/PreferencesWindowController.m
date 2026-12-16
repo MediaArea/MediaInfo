@@ -14,6 +14,8 @@
 #import "SubscriptionManager.h"
 #import "oMediaInfoList.h"
 
+NSString * const EbuQcCardsDidChangeNotification = @"EbuQcCardsDidChangeNotification";
+
 @interface PreferencesWindowController () 
 
 - (void)addLanguageToComboWithTitle:(NSString*)title andValue:(NSString*)value;
@@ -184,6 +186,10 @@ static PreferencesWindowController *prefsCtrl = nil;
         }
     }
 
+    // EBU QC cards
+    BOOL savedEbuQcCards = [[NSUserDefaults standardUserDefaults] boolForKey:@"ebuQcCards"];
+    [ebuQcCards setState:savedEbuQcCards?NSControlStateValueOn:NSControlStateValueOff];
+
     // Graph options
     BOOL savedGraphAdmShowTrackUIDs = [[NSUserDefaults standardUserDefaults] boolForKey:@"graphAdmShowTrackUIDs"];
     [graphAdmShowTrackUIDs setState:savedGraphAdmShowTrackUIDs?NSControlStateValueOn:NSControlStateValueOff];
@@ -309,6 +315,13 @@ static PreferencesWindowController *prefsCtrl = nil;
         value = @"Command";
 
     [[NSUserDefaults standardUserDefaults] setObject:value forKey:@"displayCaptions"];
+}
+
+- (IBAction)ebuQcCardsClicked:(id)sender {
+    BOOL newEbuQcCards = [ebuQcCards state]==NSControlStateValueOn?TRUE:FALSE;
+    [[NSUserDefaults standardUserDefaults] setBool:newEbuQcCards forKey:@"ebuQcCards"];
+    [oMediaInfoList applyEbuQcCardsPreference];
+    [[NSNotificationCenter defaultCenter] postNotificationName:EbuQcCardsDidChangeNotification object:self];
 }
 
 - (IBAction)subscribeClicked:(id)sender {

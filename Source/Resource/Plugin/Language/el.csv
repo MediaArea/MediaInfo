@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Με απώλειες
 Compression_Ratio;Λόγος συμπίεσης
 comprprof;Προφίλ RF (compr)
 Conductor;Μαέστρος
+Conformance_EbuQcCards;HTML: Εμφάνιση της κάρτας EBU QC για κάθε μήνυμα συμμόρφωσης
 ConformanceCheck;Έλεγχος συμμόρφωσης
 ConformanceErrors;Σφάλματα συμμόρφωσης
 ConformanceInfos;Πληροφορίες συμμόρφωσης
@@ -477,6 +478,7 @@ DynamicObject;Δυναμικό αντικείμενο
 DynamicRangeControl;Έλεγχος δυναμικού εύρους
 dynrngprof;Προφίλ Line (dynrng)
 Eac3DrcProfile;Προφίλ DRC E-AC-3
+EbuQcCards;Κάρτες EBU QC
 Edit;Επεξεργασία
 EditedBy;Τροποποιημένο από
 EditorialClassification;Συντακτική ταξινόμηση

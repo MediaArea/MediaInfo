@@ -389,6 +389,7 @@ Compression_Mode_Lossy;veszteséges
 Compression_Ratio;Tömörítési arány
 comprprof;RF (compr) profil
 Conductor;Vezényel
+Conformance_EbuQcCards;HTML: az EBU QC kártya megjelenítése minden megfelelőségi üzenetnél
 ConformanceCheck;Megfelelőségi ellenőrzés
 ConformanceErrors;Megfelelőségi hibák
 ConformanceInfos;Megfelelőségi információk
@@ -477,6 +478,7 @@ DynamicObject;Dinamikus objektum
 DynamicRangeControl;Dinamikatartomány-szabályozás
 dynrngprof;Line (dynrng) profil
 Eac3DrcProfile;E-AC-3 DRC profil
+EbuQcCards;EBU QC kártyák
 Edit;Szerkesztés
 EditedBy;Szerkesztő
 EditorialClassification;Szerkesztői besorolás

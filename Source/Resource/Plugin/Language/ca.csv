@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Amb pèrdua
 Compression_Ratio;Proporció compressió
 comprprof;Perfil RF (compr)
 Conductor;Director d'orquestra
+Conformance_EbuQcCards;HTML: mostra la fitxa EBU QC de cada missatge de conformitat
 ConformanceCheck;Comprovació de conformitat
 ConformanceErrors;Errors de conformitat
 ConformanceInfos;Informació de conformitat
@@ -477,6 +478,7 @@ DynamicObject;Objecte dinàmic
 DynamicRangeControl;Control del marge dinàmic
 dynrngprof;Perfil de línia (dynrng)
 Eac3DrcProfile;Perfil DRC E-AC-3
+EbuQcCards;Fitxes EBU QC
 Edit;Edita
 EditedBy;Editat per
 EditorialClassification;Classificació editorial

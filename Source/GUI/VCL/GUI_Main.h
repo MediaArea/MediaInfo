@@ -281,6 +281,7 @@ public:        // User declarations
     void __fastcall Refresh(TTabSheet *Page=NULL);
     void __fastcall ChangePage(TTabSheet *Page);
     void __fastcall Footer_ButtonClick(TObject *Sender);
+    void __fastcall Page_HTML_HTMLBeforeNavigate2(TObject *ASender, const _di_IDispatch pDisp, const OleVariant &URL, const OleVariant &Flags, const OleVariant &TargetFrameName, const OleVariant &PostData, const OleVariant &Headers, WordBool &Cancel);
 };
 //---------------------------------------------------------------------------
 extern PACKAGE TMainF *MainF;

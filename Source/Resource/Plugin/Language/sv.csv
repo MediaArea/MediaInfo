@@ -389,6 +389,7 @@ Compression_Mode_Lossy;Förstörande
 Compression_Ratio;Komprimeringsförhållande
 comprprof;RF-profil (compr)
 Conductor;Dirigent
+Conformance_EbuQcCards;HTML: Visa EBU QC-kortet för varje konformitetsmeddelande
 ConformanceCheck;Konformitetskontroll
 ConformanceErrors;Konformitetsfel
 ConformanceInfos;Konformitetsinformation
@@ -477,6 +478,7 @@ DynamicObject;Dynamiskt objekt
 DynamicRangeControl;Dynamikkontroll
 dynrngprof;Line-profil (dynrng)
 Eac3DrcProfile;E-AC-3 DRC-profil
+EbuQcCards;EBU QC-kort
 Edit;Redigera
 EditedBy;Redigerad av
 EditorialClassification;Redaktionell klassificering

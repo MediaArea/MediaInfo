@@ -202,7 +202,7 @@ object PreferencesF: TPreferencesF
       OnShow = Setup_AdvancedShow
       object Advanced_DisplayCaptions_Caption: TLabel
         Left = 2
-        Top = 125
+        Top = 142
         Width = 141
         Height = 14
         Caption = 'Handling of 608/708 streams:'
@@ -263,7 +263,7 @@ object PreferencesF: TPreferencesF
       end
       object Advanced_DisplayCaptions_Sel: TComboBox
         Left = 303
-        Top = 122
+        Top = 139
         Width = 352
         Height = 22
         Style = csDropDownList
@@ -283,6 +283,15 @@ object PreferencesF: TPreferencesF
         Caption = 'LegacyStreamDisplay'
         TabOrder = 7
         OnClick = Advanced_LegacyStreamDisplayClick
+      end
+      object Advanced_EbuQcCards: TCheckBox
+        Left = 2
+        Top = 119
+        Width = 658
+        Height = 18
+        Caption = 'Conformance_EbuQcCards'
+        TabOrder = 8
+        OnClick = Advanced_EbuQcCardsClick
       end
     end
     object Customize_Language: TTabSheet

@@ -25,6 +25,7 @@
   <string name="uimode_title" csv="DarkMode">Dark mode</string>
   <string name="preferences_locale_title" csv="Language">Language</string>
   <string name="report_translate_title" csv="Translate_Reports">Translate reports</string>
+  <string name="ebuqc_cards_title" csv="Conformance_EbuQcCards">HTML: show the EBU QC card of each conformance message</string>
   <string name="settings_title" csv="Options_Hint">Preferences</string>
   <string name="premium_title" csv="Premium">Premium</string>
   <string name="premium_summary" csv="Premium_Summary">Exclusive features for premium subscribers</string>
@@ -66,6 +67,7 @@
   <string name="preferences_locale_key" translatable="false">net.mediaarea.mediainfo.preferences_locale</string>
   <string name="preferences_subscribe_key" translatable="false">net.mediaarea.mediainfo.preferences_subscribe</string>
   <string name="preferences_report_translate_key" translatable="false">net.mediaarea.mediainfo.preferences_report_translate</string>
+  <string name="preferences_ebuqc_cards_key" translatable="false">net.mediaarea.mediainfo.preferences_ebuqc_cards</string>
   <string name="preferences_permissions_key" translatable="false">net.mediaarea.mediainfo.preferences_permissions</string>
   <string name="permissions_geolocation_title" csv="Geolocation_Permission_Title">Geolocation data access</string>
   <string name="permissions_geolocation_summary" csv="Geolocation_Permission_Summary">Photos and Videos permission is needed to read geolocation metadata from media files</string>

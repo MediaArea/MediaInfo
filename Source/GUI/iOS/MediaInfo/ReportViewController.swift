@@ -7,7 +7,7 @@
 import UIKit
 import Toast_Swift
 
-class ReportViewController: UIViewController, UIDocumentPickerDelegate {
+class ReportViewController: UIViewController, UIDocumentPickerDelegate, UIWebViewDelegate {
     @IBOutlet weak var reportView: UIWebView!
     @IBOutlet weak var viewsButton: UIBarButtonItem!
     @IBOutlet weak var exportButton: UIButton!
@@ -93,6 +93,8 @@ class ReportViewController: UIViewController, UIDocumentPickerDelegate {
     override func viewDidLoad() {
         super.viewDidLoad()
 
+        reportView.delegate = self
+
         // Toggle "tap to dismiss" functionality
         ToastManager.shared.isTapToDismissEnabled = true
 
@@ -104,8 +106,24 @@ class ReportViewController: UIViewController, UIDocumentPickerDelegate {
         }
 
         NotificationCenter.default.addObserver(self, selector: #selector(subscriptionStateChanged(_:)), name: .subscriptionStateChanged, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(ebuQcCardsChanged(_:)), name: .ebuQcCardsChanged, object: nil)
 
         configureView()
+    }
+
+    // Open the web links of the report in the default browser
+    func webView(_ webView: UIWebView, shouldStartLoadWith request: URLRequest, navigationType: UIWebView.NavigationType) -> Bool {
+        if navigationType == .linkClicked, let url = request.url, url.scheme == "https" || url.scheme == "http" {
+            UIApplication.shared.open(url)
+            return false
+        }
+        return true
+    }
+
+    @objc func ebuQcCardsChanged(_ notification: Notification) {
+        if currentView == "HTML" {
+            configureView()
+        }
     }
 
     @objc func subscriptionStateChanged(_ notification: Notification) {
