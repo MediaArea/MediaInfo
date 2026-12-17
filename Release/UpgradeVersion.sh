@@ -142,12 +142,10 @@ sed -i "s|<VerInfo_Release>${version_old_build:-0}</VerInfo_Release>|<VerInfo_Re
 # MSIX manifests Major.Minor.<last 4 digits of patch>.0
 uwp_major_old="$((10#${version_old_major}))"
 uwp_minor_old="$((10#${version_old_minor}))"
-uwp_patch_old="${version_old_build:-0}"
-uwp_patch_old="${uwp_patch_old: -4}"
+uwp_patch_old="$((10#${version_old_build:-0} % 10000))"
 uwp_major_new="$((10#${version_new_major}))"
 uwp_minor_new="$((10#${version_new_minor}))"
-uwp_patch_new="${version_new_build:-0}"
-uwp_patch_new="${uwp_patch_new: -4}"
+uwp_patch_new="$((10#${version_new_build:-0} % 10000))"
 
 files_uwp=(
     "${release_directory}/../Project/QMake/GUI/AppxManifest.xml"
