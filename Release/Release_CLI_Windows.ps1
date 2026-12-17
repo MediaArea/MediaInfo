@@ -38,6 +38,11 @@ if (Test-Path "${artifact}") {
     Remove-Item -Force "${artifact}"
 }
 
+$artifact = "${release_directory}\MediaInfo_CLI_${version}_Windows_${arch_alt}_DebugInfo.zip"
+if (Test-Path "${artifact}") {
+    Remove-Item -Force "${artifact}"
+}
+
 #-----------------------------------------------------------------------
 # Package CLI
 Push-Location "${release_directory}"
@@ -60,5 +65,7 @@ Push-Location "${release_directory}"
         Copy-Item -Force "..\..\Contrib\CLI_Help.doc" "Contrib"
         ### Archive
         7za.exe a -r -tzip -mx9 "..\MediaInfo_CLI_${version}_Windows_${arch_alt}.zip" *
+        ### Debug info
+        7za.exe a -tzip -mx9 "..\MediaInfo_CLI_${version}_Windows_${arch_alt}_DebugInfo.zip" "..\..\Project\$msvc\${arch}\Release\MediaInfo-CLI.pdb"
     Pop-Location
 Pop-Location

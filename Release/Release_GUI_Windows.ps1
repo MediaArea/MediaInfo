@@ -38,11 +38,16 @@ if (Test-Path "${artifact}") {
     Remove-Item -Force "${artifact}"
 }
 
+$artifact = "${release_directory}\MediaInfo_GUI_${version}_Windows_${arch_alt}_DebugInfo.zip"
+if (Test-Path "${artifact}") {
+    Remove-Item -Force "${artifact}"
+}
+
 #-----------------------------------------------------------------------
 # Package GUI
 Push-Location "${release_directory}"
     New-Item -Force -ItemType Directory -Path "MediaInfo_GUI_${version}_Windows_${arch_alt}"
-    Push-Location "MediaInfo_CLI_${version}_Windows_${arch_alt}"
+    Push-Location "MediaInfo_GUI_${version}_Windows_${arch_alt}"
         ### Copying: Exe ###
         Copy-Item -Force "..\..\Project\BCB\GUI\${arch_bcb}\Release\MediaInfo_GUI.exe" MediaInfo.exe
         ### Copying: Dll ###
@@ -66,6 +71,22 @@ Push-Location "${release_directory}"
         ### Archive
         7za.exe a -r -t7z -mx9 "..\MediaInfo_GUI_${version}_Windows_${arch_alt}_WithoutInstaller.7z" *
     Pop-Location
+Pop-Location
+
+#-----------------------------------------------------------------------
+# Package debug info (PDB of the MSVC binaries of the package and of the installer)
+Push-Location "${release_directory}"
+    if ("${arch}" -eq "ARM64") {
+        7za.exe a -tzip -mx9 "MediaInfo_GUI_${version}_Windows_${arch_alt}_DebugInfo.zip" "..\..\MediaInfoLib\Project\MSVC2022\${arch}EC\Release\MediaInfo.pdb"
+    }
+    else {
+        7za.exe a -tzip -mx9 "MediaInfo_GUI_${version}_Windows_${arch_alt}_DebugInfo.zip" "..\..\MediaInfoLib\Project\MSVC2022\${arch}\Release\MediaInfo.pdb"
+    }
+    7za.exe a -tzip -mx9 "MediaInfo_GUI_${version}_Windows_${arch_alt}_DebugInfo.zip" "..\..\MediaInfoLib\Project\MSVC2022\${arch}\Release\MediaInfo_InfoTip.pdb"
+    if ("${arch}" -ne "Win32") {
+        7za.exe a -tzip -mx9 "MediaInfo_GUI_${version}_Windows_${arch_alt}_DebugInfo.zip" "..\Project\MSVC2022\${arch}\Release\MediaInfo_WindowsShellExtension.pdb"
+        7za.exe a -tzip -mx9 "MediaInfo_GUI_${version}_Windows_${arch_alt}_DebugInfo.zip" "..\Project\MSVC2022\Win32\Release\MediaInfo_PackageHelper.pdb"
+    }
 Pop-Location
 
 #-----------------------------------------------------------------------
