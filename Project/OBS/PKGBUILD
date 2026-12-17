@@ -3,7 +3,7 @@
 # Contributor: hydro <hydro@freenet.de>
 
 pkgname=('mediainfo' 'mediainfo-gui')
-pkgver=26.10
+pkgver=26.12
 pkgrel=1
 pkgdesc="supplies technical and tag information about a video or audio file"
 url="http://mediaarea.net"
@@ -12,7 +12,7 @@ source=(mediainfo_${pkgver}.tar.xz)
 sha256sums=('SKIP')
 arch=('i686' 'x86_64')
 
-depends=('libzen>=0.4.41' 'libmediainfo>=26.10' 'wxwidgets-gtk3' 'bubblewrap' 'webkit2gtk-4.1' 'libsm' 'desktop-file-utils')
+depends=('libzen>=0.4.42' 'libmediainfo>=26.12' 'wxwidgets-gtk3' 'bubblewrap' 'webkit2gtk-4.1' 'libsm' 'desktop-file-utils')
 
 prepare() {
     cd "${srcdir}"/MediaInfo/Project/GNU/CLI
