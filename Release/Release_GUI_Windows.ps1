@@ -42,7 +42,7 @@ if (Test-Path "${artifact}") {
 # Package GUI
 Push-Location "${release_directory}"
     New-Item -Force -ItemType Directory -Path "MediaInfo_GUI_${version}_Windows_${arch_alt}"
-    Push-Location "MediaInfo_CLI_${version}_Windows_${arch_alt}"
+    Push-Location "MediaInfo_GUI_${version}_Windows_${arch_alt}"
         ### Copying: Exe ###
         Copy-Item -Force "..\..\Project\BCB\GUI\${arch_bcb}\Release\MediaInfo_GUI.exe" MediaInfo.exe
         ### Copying: Dll ###
