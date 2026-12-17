@@ -254,8 +254,6 @@ if [ -n "${mil_version}" ] ; then
         "${release_directory}/../Project/OBS/mediainfo.dsc"
     sed -i "s/libmediainfo>=[0-9.-]\+/libmediainfo>=${mil_version}/" \
         "${release_directory}/../Project/OBS/PKGBUILD"
-    sed -i "s/libmediainfov=\"[0-9.-]*\"/libmediainfov=\"${mil_version}\"/" \
-        "${release_directory}/../Project/OBS/obs_mediainfo"
     sed -i "s/libmediainfo-dev (>= [0-9.-]\+)/libmediainfo-dev (>= ${mil_version})/" \
         "${release_directory}/../debian/control"
     sed -i "s/libmediainfo0v5 (>= [0-9.-]\+)/libmediainfo0v5 (>= ${mil_version})/" \
@@ -277,8 +275,6 @@ if [ -n "${zl_version}" ] ; then
         "${release_directory}/../Project/OBS/mediainfo.dsc"
     sed -i "s/libzen>=[0-9.-]\+/libzen>=${zl_version}/" \
         "${release_directory}/../Project/OBS/PKGBUILD"
-    sed -i "s/libzenv=\"[0-9.-]*\"/libzenv=\"${zl_version}\"/" \
-        "${release_directory}/../Project/OBS/obs_mediainfo"
     sed -i "s/libzen-dev (>= [0-9.-]\+)/libzen-dev (>= ${zl_version})/" \
         "${release_directory}/../debian/control"
     sed -i "s/libzen0v5 (>= [0-9.-]\+)/libzen0v5 (>= ${zl_version})/" \
