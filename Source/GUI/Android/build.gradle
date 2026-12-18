@@ -6,8 +6,8 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:9.2.0'
-        classpath 'com.android.tools.build:gradle-settings-api:9.2.0'
+        classpath 'com.android.tools.build:gradle:9.5.3'
+        classpath 'com.android.tools.build:gradle-settings-api:9.5.3'
 
         // NOTE: Do not place your application dependencies here; they belong
         // in the individual module build.gradle files
@@ -16,7 +16,7 @@ buildscript {
 
 plugins {
     id 'com.google.devtools.ksp' version '2.3.6' apply false
-    id 'org.jetbrains.kotlin.plugin.compose' version '2.3.21' apply false
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.5.0' apply false
 }
 
 allprojects {
