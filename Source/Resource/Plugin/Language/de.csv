@@ -18,37 +18,37 @@
  audio stream1; Audio-Stream
  audio stream2; Audio-Streams
  audio stream3; Audio-Streams
- audio stream4;
+ audio stream4; Audio-Streams
  bit1; Bit
  bit2; Bit
  bit3; Bit
- bit4;
+ bit4; Bit
  Bps; B/s
  bps; b/s
  Byte1; Byte
  Byte2; Bytes
  Byte3; Bytes
- Byte4;
+ Byte4; Bytes
  channel1; Kanal
  channel2; Kanäle
  channel3; Kanäle
- channel4;
+ channel4; Kanäle
  chapter1; Kapitel
  chapter2; Kapitel
  chapter3; Kapitel
- chapter4;
+ chapter4; Kapitel
  chapters stream1; Kapitel-Stream
  chapters stream2; Kapitel-Streams
  chapters stream3; Kapitel-Streams
- chapters stream4;
+ chapters stream4; Kapitel-Streams
  character1; Schriftzeichen
  character2; Schriftzeichen
  character3; Schriftzeichen
- character4;
+ character4; Schriftzeichen
  day1; Tag
  day2; Tage
  day3; Tage
- day4;
+ day4; Tage
  dB0;0 dB
  dB1; dB
  dB2; dB
@@ -56,7 +56,7 @@
  file1; Datei
  file2; Dateien
  file3; Dateien
- file4;
+ file4; Dateien
  fps1; FPS
  fps2; FPS
  fps3; FPS
@@ -64,7 +64,7 @@
  frame1; Frame
  frame2; Frames
  frame3; Frames
- frame4;
+ frame4; Frames
  GB; GB
  Gb; Gb
  GBps; GB/s
@@ -74,25 +74,25 @@
  GibiByte1; Gibibyte
  GibiByte2; Gibibytes
  GibiByte3; Gibibytes
- GibiByte4;
+ GibiByte4; Gibibytes
  GiBps; GiB/s
  GigaBit1; Gigabit
  GigaBit2; Gigabit
  GigaBit3; Gigabit
- GigaBit4;
+ GigaBit4; Gigabit
  GigaByte1; Gigabyte
  GigaByte2; Gigabytes
  GigaByte3; Gigabytes
- GigaByte4;
+ GigaByte4; Gigabytes
  hour1; Stunde
  hour2; Stunden
  hour3; Stunden
- hour4;
+ hour4; Stunden
  Hz; Hz
  image stream1; Bild-Stream
  image stream2; Bild-Streams
  image stream3; Bild-Streams
- image stream4;
+ image stream4; Bild-Streams
  KB; kB
  Kb; kb
  KBps; kB/s
@@ -102,20 +102,20 @@
  KibiBit1; Kibibit
  KibiBit2; Kibibit
  KibiBit3; Kibibit
- KibiBit4;
+ KibiBit4; Kibibit
  KibiByte1; Kibibyte
  KibiByte2; Kibibytes
  KibiByte3; Kibibytes
- KibiByte4;
+ KibiByte4; Kibibytes
  KiBps; KiB/s
  KiloBit1; Kilobit
  KiloBit2; Kilobit
  KiloBit3; Kilobit
- KiloBit4;
+ KiloBit4; Kilobit
  KiloByte1; Kilobyte
  KiloByte2; Kilobytes
  KiloByte3; Kilobytes
- KiloByte4;
+ KiloByte4; Kilobytes
  MB; MB
  Mb; Mb
  MBps; MB/s
@@ -123,19 +123,19 @@
  MebiBit1; Mebibit
  MebiBit2; Mebibit
  MebiBit3; Mebibit
- MebiBit4;
+ MebiBit4; Mebibit
  MebiByte1; Mebibyte
  MebiByte2; Mebibytes
  MebiByte3; Mebibytes
- MebiByte4;
+ MebiByte4; Mebibytes
  MegaBit1; Megabit
  MegaBit2; Megabit
  MegaBit3; Megabit
- MegaBit4;
+ MegaBit4; Megabit
  MegaByte1; Megabyte
  MegaByte2; Megabytes
  MegaByte3; Megabytes
- MegaByte4;
+ MegaByte4; Megabytes
  MHz; MHz
  MiB; MiB
  Mib; Mib
@@ -143,56 +143,56 @@
  millisecond1; Millisekunde
  millisecond2; Millisekunden
  millisecond3; Millisekunden
- millisecond4;
+ millisecond4; Millisekunden
  minute1; Minute
  minute2; Minuten
  minute3; Minuten
- minute4;
+ minute4; Minuten
  month1; Monat
  month2; Monate
  month3; Monate
- month4;
+ month4; Monate
  object1; Objekt
  object2; Objekte
  object3; Objekte
- object4;
+ object4; Objekte
  pixel1; Pixel
  pixel2; Pixel
  pixel3; Pixel
- pixel4;
+ pixel4; Pixel
  second1; Sekunde
  second2; Sekunden
  second3; Sekunden
- second4;
+ second4; Sekunden
  slice per frame1; Slice pro Frame
  slice per frame2; Slices pro Frame
  slice per frame3; Slices pro Frame
- slice per frame4;
+ slice per frame4; Slices pro Frame
  text stream1; Text-Stream
  text stream2; Text-Streams
  text stream3; Text-Streams
- text stream4;
+ text stream4; Text-Streams
  video frames1; Video-Frame
  video frames2; Video-Frames
  video frames3; Video-Frames
- video frames4;
+ video frames4; Video-Frames
  video stream1; Video-Stream
  video stream2; Video-Streams
  video stream3; Video-Streams
- video stream4;
+ video stream4; Video-Streams
  warppoint0;Keine warppoints
  warppoint1; warppoint
  warppoint2; warppoints
  warppoint3; warppoints
- warppoint4;
+ warppoint4; warppoints
  week1; Woche
  week2; Wochen
  week3; Wochen
- week4;
+ week4; Wochen
  year1; Jahr
  year2; Jahre
  year3; Jahre
- year4;
+ year4; Jahre
 , ;, 
 : ;: 
 3D;3D
@@ -384,8 +384,8 @@ CompletionDate;Fertigstellungsdatum
 ComplexityIndex;Komplexitätsindex
 Composer;Komponist
 Compression_Mode;Kompressions-Modus
-Compression_Mode_Lossless;Verlustfrei
-Compression_Mode_Lossy;Verlustbehaftet
+Compression_Mode_Lossless;verlustfrei
+Compression_Mode_Lossy;verlustbehaftet
 Compression_Ratio;Kompressions-Verhältnis
 comprprof;RF-Profil (compr)
 Conductor;Leiter
@@ -804,8 +804,8 @@ Genre_189;Dubstep
 Genre_190;Garage Rock
 Genre_191;Psybient
 Geolocation_Permission_Title;Zugriff auf Standortdaten
-Geolocation_Permission_Summary;Die Berechtigung „Fotos und Videos“ wird benötigt, um Standort-Metadaten aus Mediendateien zu lesen.
-Geolocation_Permission_Help;Um das Lesen von Standort-Metadaten zu aktivieren, führen Sie auf dem nächsten Bildschirm folgende Schritte aus:\n\n1. „Berechtigungen“ öffnen\n2. „Fotos und Videos“ auswählen\n3. „Zulassen“ wählen.
+Geolocation_Permission_Summary;Die Berechtigung 'Fotos und Videos' wird benötigt, um Standort-Metadaten aus Mediendateien zu lesen.
+Geolocation_Permission_Help;Um das Lesen von Standort-Metadaten zu aktivieren, führen Sie auf dem nächsten Bildschirm folgende Schritte aus:\n\n1. 'Berechtigungen' öffnen\n2. 'Fotos und Videos' auswählen\n3. 'Zulassen' wählen.
 Go to WebSite;Zur Webseite gehen
 Gop_OpenClosed;GOP (Offen/Geschlossen)
 Gop_OpenClosed_Closed;Geschlossen
@@ -1573,5 +1573,5 @@ Yes;Ja
 Your system;Systeminformationen
 Your translation;Deine Übersetzung
 Zoom;Zoomen
-ZZ_Automatic_Percent;99
-ZZ_AutomaticLanguage_Percent;99
+ZZ_Automatic_Percent;100
+ZZ_AutomaticLanguage_Percent;100
