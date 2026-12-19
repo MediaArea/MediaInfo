@@ -41,3 +41,8 @@ if(NOT "${CMAKE_VERSION}" VERSION_LESS "3.18")
         PROPERTY COMPILE_OPTIONS "-Wno-qualified-void-return-type"
     )
 endif()
+
+# Precompiled headers of MediaInfoLib and ZenLib without the dates of the headers, the same between builds of the same sources (needed by ccache)
+foreach(TARGET_WITH_PCH mediainfo zen)
+    target_compile_options(${TARGET_WITH_PCH} PRIVATE "$<$<COMPILE_LANGUAGE:CXX>:SHELL:-Xclang -fno-pch-timestamp>")
+endforeach()
