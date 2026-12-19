@@ -52,7 +52,7 @@ jobs:
         with:
           path: MediaInfo
       - name: Compiler cache
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
           path: .ccache
           key: ccache-android-${{ github.sha }}
@@ -76,3 +76,9 @@ jobs:
           popd
           ccache --show-stats
           ccache --evict-older-than $(( $(date +%s) - BUILD_START ))s # Only the objects used by this build in the saved cache (limited size of the caches of the repository)
+      - name: Compiler cache save
+        if: github.ref == 'refs/heads/master' # The caches of the pull requests (new ones at each run) would evict the ones of master
+        uses: actions/cache/save@v6
+        with:
+          path: .ccache
+          key: ccache-android-${{ github.sha }}

@@ -77,13 +77,15 @@ jobs:
             MediaInfoLib/Project/GNU/Library
           key: libs-${{ matrix.os }}-${{ matrix.unicode }}-${{ env.LIBS_COMMITS }}
       - name: Compiler cache
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
           path: .ccache
           key: ccache-${{ matrix.os }}-${{ matrix.unicode }}-${{ github.sha }}
           restore-keys: ccache-${{ matrix.os }}-${{ matrix.unicode }}-
       - name: Compiler cache statistics reset
-        run: ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
+        run: |
+          ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
+          echo "CCACHE_START=$(date +%s)" >> "${GITHUB_ENV}" # For the eviction of the files not used by this build
       - name: ZenLib and MediaInfoLib
         if: steps.libs.outputs.cache-hit != 'true'
         run: |
@@ -128,7 +130,15 @@ jobs:
           cd MediaInfo/Project/GNU/GUI
           make -j4
       - name: Compiler cache statistics
-        run: ccache --show-stats
+        run: |
+          ccache --evict-older-than $(( $(date +%s) - CCACHE_START ))s # Only the files used by this build are saved
+          ccache --show-stats
+      - name: Compiler cache save
+        if: github.ref == 'refs/heads/master' # The caches of the pull requests (new ones at each run) would evict the ones of master
+        uses: actions/cache/save@v6
+        with:
+          path: .ccache
+          key: ccache-${{ matrix.os }}-${{ matrix.unicode }}-${{ github.sha }}
 
   # File names with Alpine (musl) and FreeBSD, with and without Unicode
   Alpine:
@@ -167,13 +177,15 @@ jobs:
             MediaInfoLib/Project/GNU/Library
           key: libs-alpine-${{ matrix.unicode }}-${{ env.LIBS_COMMITS }}
       - name: Compiler cache
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
           path: .ccache
           key: ccache-alpine-${{ matrix.unicode }}-${{ github.sha }}
           restore-keys: ccache-alpine-${{ matrix.unicode }}-
       - name: Compiler cache statistics reset
-        run: ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
+        run: |
+          ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
+          echo "CCACHE_START=$(date +%s)" >> "${GITHUB_ENV}" # For the eviction of the files not used by this build
       - name: ZenLib and MediaInfoLib
         if: steps.libs.outputs.cache-hit != 'true'
         run: |
@@ -187,7 +199,14 @@ jobs:
           ./configure --enable-silent-rules --enable-staticlibs
           make -j4
           make check
+          ccache --evict-older-than $(( $(date +%s) - CCACHE_START ))s # Only the files used by this build are saved
           ccache --show-stats
+      - name: Compiler cache save
+        if: github.ref == 'refs/heads/master' # The caches of the pull requests (new ones at each run) would evict the ones of master
+        uses: actions/cache/save@v6
+        with:
+          path: .ccache
+          key: ccache-alpine-${{ matrix.unicode }}-${{ github.sha }}
 
   FreeBSD:
     strategy:
@@ -215,7 +234,7 @@ jobs:
             MediaInfoLib/Project/GNU/Library
           key: libs-freebsd-${{ matrix.unicode }}-${{ env.LIBS_COMMITS }}
       - name: Compiler cache
-        uses: actions/cache@v6
+        uses: actions/cache/restore@v6
         with:
           path: .ccache
           key: ccache-freebsd-${{ matrix.unicode }}-${{ github.sha }}
@@ -227,12 +246,13 @@ jobs:
         with:
           envs: LIBS_BUILD
           usesh: true
-          prepare: pkg install -y autoconf automake bash brotli ccache git gmake libtool pkgconf python3
+          prepare: pkg install -y autoconf automake bash brotli ccache4 git gmake libtool pkgconf python3 # ccache4: the ccache package is the version 3, without the eviction by age
           run: |
             set -e
             # compiler cache in the directory synchronized with the runner
             export CCACHE_DIR="${PWD}/.ccache" CCACHE_MAXSIZE=300M CCACHE_COMPRESS=1 CC="ccache cc" CXX="ccache c++"
             ccache --zero-stats # Statistics of this run only (they are in the cache with the ones of the previous runs)
+            CCACHE_START=$(date +%s) # For the eviction of the files not used by this build
             if [ -n "${LIBS_BUILD}" ] ; then
               for Directory in ZenLib/Project/GNU/Library MediaInfoLib/Project/GNU/Library ; do
                 ( cd "${Directory}" && autoreconf -if && ./configure --enable-silent-rules --enable-static --disable-shared --enable-unicode=${{ matrix.unicode }} CXXFLAGS=-O0 && gmake -j4 )
@@ -243,7 +263,14 @@ jobs:
             ./configure --enable-silent-rules --enable-staticlibs CXXFLAGS=-O0
             gmake -j4
             gmake check
+            ccache --evict-older-than $(( $(date +%s) - CCACHE_START ))s # Only the files used by this build are saved
             ccache --show-stats
+      - name: Compiler cache save
+        if: github.ref == 'refs/heads/master' # The caches of the pull requests (new ones at each run) would evict the ones of master
+        uses: actions/cache/save@v6
+        with:
+          path: .ccache
+          key: ccache-freebsd-${{ matrix.unicode }}-${{ github.sha }}
 
   Windows:
     strategy:
@@ -319,6 +346,7 @@ jobs:
           restore-keys: msbuild-${{ matrix.architecture }}-${{ matrix.msbuild && 'without-unicode' || 'unicode' }}
           max-size: 300M
           evict-old-files: job # Only the files used by this build are saved
+          save: ${{ github.ref == 'refs/heads/master' }} # The caches of the pull requests (new ones at each run) would evict the ones of master
       - name: Compiler cache for MSBuild
         if: ${{ matrix.ccache }}
         shell: bash
@@ -479,6 +507,8 @@ jobs:
         with:
           key: cmake-${{ matrix.type }}
           max-size: 300M
+          evict-old-files: job # Only the files used by this build are saved
+          save: ${{ github.ref == 'refs/heads/master' }} # The caches of the pull requests (new ones at each run) would evict the ones of master
       - name: Build dependencies
         if: ${{ matrix.type == 'Windows (DLL) (x64)' }}
         run: |
