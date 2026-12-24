@@ -25,18 +25,20 @@ jobs:
             Format_Profile: Shared object / ARM64
             unicode: 'yes'
             gui: true
-          - os: macos-26
-            Format_Profile: Demand paged executable / ARM64
-            unicode: 'yes'
-            gui: true
+          # macOS jobs disabled: not enough macOS runners at GitHub (uncomment for enabling them again)
+          # - os: macos-26
+          #   Format_Profile: Demand paged executable / ARM64
+          #   unicode: 'yes'
+          #   gui: true
           - os: ubuntu-26.04
             name: ', without Unicode'
             Format_Profile: Shared object / AMD x86-64
             unicode: 'no'
-          - os: macos-26
-            name: ', without Unicode'
-            Format_Profile: Demand paged executable / ARM64
-            unicode: 'no'
+          # macOS jobs disabled: not enough macOS runners at GitHub (uncomment for enabling them again)
+          # - os: macos-26
+          #   name: ', without Unicode'
+          #   Format_Profile: Demand paged executable / ARM64
+          #   unicode: 'no'
       fail-fast: false
     name: Unix (${{ matrix.os }}${{ matrix.name }})
     runs-on: ${{ matrix.os }}
