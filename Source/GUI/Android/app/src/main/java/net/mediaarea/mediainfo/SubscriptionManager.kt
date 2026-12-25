@@ -198,8 +198,8 @@ class SubscriptionManager private constructor(private val application: Applicati
             if (purchase.purchaseState == Purchase.PurchaseState.PENDING)
                 return
 
-            purchase.products.forEach { product ->
-                when (product) {
+            purchase.productsList.forEach { product ->
+                when (product.productId) {
                     application.getString(R.string.subscription_sku) -> {
                         updateSubscribedState(true)
                     }
