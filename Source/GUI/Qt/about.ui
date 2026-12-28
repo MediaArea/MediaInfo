@@ -61,7 +61,7 @@
          </property>
          <property name="text">
           <string>MediaInfo v%1
-Copyright (C) 2002-2025 MediaArea.net SARL
+Copyright (C) 2002-2027 MediaArea.net SARL
 </string>
          </property>
          <property name="alignment">

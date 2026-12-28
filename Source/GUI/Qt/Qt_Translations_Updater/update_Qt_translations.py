@@ -52,7 +52,7 @@ def update_ts_file(ts_file, translations, lang_code):
                 # Remove type="unfinished" if present
                 if 'type' in translation_tag.attrib and translation_tag.attrib['type'] == 'unfinished':
                     del translation_tag.attrib['type']
-            elif source == 'MediaInfo v%1\nCopyright (C) 2002-2025 MediaArea.net SARL\n':
+            elif source == 'MediaInfo v%1\nCopyright (C) 2002-2027 MediaArea.net SARL\n':
                 # Special case handling for Copyright
                 copyright_translation = translations.get('Copyright', {}).get(lang_code, '')
                 if not copyright_translation:

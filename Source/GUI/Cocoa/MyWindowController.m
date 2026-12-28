@@ -3,7 +3,7 @@
 //  MediaInfo
 //
 //  Created by Max Pozdeev on 07.02.12.
-//  Copyright 2012-2024 MediaArea.net SARL. All rights reserved.
+//  Copyright 2012-2027 MediaArea.net SARL. All rights reserved.
 //
 
 #import "MyWindowController.h"
