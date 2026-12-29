@@ -14,6 +14,8 @@ if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/../../../../../brotli/CMakeLists.txt)
 endif()
 set(BUILD_ZENLIB ON CACHE BOOL "Build bundled ZenLib" FORCE)
 
+find_package(curl REQUIRED CONFIG)
+
 add_subdirectory(../../../../../MediaInfoLib/Project/CMake ${CMAKE_CURRENT_BINARY_DIR}/MediaInfoLib)
 
 target_link_options(mediainfo
