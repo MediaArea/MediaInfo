@@ -8,6 +8,7 @@
 
 # dependencies (ubuntu 24.04):
 # - build-essential
+# - file
 # - ninja-build
 # - patchelf
 # - pkgconf
@@ -16,6 +17,7 @@
 # - flex
 # - curl
 # - git
+# - zsync
 # - qt6-base-dev
 # - libqt6svg6-dev
 # - qt6-webengine-dev
@@ -38,6 +40,12 @@ release_directory="$(realpath "$(dirname "${BASH_SOURCE[0]}")")"
 version="$(<"${release_directory}/../Project/version.txt")"
 arch="${1:-"x86_64"}"
 
+app_name="MediaInfo"
+appimage_file="MediaInfo_GUI_${version}_${arch}.AppImage"
+homepage="https://mediaarea.net/MediaInfo"
+update_url="https://github.com/MediaArea/MediaInfo"
+update_info="zsync|https://mediaarea.net/download/binary/mediainfo-gui/${version}/${appimage_file}.zsync"
+
 export APPIMAGE_EXTRACT_AND_RUN=1
 
 export PKG_CONFIG_PATH="${release_directory}/AppDir/usr/lib/pkgconfig:${PKG_CONFIG_PATH:-}"
@@ -46,7 +54,8 @@ export ARCH="${arch}"
 
 #-----------------------------------------------------------------------
 # Cleanup
-rm -fr "${release_directory}/MediaInfo_GUI_${version}_${arch}.appImage"
+rm -f "${release_directory}/${appimage_file}"
+rm -f "${release_directory}/${appimage_file}.zsync"
 rm -fr "${release_directory}/linuxdeploy-plugin-qt.AppImage"
 rm -fr "${release_directory}/appimagetool.AppImage"
 rm -fr "${release_directory}/linuxdeploy.AppImage"
@@ -105,7 +114,15 @@ pushd "${release_directory}"
     install -d "AppDir/usr/share/metainfo"
     install -d "AppDir/usr/share/icons/hicolor/scalable/apps"
     install -d "AppDir/usr/share/icons/hicolor/256x256/apps"
-    install -m 0644 "${release_directory}/../Project/GNU/GUI/mediainfo-gui.desktop" "AppDir/usr/share/applications/mediainfo-gui.desktop"
+    desktop_file="AppDir/usr/share/applications/mediainfo-gui.desktop"
+    install -m 0644 "${release_directory}/../Project/GNU/GUI/mediainfo-gui.desktop" "${desktop_file}"
+    cat >> "${desktop_file}" <<EOF
+X-AppImage-Homepage=${homepage}
+X-AppImage-Name=${app_name}
+X-AppImage-Version=${version}
+X-AppImage-Arch=${arch}
+X-AppImage-UpdateURL=${update_url}
+EOF
     install -m 0644 "${release_directory}/../Project/GNU/GUI/mediainfo-gui.metainfo.xml" "AppDir/usr/share/metainfo/mediainfo-gui.metainfo.xml"
     install -m 0644 "${release_directory}/../Source/Resource/Image/MediaInfo.svg" "AppDir/usr/share/icons/hicolor/scalable/apps/mediainfo.svg"
     install -m 0644 "${release_directory}/../Source/Resource/Image/MediaInfo.png" "AppDir/usr/share/icons/hicolor/256x256/apps/mediainfo.png"
@@ -135,5 +152,6 @@ pushd "${release_directory}"
                            "${library_args[@]}" \
                            --plugin qt
 
-    ./appimagetool.AppImage AppDir "MediaInfo_GUI_${version}_${arch}.AppImage"
+    ./appimagetool.AppImage --updateinformation "${update_info}" AppDir "${appimage_file}"
+    test -f "${appimage_file}.zsync" || { echo "error: ${appimage_file}.zsync not generated (zsync package required)" >&2; exit 1; }
 popd
